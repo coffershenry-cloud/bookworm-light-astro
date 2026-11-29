@@ -1,3 +1,4 @@
+
 ---
 import Share from "@/components/Share.astro";
 import SimilarPosts from "@/components/SimilarPosts.astro";
@@ -24,7 +25,36 @@ const {
   date,
   tags = [],
 } = post.data;
+
+const articleUrl = new URL(
+  `/blog/${post.id}/`,
+  "https://www.inkglobe.com",
+).toString();
+
+const articleStructuredData = {
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  headline: title,
+  ...(description ? { description } : {}),
+  ...(image
+    ? {
+        image: new URL(image, "https://www.inkglobe.com").toString(),
+      }
+    : {}),
+  ...(date ? { datePublished: date.toISOString() } : {}),
+  mainEntityOfPage: articleUrl,
+  publisher: {
+    "@type": "Organization",
+    name: "InkGlobe",
+    url: "https://www.inkglobe.com",
+  },
+};
 ---
+
+<script
+  type="application/ld+json"
+  set:html={JSON.stringify(articleStructuredData)}
+/>
 
 <section class="section">
   <div class="container">
@@ -35,41 +65,45 @@ const {
           class="mb-5 text-3xl font-extrabold leading-tight text-dark md:text-4xl lg:text-5xl"
         />
 
-        
-
         <ul class="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-sm text-text">
-          {allAuthors
-            .filter((author) =>
-              authors
-                .map((name: string) => slugify(name))
-                .includes(slugify(author.data.title))
-            )
-            .map((author) => (
-              <li>
-                <a
-                  href={`/authors/${slugify(author.id)}`}
-                  class="flex items-center font-semibold hover:text-primary"
-                >
-                  {author.data.image && (
-                    <Image
-                      src={author.data.image}
-                      alt={author.data.title}
-                      height={50}
-                      width={50}
-                      class="mr-2 h-8 w-8 rounded-full"
-                    />
-                  )}
-                  <span>{author.data.title}</span>
-                </a>
-              </li>
-            ))}
+          {
+            allAuthors
+              .filter((author) =>
+                authors
+                  .map((name: string) => slugify(name))
+                  .includes(slugify(author.data.title))
+              )
+              .map((author) => (
+                <li>
+                  <a
+                    href={`/authors/${slugify(author.id)}`}
+                    class="flex items-center font-semibold hover:text-primary"
+                  >
+                    {author.data.image && (
+                      <Image
+                        src={author.data.image}
+                        alt={author.data.title}
+                        height={50}
+                        width={50}
+                        class="mr-2 h-8 w-8 rounded-full"
+                      />
+                    )}
+                    <span>{author.data.title}</span>
+                  </a>
+                </li>
+              ))
+          }
 
-          <li class="flex items-center">
-            <BiCalendarEdit className="mr-2 h-5 w-5" />
-            <time datetime={date.toISOString()}>
-              {dateFormat(date)}
-            </time>
-          </li>
+          {
+            date && (
+              <li class="flex items-center">
+                <BiCalendarEdit className="mr-2 h-5 w-5" />
+                <time datetime={date.toISOString()}>
+                  {dateFormat(date)}
+                </time>
+              </li>
+            )
+          }
 
           <li class="flex items-center">
             <BiCategoryAlt className="mr-2 h-5 w-5" />
