@@ -1,3 +1,4 @@
+
 ---
 import Base from "@/layouts/Base.astro";
 import { getSinglePage } from "@/lib/contentParser.astro";
@@ -13,12 +14,14 @@ export async function getStaticPaths() {
     },
     props: { post },
   }));
+
   return paths;
 }
 
 const { post } = Astro.props;
 const { title, meta_title, image, description } = post.data;
-const canonical = `https://www.inkglobe.com/blog/${post.id}`;
+
+const canonical = `https://www.inkglobe.com/blog/${post.id}/`;
 ---
 
 <Base
