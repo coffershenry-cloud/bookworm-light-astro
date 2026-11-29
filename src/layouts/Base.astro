@@ -1,3 +1,4 @@
+
 ---
 import TwSizeIndicator from "@/components/TwSizeIndicator.astro";
 import config from "@/config/config.json";
@@ -27,12 +28,16 @@ const { title, meta_title, description, image, noindex, canonical } =
 
 const canonicalUrl =
   canonical ?? new URL(Astro.url.pathname, config.site.base_url).toString();
+
+const socialImage = new URL(
+  image || config.metadata.meta_image,
+  config.site.base_url,
+).toString();
 ---
 
 <!doctype html>
 <html lang="en">
   <head>
-    <!-- Google Analytics 4 -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1781RJGRBY"></script>
     <script is:inline>
       window.dataLayer = window.dataLayer || [];
@@ -119,20 +124,8 @@ const canonicalUrl =
       )}
     />
 
-    <meta
-      property="og:image"
-      content={`${config.site.base_url}${
-        image ? image : config.metadata.meta_image
-      }`}
-    />
-
-    <meta
-      name="twitter:image"
-      content={`${config.site.base_url}${
-        image ? image : config.metadata.meta_image
-      }`}
-    />
-
+    <meta property="og:image" content={socialImage} />
+    <meta name="twitter:image" content={socialImage} />
     <meta name="twitter:card" content="summary_large_image" />
   </head>
 
