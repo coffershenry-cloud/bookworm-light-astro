@@ -9,7 +9,6 @@ import { sortByDate } from "@/lib/utils/sortFunctions";
 const posts = await getSinglePage("posts");
 const sortedPosts = sortByDate(posts);
 
-// Homepage pagination: 31 posts on page 1, then 51, 71, 91, etc.
 const FIRST_PAGE_SIZE = 31;
 const PAGE_SIZE_INCREMENT = 20;
 
@@ -30,9 +29,7 @@ while (remainingPosts > 0) {
 <Base>
   <section class="section inkglobe-intro">
     <div class="inkglobe-wide">
-      <h1>
-        Made for Small Businesses
-      </h1>
+      <h1>Made for Small Businesses</h1>
     </div>
   </section>
 
@@ -46,7 +43,6 @@ while (remainingPosts > 0) {
 </Base>
 
 <style is:global>
-  /* One consistent editorial width across the website */
   .container,
   .navbar,
   .inkglobe-wide {
@@ -58,7 +54,6 @@ while (remainingPosts > 0) {
     padding-right: clamp(20px, 4vw, 52px) !important;
   }
 
-  /* Keep navigation aligned with the page content */
   .navbar {
     flex-wrap: nowrap;
   }
@@ -73,7 +68,6 @@ while (remainingPosts > 0) {
     white-space: nowrap;
   }
 
-  /* Homepage headline */
   .inkglobe-intro {
     padding-top: 42px !important;
     padding-bottom: 20px !important;
@@ -88,7 +82,6 @@ while (remainingPosts > 0) {
     letter-spacing: -0.035em;
   }
 
-  /* Latest guides heading */
   .inkglobe-guides {
     padding-top: 20px !important;
   }
@@ -100,7 +93,6 @@ while (remainingPosts > 0) {
     font-weight: 700;
   }
 
-  /* Images remain completely static on hover */
   img,
   a img,
   .group:hover img,
