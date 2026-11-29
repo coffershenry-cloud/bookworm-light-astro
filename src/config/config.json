@@ -4,7 +4,7 @@
     "title": "InkGlobe | Finance, Insurance and Software",
     "base_url": "https://www.inkglobe.com",
     "base_path": "/",
-    "trailing_slash": false,
+    "trailing_slash": true,
     "favicon": "/images/favicon.png",
     "logo": "/images/logo.png",
     "logo_width": "200",
