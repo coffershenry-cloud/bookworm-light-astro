@@ -1,12 +1,11 @@
+
 ---
 import SearchBar from "@/helpers/SearchBar";
 import Base from "@/layouts/Base.astro";
 import { getSinglePage } from "@/lib/contentParser.astro";
 
-// Retrieve all articles
 const posts = await getSinglePage("posts");
 
-// List of items to search in
 const searchList = posts.map((item) => ({
   slug: `blog/${item.id}`,
   data: item.data,
@@ -14,7 +13,7 @@ const searchList = posts.map((item) => ({
 }));
 ---
 
-<Base title={`Search`}>
+<Base title="Search" noindex={true}>
   <section class="section">
     <div class="container">
       <SearchBar client:load searchList={searchList} />
