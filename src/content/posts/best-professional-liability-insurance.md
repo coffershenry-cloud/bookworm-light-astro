@@ -1,6 +1,6 @@
 ---
 title: Best Professional Liability Insurance for Consultants (2027)
-date: 2026-11-10
+date: 2026-10-30
 categories:
   - Finance
 authors:
