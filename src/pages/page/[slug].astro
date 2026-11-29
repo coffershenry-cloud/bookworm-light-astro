@@ -1,34 +1,58 @@
+
 ---
 import Posts from "@/components/Posts.astro";
-import config from "@/config/config.json";
 import Base from "@/layouts/Base.astro";
 import Pagination from "@/layouts/components/Pagination.astro";
 import { getSinglePage } from "@/lib/contentParser.astro";
 import { sortByDate } from "@/lib/utils/sortFunctions";
 
+const FIRST_PAGE_SIZE = 31;
+const PAGE_SIZE_INCREMENT = 20;
+
+function getPageSizes(totalPosts: number) {
+  const sizes: number[] = [];
+  let remainingPosts = totalPosts;
+  let pageNumber = 1;
+
+  while (remainingPosts > 0) {
+    const pageSize = FIRST_PAGE_SIZE + (pageNumber - 1) * PAGE_SIZE_INCREMENT;
+    sizes.push(pageSize);
+    remainingPosts -= pageSize;
+    pageNumber += 1;
+  }
+
+  return sizes;
+}
+
 export async function getStaticPaths() {
   const posts = await getSinglePage("posts");
-  const totalPages = Math.ceil(posts.length / config.settings.pagination);
-  const paths = [];
+  const pageSizes = getPageSizes(posts.length);
 
-  for (let i = 1; i < totalPages; i++) {
-    paths.push({
-      params: {
-        slug: (i + 1).toString(),
-      },
-    });
-  }
-  return paths;
+  return pageSizes.slice(1).map((_, index) => ({
+    params: {
+      slug: String(index + 2),
+    },
+  }));
 }
 
 const { slug } = Astro.params;
 const posts = await getSinglePage("posts");
 const sortedPosts = sortByDate(posts);
-const totalPages = Math.ceil(posts.length / config.settings.pagination);
-const currentPage = slug && !isNaN(Number(slug)) ? Number(slug) : 1;
-const indexOfLastPost = currentPage * config.settings.pagination;
-const indexOfFirstPost = indexOfLastPost - config.settings.pagination;
-const currentPosts = sortedPosts.slice(indexOfFirstPost, indexOfLastPost);
+
+const currentPage = Number(slug);
+const pageSizes = getPageSizes(sortedPosts.length);
+
+const startIndex = pageSizes
+  .slice(0, currentPage - 1)
+  .reduce((total, size) => total + size, 0);
+
+const currentPageSize = pageSizes[currentPage - 1] ?? 0;
+const currentPosts = sortedPosts.slice(
+  startIndex,
+  startIndex + currentPageSize,
+);
+
+const totalPages = pageSizes.length;
 ---
 
 <Base>
