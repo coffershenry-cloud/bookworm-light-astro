@@ -38,12 +38,26 @@ const socialImage = new URL(
 <!doctype html>
 <html lang="en">
   <head>
+    <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1781RJGRBY"></script>
     <script is:inline>
       window.dataLayer = window.dataLayer || [];
       function gtag() { window.dataLayer.push(arguments); }
       gtag('js', new Date());
       gtag('config', 'G-1781RJGRBY');
+    </script>
+
+    <!-- AdCash: AutoTag -->
+    <script
+      id="aclib"
+      type="text/javascript"
+      src="https://acscdn.com/script/aclib.js"
+      is:inline
+    ></script>
+    <script is:inline type="text/javascript">
+      aclib.runAutoTag({
+        zoneId: "07p2qyz9r3",
+      });
     </script>
 
     <link rel="shortcut icon" href={config.site.favicon} />
@@ -138,3 +152,4 @@ const socialImage = new URL(
     <Footer />
   </body>
 </html>
+
