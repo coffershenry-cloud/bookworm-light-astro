@@ -8,16 +8,12 @@ export default {
     const url = new URL(request.url);
     const pathname = url.pathname;
 
-    // 1. Redirect old Blogger URLs to their new Astro article URLs.
+    // Send mapped legacy URLs directly to the canonical HTTPS destination.
     const destination = redirects[pathname];
 
     if (destination) {
       const target = new URL(destination, CANONICAL_ORIGIN);
 
-      // Remove Blogger's mobile-view parameter.
-      target.searchParams.delete("m");
-
-      // Enforce trailing slashes on article URLs.
       if (
         target.pathname.startsWith("/blog/") &&
         !target.pathname.endsWith("/")
@@ -25,52 +21,33 @@ export default {
         target.pathname += "/";
       }
 
+      if (!target.search && url.search) {
+        target.search = url.search;
+      }
+
       return Response.redirect(target.toString(), 301);
     }
 
-    // 2. Remove Blogger's mobile-view parameter from other URLs.
-    if (url.searchParams.has("m")) {
-      url.searchParams.delete("m");
+    // Normalize the domain and protocol.
+    const target = new URL(url.pathname + url.search, CANONICAL_ORIGIN);
+
+    if (target.pathname === "/blog") {
+      target.pathname = "/blog/";
     }
 
-    // 3. Normalize the production domain to HTTPS and www.
     if (
-      url.hostname === "inkglobe.com" ||
-      url.hostname === "www.inkglobe.com"
+      target.pathname.startsWith("/blog/") &&
+      !target.pathname.endsWith("/")
     ) {
-      const canonicalUrl = new URL(
-        url.pathname + url.search,
-        CANONICAL_ORIGIN
-      );
-
-      if (url.origin !== CANONICAL_ORIGIN) {
-        return Response.redirect(canonicalUrl.toString(), 301);
-      }
+      target.pathname += "/";
     }
 
-    // 4. Normalize the main blog listing.
-    if (pathname === "/blog") {
-      url.pathname = "/blog/";
-      return Response.redirect(url.toString(), 301);
+    if (url.origin !== CANONICAL_ORIGIN ||
+        target.pathname !== pathname) {
+      return Response.redirect(target.toString(), 301);
     }
 
-    // 5. Normalize individual blog article URLs.
-    if (
-      pathname.startsWith("/blog/") &&
-      !pathname.endsWith("/")
-    ) {
-      url.pathname = `${pathname}/`;
-      return Response.redirect(url.toString(), 301);
-    }
-
-    // 6. Redirect URLs whose mobile parameter was removed.
-    const originalUrl = new URL(request.url);
-
-    if (url.search !== originalUrl.search) {
-      return Response.redirect(url.toString(), 301);
-    }
-
-    // 7. Serve the requested page or asset.
     return env.ASSETS.fetch(request);
   },
 };
+
