@@ -1,5 +1,4 @@
 
-
 ---
 import Share from "@/components/Share.astro";
 import SimilarPosts from "@/components/SimilarPosts.astro";
@@ -137,6 +136,22 @@ const articleStructuredData = {
 
       <div class="mx-auto max-w-4xl">
         <div class="content mb-14 text-left">
+          <div class="my-10 flex w-full justify-center" aria-label="Advertisement">
+            <div class="w-full max-w-[728px] overflow-hidden text-center">
+              <script
+                id="aclib"
+                type="text/javascript"
+                src="https://acscdn.com/script/aclib.js"
+                is:inline
+              ></script>
+              <script is:inline type="text/javascript">
+                aclib.runBanner({
+                  zoneId: "12520302",
+                });
+              </script>
+            </div>
+          </div>
+
           <Content />
         </div>
 
@@ -176,3 +191,5 @@ const articleStructuredData = {
     </section>
   )
 }
+
+
