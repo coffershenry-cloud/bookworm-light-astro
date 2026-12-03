@@ -8,7 +8,21 @@ export default {
     const url = new URL(request.url);
     const pathname = url.pathname;
 
-    // Send mapped legacy URLs directly to the canonical HTTPS destination.
+    // Retire obsolete Blogger feeds and comment feeds.
+    if (
+      pathname.startsWith("/feeds/") ||
+      pathname.startsWith("/feeds")
+    ) {
+      return new Response("Gone", {
+        status: 410,
+        headers: {
+          "Content-Type": "text/plain; charset=utf-8",
+          "Cache-Control": "public, max-age=86400",
+        },
+      });
+    }
+
+    // Redirect mapped Blogger URLs to their current article URLs.
     const destination = redirects[pathname];
 
     if (destination) {
@@ -21,14 +35,17 @@ export default {
         target.pathname += "/";
       }
 
-      if (!target.search && url.search) {
-        target.search = url.search;
+      // Do not carry Blogger mobile parameters into the new URL.
+      for (const [key, value] of url.searchParams) {
+        if (key !== "m") {
+          target.searchParams.append(key, value);
+        }
       }
 
       return Response.redirect(target.toString(), 301);
     }
 
-    // Normalize the domain and protocol.
+    // Normalize domain, protocol and article trailing slashes.
     const target = new URL(url.pathname + url.search, CANONICAL_ORIGIN);
 
     if (target.pathname === "/blog") {
@@ -42,8 +59,10 @@ export default {
       target.pathname += "/";
     }
 
-    if (url.origin !== CANONICAL_ORIGIN ||
-        target.pathname !== pathname) {
+    if (
+      url.origin !== CANONICAL_ORIGIN ||
+      target.pathname !== pathname
+    ) {
       return Response.redirect(target.toString(), 301);
     }
 
