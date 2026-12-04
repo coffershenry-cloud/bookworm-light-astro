@@ -1,3 +1,4 @@
+
 import { unified } from "@astrojs/markdown-remark";
 import mdx from "@astrojs/mdx";
 import react from "@astrojs/react";
@@ -74,19 +75,36 @@ const fontsConfig = Object.entries(theme.fonts.font_family)
     };
   });
 
+// Sitemap: keep URLs on the canonical InkGlobe domain
+// and normalize their trailing slash.
+function cleanSitemapEntry(item) {
+  const url = new URL(item.url);
+
+  if (url.origin !== "https://www.inkglobe.com") {
+    return undefined;
+  }
+
+  if (url.pathname !== "/" && !url.pathname.endsWith("/")) {
+    url.pathname += "/";
+  }
+
+  url.search = "";
+  url.hash = "";
+
+  item.url = url.toString();
+
+  return item;
+}
+
 // Astro configuration.
 export default defineConfig({
-  site: config.site.base_url
-    ? config.site.base_url
-    : "http://examplesite.com",
+  site: "https://www.inkglobe.com",
+
+  trailingSlash: "always",
 
   base: config.site.base_path
     ? config.site.base_path
     : "/",
-
-  trailingSlash: config.site.trailing_slash
-    ? "always"
-    : "never",
 
   image: {
     service: sharpImageService(),
@@ -100,7 +118,10 @@ export default defineConfig({
 
   integrations: [
     react(),
-    sitemap(),
+
+    sitemap({
+      serialize: cleanSitemapEntry,
+    }),
 
     AutoImport({
       imports: [
