@@ -1,12 +1,18 @@
 ---
 title: "How to Build Business Credit for a Small Business: A Step-by-Step Guide"
-date: 2026-11-26
-categories: ["Finance"]
-authors: ["Admin"]
-tags: ["Finance"]
+meta_title: "How to Build Business Credit for a Small Business: 7 Steps"
+description: >-
+  Learn how to build business credit for your small business. Follow seven steps
+  covering EINs, D-U-N-S Numbers, vendor accounts and credit monitoring.
+date: 2026-09-06
+categories:
+  - Finance
+authors:
+  - Admin
+tags:
+  - Finance
 draft: false
 ---
-
 <div style="color: #263244; font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 1.8; margin: 0px auto; max-width: 100%;">
 
   <p style="color: #35445a; font-size: 19px; line-height: 1.75; margin: 0px 0px 22px;">
