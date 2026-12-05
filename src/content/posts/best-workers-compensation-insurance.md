@@ -1,12 +1,19 @@
 ---
-title: "Best Workers' Compensation Insurance Companies for Small Businesses"
-date: 2026-11-26
-categories: ["Finance"]
-authors: ["Admin"]
-tags: ["Finance"]
+title: Best Workers' Compensation Insurance Companies for Small Businesses
+meta_title: Best Workers' Compensation Insurance Companies for Small Businesses
+description: >-
+  Compare workers' compensation insurance companies for small businesses.
+  Explore provider strengths, state availability, claims support and how to
+  choose.
+date: 2026-09-01
+categories:
+  - Finance
+authors:
+  - Admin
+tags:
+  - Finance
 draft: false
 ---
-
 <div style="color: #263244; font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 1.8; margin: 0px auto; max-width: 100%;">
 
   <p style="color: #35445a; font-size: 19px; line-height: 1.75; margin: 0px 0px 22px;">
