@@ -1,12 +1,18 @@
 ---
-title: "How to Automate Repetitive Tasks in a Small Business Using Automation Software"
-date: 2026-11-26
-categories: ["Finance"]
-authors: ["Admin"]
-tags: ["Finance"]
+title: How to Automate Repetitive Tasks in a Small Business Using Automation Software
+meta_title: How to Automate Repetitive Tasks in a Small Business Using Automation Software
+description: >-
+  Learn how to automate repetitive tasks in a small business. Explore practical
+  workflow examples, automation tools, setup steps and ways to save time.
+date: 2026-09-04
+categories:
+  - Finance
+authors:
+  - Admin
+tags:
+  - Finance
 draft: false
 ---
-
 <!--INKGLOBE ARTICLE 24: HOW TO AUTOMATE REPETITIVE TASKS IN A SMALL BUSINESS-->
 <div style="color: #29343b; font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 1.75;">
 
