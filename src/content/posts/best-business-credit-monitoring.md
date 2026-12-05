@@ -1,12 +1,19 @@
 ---
-title: "Best Business Credit Monitoring Services for Small Businesses"
-date: 2026-11-26
-categories: ["Finance"]
-authors: ["Admin"]
-tags: ["Finance"]
+title: Best Business Credit Monitoring Services for Small Businesses
+meta_title: Best Business Credit Monitoring Services for Small Businesses in 2026
+description: >-
+  Compare the best business credit monitoring services for small businesses.
+  Explore Nav, D&B, Experian, eCredable and Creditsafe, including features and
+  pricing.
+date: 2026-09-09
+categories:
+  - Finance
+authors:
+  - Admin
+tags:
+  - Finance
 draft: false
 ---
-
 <div style="color: #30343b; font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 1.75; max-width: 100%;">
 
   <p style="color: #414650; font-size: 19px; line-height: 1.8; margin-bottom: 22px;">
