@@ -5,7 +5,7 @@ description: >-
   Learn how to get a certificate of insurance (COI) for your small business,
   what information you need, how to request an ACORD 25 and avoid common
   mistakes.
-date: 2026-11-26
+date: 2026-09-24
 categories:
   - Finance
 authors:
