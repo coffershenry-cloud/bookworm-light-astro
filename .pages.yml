@@ -1,5 +1,4 @@
 
-
 media:
   - name: images
     label: Images
@@ -19,7 +18,7 @@ content:
     view:
       fields: [title, date, categories, draft]
       primary: title
-      sort: date
+      sort: [date]
       default:
         sort: date
         order: desc
@@ -133,3 +132,5 @@ settings:
       update: "Update {path} via Pages CMS"
       delete: "Delete {path} via Pages CMS"
       rename: "Rename {oldPath} to {newPath} via Pages CMS"
+
+
