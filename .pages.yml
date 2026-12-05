@@ -1,10 +1,10 @@
 
+
 media:
   - name: images
     label: Images
     input: public/images
     output: /images
-    categories: [image]
     extensions: [jpg, jpeg, png, webp, avif, gif, svg]
     rename: safe
 
