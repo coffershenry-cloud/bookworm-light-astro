@@ -1,4 +1,13 @@
-/p/about-us.html  /about/  301
-/p/contact-us.html  /contact/  301
-/p/privacy-policy.html  /privacy-policy/  301
-/2026/09/how-to-improve-your-google-rankings.html  /blog/how-to-improve-your-google-rankings/  301
+
+# Old Blogger article URLs redirected to their current Astro articles
+/2026/08/how-much-does-pet-insurance-cost.html /blog/how-much-does-pet-insurance-cost/ 301
+/2026/08/how-to-choose-right-payroll-software.html /blog/how-to-choose-right-payroll-software/ 301
+/2026/08/how-to-find-right-keywords-for-your.html /blog/how-to-find-right-keywords-for-your/ 301
+/2026/08/to-manage-cash-flow-in-growing-business.html /blog/to-manage-cash-flow-in-growing-business/ 301
+/2026/08/how-much-does-small-business-insurance.html /blog/how-much-does-small-business-insurance/ 301
+
+# Existing migration redirects
+/p/about-us.html /about/ 301
+/p/contact-us.html /contact/ 301
+/p/privacy-policy.html /privacy-policy/ 301
+/2026/09/how-to-improve-your-google-rankings.html /blog/how-to-improve-your-google-rankings/ 301
