@@ -1,4 +1,3 @@
-
 // Sort articles by their original publication date, newest first.
 // Missing or invalid dates are placed at the end.
 export const sortByDate = (array: any[]) => {
