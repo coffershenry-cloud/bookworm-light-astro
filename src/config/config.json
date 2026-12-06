@@ -4,7 +4,7 @@
     "base_url": "https://www.inkglobe.com",
     "base_path": "/",
     "trailing_slash": true,
-    "favicon": "/images/favicon.png.jpeg",
+    "favicon": "/images/favicon.jpg",
     "logo": "/images/logo.png",
     "logo_width": "200",
     "logo_height": "34",
