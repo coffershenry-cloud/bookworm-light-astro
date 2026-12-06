@@ -6,24 +6,13 @@ import Pagination from "@/layouts/components/Pagination.astro";
 import { getSinglePage } from "@/lib/contentParser.astro";
 import { sortByDate } from "@/lib/utils/sortFunctions";
 
+const PAGE_SIZE = 51;
+
 const posts = await getSinglePage("posts");
 const sortedPosts = sortByDate(posts);
 
-const FIRST_PAGE_SIZE = 31;
-const PAGE_SIZE_INCREMENT = 20;
-
-const currentPosts = sortedPosts.slice(0, FIRST_PAGE_SIZE);
-
-let totalPages = 0;
-let remainingPosts = sortedPosts.length;
-let pageNumber = 1;
-
-while (remainingPosts > 0) {
-  const pageSize = FIRST_PAGE_SIZE + (pageNumber - 1) * PAGE_SIZE_INCREMENT;
-  remainingPosts -= pageSize;
-  totalPages += 1;
-  pageNumber += 1;
-}
+const currentPosts = sortedPosts.slice(0, PAGE_SIZE);
+const totalPages = Math.ceil(sortedPosts.length / PAGE_SIZE);
 ---
 
 <Base>
