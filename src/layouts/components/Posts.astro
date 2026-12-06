@@ -1,3 +1,4 @@
+
 ---
 import { getSinglePage } from "@/lib/contentParser.astro";
 import dateFormat from "@/lib/utils/dateFormat";
@@ -13,7 +14,68 @@ type Props = {
 };
 
 const authors = await getSinglePage("authors");
+const fallbackAuthor = authors.find(
+  (author) => slugify(author.data.title) === "matthew-rudolph",
+);
 const { className, posts, fluid } = Astro.props;
+
+function getAuthorsForPost(post: CollectionEntry<"posts">) {
+  const requestedAuthors = (post.data.authors ?? []).map((name) =>
+    slugify(name),
+  );
+
+  const matchedAuthors = authors.filter((author) =>
+    requestedAuthors.includes(slugify(author.data.title)),
+  );
+
+  return matchedAuthors.length > 0
+    ? matchedAuthors
+    : fallbackAuthor
+      ? [fallbackAuthor]
+      : [];
+}
+
+function getPostExcerpt(post: CollectionEntry<"posts">) {
+  if (post.data.description?.trim()) {
+    return plainify(post.data.description).replace(/\s+/g, " ").trim();
+  }
+
+  let body = post.body ?? "";
+
+  body = body.replace(/^\s*<div\b[^>]*>/i, "");
+  body = body.replace(
+    /^\s*(?:<p\b[^>]*>\s*(?:<br\s*\/?\s*>|&nbsp;|\s)*<\/p>\s*)+/i,
+    "",
+  );
+
+  const firstParagraph = body.match(
+    /^\s*(<p\b[^>]*>[\s\S]*?<\/p>)/i,
+  );
+
+  if (firstParagraph) {
+    const paragraphText = plainify(firstParagraph[1]).trim();
+
+    const looksLikeCategoryLabel =
+      paragraphText.length <= 120 &&
+      /[|/]/.test(paragraphText) &&
+      paragraphText === paragraphText.toLocaleUpperCase();
+
+    const duplicatesTitle =
+      paragraphText.toLocaleLowerCase() ===
+      post.data.title.trim().toLocaleLowerCase();
+
+    if (looksLikeCategoryLabel || duplicatesTitle) {
+      body = body.slice(firstParagraph[0].length);
+    }
+  }
+
+  body = body.replace(
+    /^\s*<h1\b[^>]*>[\s\S]*?<\/h1>\s*/i,
+    "",
+  );
+
+  return plainify(body).replace(/\s+/g, " ").trim();
+}
 ---
 
 <div class={`row gy-4 gx-4 ${className} ${posts.length === 1 ? "justify-center" : ""}`}>
@@ -22,6 +84,7 @@ const { className, posts, fluid } = Astro.props;
       const firstImage = post.body?.match(/<img[^>]+src=["']([^"']+)["']/i)?.[1];
       const cardImage = post.data.image;
       const featured = i === 0 && fluid !== false;
+      const postAuthors = getAuthorsForPost(post);
 
       return (
         <div class={featured ? "col-12" : "col-12 sm:col-6"}>
@@ -53,34 +116,28 @@ const { className, posts, fluid } = Astro.props;
 
           <ul class="mt-4 mb-3 flex flex-wrap items-center text-text">
             <li class="mr-5">
-              {authors
-                .filter((author) =>
-                  post.data.authors
-                    .map((author) => slugify(author))
-                    .includes(slugify(author.data.title))
-                )
-                .map((author) => (
-                  <a
-                    href={`/authors/${slugify(author.data.title)}`}
-                    class="flex items-center hover:text-primary font-medium"
-                  >
-                    {author.data.image && (
-                      <Image
-                        src={author.data.image}
-                        alt={author.data.title}
-                        height={50}
-                        width={50}
-                        class="mr-2 h-6 w-6 rounded-full"
-                      />
-                    )}
-                    <span>{author.data.title}</span>
-                  </a>
-                ))}
+              {postAuthors.map((author) => (
+                <a
+                  href={`/authors/${slugify(author.id)}`}
+                  class="flex items-center hover:text-primary font-medium"
+                >
+                  {author.data.image && (
+                    <Image
+                      src={author.data.image}
+                      alt={author.data.title}
+                      height={50}
+                      width={50}
+                      class="mr-2 h-6 w-6 rounded-full"
+                    />
+                  )}
+                  <span>{author.data.title}</span>
+                </a>
+              ))}
             </li>
 
             <li class="mr-5 flex items-center flex-wrap font-medium">
               <BiCalendarEdit className="mr-1 h-5 w-5 text-gray-600" />
-              {dateFormat(post.data.date!)}
+              {post.data.date && dateFormat(post.data.date)}
             </li>
 
             <li class="mr-5 flex items-center flex-wrap">
@@ -111,7 +168,7 @@ const { className, posts, fluid } = Astro.props;
           </h3>
 
           <p class="text-text line-clamp-2">
-            {plainify(post.body ?? "")}
+            {getPostExcerpt(post)}
           </p>
         </div>
       );
