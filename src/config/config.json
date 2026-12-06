@@ -1,22 +1,23 @@
+
 {
   "site": {
     "title": "InkGlobe | Made for Small Businesses",
     "base_url": "https://www.inkglobe.com",
     "base_path": "/",
     "trailing_slash": true,
-    "favicon": "/images/favicon.png",
+    "favicon": "/favicon.svg",
     "logo": "/images/logo.png",
     "logo_width": "200",
     "logo_height": "34",
     "logo_text": "InkGlobe"
   },
   "settings": {
-    "pagination": 21
+    "pagination": 51
   },
   "metadata": {
     "meta_author": "InkGlobe Editorial Team",
     "meta_image": "/images/og-image.png",
-    "meta_description": "InkGlobe publishes practical guides, research and resources on finance, insurance and software to help small business owners make informed decisions."
+    "meta_description": "Made for Small Businesses. InkGlobe publishes practical guides, comparisons and research to help small business owners make informed decisions about finance, insurance and software."
   },
   "google_tag_manager": {
     "enable": false,
