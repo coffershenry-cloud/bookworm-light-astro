@@ -4,7 +4,7 @@ meta_title: "How to Build Business Credit for a Small Business: 7 Steps"
 description: >-
   Learn how to build business credit for your small business. Follow seven steps
   covering EINs, D-U-N-S Numbers, vendor accounts and credit monitoring.
-date: 2026-09-06
+date: 2026-10-03
 categories:
   - Finance
 authors:
