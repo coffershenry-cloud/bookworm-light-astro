@@ -1,3 +1,4 @@
+
 ---
 import Posts from "@/components/Posts.astro";
 import Base from "@/layouts/Base.astro";
@@ -5,41 +6,13 @@ import Pagination from "@/layouts/components/Pagination.astro";
 import { getSinglePage } from "@/lib/contentParser.astro";
 import { sortByDate } from "@/lib/utils/sortFunctions";
 
-const FIRST_PAGE_SIZE = 31;
-const PAGE_SIZE_INCREMENT = 20;
-
-function getPageSizes(totalPosts: number) {
-  const sizes: number[] = [];
-  let remainingPosts = totalPosts;
-  let pageNumber = 1;
-
-  while (remainingPosts > 0) {
-    const pageSize = FIRST_PAGE_SIZE + (pageNumber - 1) * PAGE_SIZE_INCREMENT;
-    sizes.push(pageSize);
-    remainingPosts -= pageSize;
-    pageNumber += 1;
-  }
-
-  return sizes;
-}
+const PAGE_SIZE = 51;
 
 export async function getStaticPaths() {
   const posts = await getSinglePage("posts");
+  const totalPages = Math.ceil(posts.length / PAGE_SIZE);
 
-  const FIRST_PAGE_SIZE = 31;
-  const PAGE_SIZE_INCREMENT = 20;
-  const pageSizes: number[] = [];
-  let remainingPosts = posts.length;
-  let pageNumber = 1;
-
-  while (remainingPosts > 0) {
-    const pageSize = FIRST_PAGE_SIZE + (pageNumber - 1) * PAGE_SIZE_INCREMENT;
-    pageSizes.push(pageSize);
-    remainingPosts -= pageSize;
-    pageNumber += 1;
-  }
-
-  return pageSizes.slice(1).map((_, index) => ({
+  return Array.from({ length: Math.max(0, totalPages - 1) }, (_, index) => ({
     params: {
       slug: String(index + 2),
     },
@@ -47,23 +20,14 @@ export async function getStaticPaths() {
 }
 
 const { slug } = Astro.params;
+const currentPage = Number(slug);
+
 const posts = await getSinglePage("posts");
 const sortedPosts = sortByDate(posts);
+const totalPages = Math.ceil(sortedPosts.length / PAGE_SIZE);
 
-const currentPage = Number(slug);
-const pageSizes = getPageSizes(sortedPosts.length);
-
-const startIndex = pageSizes
-  .slice(0, currentPage - 1)
-  .reduce((total, size) => total + size, 0);
-
-const currentPageSize = pageSizes[currentPage - 1] ?? 0;
-const currentPosts = sortedPosts.slice(
-  startIndex,
-  startIndex + currentPageSize,
-);
-
-const totalPages = pageSizes.length;
+const startIndex = (currentPage - 1) * PAGE_SIZE;
+const currentPosts = sortedPosts.slice(startIndex, startIndex + PAGE_SIZE);
 ---
 
 <Base>
