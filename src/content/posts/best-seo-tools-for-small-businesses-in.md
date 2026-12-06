@@ -1,9 +1,14 @@
 ---
-title: "Best SEO Tools for Small Businesses in 2026: Pricing, Features and Which One to Choose."
-date: 2026-11-18
-categories: ["Software"]
-authors: ["Admin"]
-tags: ["Software"]
+title: >-
+  Best SEO Tools for Small Businesses in 2026: Pricing, Features and Which One
+  to Choose.
+date: 2026-08-05
+categories:
+  - Software
+authors:
+  - Admin
+tags:
+  - Software
 draft: false
 ---
 <div style="color: #30343b; font-family: Arial, Helvetica, sans-serif; line-height: 1.8; margin: 0px auto; max-width: 900px;">
