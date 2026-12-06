@@ -1,6 +1,6 @@
 ---
 title: Best HR Software for Small Businesses in 2027
-date: 2026-10-31
+date: 2026-11-02
 categories:
   - Finance
 authors:
