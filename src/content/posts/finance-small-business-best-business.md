@@ -1,12 +1,16 @@
 ---
-title: "Best Business Credit Cards for Startups in 2026: Fees, Rewards and Requirements Compared"
-date: 2026-11-16
-categories: ["Finance"]
-authors: ["Admin"]
-tags: ["Finance"]
+title: >-
+  Best Business Credit Cards for Startups in 2026: Fees, Rewards and
+  Requirements Compared
+date: 2026-08-12
+categories:
+  - Finance
+authors:
+  - Admin
+tags:
+  - Finance
 draft: false
 ---
-
 <div style="color: #293241; font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 1.85; margin: 0px auto; max-width: 100%;">
 
   <p style="color: #3976a8; font-size: 13px; font-weight: 700; letter-spacing: 1.5px; margin: 0px 0px 12px; text-align: center; text-transform: uppercase;">FINANCE &nbsp;|&nbsp; SMALL BUSINESS</p>
