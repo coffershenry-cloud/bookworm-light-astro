@@ -8,34 +8,30 @@ type PostLike = {
   };
 };
 
-const similarItems = (
-  currentItem: PostLike,
-  allItems: PostLike[],
+const similarItems = <T extends PostLike>(
+  currentItem: T,
+  allItems: T[],
   currentSlug: string,
-) => {
+): T[] => {
   const currentCategories = currentItem.data.categories ?? [];
   const currentTags = currentItem.data.tags ?? [];
 
-  const recommendations = allItems
+  return allItems
     .filter((item) => {
-      const isCurrentPost =
-        item.slug === currentSlug ||
-        item.id === currentSlug ||
-        item.slug === currentItem.slug ||
-        item.id === currentItem.id;
-
-      return !isCurrentPost;
+      return (
+        item.slug !== currentSlug &&
+        item.id !== currentSlug &&
+        item.slug !== currentItem.slug &&
+        item.id !== currentItem.id
+      );
     })
     .map((item) => {
-      const itemCategories = item.data.categories ?? [];
-      const itemTags = item.data.tags ?? [];
-
       const sharedTags = currentTags.filter((tag) =>
-        itemTags.includes(tag),
+        (item.data.tags ?? []).includes(tag),
       ).length;
 
       const sharedCategories = currentCategories.filter((category) =>
-        itemCategories.includes(category),
+        (item.data.categories ?? []).includes(category),
       ).length;
 
       return {
@@ -45,9 +41,7 @@ const similarItems = (
     })
     .filter((result) => result.score > 0)
     .sort((a, b) => {
-      if (b.score !== a.score) {
-        return b.score - a.score;
-      }
+      if (b.score !== a.score) return b.score - a.score;
 
       const dateA = a.item.data.date
         ? new Date(a.item.data.date).getTime()
@@ -58,9 +52,8 @@ const similarItems = (
         : 0;
 
       return dateB - dateA;
-    });
-
-  return recommendations.map((result) => result.item);
+    })
+    .map((result) => result.item);
 };
 
 export default similarItems;
