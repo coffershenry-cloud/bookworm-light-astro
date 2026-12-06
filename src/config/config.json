@@ -1,8 +1,6 @@
-
-
 {
   "site": {
-    "title": "InkGlobe | Finance, Insurance and Software",
+    "title": "InkGlobe | Made for Small Businesses",
     "base_url": "https://www.inkglobe.com",
     "base_path": "/",
     "trailing_slash": true,
@@ -18,7 +16,7 @@
   "metadata": {
     "meta_author": "InkGlobe Editorial Team",
     "meta_image": "/images/og-image.png",
-    "meta_description": "Find practical information on small business finance, insurance coverage and software, including costs, comparisons and business tools."
+    "meta_description": "InkGlobe publishes practical guides, research and resources on finance, insurance and software to help small business owners make informed decisions."
   },
   "google_tag_manager": {
     "enable": false,
