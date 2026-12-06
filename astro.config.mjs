@@ -37,6 +37,52 @@ function remarkRenderHtmlTables() {
   };
 }
 
+/*
+ * Remove standalone manual article recommendation sections.
+ * Contextual links inside normal article paragraphs are preserved.
+ */
+function remarkRemoveManualRecommendations() {
+  const recommendationHeading =
+    /<(?:p|h[2-6])\b[^>]*>\s*(?:<(?:strong|b)\b[^>]*>)?\s*(?:Explore more (?:small business )?(?:software|finance|insurance)? guides|Related reading on InkGlobe|More small business (?:finance|software|insurance) resources)\s*(?:<\/(?:strong|b)>)?\s*<\/(?:p|h[2-6])>/i;
+
+  const disclaimerHeading =
+    /<p\b[^>]*>\s*<(?:strong|b)\b[^>]*>\s*(?:Editorial disclaimer|Disclaimer:|Sources and Further Reading)/i;
+
+  return (tree) => {
+    const visit = (node) => {
+      if (node.type === "html" && typeof node.value === "string") {
+        let content = node.value;
+        let match = recommendationHeading.exec(content);
+
+        while (match) {
+          const start = match.index;
+          const afterHeading = start + match[0].length;
+          const remaining = content.slice(afterHeading);
+          const disclaimer = disclaimerHeading.exec(remaining);
+
+          if (disclaimer) {
+            content =
+              content.slice(0, start) +
+              remaining.slice(disclaimer.index);
+          } else {
+            content = content.slice(0, start);
+          }
+
+          match = recommendationHeading.exec(content);
+        }
+
+        node.value = content;
+      }
+
+      if (Array.isArray(node.children)) {
+        node.children.forEach(visit);
+      }
+    };
+
+    visit(tree);
+  };
+}
+
 // Helper to parse font string format.
 function parseFontString(fontStr) {
   const [name, weightPart] = fontStr.split(":");
@@ -146,7 +192,10 @@ export default defineConfig({
 
   markdown: {
     processor: unified({
-      remarkPlugins: [remarkRenderHtmlTables],
+      remarkPlugins: [
+        remarkRenderHtmlTables,
+        remarkRemoveManualRecommendations,
+      ],
     }),
 
     shikiConfig: {
