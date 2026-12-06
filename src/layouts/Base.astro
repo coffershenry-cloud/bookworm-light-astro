@@ -1,4 +1,5 @@
 
+
 ---
 import TwSizeIndicator from "@/components/TwSizeIndicator.astro";
 import config from "@/config/config.json";
@@ -33,6 +34,31 @@ const socialImage = new URL(
   image || config.metadata.meta_image,
   config.site.base_url,
 ).toString();
+
+const structuredData = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": `${config.site.base_url}/#organization`,
+      "name": "InkGlobe",
+      "url": config.site.base_url,
+      "description": config.metadata.meta_description,
+    },
+    {
+      "@type": "WebSite",
+      "@id": `${config.site.base_url}/#website`,
+      "name": "InkGlobe",
+      "alternateName": "InkGlobe.com",
+      "url": config.site.base_url,
+      "description": config.metadata.meta_description,
+      "publisher": {
+        "@id": `${config.site.base_url}/#organization`,
+      },
+      "inLanguage": "en",
+    },
+  ],
+};
 ---
 
 <!doctype html>
@@ -94,6 +120,8 @@ const socialImage = new URL(
 
     <meta name="author" content={config.metadata.meta_author} />
 
+    <meta property="og:site_name" content="InkGlobe" />
+
     <meta
       property="og:title"
       content={plainify(
@@ -128,6 +156,11 @@ const socialImage = new URL(
     <meta property="og:image" content={socialImage} />
     <meta name="twitter:image" content={socialImage} />
     <meta name="twitter:card" content="summary_large_image" />
+
+    <script
+      type="application/ld+json"
+      set:html={JSON.stringify(structuredData)}
+    />
   </head>
 
   <body>
@@ -139,4 +172,3 @@ const socialImage = new URL(
     <Footer />
   </body>
 </html>
-
