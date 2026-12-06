@@ -167,12 +167,11 @@ const articleStructuredData = {
 
 {
   similarPosts.length > 0 && (
-    <section class="section pt-0">
+    <section class="section pt-0 recommended-section">
       <div class="container">
-        <h2 class="mb-8 text-center h3">Related Guides</h2>
-        <SimilarPosts posts={similarPosts.slice(0, 3)} />
+        <h2 class="mb-8 text-left h3">Recommended Articles</h2>
+        <SimilarPosts posts={similarPosts.slice(0, 4)} />
       </div>
     </section>
   )
 }
-
