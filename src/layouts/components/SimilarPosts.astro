@@ -1,5 +1,4 @@
 
-
 ---
 import dateFormat from "@/lib/utils/dateFormat";
 import { humanize, slugify } from "@/lib/utils/textConverter";
@@ -11,26 +10,48 @@ type Props = {
 };
 
 const { posts } = Astro.props;
+
+function getImageSource(post: CollectionEntry<"posts">) {
+  if (post.data.image) {
+    return post.data.image;
+  }
+
+  const body =
+    "body" in post && typeof post.body === "string"
+      ? post.body
+      : "";
+
+  const htmlImage = body.match(/<img\b[^>]*>/i)?.[0];
+
+  if (htmlImage) {
+    const source = htmlImage.match(
+      /\bsrc\s*=\s*(?:"([^"]+)"|'([^']+)'|([^\s>]+))/i,
+    );
+
+    const image = source?.[1] || source?.[2] || source?.[3];
+
+    if (image) {
+      return image
+        .replace(/&amp;/g, "&")
+        .replace(/&quot;/g, '"')
+        .trim();
+    }
+  }
+
+  const markdownImage = body.match(
+    /!\[[^\]]*\]\((?:<)?([^)\s>]+)(?:>)?(?:\s+["'][^"']*["'])?\)/,
+  )?.[1];
+
+  return markdownImage || "";
+}
+
+const recommendedPosts = posts.slice(0, 3);
 ---
 
 <div class="recommended-grid">
   {
-    posts.slice(0, 3).map((post) => {
-      const postBody =
-        "body" in post && typeof post.body === "string"
-          ? post.body
-          : "";
-
-      const htmlImage = postBody.match(
-        /<img\b[^>]*\bsrc\s*=\s*["']([^"']+)["'][^>]*>/i,
-      )?.[1];
-
-      const markdownImage = postBody.match(
-        /!\[[^\]]*\]\((?:<)?([^)\s>]+)(?:>)?(?:\s+["'][^"']*["'])?\)/,
-      )?.[1];
-
-      const imageSource =
-        post.data.image || htmlImage || markdownImage;
+    recommendedPosts.map((post) => {
+      const imageSource = getImageSource(post);
 
       return (
         <article class="recommended-card">
@@ -49,9 +70,13 @@ const { posts } = Astro.props;
               />
             </a>
           ) : (
-            <div class="recommended-image-placeholder">
+            <a
+              href={`/blog/${post.id}/`}
+              class="recommended-image-placeholder"
+              aria-label={`Read ${post.data.title}`}
+            >
               <span>InkGlobe</span>
-            </div>
+            </a>
           )}
 
           <div class="recommended-meta">
@@ -130,6 +155,7 @@ const { posts } = Astro.props;
     color: #64748b;
     font-size: 20px;
     font-weight: 700;
+    text-decoration: none;
   }
 
   .recommended-meta {
