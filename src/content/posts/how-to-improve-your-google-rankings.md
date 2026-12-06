@@ -1,12 +1,14 @@
 ---
-title: "How to Improve Your Google Rankings With SEO Fundamentals"
-date: 2026-09-23
-categories: ["Software"]
-authors: ["Admin"]
-tags: ["Software"]
+title: How to Improve Your Google Rankings With SEO Fundamentals
+date: 2026-08-20
+categories:
+  - Software
+authors:
+  - Admin
+tags:
+  - Software
 draft: false
 ---
-
 <div style="color:#263238;font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:1.8;margin:0 auto;max-width:100%;">
 
 <p style="font-size:18px;line-height:1.85;margin:0 0 22px;">Search is changing quickly. People are no longer relying exclusively on traditional search results to discover products, compare services and find answers. They are also asking ChatGPT, Gemini, Perplexity and other AI-powered platforms to do some of that research for them.</p>
