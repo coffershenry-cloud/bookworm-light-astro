@@ -1,7 +1,7 @@
+[-index.md](https://github.com/user-attachments/files/35927706/-index.md)
 ---
 title: "About InkGlobe"
-meta_title: "About InkGlobe | Finance, Insurance and Software"
-image: "/images/author.png"
+meta_title: "About InkGlobe | Made for Small Businesses"
 draft: false
 
 what_i_do:
@@ -16,8 +16,6 @@ what_i_do:
   - title: "Software"
     description: "Guides and comparisons of software tools that help businesses manage operations, marketing, customers and growth."
 ---
-
-# About InkGlobe
 
 InkGlobe is a digital publication focused on helping small business owners and entrepreneurs make informed decisions about the tools, services and resources they use to run their businesses.
 
