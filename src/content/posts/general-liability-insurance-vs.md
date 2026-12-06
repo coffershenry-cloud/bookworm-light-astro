@@ -1,12 +1,16 @@
 ---
-title: "General Liability Insurance vs Professional Liability Insurance: What's the Difference?"
-date: 2026-11-26
-categories: ["Finance"]
-authors: ["Admin"]
-tags: ["Finance"]
+title: >-
+  General Liability Insurance vs Professional Liability Insurance: What's the
+  Difference?
+date: 2026-10-17
+categories:
+  - Finance
+authors:
+  - Admin
+tags:
+  - Finance
 draft: false
 ---
-
 <!--INKGLOBE ARTICLE 17: GENERAL LIABILITY VS PROFESSIONAL LIABILITY INSURANCE-->
 <div style="color: #29343b; font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 1.75;">
 
