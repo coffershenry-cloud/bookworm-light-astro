@@ -15,7 +15,6 @@ const posts = await getSinglePage("posts");
 const { post } = Astro.props;
 
 const similarPosts = similerItems(post, posts).slice(0, 3);
-
 const { Content } = await render(post);
 
 const {
@@ -177,3 +176,9 @@ const articleStructuredData = {
     </section>
   )
 }
+
+<style>
+  .content :global(h1:first-of-type) {
+    display: none;
+  }
+</style>
