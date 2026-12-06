@@ -1,3 +1,4 @@
+
 type PostLike = {
   id: string;
   data: {
@@ -30,8 +31,11 @@ const similarItems = <T extends PostLike>(
         score: sharedTags * 3 + sharedCategories,
       };
     })
+    .filter((result) => result.score > 0)
     .sort((a, b) => {
-      if (b.score !== a.score) return b.score - a.score;
+      if (b.score !== a.score) {
+        return b.score - a.score;
+      }
 
       const dateA = a.item.data.date
         ? new Date(a.item.data.date).getTime()
@@ -43,7 +47,7 @@ const similarItems = <T extends PostLike>(
 
       return dateB - dateA;
     })
-    .slice(0, 4)
+    .slice(0, 3)
     .map((result) => result.item);
 };
 
