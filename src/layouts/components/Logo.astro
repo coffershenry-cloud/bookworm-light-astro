@@ -1,37 +1,33 @@
 
 <a href="/" class="navbar-brand inkglobe-brand" aria-label="InkGlobe.com home">
-  <span class="inkglobe-brand-name">InkGlobe</span><span class="inkglobe-brand-domain">.com</span>
+  <span class="inkglobe-brand-name">InkGlobe</span>
+  <span class="inkglobe-brand-domain">.com</span>
 </a>
 
 <style>
   .inkglobe-brand {
     display: inline-flex;
-    flex-direction: row;
-    align-items: baseline;
+    flex-direction: column;
+    align-items: center;
     justify-content: center;
-    gap: 1px;
+    gap: 0;
     text-decoration: none;
     white-space: nowrap;
     line-height: 1;
   }
 
-  .inkglobe-brand-name {
+  .inkglobe-brand-name,
+  .inkglobe-brand-domain {
+    display: block;
     font-family: Arial, Helvetica, sans-serif;
     font-size: 28px;
     font-weight: 800;
     letter-spacing: -0.8px;
     line-height: 1;
-    color: #111827;
+    color: #000000;
   }
 
   .inkglobe-brand-domain {
-    display: inline-block;
-    margin-left: 1px;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 19px;
-    font-weight: 800;
-    letter-spacing: -0.3px;
-    line-height: 1;
-    color: #2563eb;
+    margin: 0;
   }
 </style>
