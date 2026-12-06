@@ -1,12 +1,14 @@
 ---
-title: "Best HR Software for Small Businesses in 2027"
-date: 2026-11-26
-categories: ["Finance"]
-authors: ["Admin"]
-tags: ["Finance"]
+title: Best HR Software for Small Businesses in 2027
+date: 2026-10-31
+categories:
+  - Finance
+authors:
+  - Admin
+tags:
+  - Finance
 draft: false
 ---
-
 <div style="color: #30343b; font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 1.75; max-width: 100%;">
 
   <p style="color: #414650; font-size: 19px; line-height: 1.8; margin-bottom: 22px;">
