@@ -1,4 +1,4 @@
-[-index.md](https://github.com/user-attachments/files/35927706/-index.md)
+
 ---
 title: "About InkGlobe"
 meta_title: "About InkGlobe | Made for Small Businesses"
@@ -7,14 +7,14 @@ draft: false
 what_i_do:
   title: "What We Cover"
   items:
-  - title: "Finance"
-    description: "Practical information on business financing, loans, credit cards, costs and financial decisions for small businesses."
+    - title: "Finance"
+      description: "Practical information on business financing, loans, credit cards, costs and financial decisions for small businesses."
 
-  - title: "Insurance"
-    description: "Guides to business insurance coverage, costs, requirements and options to help business owners understand their risks."
+    - title: "Insurance"
+      description: "Guides to business insurance coverage, costs, requirements and options to help business owners understand their risks."
 
-  - title: "Software"
-    description: "Guides and comparisons of software tools that help businesses manage operations, marketing, customers and growth."
+    - title: "Software"
+      description: "Guides and comparisons of software tools that help businesses manage operations, marketing, customers and growth."
 ---
 
 InkGlobe is a digital publication focused on helping small business owners and entrepreneurs make informed decisions about the tools, services and resources they use to run their businesses.
@@ -48,4 +48,5 @@ Our articles are developed with the needs of business owners and entrepreneurs i
 Our mission is to make business-related information easier to access and understand, helping entrepreneurs and small business owners make better-informed decisions as they build and manage their businesses.
 
 **InkGlobe**
+
 Finance. Insurance. Software.
