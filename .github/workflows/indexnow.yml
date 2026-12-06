@@ -1,0 +1,125 @@
+
+name: InkGlobe IndexNow
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "src/content/posts/**"
+
+permissions:
+  contents: read
+
+jobs:
+  submit-published-articles:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Check out repository history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Submit published article URLs
+        env:
+          INDEXNOW_KEY: "12c705f52e4a400fa5a10d4f7e7d7900"
+          SITE_HOST: "www.inkglobe.com"
+
+        run: |
+          set -euo pipefail
+
+          KEY_FILE="public/${INDEXNOW_KEY}.txt"
+
+          if [ ! -f "$KEY_FILE" ]; then
+            echo "::error::IndexNow verification file is missing."
+            exit 1
+          fi
+
+          if [ "$(tr -d '\r\n' < "$KEY_FILE")" != "$INDEXNOW_KEY" ]; then
+            echo "::error::IndexNow key verification failed."
+            exit 1
+          fi
+
+          if ! git rev-parse HEAD^ >/dev/null 2>&1; then
+            echo "No previous commit to compare."
+            exit 0
+          fi
+
+          mapfile -t FILES < <(
+            git diff --diff-filter=AM --name-only HEAD^ HEAD -- \
+            'src/content/posts/*.md' \
+            'src/content/posts/*.mdx'
+          )
+
+          URLS=()
+
+          for FILE in "${FILES[@]}"; do
+            [ -f "$FILE" ] || continue
+
+            if grep -Eiq '^draft:[[:space:]]*true([[:space:]]*(#.*)?)?$' "$FILE"; then
+              echo "Skipping draft: $FILE"
+              continue
+            fi
+
+            SLUG="$(basename "$FILE")"
+            SLUG="${SLUG%.*}"
+
+            URL="https://${SITE_HOST}/blog/${SLUG}/"
+
+            AVAILABLE=false
+
+            for ATTEMPT in {1..12}; do
+              STATUS="$(curl -L -sS -o /dev/null \
+                -w '%{http_code}' --max-time 20 "$URL" || true)"
+
+              if [ "$STATUS" = "200" ]; then
+                AVAILABLE=true
+                break
+              fi
+
+              echo "Waiting for deployment: $URL"
+              sleep 15
+            done
+
+            if [ "$AVAILABLE" = true ]; then
+              URLS+=("$URL")
+            else
+              echo "::warning::Page not live yet: $URL"
+            fi
+          done
+
+          if [ "${#URLS[@]}" -eq 0 ]; then
+            echo "No published article URLs to submit."
+            exit 0
+          fi
+
+          PAYLOAD="$(node -e '
+            const urls = process.argv.slice(1);
+            console.log(JSON.stringify({
+              host: process.env.SITE_HOST,
+              key: process.env.INDEXNOW_KEY,
+              keyLocation:
+                `https://${process.env.SITE_HOST}/${process.env.INDEXNOW_KEY}.txt`,
+              urlList: urls
+            }));
+          ' "${URLS[@]}")"
+
+          RESPONSE="$(curl -sS -w '\n%{http_code}' \
+            -H 'Content-Type: application/json; charset=utf-8' \
+            --data "$PAYLOAD" \
+            https://api.indexnow.org/indexnow)"
+
+          HTTP_STATUS="$(printf '%s\n' "$RESPONSE" | tail -n 1)"
+
+          echo "IndexNow response: $HTTP_STATUS"
+
+          case "$HTTP_STATUS" in
+            200|202)
+              echo "IndexNow accepted the submission."
+              ;;
+            *)
+              echo "::error::IndexNow submission failed."
+              exit 1
+              ;;
+          esac
