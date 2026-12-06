@@ -1,5 +1,4 @@
 
-
 ---
 import TwSizeIndicator from "@/components/TwSizeIndicator.astro";
 import config from "@/config/config.json";
@@ -35,6 +34,11 @@ const socialImage = new URL(
   config.site.base_url,
 ).toString();
 
+const shouldNoindex =
+  Boolean(noindex) ||
+  Astro.url.pathname === "/affiliate-disclosure/" ||
+  Astro.url.pathname === "/affiliate-disclosure";
+
 const structuredData = {
   "@context": "https://schema.org",
   "@graph": [
@@ -64,7 +68,6 @@ const structuredData = {
 <!doctype html>
 <html lang="en">
   <head>
-    <!-- Google Analytics -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-1781RJGRBY"></script>
     <script is:inline>
       window.dataLayer = window.dataLayer || [];
@@ -107,7 +110,7 @@ const structuredData = {
 
     <link rel="canonical" href={canonicalUrl} />
 
-    {noindex && <meta name="robots" content="noindex,nofollow" />}
+    {shouldNoindex && <meta name="robots" content="noindex,follow" />}
 
     <meta
       name="description"
@@ -119,7 +122,6 @@ const structuredData = {
     <ClientRouter />
 
     <meta name="author" content={config.metadata.meta_author} />
-
     <meta property="og:site_name" content="InkGlobe" />
 
     <meta
