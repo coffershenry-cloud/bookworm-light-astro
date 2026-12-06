@@ -1,3 +1,4 @@
+
 import dateFormat from "@/lib/utils/dateFormat";
 import { humanize, slugify } from "@/lib/utils/textConverter";
 import Fuse from "fuse.js";
@@ -19,12 +20,37 @@ interface SearchResult {
   refIndex: number;
 }
 
+// Convert article HTML into clean, readable search-result text.
+function createReadableExcerpt(content: unknown): string {
+  if (typeof content !== "string") return "";
+
+  return content
+    .replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, " ")
+    .replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, " ")
+    .replace(/<\/(p|div|h[1-6]|li|blockquote|section|article)>/gi, " ")
+    .replace(/<br\s*\/?>/gi, " ")
+    .replace(/<[^>]*>/g, " ")
+    .replace(/&nbsp;|&#160;/gi, " ")
+    .replace(/&amp;/gi, "&")
+    .replace(/&lt;/gi, "<")
+    .replace(/&gt;/gi, ">")
+    .replace(/&quot;/gi, '"')
+    .replace(/&#39;|&apos;/gi, "'")
+    .replace(/&#(\d+);/g, (_, code) =>
+      String.fromCodePoint(Number(code))
+    )
+    .replace(/&#x([\da-f]+);/gi, (_, code) =>
+      String.fromCodePoint(parseInt(code, 16))
+    )
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
 export default function SearchBar({ searchList }: Props) {
   const inputRef = useRef<HTMLInputElement>(null);
   const [inputVal, setInputVal] = useState("");
-  const [searchResults, setSearchResults] = useState<SearchResult[] | null>(
-    null,
-  );
+  const [searchResults, setSearchResults] =
+    useState<SearchResult[] | null>(null);
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     setInputVal(e.currentTarget.value);
@@ -40,23 +66,30 @@ export default function SearchBar({ searchList }: Props) {
   useEffect(() => {
     const searchUrl = new URLSearchParams(window.location.search);
     const searchStr = searchUrl.get("q");
+
     if (searchStr) setInputVal(searchStr);
 
-    setTimeout(function () {
-      inputRef.current!.selectionStart = inputRef.current!.selectionEnd =
-        searchStr?.length || 0;
+    setTimeout(() => {
+      if (inputRef.current) {
+        inputRef.current.selectionStart =
+          inputRef.current.selectionEnd = searchStr?.length || 0;
+      }
     }, 50);
   }, []);
 
   useEffect(() => {
-    let inputResult = inputVal.length > 2 ? fuse.search(inputVal) : [];
+    const inputResult =
+      inputVal.length > 2 ? fuse.search(inputVal) : [];
+
     setSearchResults(inputResult);
 
     if (inputVal.length > 0) {
       const searchParams = new URLSearchParams(window.location.search);
       searchParams.set("q", inputVal);
+
       const newRelativePathQuery =
         window.location.pathname + "?" + searchParams.toString();
+
       history.pushState(null, "", newRelativePathQuery);
     } else {
       history.pushState(null, "", window.location.pathname);
@@ -89,7 +122,7 @@ export default function SearchBar({ searchList }: Props) {
 
       <div className="row">
         {searchResults?.map(({ item }) => (
-          <div key={item.slug} className={"col-12 mb-8 sm:col-6"}>
+          <div key={item.slug} className="col-12 mb-8 sm:col-6">
             {item.data.image && (
               <a
                 href={`/${item.slug}`}
@@ -110,11 +143,12 @@ export default function SearchBar({ searchList }: Props) {
                 <BiCalendarEdit className="mr-1 h-5 w-5 text-gray-600" />
                 <>{dateFormat(item.data.date)}</>
               </li>
+
               <li className="mr-5 flex items-center flex-wrap">
                 <BiCategoryAlt className="mr-1 h-[18px] w-[18px] text-gray-600" />
-                <>
-                  <ul>
-                    {item.data.categories.map((category: string, i: number) => (
+                <ul>
+                  {item.data.categories.map(
+                    (category: string, i: number) => (
                       <li key={i} className="inline-block">
                         <a
                           href={`/categories/${slugify(category)}`}
@@ -124,9 +158,9 @@ export default function SearchBar({ searchList }: Props) {
                           {i !== item.data.categories.length - 1 && ","}
                         </a>
                       </li>
-                    ))}
-                  </ul>
-                </>
+                    )
+                  )}
+                </ul>
               </li>
             </ul>
 
@@ -138,8 +172,9 @@ export default function SearchBar({ searchList }: Props) {
                 {item.data.title}
               </a>
             </h3>
+
             <p className="text-text line-clamp-2">
-              {item.content}
+              {createReadableExcerpt(item.content)}
             </p>
           </div>
         ))}
@@ -147,3 +182,4 @@ export default function SearchBar({ searchList }: Props) {
     </div>
   );
 }
+
