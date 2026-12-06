@@ -1,14 +1,26 @@
-// sort by date
+
+// Sort articles by their original publication date, newest first.
+// Missing or invalid dates are placed at the end.
 export const sortByDate = (array: any[]) => {
-  const sortedArray = array.sort(
-    (a: any, b: any) =>
-      new Date(b.data.date && b.data.date).valueOf() -
-      new Date(a.data.date && a.data.date).valueOf(),
-  );
-  return sortedArray;
+  const getTimestamp = (value: unknown): number => {
+    if (!value) return Number.NEGATIVE_INFINITY;
+
+    const timestamp = new Date(value as string | Date).getTime();
+
+    return Number.isFinite(timestamp)
+      ? timestamp
+      : Number.NEGATIVE_INFINITY;
+  };
+
+  return [...array].sort((a, b) => {
+    const dateDifference =
+      getTimestamp(b.data?.date) - getTimestamp(a.data?.date);
+
+    return dateDifference;
+  });
 };
 
-// sort product by weight
+// Sort products by weight.
 export const sortByWeight = (array: any[]) => {
   const withWeight = array.filter(
     (item: { data: { weight: any } }) => item.data.weight,
