@@ -1,3 +1,4 @@
+
 import { slug } from "github-slugger";
 import { marked } from "marked";
 
@@ -35,26 +36,29 @@ export const titleify = (content: string) => {
 export const plainify = (content: string) => {
   const parseMarkdown: any = marked.parse(content);
   const filterBrackets = parseMarkdown.replace(/<\/?[^>]+(>|$)/gm, "");
-  const filterSpaces = filterBrackets.replace(/[\r\n]\s*[\r\n]/gm, "");
-  const stripHTML = htmlEntityDecoder(filterSpaces);
-  return stripHTML;
+  const filterSpaces = filterBrackets.replace(/[\r\n]\s*[\r\n]/gm, " ");
+  return htmlEntityDecoder(filterSpaces).replace(/\s+/g, " ").trim();
 };
 
-// strip entities for plainify
-const htmlEntityDecoder = (htmlWithEntities: string) => {
-  let entityList: { [key: string]: string } = {
+// Decode common HTML entities, including normal and double-encoded non-breaking spaces.
+const htmlEntityDecoder = (value: string) => {
+  const entities: Record<string, string> = {
     "&nbsp;": " ",
     "&lt;": "<",
     "&gt;": ">",
     "&amp;": "&",
     "&quot;": '"',
+    "&apos;": "'",
     "&#39;": "'",
+    "&#160;": " ",
+    "&#xa0;": " ",
   };
-  let htmlWithoutEntities: string = htmlWithEntities.replace(
-    /(&amp;|&lt;|&gt;|&quot;|&#39;)/g,
-    (entity: string): string => {
-      return entityList[entity];
-    },
-  );
-  return htmlWithoutEntities;
+
+  const decodeOnce = (input: string) =>
+    input.replace(
+      /&(?:nbsp|lt|gt|amp|quot|apos);|&#(?:39|160);|&#x0*a0;/gi,
+      (entity) => entities[entity.toLowerCase()] ?? entity,
+    );
+
+  return decodeOnce(decodeOnce(value));
 };
