@@ -1,6 +1,5 @@
 type PostLike = {
-  id?: string;
-  slug?: string;
+  id: string;
   data: {
     categories?: string[];
     tags?: string[];
@@ -11,20 +10,12 @@ type PostLike = {
 const similarItems = <T extends PostLike>(
   currentItem: T,
   allItems: T[],
-  currentSlug: string,
 ): T[] => {
   const currentCategories = currentItem.data.categories ?? [];
   const currentTags = currentItem.data.tags ?? [];
 
   return allItems
-    .filter((item) => {
-      return (
-        item.slug !== currentSlug &&
-        item.id !== currentSlug &&
-        item.slug !== currentItem.slug &&
-        item.id !== currentItem.id
-      );
-    })
+    .filter((item) => item.id !== currentItem.id)
     .map((item) => {
       const sharedTags = currentTags.filter((tag) =>
         (item.data.tags ?? []).includes(tag),
@@ -39,7 +30,6 @@ const similarItems = <T extends PostLike>(
         score: sharedTags * 3 + sharedCategories,
       };
     })
-    .filter((result) => result.score > 0)
     .sort((a, b) => {
       if (b.score !== a.score) return b.score - a.score;
 
@@ -53,6 +43,7 @@ const similarItems = <T extends PostLike>(
 
       return dateB - dateA;
     })
+    .slice(0, 4)
     .map((result) => result.item);
 };
 
