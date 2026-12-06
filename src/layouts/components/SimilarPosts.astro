@@ -8,54 +8,55 @@ import { BiCalendarEdit, BiCategoryAlt } from "react-icons/bi";
 type Props = {
   posts: CollectionEntry<"posts">[];
 };
+
 const { posts } = Astro.props;
 ---
 
-<div class="row gy-4 justify-center">
+<div class="row gy-4 recommended-guides">
   {
-    posts.map((post, i: number) => (
-      <div class={`col-12 sm:col-6 md:col-4 ${i === 2 && "hidden md:block"}`}>
+    posts.map((post) => (
+      <div class="col-12 sm:col-6 md:col-4 lg:col-3">
         {post.data.image && (
           <a
-            href={`/blog/${post.id}`}
-            class="rounded-lg block hover:text-primary overflow-hidden group"
+            href={`/blog/${post.id}/`}
+            class="recommended-image-link"
+            aria-label={`Read ${post.data.title}`}
           >
             <Image
-              class="w-full"
+              class="recommended-image"
               src={post.data.image}
               alt={post.data.title}
               width={445}
-              height={230}
+              height={260}
             />
           </a>
         )}
-        <ul class="mt-4 text-text flex flex-wrap items-center text-sm">
-          <li class="mb-2 mr-4 flex items-center flex-wrap font-medium">
-            <BiCalendarEdit className="mr-1 h-[16px] w-[16px] text-gray-600" />
-            {dateFormat(post.data.date!)}
-          </li>
-          <li class="mb-2 mr-4 flex items-center flex-wrap">
-            <BiCategoryAlt className="mr-1 h-[16px] w-[16px] text-gray-600" />
-            <ul>
-              {post.data.categories.map((category: string, i: number) => (
-                <li class="inline-block">
-                  <a
-                    href={`/categories/${slugify(category)}`}
-                    class="mr-2 hover:text-primary font-medium"
-                  >
+
+        <div class="recommended-meta">
+          {post.data.date && (
+            <span class="recommended-meta-item">
+              <BiCalendarEdit />
+              {dateFormat(post.data.date)}
+            </span>
+          )}
+
+          {post.data.categories?.length > 0 && (
+            <span class="recommended-meta-item">
+              <BiCategoryAlt />
+              {post.data.categories.map((category: string, index: number) => (
+                <span>
+                  <a href={`/categories/${slugify(category)}/`}>
                     {humanize(category)}
-                    {i !== post.data.categories.length - 1 && ","}
                   </a>
-                </li>
+                  {index !== post.data.categories.length - 1 && ", "}
+                </span>
               ))}
-            </ul>
-          </li>
-        </ul>
-        <h3 class="h5">
-          <a
-            href={`/blog/${post.id}`}
-            class="block hover:text-primary transition duration-300"
-          >
+            </span>
+          )}
+        </div>
+
+        <h3 class="recommended-title">
+          <a href={`/blog/${post.id}/`}>
             {post.data.title}
           </a>
         </h3>
@@ -63,3 +64,76 @@ const { posts } = Astro.props;
     ))
   }
 </div>
+
+<style>
+  .recommended-guides {
+    row-gap: 30px;
+  }
+
+  .recommended-image-link {
+    display: block;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #f3f4f6;
+  }
+
+  .recommended-image {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    transition: transform 0.25s ease;
+  }
+
+  .recommended-image-link:hover .recommended-image {
+    transform: scale(1.03);
+  }
+
+  .recommended-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 14px;
+    margin-top: 14px;
+    margin-bottom: 10px;
+    color: #6b7280;
+    font-size: 12px;
+  }
+
+  .recommended-meta-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .recommended-meta-item :global(svg) {
+    width: 14px;
+    height: 14px;
+    flex-shrink: 0;
+  }
+
+  .recommended-meta-item a {
+    color: inherit;
+    font-weight: 600;
+  }
+
+  .recommended-meta-item a:hover {
+    color: var(--color-primary);
+  }
+
+  .recommended-title {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.4;
+  }
+
+  .recommended-title a {
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.2s ease;
+  }
+
+  .recommended-title a:hover {
+    color: var(--color-primary);
+  }
+</style>
