@@ -20,12 +20,29 @@ const { Content } = await render(post);
 const {
   title,
   description,
-  authors = [],
+  authors: requestedAuthors = [],
   categories = [],
   image,
   date,
   tags = [],
 } = post.data;
+
+const matchedAuthors = allAuthors.filter((author) =>
+  requestedAuthors
+    .map((name: string) => slugify(name))
+    .includes(slugify(author.data.title)),
+);
+
+const fallbackAuthor = allAuthors.find(
+  (author) => slugify(author.data.title) === "matthew-rudolph",
+);
+
+const displayAuthors =
+  matchedAuthors.length > 0
+    ? matchedAuthors
+    : fallbackAuthor
+      ? [fallbackAuthor]
+      : [];
 
 const articleUrl = new URL(
   `/blog/${post.id}/`,
@@ -43,6 +60,18 @@ const articleStructuredData = {
       }
     : {}),
   ...(date ? { datePublished: date.toISOString() } : {}),
+  ...(displayAuthors.length > 0
+    ? {
+        author: displayAuthors.map((author) => ({
+          "@type": "Person",
+          name: author.data.title,
+          url: new URL(
+            `/authors/${slugify(author.id)}/`,
+            "https://www.inkglobe.com",
+          ).toString(),
+        })),
+      }
+    : {}),
   mainEntityOfPage: articleUrl,
   publisher: {
     "@type": "Organization",
@@ -68,31 +97,25 @@ const articleStructuredData = {
 
         <ul class="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-sm text-text">
           {
-            allAuthors
-              .filter((author) =>
-                authors
-                  .map((name: string) => slugify(name))
-                  .includes(slugify(author.data.title))
-              )
-              .map((author) => (
-                <li>
-                  <a
-                    href={`/authors/${slugify(author.id)}`}
-                    class="flex items-center font-semibold hover:text-primary"
-                  >
-                    {author.data.image && (
-                      <Image
-                        src={author.data.image}
-                        alt={author.data.title}
-                        height={50}
-                        width={50}
-                        class="mr-2 h-8 w-8 rounded-full"
-                      />
-                    )}
-                    <span>{author.data.title}</span>
-                  </a>
-                </li>
-              ))
+            displayAuthors.map((author) => (
+              <li>
+                <a
+                  href={`/authors/${slugify(author.id)}`}
+                  class="flex items-center font-semibold hover:text-primary"
+                >
+                  {author.data.image && (
+                    <Image
+                      src={author.data.image}
+                      alt={author.data.title}
+                      height={50}
+                      width={50}
+                      class="mr-2 h-8 w-8 rounded-full"
+                    />
+                  )}
+                  <span>{author.data.title}</span>
+                </a>
+              </li>
+            ))
           }
 
           {
