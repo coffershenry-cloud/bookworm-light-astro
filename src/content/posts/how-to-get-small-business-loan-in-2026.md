@@ -1,9 +1,14 @@
 ---
-title: "How to Get a Small Business Loan in 2026: Requirements, Interest Rates and Application Process"
-date: 2026-11-18
-categories: ["Finance"]
-authors: ["Admin"]
-tags: ["Finance"]
+title: >-
+  How to Get a Small Business Loan in 2026: Requirements, Interest Rates and
+  Application Process
+date: 2026-10-11
+categories:
+  - Finance
+authors:
+  - Admin
+tags:
+  - Finance
 draft: false
 ---
 <div style="color: #30343b; font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 1.8; margin: 0px auto; max-width: 900px;">
