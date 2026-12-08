@@ -1,6 +1,10 @@
 ---
 title: Best Free CRM Software for Small Businesses in 2027
-meta_title: "Best Free CRM Software for Small Businesses in 2026: 5 Tools Compared"
+meta_title: "Best Free CRM Software for Small Businesses in 2027: 5 Tools Compared"
+description: >-
+  Compare 5 free CRM platforms for small businesses in 2027. Explore user
+  limits, features, record allowances and the best options for managing
+  customers and sales.
 date: 2026-10-25
 categories:
   - Finance
