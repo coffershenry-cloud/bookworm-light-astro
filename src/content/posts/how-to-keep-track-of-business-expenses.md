@@ -1,5 +1,10 @@
 ---
 title: " How to Keep Track of Business Expenses Without Losing Control"
+meta_title: "How to Keep Track of Business Expenses: 10 Practical Tips"
+description: >-
+  Learn how to keep track of business expenses with 10 practical tips for
+  organizing payments, managing subscriptions, automating records and
+  controlling costs.
 date: 2026-08-01
 categories:
   - Finance
