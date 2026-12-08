@@ -1,5 +1,10 @@
 ---
 title: " How Much Does Small Business Insurance Cost?"
+meta_title: How Much Does Small Business Insurance Cost in 2027?
+description: >-
+  Discover how much small business insurance costs per month. Compare general
+  liability, professional liability, workers’ compensation and NEXT Insurance
+  coverage.
 date: 2026-08-18
 categories:
   - Insurance
