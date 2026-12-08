@@ -2,6 +2,10 @@
 title: >-
   General Liability Insurance vs Professional Liability Insurance: What's the
   Difference?
+meta_title: "General Liability vs Professional Liability Insurance: Key Differences"
+description: >-
+  Compare general liability vs professional liability insurance. Learn what each
+  policy covers, who needs it, costs and whether your small business needs both.
 date: 2026-10-17
 categories:
   - Finance
