@@ -2,6 +2,10 @@
 title: >-
   How to Get a Small Business Loan in 2026: Requirements, Interest Rates and
   Application Process
+meta_title: "How to Get a Small Business Loan in 2027: A Complete Guide"
+description: >-
+  Learn how to get a small business loan in 2027. Compare loan types,
+  eligibility requirements, interest rates, documents and application steps.
 date: 2026-10-11
 categories:
   - Finance
