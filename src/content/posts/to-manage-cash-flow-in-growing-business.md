@@ -1,5 +1,10 @@
 ---
 title: " How to Manage Cash Flow in a Growing Business"
+meta_title: "How to Manage Cash Flow in a Growing Business: 10 Tips"
+description: >-
+  Learn how to manage cash flow in a growing business with practical tips for
+  tracking payments, forecasting expenses, managing invoices and building cash
+  reserves.
 date: 2026-08-09
 categories:
   - Finance
