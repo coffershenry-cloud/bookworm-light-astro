@@ -1,8 +1,8 @@
 ---
 title: Best Pet Care Business Insurance for Small Businesses in 2027
-meta_title: "Best Pet Care Business Insurance in 2026: 5 Providers"
+meta_title: "Best Pet Care Business Insurance in 2027: 5 Providers"
 description: >-
-  Compare the 5 best pet care business insurance providers in 2026. Explore
+  Compare the 5 best pet care business insurance providers in 2027. Explore
   coverage, animal bailee protection, costs and options for small pet
   businesses.
 date: 2026-10-01
