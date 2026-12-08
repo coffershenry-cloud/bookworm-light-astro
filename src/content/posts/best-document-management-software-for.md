@@ -1,5 +1,9 @@
 ---
 title: Best Document Management Software for Small Businesses in 2027
+meta_title: Best Document Management Software for Small Businesses
+description: >-
+  Compare 5 document management software solutions for small businesses. Explore
+  pricing, file sharing, security, version control and workflow features.
 date: 2026-10-23
 categories:
   - Finance
