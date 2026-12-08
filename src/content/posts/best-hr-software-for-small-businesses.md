@@ -1,5 +1,9 @@
 ---
 title: Best HR Software for Small Businesses in 2027
+meta_title: "Best HR Software for Small Businesses in 2027: 5 Top Picks"
+description: >-
+  Compare the 5 best HR software for small businesses in 2027. Explore features,
+  pricing, free plans and tools for managing employees and payroll.
 date: 2026-11-02
 categories:
   - Finance
