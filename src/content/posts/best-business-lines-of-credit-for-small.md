@@ -2,7 +2,7 @@
 title: Best Business Lines of Credit for Small Businesses
 meta_title: Best Business Lines of Credit for Small Businesses in 2027
 description: >-
-  Compare the best business lines of credit for small businesses in 2026.
+  Compare the best business lines of credit for small businesses in 2027.
   Explore Bluevine, Fundbox, Wells Fargo, American Express and OnDeck.
 date: 2026-09-07
 categories:
