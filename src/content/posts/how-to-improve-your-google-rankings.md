@@ -1,5 +1,9 @@
 ---
 title: How to Improve Your Google Rankings With SEO Fundamentals
+meta_title: "Traditional SEO vs AI Search: Why SEO Still Matters"
+description: >-
+  Discover why traditional SEO still matters in the age of AI search. Learn how
+  to combine technical SEO, keyword research and AI visibility with Semrush.
 date: 2026-08-20
 categories:
   - Software
