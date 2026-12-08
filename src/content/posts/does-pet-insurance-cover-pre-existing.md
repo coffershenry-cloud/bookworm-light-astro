@@ -1,5 +1,10 @@
 ---
 title: Does Pet Insurance Cover Pre Existing Conditions?
+meta_title: Does Pet Insurance Cover Pre Existing Conditions? Guide
+description: >-
+  Find out whether pet insurance covers pre existing conditions, how insurers
+  review symptoms and medical records, and what Lemonade and Healthy Paws
+  exclude.
 date: 2026-08-10
 categories:
   - Insurance
