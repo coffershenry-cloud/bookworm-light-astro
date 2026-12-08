@@ -1,5 +1,7 @@
 ---
 title: How Accurate Are AI Content Detectors?
+meta_title: How Accurate Are AI Content Detectors? 2027 Research
+description: How Accurate Are AI Content Detectors? 2027 Research
 date: 2026-09-25
 categories:
   - Software
