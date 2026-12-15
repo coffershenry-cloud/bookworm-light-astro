@@ -1,5 +1,4 @@
 
-
 media:
   - name: images
     label: Images
@@ -13,10 +12,7 @@ content:
     label: Articles
     type: collection
     path: src/content/posts
-    format: yaml-frontmatter
-    filename:
-      template: "{primary}.md"
-      field: create
+    filename: "{primary}.md"
     view:
       fields: [title, date, categories, draft]
       primary: title
@@ -85,7 +81,6 @@ content:
     label: Authors
     type: collection
     path: src/content/authors
-    format: yaml-frontmatter
     filename: "{primary}.md"
     view:
       fields: [title, description]
