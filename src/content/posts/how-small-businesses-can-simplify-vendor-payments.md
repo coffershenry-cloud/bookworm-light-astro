@@ -6,7 +6,6 @@ description: >-
   invoices, automate approvals and manage cash flow with the right payment
   platforms.
 date: 2026-11-27
-image: /images/7da53763-96be-47df-b89a-f67f0154daae.jpeg
 categories:
   - Finance
 authors: []
