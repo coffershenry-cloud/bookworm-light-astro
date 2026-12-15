@@ -1,4 +1,5 @@
 
+
 media:
   - name: images
     label: Images
@@ -12,6 +13,7 @@ content:
     label: Articles
     type: collection
     path: src/content/posts
+    format: yaml-frontmatter
     filename:
       template: "{primary}.md"
       field: create
@@ -83,6 +85,7 @@ content:
     label: Authors
     type: collection
     path: src/content/authors
+    format: yaml-frontmatter
     filename: "{primary}.md"
     view:
       fields: [title, description]
@@ -132,5 +135,3 @@ settings:
       update: "Update {path} via Pages CMS"
       delete: "Delete {path} via Pages CMS"
       rename: "Rename {oldPath} to {newPath} via Pages CMS"
-
-
