@@ -1,21 +1,19 @@
 ---
 import Logo from "@/components/Logo.astro";
 import menu from "@/config/menu.json";
+import { getSinglePage } from "@/lib/contentParser.astro";
+import { getIndustries } from "@/lib/industries";
 import { IoSearch } from "react-icons/io5";
-
-export interface ChildNavigationLink {
-  name: string;
-  url: string;
-}
 
 export interface NavigationLink {
   name: string;
   url: string;
-  hasChildren?: boolean;
-  children?: ChildNavigationLink[];
 }
 
 const { main }: { main: NavigationLink[] } = menu;
+
+const posts = await getSinglePage("posts");
+const industries = getIndustries(posts);
 ---
 
 <header class="header pt-6">
@@ -26,63 +24,101 @@ const { main }: { main: NavigationLink[] } = menu;
 
     <input id="nav-toggle" type="checkbox" class="hidden" />
 
-   <label
-  id="show-button"
-  for="nav-toggle"
-  class="order-2 flex cursor-pointer items-center text-black md:order-1 md:hidden"
-  aria-label="Open navigation menu"
->
-  <svg class="h-6 fill-current" viewBox="0 0 20 20">
-    <title>Menu Open</title>
-    <path d="M0 3h20v2H0V3z m0 6h20v2H0V9z m0 6h20v2H0v-2z"></path>
-  </svg>
-</label>
+    <label
+      id="show-button"
+      for="nav-toggle"
+      class="order-2 flex cursor-pointer items-center text-black md:order-1 md:hidden"
+      aria-label="Open navigation menu"
+    >
+      <svg class="h-6 fill-current" viewBox="0 0 20 20">
+        <title>Menu Open</title>
+        <path d="M0 3h20v2H0V3z m0 6h20v2H0V9z m0 6h20v2H0v-2z"></path>
+      </svg>
+    </label>
 
     <label
-  id="hide-button"
-  for="nav-toggle"
-  class="order-2 hidden cursor-pointer items-center text-black md:order-1 md:hidden"
-  aria-label="Close navigation menu"
->
-  <svg class="h-6 fill-current" viewBox="0 0 20 20">
-    <title>Menu Close</title>
-    <path d="M4 4l12 12M16 4L4 16" stroke="currentColor" stroke-width="2" fill="none"></path>
-  </svg>
-</label>
+      id="hide-button"
+      for="nav-toggle"
+      class="order-2 hidden cursor-pointer items-center text-black md:order-1 md:hidden"
+      aria-label="Close navigation menu"
+    >
+      <svg class="h-6 fill-current" viewBox="0 0 20 20">
+        <title>Menu Close</title>
+        <path
+          d="M4 4l12 12M16 4L4 16"
+          stroke="currentColor"
+          stroke-width="2"
+          fill="none"
+        ></path>
+      </svg>
+    </label>
 
     <ul
       id="nav-menu"
       class="navbar-nav order-3 hidden w-full md:order-1 md:flex md:w-auto"
     >
       {
-        main.map((menu) => (
-          <>
-            {menu.hasChildren ? (
-              <li class="nav-item nav-dropdown group relative cursor-pointer">
-                <span class="nav-link inline-flex items-center">
-                  {menu.name}
-                  <svg class="h-5 w-5 fill-current" viewBox="0 0 20 20">
-                    <path d="M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 5.757 6.586 4.343 8z" />
-                  </svg>
-                </span>
-                <ul class="nav-dropdown-list hidden group-hover:block md:invisible md:absolute md:block md:opacity-0 md:group-hover:visible md:group-hover:opacity-100">
-                  {menu.children?.map((child) => (
-                    <li class="nav-dropdown-item">
-                      <a href={child.url} class="nav-dropdown-link">
-                        {child.name}
-                      </a>
-                    </li>
-                  ))}
-                </ul>
-              </li>
-            ) : (
-              <li class="nav-item">
-                <a href={menu.url} class="nav-link block">
-                  {menu.name}
-                </a>
-              </li>
-            )}
-          </>
+        main.slice(0, 3).map((item) => (
+          <li class="nav-item">
+            <a href={item.url} class="nav-link block">
+              {item.name}
+            </a>
+          </li>
+        ))
+      }
+
+      <li class="nav-item industries-nav-item">
+        <details class="industries-dropdown">
+          <summary class="nav-link industries-trigger">
+            Industries
+            <svg
+              class="industries-chevron"
+              viewBox="0 0 20 20"
+              aria-hidden="true"
+            >
+              <path d="M5.5 7.5 10 12l4.5-4.5" />
+            </svg>
+          </summary>
+
+          <div class="industries-panel">
+            <label class="industries-search-label" for="industry-search">
+              Find an industry
+            </label>
+
+            <input
+              id="industry-search"
+              class="industries-search"
+              type="search"
+              placeholder="Search industries..."
+              autocomplete="off"
+            />
+
+            <ul id="industry-results" class="industries-results">
+              {
+                industries.map((industry) => (
+                  <li data-industry-item>
+                    <a href={`/industries/${industry.slug}/`}>
+                      {industry.name}
+                    </a>
+                  </li>
+                ))
+              }
+            </ul>
+
+            <a class="industries-all-link" href="/industries/">
+              View all industries
+            </a>
+          </div>
+        </details>
+      </li>
+
+      {
+        main.slice(3).map((item) => (
+          <li class="nav-item">
+            <a href={item.url} class="nav-link block">
+              {item.name}
+            </a>
+          </li>
         ))
       }
     </ul>
@@ -99,3 +135,140 @@ const { main }: { main: NavigationLink[] } = menu;
     </div>
   </nav>
 </header>
+
+<script>
+  function setupIndustrySearch() {
+    const search = document.querySelector<HTMLInputElement>(
+      "#industry-search",
+    );
+    const results = document.querySelector<HTMLElement>(
+      "#industry-results",
+    );
+
+    if (!search || !results || search.dataset.ready === "true") return;
+
+    search.dataset.ready = "true";
+
+    search.addEventListener("input", () => {
+      const query = search.value.trim().toLocaleLowerCase();
+
+      results.querySelectorAll<HTMLElement>("[data-industry-item]").forEach(
+        (item) => {
+          const name = item.textContent?.trim().toLocaleLowerCase() ?? "";
+          item.hidden = !name.includes(query);
+        },
+      );
+    });
+  }
+
+  setupIndustrySearch();
+  document.addEventListener("astro:page-load", setupIndustrySearch);
+</script>
+
+<style>
+  .industries-dropdown {
+    position: relative;
+  }
+
+  .industries-trigger {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    cursor: pointer;
+    list-style: none;
+  }
+
+  .industries-trigger::-webkit-details-marker {
+    display: none;
+  }
+
+  .industries-chevron {
+    width: 17px;
+    height: 17px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    transition: transform 0.2s ease;
+  }
+
+  .industries-dropdown[open] .industries-chevron {
+    transform: rotate(180deg);
+  }
+
+  .industries-panel {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 30;
+    width: min(320px, calc(100vw - 40px));
+    max-height: 420px;
+    overflow-y: auto;
+    padding: 18px;
+    border-radius: 9px;
+    background: white;
+    box-shadow: 0 8px 28px rgb(0 0 0 / 12%);
+  }
+
+  .industries-search-label {
+    display: block;
+    margin-bottom: 7px;
+    font-size: 13px;
+    font-weight: 600;
+  }
+
+  .industries-search {
+    width: 100%;
+    margin-bottom: 12px;
+    padding: 9px 11px;
+    border: 1px solid #dedede;
+    border-radius: 6px;
+    font-size: 14px;
+  }
+
+  .industries-results {
+    display: grid;
+    gap: 2px;
+    max-height: 250px;
+    overflow-y: auto;
+  }
+
+  .industries-results a {
+    display: block;
+    padding: 7px 5px;
+    color: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+  }
+
+  .industries-results a:hover {
+    color: var(--color-primary);
+  }
+
+  .industries-all-link {
+    display: block;
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #eee;
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  @media (min-width: 768px) {
+    .industries-panel {
+      left: 50%;
+      transform: translateX(-50%);
+    }
+  }
+
+  @media (max-width: 767px) {
+    .industries-panel {
+      position: static;
+      width: 100%;
+      max-height: 350px;
+      margin: 0 0 10px;
+      box-shadow: none;
+      border: 1px solid #eee;
+    }
+  }
+</style>
