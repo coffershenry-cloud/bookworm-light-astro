@@ -5,7 +5,7 @@ description: >-
   Discover how small businesses can simplify vendor payments, organize supplier
   invoices, automate approvals and manage cash flow with the right payment
   platforms.
-date: 2026-11-27
+date: 2026-11-02
 categories:
   - Finance
 authors: []
