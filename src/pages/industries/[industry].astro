@@ -1,1 +1,78 @@
 
+---
+import Base from "@/layouts/Base.astro";
+import Posts from "@/layouts/components/Posts.astro";
+import { getSinglePage } from "@/lib/contentParser.astro";
+import { getIndustries } from "@/lib/industries";
+import { sortByDate } from "@/lib/utils/sortFunctions";
+
+export async function getStaticPaths() {
+  const posts = await getSinglePage("posts");
+  const industries = getIndustries(posts);
+
+  return industries.map((industry) => ({
+    params: {
+      industry: industry.slug,
+    },
+  }));
+}
+
+const posts = await getSinglePage("posts");
+const industries = getIndustries(posts);
+
+const industrySlug = Astro.params.industry;
+
+const industry = industries.find(
+  (item) => item.slug === industrySlug,
+);
+
+if (!industry) {
+  throw new Error(`Industry not found: ${industrySlug}`);
+}
+
+const categoryGroups = [
+  { name: "Finance", slug: "finance" },
+  { name: "Insurance", slug: "insurance" },
+  { name: "Software", slug: "software" },
+];
+
+const groupedPosts = categoryGroups.map((category) => ({
+  ...category,
+  posts: sortByDate(
+    industry.posts.filter((post) =>
+      (post.data.categories ?? []).some(
+        (item) =>
+          item.toLowerCase().replace(/\s+/g, "") === category.slug,
+      ),
+    ),
+  ),
+}));
+---
+
+<Base
+  title={`${industry.name} | InkGlobe`}
+  meta_title={`${industry.name} Small Business Guides | InkGlobe`}
+  description={`Explore finance, insurance and software guides for small businesses in the ${industry.name} industry.`}
+>
+  <section class="section">
+    <div class="container">
+      <div class="mb-12">
+        <h1>{industry.name}</h1>
+        <p>
+          Finance, insurance and software guides for small businesses
+          in the {industry.name} industry.
+        </p>
+      </div>
+
+      {groupedPosts.map((group) => (
+        group.posts.length > 0 && (
+          <section class="mb-16">
+            <h2>{group.name}</h2>
+            <Posts posts={group.posts} />
+          </section>
+        )
+      ))}
+    </div>
+  </section>
+</Base>
+
