@@ -1,1 +1,80 @@
 
+---
+import Base from "@/layouts/Base.astro";
+import { getSinglePage } from "@/lib/contentParser.astro";
+import { getIndustries } from "@/lib/industries";
+
+const posts = await getSinglePage("posts");
+const industries = getIndustries(posts);
+---
+
+<Base
+  title="Industries | InkGlobe"
+  meta_title="Small Business Industries | InkGlobe"
+  description="Explore finance, insurance and software guides for different small business industries."
+>
+  <section class="section">
+    <div class="container">
+      <div class="mb-12 text-center">
+        <h1>Industries</h1>
+        <p>
+          Explore practical finance, insurance and software guides for
+          different industries and types of small businesses.
+        </p>
+      </div>
+
+      {industries.length > 0 ? (
+        <div class="industry-grid">
+          {industries.map((industry) => (
+            <a
+              class="industry-card"
+              href={`/industries/${industry.slug}/`}
+            >
+              <h2>{industry.name}</h2>
+              <p>
+                {industry.posts.length}{" "}
+                {industry.posts.length === 1 ? "article" : "articles"}
+              </p>
+              <span>Explore guides →</span>
+            </a>
+          ))}
+        </div>
+      ) : (
+        <p class="text-center">
+          Industry guides will appear here as articles are published.
+        </p>
+      )}
+    </div>
+  </section>
+</Base>
+
+<style>
+  .industry-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 24px;
+  }
+
+  .industry-card {
+    display: block;
+    padding: 24px;
+    border: 1px solid var(--border-color, #e5e7eb);
+    border-radius: 8px;
+    text-decoration: none;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+  }
+
+  .industry-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.07);
+  }
+
+  .industry-card h2 {
+    margin-bottom: 8px;
+  }
+
+  .industry-card p {
+    margin-bottom: 12px;
+  }
+</style>
+
