@@ -1,3 +1,4 @@
+
 ---
 import Logo from "@/components/Logo.astro";
 import menu from "@/config/menu.json";
@@ -82,14 +83,14 @@ const industries = getIndustries(posts);
 
           <div class="industries-panel">
             <label class="industries-search-label" for="industry-search">
-              Find an industry
+              Find your industry
             </label>
 
             <input
               id="industry-search"
               class="industries-search"
               type="search"
-              placeholder="Search industries..."
+              placeholder="Search for your industry..."
               autocomplete="off"
             />
 
@@ -176,6 +177,7 @@ const industries = getIndustries(posts);
     gap: 5px;
     cursor: pointer;
     list-style: none;
+    font-weight: 600;
   }
 
   .industries-trigger::-webkit-details-marker {
