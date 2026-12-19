@@ -1,8 +1,9 @@
+
 {
   "main": [
     { "name": "Finance", "url": "/categories/finance" },
-    { "name": "Business Insurance", "url": "/categories/insurance" },
-    { "name": "Business Software", "url": "/categories/software" },
+    { "name": "Insurance", "url": "/categories/insurance" },
+    { "name": "Software", "url": "/categories/software" },
     { "name": "About", "url": "/about" },
     { "name": "Contact", "url": "/contact" }
   ],
