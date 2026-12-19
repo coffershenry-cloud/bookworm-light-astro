@@ -1,4 +1,6 @@
+
 import type { CollectionEntry } from "astro:content";
+import { industryAssignments } from "@/lib/industryAssignments";
 
 export type IndustryPost = CollectionEntry<"posts">;
 
@@ -29,7 +31,12 @@ export function getIndustries(posts: IndustryPost[]): Industry[] {
   for (const post of posts) {
     if (post.data.draft === true) continue;
 
-    const names = post.data.industries ?? [];
+    // Use explicit CMS assignments when present.
+    // Otherwise, use the central assignments for existing articles.
+    const names =
+      post.data.industries?.length
+        ? post.data.industries
+        : industryAssignments[post.id] ?? [];
 
     for (const rawName of names) {
       if (typeof rawName !== "string") continue;
