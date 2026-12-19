@@ -1,9 +1,11 @@
+import { industryAssignments } from "@/lib/industryAssignments";
 
 type PostLike = {
   id: string;
   data: {
     title?: string;
     categories?: string[];
+    industries?: string[];
     tags?: string[];
     date?: Date | string;
     draft?: boolean;
@@ -11,34 +13,11 @@ type PostLike = {
 };
 
 const ignoredWords = new Set([
-  "the",
-  "and",
-  "for",
-  "with",
-  "from",
-  "that",
-  "this",
-  "your",
-  "what",
-  "when",
-  "where",
-  "does",
-  "best",
-  "small",
-  "business",
-  "businesses",
-  "guide",
-  "how",
-  "much",
-  "are",
-  "can",
-  "you",
-  "its",
-  "into",
-  "their",
-  "about",
-  "cost",
-  "costs",
+  "the", "and", "for", "with", "from", "that", "this",
+  "your", "what", "when", "where", "does", "best",
+  "small", "business", "businesses", "guide", "how",
+  "much", "are", "can", "you", "its", "into", "their",
+  "about", "cost", "costs",
 ]);
 
 const normalize = (value: string) =>
@@ -48,15 +27,24 @@ const normalize = (value: string) =>
     .split(/\s+/)
     .filter((word) => word.length > 2 && !ignoredWords.has(word));
 
+const normalizeList = (values: string[]) =>
+  [...new Set(values.map((value) => value.trim().toLowerCase()).filter(Boolean))];
+
+const getIndustries = (post: PostLike) =>
+  normalizeList(
+    post.data.industries?.length
+      ? post.data.industries
+      : industryAssignments[post.id] ?? [],
+  );
+
 const similarItems = <T extends PostLike>(
   currentItem: T,
   allItems: T[],
 ): T[] => {
-  const currentCategories = currentItem.data.categories ?? [];
-  const currentTags = currentItem.data.tags ?? [];
-  const currentTitleWords = new Set(
-    normalize(currentItem.data.title ?? ""),
-  );
+  const currentIndustries = getIndustries(currentItem);
+  const currentCategories = normalizeList(currentItem.data.categories ?? []);
+  const currentTags = normalizeList(currentItem.data.tags ?? []);
+  const currentTitleWords = new Set(normalize(currentItem.data.title ?? ""));
 
   return allItems
     .filter(
@@ -65,29 +53,32 @@ const similarItems = <T extends PostLike>(
         item.data.draft !== true,
     )
     .map((item) => {
-      const itemTags = item.data.tags ?? [];
-      const itemCategories = item.data.categories ?? [];
+      const itemIndustries = getIndustries(item);
+      const itemCategories = normalizeList(item.data.categories ?? []);
+      const itemTags = normalizeList(item.data.tags ?? []);
 
-      const sharedTags = currentTags.filter(
-        (tag) =>
-          !currentCategories.includes(tag) &&
-          itemTags.includes(tag) &&
-          !itemCategories.includes(tag),
+      const sharedIndustries = currentIndustries.filter((industry) =>
+        itemIndustries.includes(industry),
       ).length;
 
-      const sharedCategories = currentCategories.filter(
-        (category) => itemCategories.includes(category),
+      const sharedCategories = currentCategories.filter((category) =>
+        itemCategories.includes(category),
+      ).length;
+
+      const sharedTags = currentTags.filter((tag) =>
+        itemTags.includes(tag),
       ).length;
 
       const itemTitleWords = normalize(item.data.title ?? "");
 
-      const sharedTitleWords = itemTitleWords.filter(
-        (word) => currentTitleWords.has(word),
+      const sharedTitleWords = itemTitleWords.filter((word) =>
+        currentTitleWords.has(word),
       ).length;
 
       const score =
+        sharedIndustries * 5 +
         sharedTags * 4 +
-        sharedCategories * 2 +
+        sharedCategories * 3 +
         sharedTitleWords;
 
       const date = item.data.date
@@ -102,10 +93,7 @@ const similarItems = <T extends PostLike>(
     })
     .filter((result) => result.score > 0)
     .sort((a, b) => {
-      if (b.score !== a.score) {
-        return b.score - a.score;
-      }
-
+      if (b.score !== a.score) return b.score - a.score;
       return b.date - a.date;
     })
     .slice(0, 3)
