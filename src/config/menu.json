@@ -1,17 +1,16 @@
 {
   "main": [
-    {"name": "Home", "url": "/"},
-    {"name": "Business Finance", "url": "/categories/finance"},
-    {"name": "Business Insurance", "url": "/categories/insurance"},
-    {"name": "Business Software", "url": "/categories/software"},
-    {"name": "About", "url": "/about"},
-    {"name": "Contact", "url": "/contact"}
+    { "name": "Finance", "url": "/categories/finance" },
+    { "name": "Business Insurance", "url": "/categories/insurance" },
+    { "name": "Business Software", "url": "/categories/software" },
+    { "name": "About", "url": "/about" },
+    { "name": "Contact", "url": "/contact" }
   ],
   "footer": [
-    {"name": "About", "url": "/about"},
-    {"name": "Contact", "url": "/contact"},
-    {"name": "Privacy Policy", "url": "/privacy-policy"},
-    {"name": "Affiliate Disclosure", "url": "/affiliate-disclosure"},
-    {"name": "Editorial Policy", "url": "/editorial-policy"}
+    { "name": "About", "url": "/about" },
+    { "name": "Contact", "url": "/contact" },
+    { "name": "Privacy Policy", "url": "/privacy-policy" },
+    { "name": "Affiliate Disclosure", "url": "/affiliate-disclosure" },
+    { "name": "Editorial Policy", "url": "/editorial-policy" }
   ]
 }
