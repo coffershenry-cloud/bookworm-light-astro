@@ -2,7 +2,7 @@ import { glob } from "astro/loaders";
 import { defineCollection } from "astro:content";
 import { z } from "astro/zod";
 
-// About collection schema
+// About collection
 const aboutCollection = defineCollection({
   loader: glob({ pattern: "**/-*.{md,mdx}", base: "src/content/about" }),
   schema: z.object({
@@ -22,7 +22,7 @@ const aboutCollection = defineCollection({
   }),
 });
 
-// Contact collection schema
+// Contact collection
 const contactCollection = defineCollection({
   loader: glob({ pattern: "**/-*.{md,mdx}", base: "src/content/contact" }),
   schema: z.object({
@@ -34,7 +34,7 @@ const contactCollection = defineCollection({
   }),
 });
 
-// Authors collection schema
+// Authors collection
 const authorsCollection = defineCollection({
   loader: glob({ pattern: "**/*.{md,mdx}", base: "src/content/authors" }),
   schema: z.object({
@@ -56,7 +56,7 @@ const authorsCollection = defineCollection({
   }),
 });
 
-// Posts collection schema
+// Posts collection
 const postsCollection = defineCollection({
   loader: glob({ pattern: "**/*.{md,mdx}", base: "src/content/posts" }),
   schema: z.object({
@@ -66,13 +66,14 @@ const postsCollection = defineCollection({
     date: z.coerce.date().optional(),
     image: z.string().optional(),
     categories: z.array(z.string()).default(() => ["others"]),
+    industries: z.array(z.string()).optional(),
     authors: z.array(z.string()).default(() => ["Admin"]),
     tags: z.array(z.string()).default(() => ["others"]),
     draft: z.boolean().optional(),
   }),
 });
 
-// Pages collection schema
+// Pages collection
 const pagesCollection = defineCollection({
   loader: glob({ pattern: "**/*.{md,mdx}", base: "src/content/pages" }),
   schema: z.object({
