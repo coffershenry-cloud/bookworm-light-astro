@@ -11,7 +11,7 @@
   overflow-wrap: break-word;
 }
 
-/* Paragraphs and text alignment */
+/* Paragraphs */
 
 .content p {
   margin-top: 0;
@@ -19,6 +19,7 @@
   text-align: left !important;
   font-size: 17px !important;
   line-height: 1.85 !important;
+  color: #4b5563 !important;
 }
 
 .content p * {
@@ -26,7 +27,7 @@
   line-height: inherit !important;
 }
 
-/* Headings */
+/* Headings remain dark */
 
 .content h1,
 .content h2,
@@ -34,7 +35,7 @@
 .content h4,
 .content h5,
 .content h6 {
-  color: #202938;
+  color: #202938 !important;
   font-weight: 700 !important;
   text-align: left !important;
   line-height: 1.3 !important;
@@ -60,12 +61,12 @@
   font-size: 1.15rem !important;
 }
 
-/* Bold text */
+/* Bold text remains dark */
 
 .content strong,
 .content b {
   font-weight: 700 !important;
-  color: #202938;
+  color: #202938 !important;
 }
 
 /* Lists */
@@ -89,6 +90,7 @@
   margin-bottom: 0.55rem;
   padding-left: 0.2rem;
   text-align: left !important;
+  color: #4b5563 !important;
 }
 
 .content li p {
@@ -118,7 +120,7 @@
   text-align: center;
 }
 
-/* Tables */
+/* Tables: green header backgrounds, dark text */
 
 .content table {
   display: block;
@@ -134,26 +136,30 @@
 .content th,
 .content td {
   padding: 0.75rem;
-  border: 1px solid #e5e7eb;
+  border: 1px solid #DCE8D5;
   text-align: left;
   vertical-align: top;
+  color: #202938;
 }
 
 .content th {
   color: #202938 !important;
   font-weight: 700;
-  background: #f3f4f6;
+  background: #EAF4D9;
 }
 
-/* Links */
+/* Links: dark normally, green on hover */
 
 .content a {
-  color: #2563eb;
+  color: #202938 !important;
   text-decoration: underline;
+  text-decoration-thickness: 1px;
   text-underline-offset: 3px;
+  transition: color 0.2s ease;
 }
 
 .content a:hover {
+  color: #187443 !important;
   text-decoration-thickness: 2px;
 }
 
@@ -162,8 +168,9 @@
 .content blockquote {
   margin: 1.75rem 0;
   padding: 1rem 1.25rem;
-  border-left: 4px solid #2563eb;
-  background: #f8fafc;
+  border-left: 4px solid #70B94A;
+  background: #F1F7E5;
+  color: #4b5563;
 }
 
 .content pre {
@@ -177,10 +184,7 @@
   overflow-wrap: break-word;
 }
 
-/*
- * Global page alignment.
- * Match category pages to the homepage's horizontal margins.
- */
+/* Global page alignment */
 
 .container,
 .inkglobe-wide {
