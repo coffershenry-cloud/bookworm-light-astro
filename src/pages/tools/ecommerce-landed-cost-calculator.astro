@@ -1,0 +1,143 @@
+---
+import Base from "@/layouts/Base.astro";
+const title = "Ecommerce Landed Cost & Tariffs Margin Calculator";
+const description = "Calculate the landed cost of imported products, estimated tariff charges, per-unit cost and selling margin.";
+---
+<Base title={`${title} | InkGlobe`} description={description}>
+<div class="tool">
+  <a class="back" href="/tools/">InkGlobe Tools</a>
+  <h1>{title}</h1>
+  <p>Estimate what an imported product actually costs after freight, insurance, duties and other import expenses.</p>
+  <div class="notice">This calculator provides estimates only. Actual customs value, tariff classification, duty rates and import charges depend on the destination country's rules and the shipment.</div>
+
+  <section class="panel">
+    <h2>Product and shipment</h2>
+    <div class="fields">
+      <label>Product quantity<input id="qty" type="number" min="1" value="100"></label>
+      <label>Unit purchase cost ($)<input id="unit" type="number" min="0" step=".01" value="12"></label>
+      <label>Freight cost ($)<input id="freight" type="number" min="0" step=".01" value="250"></label>
+      <label>Shipping insurance ($)<input id="insurance" type="number" min="0" step=".01" value="25"></label>
+      <label>Estimated tariff rate (%)<input id="tariff" type="number" min="0" step=".01" value="10"></label>
+      <label>Customs and brokerage ($)<input id="customs" type="number" min="0" step=".01" value="75"></label>
+      <label>Domestic delivery ($)<input id="delivery" type="number" min="0" step=".01" value="50"></label>
+      <label>Other landed expenses ($)<input id="other" type="number" min="0" step=".01" value="0"></label>
+    </div>
+  </section>
+
+  <section class="panel">
+    <h2>Selling price and sales costs</h2>
+    <div class="fields">
+      <label>Selling price per unit ($)<input id="price" type="number" min="0" step=".01" value="30"></label>
+      <label>Marketplace/payment fees (%)<input id="fees" type="number" min="0" step=".01" value="5"></label>
+      <label>Fulfilment cost per unit ($)<input id="fulfil" type="number" min="0" step=".01" value="2"></label>
+    </div>
+  </section>
+
+  <div class="actions">
+    <button id="calculate" type="button">Calculate landed cost</button>
+    <button id="reset" type="button" class="secondary">Reset</button>
+  </div>
+
+  <section class="panel results" aria-live="polite">
+    <h2>Your results</h2>
+    <div class="result-grid">
+      <div><small>Total landed shipment cost</small><strong id="total">$0.00</strong></div>
+      <div><small>Landed cost per unit</small><strong id="perUnit">$0.00</strong></div>
+      <div><small>Estimated tariff charge</small><strong id="duty">$0.00</strong></div>
+      <div><small>Gross profit per unit before sales fees</small><strong id="gross">$0.00</strong></div>
+      <div><small>Contribution per unit after sales costs</small><strong id="contribution">$0.00</strong></div>
+      <div><small>Contribution margin</small><strong id="margin">0%</strong></div>
+      <div><small>Break-even selling price</small><strong id="breakEven">$0.00</strong></div>
+      <div><small>Estimated shipment revenue</small><strong id="revenue">$0.00</strong></div>
+    </div>
+    <p id="message" class="message"></p>
+  </section>
+</div>
+</Base>
+
+<style>
+.tool{max-width:1050px;margin:45px auto;padding:0 20px 60px;color:#252525}
+.back{display:inline-block;margin-bottom:20px;color:#666}
+.tool h1{font-size:clamp(30px,5vw,44px);line-height:1.15;margin:0 0 14px}
+.tool>p{color:#666;max-width:760px;line-height:1.7}
+.panel{border:1px solid #e5e5e5;border-radius:12px;padding:24px;margin:22px 0;background:#fff}
+.panel h2{font-size:21px;margin:0 0 18px}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.fields label{display:grid;gap:7px;font-size:14px;font-weight:600}
+.fields input{width:100%;padding:12px;border:1px solid #ccc;border-radius:7px;font:inherit}
+.notice{background:#f5f6f7;padding:15px;border-radius:8px;margin:22px 0;line-height:1.6;font-size:14px}
+.actions{display:flex;gap:10px;flex-wrap:wrap}
+.actions button{padding:12px 20px;border:0;border-radius:7px;background:#171717;color:white;font-weight:700;cursor:pointer}
+.actions .secondary{background:#eee;color:#222}
+.result-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.result-grid div{background:#f6f6f6;padding:16px;border-radius:8px}
+.result-grid small{display:block;color:#666;margin-bottom:8px}
+.result-grid strong{font-size:22px}
+.message{line-height:1.6}
+@media(max-width:600px){.fields,.result-grid{grid-template-columns:1fr}.panel{padding:17px}}
+</style>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const number = (id) => Math.max(0, Number($(id).value) || 0);
+const money = (n) => new Intl.NumberFormat("en-US", {
+  style: "currency",
+  currency: "USD"
+}).format(n);
+
+function calculate() {
+  const q = number("qty");
+  const unit = number("unit");
+  const freight = number("freight");
+  const insurance = number("insurance");
+  const customs = number("customs");
+  const delivery = number("delivery");
+  const other = number("other");
+  const rate = number("tariff") / 100;
+  const price = number("price");
+  const fees = number("fees") / 100;
+  const fulfil = number("fulfil");
+
+  if (q <= 0) {
+    $("message").textContent = "Enter a quantity greater than zero.";
+    return;
+  }
+
+  if (fees >= 1) {
+    $("message").textContent = "Marketplace/payment fees must be below 100%.";
+    return;
+  }
+
+  const goods = q * unit;
+  const duty = (goods + freight + insurance) * rate;
+  const landed = goods + freight + insurance + duty + customs + delivery + other;
+  const per = landed / q;
+  const revenue = price * q;
+  const contribution = price - (price * fees) - fulfil - per;
+  const breakEven = (per + fulfil) / (1 - fees);
+
+  $("total").textContent = money(landed);
+  $("perUnit").textContent = money(per);
+  $("duty").textContent = money(duty);
+  $("gross").textContent = money(price - per);
+  $("contribution").textContent = money(contribution);
+  $("margin").textContent = price > 0 ? ((contribution / price) * 100).toFixed(1) + "%" : "—";
+  $("breakEven").textContent = money(breakEven);
+  $("revenue").textContent = money(revenue);
+
+  $("message").textContent = contribution >= 0
+    ? "The estimated contribution is positive before other business overheads."
+    : "The estimated contribution is negative before other business overheads.";
+}
+
+$("calculate").addEventListener("click", calculate);
+
+$("reset").addEventListener("click", () => {
+  document.querySelectorAll(".tool input").forEach(input => {
+    input.value = input.defaultValue;
+  });
+  calculate();
+});
+
+calculate();
+</script>
