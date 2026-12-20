@@ -1,3 +1,4 @@
+
 ---
 import Posts from "@/components/Posts.astro";
 import Base from "@/layouts/Base.astro";
@@ -32,8 +33,9 @@ const totalPages = Math.ceil(sortedPosts.length / PAGE_SIZE);
 
 <style is:global>
   :root {
-    --inkglobe-accent: #A8C95A;
+    --inkglobe-accent: #91B642;
     --inkglobe-text: #152035;
+    --inkglobe-header-height: 74px;
   }
 
   .container,
@@ -71,16 +73,17 @@ const totalPages = Math.ceil(sortedPosts.length / PAGE_SIZE);
     text-underline-offset: 5px;
   }
 
-  /* Compact white banner with tiny squares clustered behind the headline */
   .inkglobe-intro {
-    position: relative;
+    position: sticky;
+    top: var(--inkglobe-header-height);
+    z-index: 900;
     isolation: isolate;
     overflow: hidden;
     padding-top: 19px !important;
     padding-bottom: 19px !important;
     background: #FFFFFF !important;
-    border-top: 1px solid #F0F1EC;
-    border-bottom: 1px solid #F0F1EC;
+    border-top: 1px solid #E2E8D5;
+    border-bottom: 1px solid #E2E8D5;
   }
 
   .inkglobe-intro::before {
@@ -89,11 +92,11 @@ const totalPages = Math.ceil(sortedPosts.length / PAGE_SIZE);
     z-index: -1;
     inset: 0;
     background-image:
-      linear-gradient(var(--inkglobe-accent) 1px, transparent 1px),
-      linear-gradient(90deg, var(--inkglobe-accent) 1px, transparent 1px);
+      linear-gradient(var(--inkglobe-accent) 1.3px, transparent 1.3px),
+      linear-gradient(90deg, var(--inkglobe-accent) 1.3px, transparent 1.3px);
     background-size: 8px 8px;
     background-position: center center;
-    opacity: 0.55;
+    opacity: 0.72;
     -webkit-mask-image: radial-gradient(
       ellipse 48% 95% at center,
       #000000 8%,
@@ -151,6 +154,10 @@ const totalPages = Math.ceil(sortedPosts.length / PAGE_SIZE);
   }
 
   @media (max-width: 767px) {
+    :root {
+      --inkglobe-header-height: 74px;
+    }
+
     .navbar {
       flex-wrap: wrap;
     }
