@@ -1,0 +1,353 @@
+
+---
+import Base from "@/layouts/Base.astro";
+
+const pageTitle = "Commercial Lease Triple-Net (NNN) True Monthly Rent Calculator | InkGlobe";
+const pageDescription =
+  "Calculate the true monthly cost of a commercial triple-net lease. Estimate base rent, property taxes, insurance, CAM charges, pro-rata share and five-year rent increases.";
+---
+
+<Base title={pageTitle} meta_title={pageTitle} description={pageDescription}>
+  <div class="tool">
+    <header class="hero">
+      <div class="hero-inner">
+        <div class="brand">Made for Small Businesses</div>
+        <h1>Commercial Lease Triple-Net (NNN) True Monthly Rent Calculator</h1>
+        <p class="intro">Look beyond the advertised base rent. Estimate your full monthly commercial occupancy cost, including property taxes, insurance, maintenance and annual increases.</p>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="calculator">
+        <div class="section-heading">
+          <h2>Calculate your all-in lease cost</h2>
+          <p>Enter the rent and operating expense figures from the landlord's proposal or lease estimate.</p>
+        </div>
+
+        <div class="layout">
+          <div class="inputs">
+            <section class="group">
+              <h3><span>01</span> Space and building size</h3>
+              <div class="field">
+                <label for="rentableArea">Your leased rentable square footage</label>
+                <div class="input-wrap"><input id="rentableArea" type="number" min="1" max="100000000" step="1" value="2500" /><b class="suffix">sq ft</b></div>
+                <small>Use the rentable area stated in the lease or landlord proposal.</small>
+              </div>
+              <div class="field">
+                <label for="buildingArea">Total building rentable square footage</label>
+                <div class="input-wrap"><input id="buildingArea" type="number" min="1" max="100000000" step="1" value="25000" /><b class="suffix">sq ft</b></div>
+                <small>For a single-tenant property, enter the same area as your leased rentable space.</small>
+              </div>
+              <div class="field">
+                <label for="usableArea">Your usable square footage (optional)</label>
+                <div class="input-wrap"><input id="usableArea" type="number" min="0" max="100000000" step="1" placeholder="e.g. 2200" /><b class="suffix">sq ft</b></div>
+                <small>If supplied, the calculator estimates the load factor between usable and rentable area.</small>
+              </div>
+            </section>
+
+            <section class="group">
+              <h3><span>02</span> Annual base rent</h3>
+              <div class="field">
+                <label for="baseRent">Base rent per square foot per year</label>
+                <div class="input-wrap"><b class="symbol">$</b><input id="baseRent" type="number" min="0" max="1000000" step="0.01" value="24" /></div>
+                <small>For example, $24 means $24 per rentable square foot each year, before NNN expenses.</small>
+              </div>
+              <div class="field">
+                <label for="baseEscalation">Annual base rent increase</label>
+                <div class="input-wrap"><input id="baseEscalation" type="number" min="0" max="100" step="0.1" value="3" /><b class="suffix">%</b></div>
+              </div>
+            </section>
+
+            <section class="group">
+              <h3><span>03</span> Annual NNN operating expenses</h3>
+              <p class="group-intro">Enter the estimated annual expenses for the entire building or property, not just your individual share. The calculator applies your pro-rata share.</p>
+              <div class="field">
+                <label for="propertyTax">Annual property taxes for the building</label>
+                <div class="input-wrap"><b class="symbol">$</b><input id="propertyTax" type="number" min="0" max="1000000000" step="100" value="60000" /></div>
+              </div>
+              <div class="field">
+                <label for="insurance">Annual building insurance</label>
+                <div class="input-wrap"><b class="symbol">$</b><input id="insurance" type="number" min="0" max="1000000000" step="100" value="15000" /></div>
+              </div>
+              <div class="field">
+                <label for="cam">Annual CAM and maintenance</label>
+                <div class="input-wrap"><b class="symbol">$</b><input id="cam" type="number" min="0" max="1000000000" step="100" value="40000" /></div>
+                <small>Common area maintenance, landscaping, cleaning, repairs and other recoverable operating expenses.</small>
+              </div>
+              <div class="field">
+                <label for="otherExpenses">Other annual building pass-throughs</label>
+                <div class="input-wrap"><b class="symbol">$</b><input id="otherExpenses" type="number" min="0" max="1000000000" step="100" value="5000" /></div>
+                <small>Only include additional charges that your lease makes recoverable from tenants.</small>
+              </div>
+              <div class="field">
+                <label for="expenseEscalation">Annual NNN expense increase</label>
+                <div class="input-wrap"><input id="expenseEscalation" type="number" min="0" max="100" step="0.1" value="3" /><b class="suffix">%</b></div>
+              </div>
+            </section>
+
+            <section class="group">
+              <h3><span>04</span> Other monthly charges</h3>
+              <div class="field">
+                <label for="monthlyOther">Other fixed monthly occupancy charges</label>
+                <div class="input-wrap"><b class="symbol">$</b><input id="monthlyOther" type="number" min="0" max="100000000" step="10" value="0" /></div>
+                <small>Optional parking, storage, signage, service fees or other fixed monthly charges not already included above.</small>
+              </div>
+            </section>
+
+            <div class="field">
+              <label for="currency">Currency</label>
+              <select id="currency">
+                <option value="USD">USD ($)</option>
+                <option value="GBP">GBP (£)</option>
+                <option value="CAD">CAD ($)</option>
+                <option value="AUD">AUD ($)</option>
+              </select>
+            </div>
+            <button type="button" id="reset" class="reset">Reset calculator</button>
+          </div>
+
+          <aside class="results" aria-live="polite">
+            <div class="result-heading">YOUR ESTIMATED OCCUPANCY COST</div>
+            <div class="main-result">
+              <p>True monthly occupancy cost</p>
+              <strong id="monthlyTotal">$0.00</strong>
+              <small>Base rent + estimated NNN expenses + other fixed monthly charges.</small>
+            </div>
+            <div class="result-line"><div><span>Monthly base rent</span><small>Before operating expenses</small></div><strong id="monthlyBase">$0.00</strong></div>
+            <div class="result-line"><div><span>Monthly NNN charges</span><small>Your estimated share</small></div><strong id="monthlyNNN">$0.00</strong></div>
+            <div class="result-line"><div><span>Other monthly charges</span><small>Additional fixed costs</small></div><strong id="monthlyOtherResult">$0.00</strong></div>
+            <div class="result-line"><div><span>Annual occupancy cost</span><small>Estimated first-year total</small></div><strong id="annualTotal">$0.00</strong></div>
+            <div class="result-line"><div><span>All-in annual rate</span><small>Per rentable square foot</small></div><strong id="allInRate">$0.00</strong></div>
+            <div class="result-line"><div><span>Your pro-rata share</span><small>Share of building area</small></div><strong id="proRata">10.00%</strong></div>
+            <div class="result-line"><div><span>Load factor</span><small>Rentable area above usable area</small></div><strong id="loadFactor">Not entered</strong></div>
+            <p id="error" class="error" role="alert" hidden></p>
+            <p class="disclaimer">Estimates depend on the accuracy of the entered lease figures. Actual recoverable expenses and exclusions are controlled by the signed lease.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="schedule-section">
+        <div class="schedule-heading">
+          <div>
+            <h2>Your five-year rent projection</h2>
+            <p>See how annual base rent increases and NNN expense increases affect your monthly occupancy cost.</p>
+          </div>
+          <button type="button" id="print" class="print">Print estimate</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Lease year</th><th>Monthly base rent</th><th>Monthly NNN</th><th>Other monthly charges</th><th>All-in monthly cost</th><th>Annual cost</th></tr></thead>
+            <tbody id="scheduleBody"></tbody>
+          </table>
+        </div>
+        <div class="term-total">
+          <span>Estimated total occupancy cost over five years</span>
+          <strong id="fiveYearTotal">$0.00</strong>
+        </div>
+      </section>
+
+      <section class="guide">
+        <h2>How a triple-net lease works</h2>
+        <p>A triple-net lease generally requires the tenant to pay base rent plus specified property operating expenses. These commonly include property taxes, building insurance and common area maintenance (CAM). The exact expenses passed through to the tenant depend on the lease language.</p>
+        <div class="guide-grid">
+          <article><b>01</b><h3>Base rent</h3><p>The contractual rent, commonly quoted as an annual amount per rentable square foot.</p></article>
+          <article><b>02</b><h3>Property taxes</h3><p>Your allocated share of the property's recoverable real estate tax expense.</p></article>
+          <article><b>03</b><h3>Building insurance</h3><p>Your allocated share of the building insurance expense, where the lease passes it through.</p></article>
+          <article><b>04</b><h3>CAM expenses</h3><p>Recoverable maintenance and operating costs for common areas and shared property facilities.</p></article>
+        </div>
+        <div class="guide-note">
+          <h3>How to calculate your pro-rata share</h3>
+          <p>Your pro-rata share is usually based on your rentable area divided by the total rentable area of the property. The calculator multiplies the building's entered annual operating expenses by this percentage to estimate your share.</p>
+          <h3>Why advertised rent can be misleading</h3>
+          <p>A listing that quotes only base rent may leave out property taxes, insurance, CAM and other pass-throughs. These additional expenses can materially increase the amount a tenant pays each month. Ask the landlord for the latest operating expense statement, the current estimate, exclusions, reconciliation method and any caps or limits in the lease.</p>
+          <h3>What is a commercial lease load factor?</h3>
+          <p>The load factor compares rentable area with usable area. Rentable square footage can include a tenant's allocated share of common areas. This calculator uses the rentable area entered for rent calculations and displays the load factor separately when usable area is supplied.</p>
+        </div>
+        <p class="disclaimer">This calculator is an estimate, not a lease interpretation or legal opinion. NNN definitions, recoverable expenses, expense caps, tax adjustments, capital expenditure treatment, audit rights and escalation clauses vary by contract and market. Review the actual lease and supporting expense statements before signing.</p>
+      </section>
+    </main>
+  </div>
+</Base>
+
+<style>
+  .tool{--green:#527b43;--deep:#263d2b;--pale:#f0f5e8;--line:#e3e9df;color:#17231b;background:#fff;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+  .tool *{box-sizing:border-box}
+  .hero{background:linear-gradient(115deg,#f1f6d9,#e8f0c9);padding:34px 28px 38px;border-bottom:1px solid #dfe8c9}
+  .hero-inner,.container{width:min(1240px,100%);margin:auto}
+  .brand{text-align:center;color:#314b2e;font-size:clamp(25px,3vw,34px);font-weight:850;letter-spacing:-.04em;margin-bottom:30px}
+  .hero h1{max-width:950px;margin:0 0 10px;font-size:clamp(30px,4vw,43px);line-height:1.13;letter-spacing:-.035em;color:#1d3020}
+  .intro{max-width:780px;margin:0;color:#485b43;font-size:16px;line-height:1.65}
+  .calculator{padding:38px 28px 45px}
+  .section-heading{margin-bottom:24px}
+  .section-heading h2,.schedule-heading h2,.guide>h2{font-size:27px;margin:0 0 7px;font-weight:800;letter-spacing:-.03em}
+  .section-heading p,.schedule-heading p{margin:0;color:#607064;font-size:14px;line-height:1.6}
+  .layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(340px,.9fr);gap:24px;align-items:start}
+  .inputs{padding:25px;border:1px solid var(--line);border-radius:10px}
+  .group+.group{margin-top:25px;padding-top:23px;border-top:1px solid var(--line)}
+  .group h3{display:flex;align-items:center;gap:11px;margin:0 0 16px;font-size:17px}
+  .group h3 span{display:grid;place-items:center;width:29px;height:29px;border-radius:6px;background:var(--pale);color:var(--green);font-size:12px}
+  .group-intro{margin:-5px 0 12px;color:#627064;font-size:12px;line-height:1.6}
+  .field{margin-top:16px}
+  .field label{display:block;margin-bottom:7px;color:#26382c;font-size:13px;font-weight:750}
+  .input-wrap{display:flex;align-items:center;min-height:45px;border:1px solid #d5dfd7;border-radius:7px;overflow:hidden}
+  .input-wrap:focus-within{border-color:var(--green);box-shadow:0 0 0 3px #527b4318}
+  .input-wrap input{width:100%;min-width:0;height:43px;padding:0 12px;border:0;outline:0;background:#fff;color:#17231b;font:inherit;font-size:15px}
+  .input-wrap input:focus{outline:0;box-shadow:none}
+  .symbol{display:grid;place-items:center;height:43px;padding:0 12px;border-right:1px solid var(--line);background:#f6f9f6;color:#536458;font-size:13px}
+  .suffix{padding:0 12px;color:#536458;font-size:12px;white-space:nowrap}
+  .field small{display:block;margin-top:6px;color:#66746a;font-size:12px;line-height:1.5}
+  .field>select{width:100%;height:45px;padding:0 11px;border:1px solid #d5dfd7;border-radius:7px;background:#fff;color:#17231b;font-size:14px}
+  .reset{margin-top:24px;padding:9px 0;border:0;background:transparent;color:#536458;font-size:13px;font-weight:750;cursor:pointer}
+  .results{position:sticky;top:18px;padding:25px;border-radius:10px;background:var(--deep);color:#fff}
+  .result-heading{color:#e6eee2;font-size:12px;font-weight:800;letter-spacing:.1em}
+  .main-result{margin-top:19px;padding:21px;border:1px solid #637a60;border-radius:8px;background:#344e36}
+  .main-result p{margin:0;color:#f0f4eb;font-size:14px}
+  .main-result strong{display:block;margin:8px 0;color:#e0efbd;font-size:clamp(32px,4vw,44px);font-weight:800;letter-spacing:-.04em;overflow-wrap:anywhere}
+  .main-result small{color:#e6eee2;font-size:12px;line-height:1.5}
+  .result-line{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0;border-bottom:1px solid #526653}
+  .result-line span{display:block;color:#fff;font-size:13px}
+  .result-line small{display:block;margin-top:4px;color:#dce6d8;font-size:11px}
+  .result-line strong{color:#fff;font-size:14px;text-align:right;overflow-wrap:anywhere}
+  .disclaimer{margin:15px 0 0;color:#dce6d8;font-size:11px;line-height:1.6}
+  .error{margin:14px 0 0;padding:11px;border-radius:6px;background:#fff0ed;color:#9a3025;font-size:13px}
+  .schedule-section{padding:0 28px 48px}
+  .schedule-heading{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:18px}
+  .print{padding:11px 16px;border:0;border-radius:7px;background:var(--green);color:#fff;font-size:13px;font-weight:750;cursor:pointer}
+  .print:hover{background:#3e6334}
+  .table-wrap{width:100%;overflow-x:auto;border:1px solid var(--line);border-radius:8px}
+  table{width:100%;border-collapse:collapse;min-width:720px;text-align:left}
+  th{padding:13px 12px;background:#f0f5e8;color:#344b35;font-size:11px;line-height:1.4}
+  td{padding:14px 12px;border-top:1px solid var(--line);color:#425348;font-size:12px;font-variant-numeric:tabular-nums}
+  td:first-child{font-weight:800;color:#263d2b}
+  .term-total{display:flex;justify-content:space-between;gap:15px;align-items:center;margin-top:14px;padding:17px 19px;border-radius:8px;background:#263d2b;color:#fff}
+  .term-total span{font-size:13px}
+  .term-total strong{font-size:20px;color:#e0efbd;text-align:right}
+  .guide{padding:0 28px 50px}
+  .guide>p{max-width:950px;color:#536458;font-size:14px;line-height:1.75}
+  .guide-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-top:20px}
+  .guide-grid article{padding:18px;border:1px solid var(--line);border-radius:8px}
+  .guide-grid b{color:var(--green);font-size:12px}
+  .guide-grid h3{font-size:15px;margin:10px 0 7px}
+  .guide-grid p{font-size:13px;line-height:1.6;color:#536458;margin:0}
+  .guide-note{max-width:950px;margin-top:28px}
+  .guide-note h3{font-size:18px;color:#263d2b;margin:20px 0 7px}
+  .guide-note p{font-size:14px;line-height:1.75;color:#536458;margin:0}
+  .guide .disclaimer{color:#758075;border-top:1px solid var(--line);padding-top:16px;margin-top:24px}
+  @media(max-width:850px){.layout{grid-template-columns:1fr}.results{position:static}.guide-grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:540px){.hero{padding:28px 18px 32px}.brand{font-size:24px;margin-bottom:23px}.hero h1{font-size:30px}.intro{font-size:14px}.calculator{padding:28px 15px 35px}.inputs,.results{padding:17px}.schedule-section{padding:0 15px 35px}.schedule-heading{align-items:flex-start;flex-direction:column}.term-total{align-items:flex-start;flex-direction:column}.term-total strong{text-align:left}.guide{padding:0 15px 35px}.guide-grid{grid-template-columns:1fr}}
+  @media print{.hero{padding:15px 20px}.calculator .inputs,.calculator .results,.schedule-heading .print,.guide{display:none!important}.calculator{padding:0}.schedule-section{padding:20px}.table-wrap{overflow:visible}table{min-width:0}th,td{font-size:9px;padding:7px 5px}.term-total{break-inside:avoid}}
+</style>
+
+<script>
+  // @ts-nocheck
+  const initNNNCalculator = () => {
+    const root = document.querySelector(".tool");
+    if (!root || root.dataset.nnnReady === "true") return;
+    root.dataset.nnnReady = "true";
+    const $ = id => root.querySelector(`#${id}`);
+    const ids = ["rentableArea","buildingArea","usableArea","baseRent","baseEscalation","propertyTax","insurance","cam","otherExpenses","expenseEscalation","monthlyOther"];
+    const defaults = {
+      rentableArea:2500,buildingArea:25000,usableArea:"",baseRent:24,baseEscalation:3,
+      propertyTax:60000,insurance:15000,cam:40000,otherExpenses:5000,
+      expenseEscalation:3,monthlyOther:0,currency:"USD"
+    };
+    const bounds = {
+      rentableArea:[1,100000000],buildingArea:[1,100000000],usableArea:[0,100000000],
+      baseRent:[0,1000000],baseEscalation:[0,100],propertyTax:[0,1000000000],
+      insurance:[0,1000000000],cam:[0,1000000000],otherExpenses:[0,1000000000],
+      expenseEscalation:[0,100],monthlyOther:[0,100000000]
+    };
+    const currencySettings = {USD:"en-US",GBP:"en-GB",CAD:"en-CA",AUD:"en-AU"};
+    const money = value => {
+      const code=$("currency").value;
+      return new Intl.NumberFormat(currencySettings[code]?"en-US":"en-US",{style:"currency",currency:currencySettings[code]?code:"USD",minimumFractionDigits:2,maximumFractionDigits:2}).format(Number.isFinite(value)?value:0);
+    };
+    const read = id => {
+      const raw=$(id).value.trim();
+      if(raw==="") return id==="usableArea"?0:null;
+      const n=Number(raw);
+      return Number.isFinite(n)?n:null;
+    };
+    const number = (value,digits=2) => new Intl.NumberFormat("en-US",{minimumFractionDigits:digits,maximumFractionDigits:digits}).format(value);
+    const output = {
+      monthlyTotal:$("monthlyTotal"),monthlyBase:$("monthlyBase"),monthlyNNN:$("monthlyNNN"),
+      monthlyOtherResult:$("monthlyOtherResult"),annualTotal:$("annualTotal"),
+      allInRate:$("allInRate"),proRata:$("proRata"),loadFactor:$("loadFactor")
+    };
+
+    function error(message){
+      $("error").hidden=!message;
+      $("error").textContent=message||"";
+    }
+
+    function calculate(){
+      const values={};
+      for(const id of ids){
+        const n=read(id);
+        if(n===null){error(`Enter a valid number for ${id.replace(/([A-Z])/g," $1").toLowerCase()}.`);return;}
+        const [min,max]=bounds[id];
+        if(n<min||n>max){error(`${id.replace(/([A-Z])/g," $1")} must be between ${min.toLocaleString()} and ${max.toLocaleString()}.`);return;}
+        values[id]=n;
+      }
+      if(values.rentableArea>values.buildingArea){
+        error("Your leased rentable area cannot be greater than the total building rentable area.");
+        return;
+      }
+      if(values.usableArea>values.rentableArea&&values.usableArea>0){
+        error("Usable area should not be greater than rentable area. Check the two area figures.");
+        return;
+      }
+      error("");
+
+      const share=values.rentableArea/values.buildingArea;
+      const annualBase=values.rentableArea*values.baseRent;
+      const annualBuildingNNN=values.propertyTax+values.insurance+values.cam+values.otherExpenses;
+      const annualTenantNNN=annualBuildingNNN*share;
+      const monthlyBase=annualBase/12;
+      const monthlyNNN=annualTenantNNN/12;
+      const monthlyOther=values.monthlyOther;
+      const monthlyTotal=monthlyBase+monthlyNNN+monthlyOther;
+      const annualTotal=monthlyTotal*12;
+      const allInRate=annualTotal/values.rentableArea;
+      const loadFactor=values.usableArea>0?(values.rentableArea/values.usableArea-1)*100:null;
+
+      output.monthlyTotal.textContent=money(monthlyTotal);
+      output.monthlyBase.textContent=money(monthlyBase);
+      output.monthlyNNN.textContent=money(monthlyNNN);
+      output.monthlyOtherResult.textContent=money(monthlyOther);
+      output.annualTotal.textContent=money(annualTotal);
+      output.allInRate.textContent=`${money(allInRate)} / sq ft`;
+      output.proRata.textContent=`${number(share*100)}%`;
+      output.loadFactor.textContent=loadFactor===null?"Not entered":`${number(loadFactor)}%`;
+
+      const rows=[];
+      let fiveYear=0;
+      for(let year=1;year<=5;year++){
+        const base=annualBase*Math.pow(1+values.baseEscalation/100,year-1);
+        const nnn=annualTenantNNN*Math.pow(1+values.expenseEscalation/100,year-1);
+        const fixed=monthlyOther*12;
+        const annual=base+nnn+fixed;
+        const monthly=annual/12;
+        fiveYear+=annual;
+        rows.push(`<tr><td>Year ${year}</td><td>${money(base/12)}</td><td>${money(nnn/12)}</td><td>${money(fixed/12)}</td><td><strong>${money(monthly)}</strong></td><td>${money(annual)}</td></tr>`);
+      }
+      $("scheduleBody").innerHTML=rows.join("");
+      $("fiveYearTotal").textContent=money(fiveYear);
+    }
+
+    function reset(){
+      for(const id of ids) $(id).value=defaults[id];
+      $("currency").value=defaults.currency;
+      calculate();
+    }
+
+    ids.forEach(id=>$(id).addEventListener("input",calculate));
+    $("currency").addEventListener("change",calculate);
+    $("reset").addEventListener("click",reset);
+    $("print").addEventListener("click",()=>window.print());
+    calculate();
+  };
+  document.addEventListener("astro:page-load",initNNNCalculator);
+  initNNNCalculator();
+</script>
+</Base>
