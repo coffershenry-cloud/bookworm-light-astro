@@ -1,0 +1,140 @@
+
+---
+import Base from "@/layouts/Base.astro";
+
+const pageTitle = "Small Business Cash Flow Runway Calculator | InkGlobe";
+const pageDescription = "Estimate your small business cash runway using available cash, monthly income, operating expenses, debt payments and minimum cash reserves.";
+---
+
+<Base title={pageTitle} meta_title={pageTitle} description={pageDescription}>
+  <div class="tool">
+    <header class="hero">
+      <div class="brand">Made for Small Businesses</div>
+      <h1>Small Business Cash Flow Runway Calculator</h1>
+      <p>Estimate how long your available business cash can cover monthly expenses and debt payments.</p>
+    </header>
+    <main class="wrap">
+      <section class="panel">
+        <h2>Your cash position</h2>
+        <div class="grid">
+          <label>Current available business cash<input id="cash" type="number" min="0" step="100" value="25000"></label>
+          <label>Minimum cash reserve to maintain<input id="reserve" type="number" min="0" step="100" value="5000"></label>
+          <label>Expected monthly cash inflows<input id="inflows" type="number" min="0" step="100" value="12000"></label>
+          <label>Monthly operating outflows<input id="outflows" type="number" min="0" step="100" value="14500"></label>
+          <label>Monthly debt payments<input id="debt" type="number" min="0" step="50" value="1000"></label>
+          <label>Currency
+            <select id="currency">
+              <option value="USD">USD ($)</option><option value="GBP">GBP (£)</option><option value="CAD">CAD ($)</option><option value="AUD">AUD ($)</option>
+            </select>
+          </label>
+        </div>
+        <button id="reset" type="button" class="secondary">Reset calculator</button>
+      </section>
+      <section class="results" aria-live="polite">
+        <p class="eyebrow">CASH FLOW OUTLOOK</p>
+        <div class="primary">
+          <span id="runwayLabel">Estimated cash runway</span>
+          <strong id="runway">—</strong>
+          <small id="runwayNote">Based on the monthly cash movement entered.</small>
+        </div>
+        <div class="result-grid">
+          <div><span>Monthly net cash flow</span><b id="net">—</b></div>
+          <div><span>Monthly cash burn</span><b id="burn">—</b></div>
+          <div><span>Cash above reserve</span><b id="available">—</b></div>
+          <div><span>Cash needed to reach reserve</span><b id="reserveGap">—</b></div>
+        </div>
+        <h3 class="projection-title">Projected cash balance</h3>
+        <div class="rows">
+          <div><span>After 3 months</span><b id="month3">—</b></div>
+          <div><span>After 6 months</span><b id="month6">—</b></div>
+          <div><span>After 12 months</span><b id="month12">—</b></div>
+        </div>
+        <p id="error" class="error" role="alert" hidden></p>
+        <p class="note">This is a straight-line estimate. It assumes monthly inflows and outflows remain constant and does not model seasonality, late payments, new financing, one-off costs or changes in trading conditions. Currency changes display format only.</p>
+      </section>
+      <section class="guide">
+        <h2>What is cash runway?</h2>
+        <p>Cash runway estimates how long a business can continue funding its operations with available cash when outflows exceed inflows. The calculation uses the difference between monthly cash inflows and total monthly cash outflows, including debt payments.</p>
+        <p>When monthly outflows exceed inflows, the business has a monthly cash burn. This calculator estimates runway until cash reaches the minimum reserve entered, rather than assuming the business should spend that reserve.</p>
+        <h3>How to interpret the result</h3>
+        <p>A longer runway gives a business more time to improve collections, reduce expenses, increase sales or arrange financing. A positive monthly cash flow means the business is adding cash under the assumptions entered, so a burn-based runway is not applicable.</p>
+      </section>
+    </main>
+  </div>
+</Base>
+
+<style>
+.tool{--dark:#263d2b;color:#17231b;font-family:Inter,ui-sans-serif,system-ui,sans-serif}.tool *{box-sizing:border-box}
+.hero{padding:34px max(22px,calc((100% - 1160px)/2)) 38px;background:#eef4d7;border-bottom:1px solid #dfe8c9}.brand{text-align:center;color:#314b2e;font-size:clamp(25px,3vw,34px);font-weight:850;letter-spacing:-.04em;margin-bottom:28px}
+.hero h1{max-width:950px;margin:0 0 10px;font-size:clamp(29px,4vw,42px);line-height:1.13;color:#1d3020}.hero p{max-width:760px;margin:0;color:#485b43;line-height:1.65}
+.wrap{max-width:1160px;margin:auto;padding:34px 22px 50px}.panel{padding:24px;margin-bottom:20px;border:1px solid #e3e9df;border-radius:10px}.panel h2,.guide h2{margin:0 0 18px;font-size:22px;color:#263d2b}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}label{display:block;font-size:13px;font-weight:700;color:#344639}
+input,select{display:block;width:100%;height:45px;margin-top:7px;padding:0 12px;border:1px solid #d5dfd7;border-radius:7px;background:white;color:#17231b;font:inherit;font-size:15px}
+input:focus,select:focus{outline:2px solid #8da77c;outline-offset:1px}.secondary{margin-top:18px;padding:10px 15px;border:1px solid #d5dfd7;border-radius:7px;background:white;color:#344639;font-weight:700;cursor:pointer}
+.results{padding:25px;border-radius:10px;background:#263d2b;color:white}.eyebrow{margin:0 0 16px;color:#e6eee2;font-size:12px;font-weight:800;letter-spacing:.1em}
+.primary{padding:21px;border:1px solid #637a60;border-radius:8px;background:#344e36}.primary span,.primary small{display:block;color:#e6eee2}.primary span{font-size:14px}.primary strong{display:block;margin:8px 0;color:#e0efbd;font-size:clamp(34px,5vw,46px);overflow-wrap:anywhere}.primary small{font-size:12px}
+.result-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;margin-top:16px;background:#526653}.result-grid div{padding:16px;background:#263d2b}.result-grid span,.result-grid b{display:block}.result-grid span{color:#e6eee2;font-size:12px}.result-grid b{margin-top:7px;font-size:17px;overflow-wrap:anywhere}
+.projection-title{margin:22px 0 4px;color:#fff;font-size:15px}.rows div{display:flex;justify-content:space-between;gap:15px;padding:13px 0;border-top:1px solid #526653;font-size:13px}.rows span{color:#e6eee2}.rows b{text-align:right;overflow-wrap:anywhere}
+.note{margin:16px 0 0;color:#dce6d8;font-size:12px;line-height:1.6}.error{padding:10px;border-radius:6px;background:#7c302b;color:white}
+.guide{max-width:850px;padding-top:30px}.guide h2{margin-bottom:10px}.guide h3{margin:20px 0 7px;color:#263d2b;font-size:18px}.guide p{color:#536458;font-size:14px;line-height:1.75}
+@media(max-width:600px){.hero{padding:28px 18px}.brand{font-size:24px}.wrap{padding:25px 15px 38px}.panel,.results{padding:17px}.grid,.result-grid{grid-template-columns:1fr}.rows div{font-size:12px}}
+</style>
+
+<script>
+const initRunway = () => {
+  const root=document.querySelector(".tool");
+  if(!root||root.dataset.ready==="true")return;
+  root.dataset.ready="true";
+  const $=id=>root.querySelector(`#${id}`);
+  const defaults={cash:25000,reserve:5000,inflows:12000,outflows:14500,debt:1000};
+  const bounds={cash:[0,1e10],reserve:[0,1e10],inflows:[0,1e10],outflows:[0,1e10],debt:[0,1e10]};
+  const locales={USD:"en-US",GBP:"en-GB",CAD:"en-CA",AUD:"en-AU"};
+  const money=n=>new Intl.NumberFormat(locales[$("currency").value]||"en-US",{style:"currency",currency:$("currency").value,maximumFractionDigits:2}).format(n);
+  const calculate=()=>{
+    const v={};
+    for(const [id,range] of Object.entries(bounds)){
+      const raw=$(id).value.trim(),n=raw===""?NaN:Number(raw);
+      if(!Number.isFinite(n)||n<range[0]||n>range[1]){
+        $("error").hidden=false;$("error").textContent=`Enter a valid ${id} between ${range[0]} and ${range[1]}.`;return;
+      }
+      v[id]=n;
+    }
+    if(v.reserve>v.cash){
+      $("error").hidden=false;$("error").textContent="Your minimum cash reserve cannot exceed your current available business cash.";return;
+    }
+    const monthlyOut=v.outflows+v.debt;
+    const net=v.inflows-monthlyOut;
+    const burn=Math.max(0,-net);
+    const available=v.cash-v.reserve;
+    const runway=burn>0?available/burn:null;
+    const projected=months=>v.cash+net*months;
+    $("error").hidden=true;
+    $("net").textContent=money(net);
+    $("burn").textContent=money(burn);
+    $("available").textContent=money(available);
+    $("reserveGap").textContent=money(Math.max(0,v.reserve-v.cash));
+    $("month3").textContent=money(projected(3));
+    $("month6").textContent=money(projected(6));
+    $("month12").textContent=money(projected(12));
+    if(burn===0){
+      $("runway").textContent="No cash burn";
+      $("runwayLabel").textContent="Current cash-flow position";
+      $("runwayNote").textContent=net===0?"Monthly inflows equal total outflows.":"Monthly inflows exceed total outflows under the figures entered.";
+    }else if(available===0){
+      $("runway").textContent="0 months";
+      $("runwayLabel").textContent="Cash reserve threshold reached";
+      $("runwayNote").textContent="Available cash is already at the minimum reserve.";
+    }else{
+      $("runway").textContent=`${runway.toFixed(1)} months`;
+      $("runwayLabel").textContent="Estimated runway to minimum reserve";
+      $("runwayNote").textContent=`At the current burn rate of ${money(burn)} per month.`;
+    }
+  };
+  Object.keys(defaults).forEach(id=>$(id).addEventListener("input",calculate));
+  $("currency").addEventListener("change",calculate);
+  $("reset").addEventListener("click",()=>{Object.entries(defaults).forEach(([id,v])=>$(id).value=v);$("currency").value="USD";calculate();});
+  calculate();
+};
+document.addEventListener("astro:page-load",initRunway);
+initRunway();
+</script>
