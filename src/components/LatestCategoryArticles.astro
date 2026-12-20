@@ -1,7 +1,9 @@
 
 ---
-import Posts from "@/layouts/components/Posts.astro";
 import { getSinglePage } from "@/lib/contentParser.astro";
+import { plainify } from "@/lib/utils/textConverter";
+import dateFormat from "@/lib/utils/dateFormat";
+import { Image } from "astro:assets";
 
 interface Props {
   title?: string;
@@ -10,31 +12,44 @@ interface Props {
 
 const {
   title = "Recommended Articles",
-  description = "Recommended articles across Finance, Insurance and Software.",
+  description = "The latest published articles in Finance, Insurance and Software.",
 } = Astro.props;
 
 const categories = ["Finance", "Insurance", "Software"];
 const posts = await getSinglePage("posts");
 
-const latestByCategory = categories.map((category) => {
+const recommendedPosts = categories.map((category) => {
   const matchingPosts = posts
-    .filter((post) =>
-      post.data.categories.some(
-        (value) => value.trim().toLowerCase() === category.toLowerCase(),
-      ),
-    )
+    .filter((post) => {
+      const postCategories = post.data.categories ?? [];
+
+      return (
+        post.data.draft !== true &&
+        postCategories.some(
+          (value) => value.trim().toLowerCase() === category.toLowerCase(),
+        )
+      );
+    })
     .sort(
       (a, b) =>
         (b.data.date?.getTime() ?? 0) -
         (a.data.date?.getTime() ?? 0),
     );
 
-  return matchingPosts[0] ?? null;
+  return {
+    category,
+    post: matchingPosts[0] ?? null,
+  };
 });
 
-const recommendedPosts = latestByCategory.flatMap((post) =>
-  post ? [post] : [],
-);
+function getExcerpt(post: (typeof posts)[number]) {
+  const source = post.data.description?.trim() || post.body || "";
+  return plainify(source).replace(/\s+/g, " ").trim();
+}
+
+function getFirstImage(post: (typeof posts)[number]) {
+  return post.body?.match(/<img[^>]+src=["']([^"']+)["']/i)?.[1] ?? null;
+}
 ---
 
 <section class="latest-category-section">
@@ -44,69 +59,270 @@ const recommendedPosts = latestByCategory.flatMap((post) =>
       <p>{description}</p>
     </div>
 
-    <Posts
-      posts={recommendedPosts}
-      fluid={false}
-      className="recommended-articles-posts"
-    />
+    <div class="recommended-articles-grid">
+      {recommendedPosts.map(({ category, post }) => (
+        post ? (
+          <article class="recommended-card">
+            <a
+              class="recommended-card-image"
+              href={`/blog/${post.id}/`}
+              aria-label={`Read ${post.data.title}`}
+            >
+              {post.data.image ? (
+                <Image
+                  src={post.data.image}
+                  alt={post.data.title}
+                  width={640}
+                  height={360}
+                  loading="lazy"
+                />
+              ) : getFirstImage(post) ? (
+                <img
+                  src={getFirstImage(post) ?? ""}
+                  alt={post.data.title}
+                  width="640"
+                  height="360"
+                  loading="lazy"
+                />
+              ) : (
+                <div class="recommended-image-placeholder">
+                  <span>{category}</span>
+                </div>
+              )}
+            </a>
+
+            <div class="recommended-card-content">
+              <span class="recommended-card-category">{category}</span>
+
+              <h3>
+                <a href={`/blog/${post.id}/`}>
+                  {post.data.title}
+                </a>
+              </h3>
+
+              <p class="recommended-card-excerpt">
+                {getExcerpt(post)}
+              </p>
+
+              {post.data.date && (
+                <time class="recommended-card-date" datetime={post.data.date.toISOString()}>
+                  {dateFormat(post.data.date)}
+                </time>
+              )}
+
+              <a class="recommended-card-link" href={`/blog/${post.id}/`}>
+                Read article <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+        ) : (
+          <article class="recommended-card recommended-card-empty">
+            <div class="recommended-image-placeholder">
+              <span>{category}</span>
+            </div>
+            <div class="recommended-card-content">
+              <span class="recommended-card-category">{category}</span>
+              <h3>More {category} articles coming soon</h3>
+              <p class="recommended-card-excerpt">
+                Explore the latest guides and resources in {category}.
+              </p>
+              <a
+                class="recommended-card-link"
+                href={`/categories/${category.toLowerCase()}/`}
+              >
+                Explore {category} <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+        )
+      ))}
+    </div>
   </div>
 </section>
 
 <style>
   .latest-category-section {
-    padding: 38px 0 44px;
+    width: 100%;
+    padding: 42px 0 54px;
     background: #FFFFFF;
     border-top: 1px solid #E2E8D5;
   }
 
   .latest-category-container {
+    box-sizing: border-box;
     width: 100%;
-    max-width: 1240px;
+    max-width: 1320px;
     margin: 0 auto;
     padding: 0 clamp(20px, 4vw, 52px);
   }
 
   .latest-category-heading {
-    margin-bottom: 24px;
+    margin-bottom: 26px;
   }
 
   .latest-category-heading h2 {
     margin: 0 0 7px;
     color: #152035;
-    font-size: clamp(22px, 2.4vw, 28px);
+    font-size: clamp(23px, 2.4vw, 29px);
     font-weight: 800;
+    line-height: 1.25;
   }
 
   .latest-category-heading p {
     margin: 0;
     color: #667085;
-    font-size: 14px;
+    font-size: 15px;
+    line-height: 1.6;
   }
 
-  .latest-category-section :global(.recommended-articles-posts) {
-    display: grid !important;
+  .recommended-articles-grid {
+    display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
     gap: 24px;
-    margin: 0 !important;
+    width: 100%;
   }
 
-  .latest-category-section :global(.recommended-articles-posts > div) {
-    width: auto !important;
-    max-width: none !important;
-    padding: 0 !important;
+  .recommended-card {
+    display: flex;
+    flex-direction: column;
     min-width: 0;
+    height: 100%;
+    overflow: hidden;
+    border: 1px solid #E4E7EC;
+    border-radius: 10px;
+    background: #FFFFFF;
+    box-shadow: 0 2px 8px rgb(16 24 40 / 4%);
+    transition:
+      box-shadow 0.2s ease,
+      transform 0.2s ease;
   }
 
-  .latest-category-section :global(.recommended-articles-posts img) {
+  .recommended-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgb(16 24 40 / 9%);
+  }
+
+  .recommended-card-image {
+    display: block;
     width: 100%;
     aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: #F2F4F7;
+  }
+
+  .recommended-card-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
     object-fit: cover;
+    transition: transform 0.25s ease;
+  }
+
+  .recommended-card:hover .recommended-card-image img {
+    transform: scale(1.025);
+  }
+
+  .recommended-image-placeholder {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #F3F5EF;
+    color: #344054;
+    font-size: 20px;
+    font-weight: 800;
+  }
+
+  .recommended-card-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 21px 22px 23px;
+  }
+
+  .recommended-card-category {
+    display: inline-block;
+    margin-bottom: 12px;
+    color: #617D2E;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+  }
+
+  .recommended-card-content h3 {
+    margin: 0 0 11px;
+    color: #152035;
+    font-size: 19px;
+    font-weight: 800;
+    line-height: 1.4;
+  }
+
+  .recommended-card-content h3 a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .recommended-card-content h3 a:hover {
+    color: #536F25;
+  }
+
+  .recommended-card-excerpt {
+    display: -webkit-box;
+    overflow: hidden;
+    margin: 0 0 16px;
+    color: #667085;
+    font-size: 14px;
+    line-height: 1.65;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+  }
+
+  .recommended-card-date {
+    margin-top: auto;
+    margin-bottom: 15px;
+    color: #8A929F;
+    font-size: 12px;
+  }
+
+  .recommended-card-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    margin-top: auto;
+    color: #152035;
+    font-size: 14px;
+    font-weight: 800;
+    text-decoration: none;
+  }
+
+  .recommended-card-link:hover {
+    color: #617D2E;
+  }
+
+  .recommended-card-empty .recommended-card-content {
+    min-height: 190px;
   }
 
   @media (max-width: 767px) {
-    .latest-category-section :global(.recommended-articles-posts) {
+    .latest-category-section {
+      padding: 32px 0 42px;
+    }
+
+    .recommended-articles-grid {
       grid-template-columns: 1fr;
-      gap: 28px;
+      gap: 20px;
+    }
+
+    .recommended-card-content {
+      padding: 19px;
+    }
+
+    .recommended-card-content h3 {
+      font-size: 18px;
     }
   }
 </style>
