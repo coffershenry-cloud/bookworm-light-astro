@@ -82,7 +82,7 @@ const tools = [
     slug: "mca-debt-stacking-simulator",
     category: "Finance",
     description: "Explore how multiple merchant cash advances can affect business cash flow.",
-    icon: "trending",
+    icon: "calculator",
   },
   {
     name: "Merchant Statement Audit Calculator",
@@ -222,10 +222,6 @@ const itemListSchema = {
           designed to help small-business owners understand costs, prepare
           documents and make informed decisions.
         </p>
-        <a href="#tool-directory" class="hero-button">
-          Explore all tools <span aria-hidden="true">↓</span>
-        </a>
-        <p class="hero-note">Explore {tools.length} practical business tools.</p>
       </div>
     </section>
 
@@ -304,7 +300,6 @@ const itemListSchema = {
                     {tool.icon === "calculator" && "▦"}
                     {tool.icon === "file-text" && "▤"}
                     {tool.icon === "file-invoice" && "▧"}
-                    {tool.icon === "trending" && "↗"}
                     {tool.icon === "wallet" && "▣"}
                     {tool.icon === "pie-chart" && "◉"}
                     {tool.icon === "calendar" && "▦"}
@@ -354,7 +349,7 @@ const itemListSchema = {
   }
 
   .tools-hero {
-    padding: 76px 24px 68px;
+    padding: 56px 24px 52px;
     background: var(--card-background, #f5f7f5);
     text-align: center;
   }
@@ -386,30 +381,6 @@ const itemListSchema = {
     color: var(--text-muted, #686868);
     font-size: 17px;
     line-height: 1.8;
-  }
-
-  .hero-button {
-    display: inline-flex;
-    gap: 12px;
-    align-items: center;
-    margin-top: 25px;
-    padding: 13px 22px;
-    border-radius: 6px;
-    background: var(--primary-color, #477b68);
-    color: white;
-    font-weight: 700;
-    text-decoration: none;
-  }
-
-  .hero-button:hover {
-    opacity: .9;
-    color: white;
-  }
-
-  .hero-note {
-    margin-top: 15px;
-    color: var(--text-muted, #777);
-    font-size: 13px;
   }
 
   .directory {
