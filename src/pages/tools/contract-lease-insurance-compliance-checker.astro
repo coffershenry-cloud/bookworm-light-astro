@@ -1,876 +1,194 @@
 
 ---
 import Base from "@/layouts/Base.astro";
+const title = "Contract & Lease Insurance Compliance Checker";
 ---
+<Base title={`${title} | InkGlobe`} description="Compare commercial contract and lease insurance requirements with your policy limits, endorsements and policy dates.">
+<div class="tool-page" id="compliancePage">
+<header class="tool-header"><div class="header-inner"><span>Made for Small Businesses</span></div></header>
+<section class="hero"><div class="wrap"><h1>{title}</h1><p>Compare the insurance requirements in a contract or commercial lease with the policy information you enter. Identify possible gaps before submitting your insurance documents.</p></div></section>
+<main class="wrap main">
+<section class="intro"><h2>Review the insurance requirements before signing or submitting a contract.</h2><p>Enter the contract requirements and your policy details. The checker compares the information and flags apparent matches, coverage gaps and items that need confirmation.</p></section>
+<div class="notice"><strong>Important:</strong> This is an information comparison tool. It does not inspect policy documents, verify endorsements or certify legal or contractual compliance.</div>
+<div class="mode-switch"><button type="button" id="quickMode" class="mode-button active">Quick check</button><button type="button" id="detailedMode" class="mode-button">Detailed review</button></div>
 
-<Base
-  title="Contract & Lease Insurance Compliance Checker | InkGlobe"
-  description="Compare commercial contract and lease insurance requirements against your existing policy limits, endorsements and expiration dates."
->
-  <div class="compliance-page">
-    <header class="brand-header">
-      <a href="/" class="brand" aria-label="InkGlobe home">
-        <span class="brand-name">InkGlobe<span class="brand-dot">.</span></span>
-        <span class="brand-domain">.com</span>
-      </a>
-      <span class="brand-divider"></span>
-      <span class="brand-tagline">Made for Small Businesses</span>
-    </header>
+<section class="panel">
+<h2>Contract information</h2><div class="fields">
+<label>Contract type<select id="contractType"><option>Commercial lease</option><option>Contractor agreement</option><option>Subcontractor agreement</option><option>Vendor agreement</option><option>Property management agreement</option><option>General service contract</option><option>Other commercial contract</option></select></label>
+<label>Your business name<input id="businessName" placeholder="Optional"></label>
+<label>Landlord, client or contracting party<input id="requestingParty" placeholder="Name of requesting party"></label>
+<label>Contract reference<input id="contractReference" placeholder="Optional reference or project name"></label>
+</div>
+</section>
 
-    <section class="hero">
-      <div class="hero-inner">
-        <span class="eyebrow">SMALL BUSINESS INSURANCE TOOL</span>
-        <h1>Contract & Lease Insurance Compliance Checker</h1>
-        <p>Compare the insurance requirements in a contract or commercial lease against your existing policy information. Identify potential gaps before submitting your insurance documents.</p>
-      </div>
-    </section>
+<section class="panel">
+<h2>Required insurance coverage</h2><p>Enable the requirements that appear in the contract. Enter the required limits as written.</p>
+<div id="requirementsList">
+<div class="coverage-row" data-key="gl"><label class="toggle"><input class="requirement-enabled" type="checkbox" checked><strong>Commercial general liability</strong></label><div class="fields"><label>Required per-occurrence limit<input class="required-limit" type="number" min="0" value="1000000"></label><label>Required general aggregate limit<input class="required-aggregate" type="number" min="0" value="2000000"></label></div></div>
+<div class="coverage-row" data-key="products"><label class="toggle"><input class="requirement-enabled" type="checkbox"><strong>Products and completed operations</strong></label><div class="fields"><label>Required limit<input class="required-limit" type="number" min="0" value="2000000"></label></div></div>
+<div class="coverage-row" data-key="auto"><label class="toggle"><input class="requirement-enabled" type="checkbox" checked><strong>Commercial automobile liability</strong></label><div class="fields"><label>Required combined single limit<input class="required-limit" type="number" min="0" value="1000000"></label></div></div>
+<div class="coverage-row" data-key="employers"><label class="toggle"><input class="requirement-enabled" type="checkbox"><strong>Employers’ liability</strong></label><div class="fields"><label>Required each-accident limit<input class="required-limit" type="number" min="0" value="500000"></label></div></div>
+<div class="coverage-row" data-key="workers"><label class="toggle"><input class="requirement-enabled" type="checkbox" checked><strong>Workers’ compensation</strong></label><div class="fields"><label>Contract requirement<select class="required-status"><option value="yes">Required</option><option value="no">Not required</option></select></label></div></div>
+<div class="coverage-row" data-key="insured"><label class="toggle"><input class="requirement-enabled" type="checkbox" checked><strong>Additional insured endorsement</strong></label><div class="fields"><label>Contract requirement<select class="required-status"><option value="yes">Required</option><option value="no">Not required</option></select></label></div></div>
+<div class="coverage-row" data-key="waiver"><label class="toggle"><input class="requirement-enabled" type="checkbox"><strong>Waiver of subrogation</strong></label><div class="fields"><label>Contract requirement<select class="required-status"><option value="yes">Required</option><option value="no">Not required</option></select></label></div></div>
+<div class="coverage-row detailed-only" data-key="umbrella"><label class="toggle"><input class="requirement-enabled" type="checkbox"><strong>Umbrella or excess liability</strong></label><div class="fields"><label>Required umbrella or excess limit<input class="required-limit" type="number" min="0" value="2000000"></label><label>Can umbrella coverage satisfy this requirement?<select class="umbrella-allowed"><option value="yes">Yes, where contract permits</option><option value="no">No, separate limit required</option></select></label></div></div>
+<div class="coverage-row detailed-only" data-key="other"><label class="toggle"><input class="requirement-enabled" type="checkbox"><strong>User-defined insurance requirement</strong></label><div class="fields"><label>Coverage description<input class="other-description" placeholder="e.g. Professional liability"></label><label>Required limit<input class="required-limit" type="number" min="0" value="1000000"></label></div></div>
+</div>
+</section>
 
-    <div class="content">
-      <section class="intro">
-        <h2>Check your insurance requirements before signing or submitting a contract.</h2>
-        <p>Enter what the contract requires, then compare it with your policy. The checker identifies apparent matches, coverage gaps and items that need confirmation.</p>
-      </section>
+<section class="panel">
+<h2>Your existing insurance policy</h2>
+<div class="fields">
+<label>Policy effective date<input id="policyStart" type="date"></label>
+<label>Policy expiration date<input id="policyExpiry" type="date"></label>
+<label>Currency<select id="currency"><option value="USD">USD ($)</option><option value="GBP">GBP (£)</option><option value="CAD">CAD ($)</option><option value="AUD">AUD ($)</option></select></label>
+</div>
+<div class="subsection"><h3>Commercial general liability</h3><div class="fields">
+<label>Per-occurrence policy limit<input id="glLimit" type="number" min="0" value="1000000"></label>
+<label>General aggregate policy limit<input id="glAggregate" type="number" min="0" value="2000000"></label>
+<label>Additional insured endorsement<select id="additionalInsured"><option value="yes">Confirmed</option><option value="no">Not included</option><option value="unknown" selected>Not confirmed</option></select></label>
+<label>Waiver of subrogation endorsement<select id="waiverStatus"><option value="yes">Confirmed</option><option value="no">Not included</option><option value="unknown" selected>Not confirmed</option></select></label>
+</div></div>
+<div class="subsection"><h3>Other policy coverage</h3><div class="fields">
+<label>Products and completed operations limit<input id="productsLimit" type="number" min="0" value="0"></label>
+<label>Commercial auto liability limit<input id="autoLimit" type="number" min="0" value="1000000"></label>
+<label>Employers’ liability each-accident limit<input id="employersLimit" type="number" min="0" value="500000"></label>
+<label>Workers’ compensation status<select id="workersStatus"><option value="yes">Confirmed in force</option><option value="no">Not in force</option><option value="unknown" selected>Not confirmed</option><option value="exempt">Business believes it is exempt</option></select></label>
+<label class="detailed-only">Umbrella or excess liability limit<input id="umbrellaLimit" type="number" min="0" value="0"></label>
+<label class="detailed-only">User-defined other coverage limit<input id="otherLimit" type="number" min="0" value="0"></label>
+</div></div>
+<div class="note-box">A Certificate of Insurance summarises reported coverage. It is not itself an insurance policy or endorsement. Confirm special requirements using the actual policy wording and endorsements.</div>
+</section>
 
-      <div class="mode-switch">
-        <button type="button" class="mode-button active" id="quickMode">Quick Check</button>
-        <button type="button" class="mode-button" id="detailedMode">Detailed Review</button>
-      </div>
+<div class="actions"><button type="button" id="checkCompliance" class="primary">Compare insurance requirements</button><button type="button" id="reset" class="secondary">Reset checker</button></div>
+<p id="errorMessage" class="error" role="alert" hidden></p>
 
-      <div class="notice">
-        <strong>Important:</strong> This tool checks information you enter. It does not review actual policy wording, verify endorsements or certify legal or contractual compliance.
-      </div>
+<section id="results" class="results" hidden aria-live="polite">
+<div class="report-heading"><span>COMPARISON RESULTS</span><h2>Insurance requirements review</h2><p id="resultContext"></p></div>
+<div class="summary-grid">
+<article><span>Checks performed</span><strong id="totalCount">0</strong></article>
+<article class="match"><span>Apparent matches</span><strong id="matchCount">0</strong></article>
+<article class="gap"><span>Coverage gaps</span><strong id="gapCount">0</strong></article>
+<article class="review"><span>Needs verification</span><strong id="reviewCount">0</strong></article>
+</div>
+<div class="expiry-panel"><h3 id="expiryTitle"></h3><p id="expiryText"></p></div>
+<div class="comparison-panel"><h3>Requirement-by-requirement comparison</h3><div id="comparisonRows"></div></div>
+<div class="next-steps"><h3>Recommended next steps</h3><ul id="nextSteps"></ul></div>
+<button type="button" id="printReport" class="secondary print-button">Print or save report</button>
+<p class="disclaimer">An apparent match means only that the information entered appears to meet the numerical or status requirement. It does not confirm that coverage applies. Policy definitions, exclusions, endorsements, conditions and contract wording can change the outcome.</p>
+</section>
 
-      <section class="panel">
-        <div class="section-heading">
-          <div><span class="step">01</span><h2>Contract information</h2></div>
-          <p>Identify the agreement and the party requesting coverage.</p>
-        </div>
-
-        <div class="field-grid">
-          <div class="field">
-            <label for="contractType">Contract type</label>
-            <select id="contractType">
-              <option value="Commercial lease">Commercial lease</option>
-              <option value="Contractor agreement">Contractor agreement</option>
-              <option value="Subcontractor agreement">Subcontractor agreement</option>
-              <option value="Vendor agreement">Vendor agreement</option>
-              <option value="Property management agreement">Property management agreement</option>
-              <option value="General service contract">General service contract</option>
-              <option value="Other commercial contract">Other commercial contract</option>
-            </select>
-          </div>
-          <div class="field">
-            <label for="businessName">Your business name (optional)</label>
-            <input id="businessName" type="text" placeholder="Enter business name">
-          </div>
-          <div class="field">
-            <label for="requestingParty">Landlord, client or contracting party</label>
-            <input id="requestingParty" type="text" placeholder="Enter requesting party">
-          </div>
-          <div class="field">
-            <label for="contractReference">Contract reference (optional)</label>
-            <input id="contractReference" type="text" placeholder="Reference or project name">
-          </div>
-        </div>
-      </section>
-
-      <section class="panel">
-        <div class="section-heading">
-          <div><span class="step">02</span><h2>Required insurance coverage</h2></div>
-          <p>Enter the minimum requirements stated in the contract. Leave a requirement unchecked if it does not apply.</p>
-        </div>
-
-        <div class="classification-list" id="requirementsList">
-
-          <div class="coverage-row" data-key="gl">
-            <div class="coverage-heading">
-              <label class="coverage-toggle"><input type="checkbox" class="requirement-enabled" checked><span>Commercial general liability</span></label>
-              <span class="coverage-tag">Common requirement</span>
-            </div>
-            <div class="field-grid">
-              <div class="field">
-                <label>Per occurrence requirement</label>
-                <div class="input-wrap"><span class="currency-symbol">$</span><input class="required-limit" type="number" min="0" step="100000" value="1000000"></div>
-              </div>
-              <div class="field">
-                <label>General aggregate requirement</label>
-                <div class="input-wrap"><span class="currency-symbol">$</span><input class="required-aggregate" type="number" min="0" step="100000" value="2000000"></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="coverage-row" data-key="products">
-            <div class="coverage-heading">
-              <label class="coverage-toggle"><input type="checkbox" class="requirement-enabled"><span>Products and completed operations</span></label>
-            </div>
-            <div class="field-grid">
-              <div class="field">
-                <label>Required limit</label>
-                <div class="input-wrap"><span class="currency-symbol">$</span><input class="required-limit" type="number" min="0" step="100000" value="2000000"></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="coverage-row" data-key="auto">
-            <div class="coverage-heading">
-              <label class="coverage-toggle"><input type="checkbox" class="requirement-enabled" checked><span>Commercial automobile liability</span></label>
-            </div>
-            <div class="field-grid">
-              <div class="field">
-                <label>Required combined single limit</label>
-                <div class="input-wrap"><span class="currency-symbol">$</span><input class="required-limit" type="number" min="0" step="100000" value="1000000"></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="coverage-row" data-key="employers">
-            <div class="coverage-heading">
-              <label class="coverage-toggle"><input type="checkbox" class="requirement-enabled"><span>Employers' liability</span></label>
-            </div>
-            <div class="field-grid">
-              <div class="field">
-                <label>Each accident requirement</label>
-                <div class="input-wrap"><span class="currency-symbol">$</span><input class="required-limit" type="number" min="0" step="100000" value="500000"></div>
-              </div>
-            </div>
-          </div>
-
-          <div class="coverage-row" data-key="workers">
-            <div class="coverage-heading">
-              <label class="coverage-toggle"><input type="checkbox" class="requirement-enabled" checked><span>Workers' compensation</span></label>
-            </div>
-            <div class="field-grid">
-              <div class="field">
-                <label>Required coverage basis</label>
-                <select class="required-status">
-                  <option value="statutory" selected>Statutory / as required by law</option>
-                  <option value="specified">Contract specifies a particular requirement</option>
-                </select>
-              </div>
-            </div>
-          </div>
-
-          <div class="coverage-row" data-key="insured">
-            <div class="coverage-heading">
-              <label class="coverage-toggle"><input type="checkbox" class="requirement-enabled" checked><span>Additional insured status</span></label>
-            </div>
-            <div class="field-grid">
-              <div class="field">
-                <label>Contract requirement</label>
-                <select class="required-status">
-                  <option value="yes" selected>Required</option>
-                  <option value="no">Not required</option>
-                </select>
-              </div>
-            </div>
-          </div>
-
-          <div class="coverage-row" data-key="waiver">
-            <div class="coverage-heading">
-              <label class="coverage-toggle"><input type="checkbox" class="requirement-enabled"><span>Waiver of subrogation</span></label>
-            </div>
-            <div class="field-grid">
-              <div class="field">
-                <label>Contract requirement</label>
-                <select class="required-status">
-                  <option value="yes" selected>Required</option>
-                  <option value="no">Not required</option>
-                </select>
-              </div>
-            </div>
-          </div>
-
-          <div class="coverage-row detailed-only" data-key="umbrella">
-            <div class="coverage-heading">
-              <label class="coverage-toggle"><input type="checkbox" class="requirement-enabled"><span>Umbrella / excess liability</span></label>
-            </div>
-            <div class="field-grid">
-              <div class="field">
-                <label>Required umbrella / excess limit</label>
-                <div class="input-wrap"><span class="currency-symbol">$</span><input class="required-limit" type="number" min="0" step="100000" value="2000000"></div>
-              </div>
-              <div class="field">
-                <label>Can qualifying umbrella coverage satisfy the contract requirement?</label>
-                <select class="umbrella-allowed"><option value="yes">Yes, where permitted</option><option value="no">No, separate underlying limit required</option></select>
-              </div>
-            </div>
-          </div>
-
-          <div class="coverage-row detailed-only" data-key="other">
-            <div class="coverage-heading">
-              <label class="coverage-toggle"><input type="checkbox" class="requirement-enabled"><span>Other insurance requirement</span></label>
-            </div>
-            <div class="field-grid">
-              <div class="field">
-                <label>Requirement description</label>
-                <input class="other-description" type="text" placeholder="e.g. Professional liability">
-              </div>
-              <div class="field">
-                <label>Required limit</label>
-                <div class="input-wrap"><span class="currency-symbol">$</span><input class="required-limit" type="number" min="0" step="100000" value="1000000"></div>
-              </div>
-            </div>
-          </div>
-
-        </div>
-      </section>
-
-      <section class="panel">
-        <div class="section-heading">
-          <div><span class="step">03</span><h2>Your existing insurance policy</h2></div>
-          <p>Enter the limits and coverage status shown in your policy documents.</p>
-        </div>
-
-        <div class="field-grid">
-          <div class="field">
-            <label for="policyStart">Policy effective date</label>
-            <input id="policyStart" type="date">
-          </div>
-          <div class="field">
-            <label for="policyExpiry">Policy expiration date</label>
-            <input id="policyExpiry" type="date">
-          </div>
-        </div>
-
-        <div class="policy-section">
-          <h3>Commercial general liability</h3>
-          <div class="field-grid">
-            <div class="field">
-              <label>Per occurrence limit</label>
-              <div class="input-wrap"><span class="currency-symbol">$</span><input id="glLimit" type="number" min="0" step="100000" value="1000000"></div>
-            </div>
-            <div class="field">
-              <label>General aggregate limit</label>
-              <div class="input-wrap"><span class="currency-symbol">$</span><input id="glAggregate" type="number" min="0" step="100000" value="2000000"></div>
-            </div>
-            <div class="field">
-              <label>Additional insured endorsement</label>
-              <select id="additionalInsured">
-                <option value="yes">Confirmed on policy / endorsement</option>
-                <option value="no">Not included</option>
-                <option value="unknown" selected>Not confirmed</option>
-              </select>
-            </div>
-            <div class="field">
-              <label>Waiver of subrogation endorsement</label>
-              <select id="waiverStatus">
-                <option value="yes">Confirmed on policy / endorsement</option>
-                <option value="no">Not included</option>
-                <option value="unknown" selected>Not confirmed</option>
-              </select>
-            </div>
-          </div>
-        </div>
-
-        <div class="policy-section">
-          <h3>Additional coverage limits</h3>
-          <div class="field-grid">
-            <div class="field">
-              <label>Products / completed operations limit</label>
-              <div class="input-wrap"><span class="currency-symbol">$</span><input id="productsLimit" type="number" min="0" step="100000" value="0"></div>
-            </div>
-            <div class="field">
-              <label>Commercial auto liability limit</label>
-              <div class="input-wrap"><span class="currency-symbol">$</span><input id="autoLimit" type="number" min="0" step="100000" value="1000000"></div>
-            </div>
-            <div class="field">
-              <label>Employers' liability each accident limit</label>
-              <div class="input-wrap"><span class="currency-symbol">$</span><input id="employersLimit" type="number" min="0" step="100000" value="500000"></div>
-            </div>
-            <div class="field">
-              <label>Workers' compensation coverage</label>
-              <select id="workersStatus">
-                <option value="yes">Confirmed in force</option>
-                <option value="no">Not in force</option>
-                <option value="unknown" selected>Not confirmed</option>
-                <option value="exempt">Business believes it is exempt</option>
-              </select>
-            </div>
-            <div class="field detailed-only">
-              <label>Umbrella / excess liability limit</label>
-              <div class="input-wrap"><span class="currency-symbol">$</span><input id="umbrellaLimit" type="number" min="0" step="100000" value="0"></div>
-            </div>
-            <div class="field detailed-only">
-              <label>Other coverage limit</label>
-              <div class="input-wrap"><span class="currency-symbol">$</span><input id="otherLimit" type="number" min="0" step="100000" value="0"></div>
-            </div>
-          </div>
-        </div>
-
-        <div class="note-box">
-          A Certificate of Insurance is evidence of reported coverage, not an insurance policy or endorsement. Confirm additional insured status, waivers and other special requirements using the actual policy endorsements and contract wording.
-        </div>
-      </section>
-
-      <div class="actions">
-        <button type="button" id="checkCompliance" class="primary-button">Check insurance requirements</button>
-        <button type="button" id="reset" class="reset-button">Reset checker</button>
-      </div>
-      <div id="errorMessage" class="error-message" role="alert" hidden></div>
-
-      <section id="results" class="results" hidden aria-live="polite">
-        <div class="results-heading">
-          <span class="eyebrow">YOUR COMPARISON RESULTS</span>
-          <h2>Insurance requirements review</h2>
-          <p id="resultContext"></p>
-        </div>
-
-        <div class="summary-grid">
-          <article class="summary-card">
-            <span>Requirements checked</span>
-            <strong id="totalCount">0</strong>
-          </article>
-          <article class="summary-card match-card">
-            <span>Apparent matches</span>
-            <strong id="matchCount">0</strong>
-          </article>
-          <article class="summary-card gap-card">
-            <span>Coverage gaps</span>
-            <strong id="gapCount">0</strong>
-          </article>
-          <article class="summary-card review-card">
-            <span>Needs verification</span>
-            <strong id="reviewCount">0</strong>
-          </article>
-        </div>
-
-        <div class="expiry-panel" id="expiryPanel">
-          <strong id="expiryTitle">Policy date review</strong>
-          <p id="expiryText"></p>
-        </div>
-
-        <div class="comparison-panel">
-          <div class="comparison-heading">
-            <h3>Requirement-by-requirement comparison</h3>
-            <span class="comparison-legend">Based on your entries</span>
-          </div>
-          <div id="comparisonRows"></div>
-        </div>
-
-        <div class="next-steps">
-          <h3>Recommended next steps</h3>
-          <ul id="nextSteps"></ul>
-        </div>
-
-        <div class="report-actions">
-          <button type="button" id="printReport" class="primary-button">Print / save report</button>
-        </div>
-
-        <p class="result-disclaimer">An apparent match means the entered figures or status appear to satisfy the entered requirement. It is not a confirmation of actual coverage or contractual compliance. Policy definitions, exclusions, endorsements, conditions and contract wording can change the outcome.</p>
-      </section>
-
-      <section class="guide">
-        <h2>How this checker works</h2>
-        <div class="guide-grid">
-          <article>
-            <h3>1. Enter contract requirements</h3>
-            <p>Use the limits and endorsements written in the contract or lease. Disable requirements that do not apply.</p>
-          </article>
-          <article>
-            <h3>2. Enter policy details</h3>
-            <p>Use the limits and endorsements shown in your actual policy documents. Mark anything you cannot confirm as unknown.</p>
-          </article>
-          <article>
-            <h3>3. Review potential gaps</h3>
-            <p>The checker compares the entered information and identifies areas to discuss with your insurance broker or contract party.</p>
-          </article>
-        </div>
-      </section>
-
-      <section class="faq">
-        <h2>Frequently asked questions</h2>
-        <details>
-          <summary>What is a Certificate of Insurance?</summary>
-          <p>A Certificate of Insurance, commonly called a COI, summarizes certain insurance information. It is not itself an insurance policy and generally does not amend coverage or create endorsements.</p>
-        </details>
-        <details>
-          <summary>What does additional insured mean?</summary>
-          <p>An additional insured is a person or organization granted certain coverage under another party's insurance policy through an applicable policy provision or endorsement. The actual endorsement wording and scope matter.</p>
-        </details>
-        <details>
-          <summary>What is a waiver of subrogation?</summary>
-          <p>A waiver of subrogation is an arrangement under which an insurer or insured gives up certain recovery rights against another party, subject to the policy and applicable law. A contract request does not automatically create the endorsement.</p>
-        </details>
-        <details>
-          <summary>Can umbrella insurance satisfy a general liability requirement?</summary>
-          <p>Sometimes, if the contract permits it and the umbrella or excess policy provides the relevant coverage and follows the required underlying policy conditions. Do not assume that all umbrella limits can automatically be added to primary limits.</p>
-        </details>
-        <details>
-          <summary>Does a matching limit mean my business is compliant?</summary>
-          <p>No. A matching limit is only one part of a coverage comparison. Contract wording, policy exclusions, endorsements, insured parties, coverage dates and other conditions may affect whether the requirement is satisfied.</p>
-        </details>
-        <details>
-          <summary>What should I do if the checker identifies a gap?</summary>
-          <p>Review the contract and policy documents with your insurance broker. Ask the contracting party to clarify ambiguous requirements and confirm any requested endorsement before treating the requirement as resolved.</p>
-        </details>
-      </section>
-
-      <footer class="tool-footer">
-        <p>InkGlobe provides educational tools for small businesses. This checker does not provide insurance, legal or financial advice.</p>
-        <a href="/tools/">Explore more small business tools</a>
-      </footer>
-    </div>
-  </div>
+<section class="guide"><h2>How this checker works</h2><div class="guide-grid"><article><h3>1. Enter contract requirements</h3><p>Use the limits and endorsements stated in the agreement. Leave unrelated requirements unchecked.</p></article><article><h3>2. Enter policy information</h3><p>Use the limits and coverage status shown in your policy documents. Mark uncertain items as not confirmed.</p></article><article><h3>3. Review possible gaps</h3><p>Discuss gaps and uncertain endorsements with your insurance broker or the contracting party.</p></article></div></section>
+<section class="faq"><h2>Frequently asked questions</h2>
+<details><summary>What is a Certificate of Insurance?</summary><p>A Certificate of Insurance summarises certain insurance information. It is not itself an insurance policy and generally does not amend coverage or create endorsements.</p></details>
+<details><summary>What does additional insured mean?</summary><p>An additional insured is a person or organisation granted certain coverage under another party’s policy through an applicable policy provision or endorsement. The wording and scope matter.</p></details>
+<details><summary>What is a waiver of subrogation?</summary><p>It is an arrangement under which an insurer or insured gives up certain recovery rights against another party, subject to the policy and applicable law. A contract request does not automatically create the endorsement.</p></details>
+<details><summary>Can umbrella insurance satisfy a general liability requirement?</summary><p>Sometimes, if the contract permits it and the umbrella or excess policy provides the relevant coverage. Do not assume that every umbrella limit can be added to a primary policy limit.</p></details>
+<details><summary>Does a matching limit mean my business is compliant?</summary><p>No. A matching limit is only one part of the comparison. Policy exclusions, endorsements, insured parties, coverage dates and contract conditions may affect the outcome.</p></details>
+</section>
+</main></div>
 </Base>
 
 <style>
-  :global(body) { background: #f6f8f6; }
-  .compliance-page { color: #1b2b22; font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; padding-bottom: 48px; }
-  .brand-header { max-width: 1120px; margin: 0 auto; padding: 19px 24px; display: flex; align-items: center; gap: 18px; }
-  .brand { color: #123d2b; text-decoration: none; display: flex; flex-direction: column; line-height: 1; }
-  .brand-name { font-size: 23px; font-weight: 850; letter-spacing: -1px; }
-  .brand-dot { color: #39a66b; }
-  .brand-domain { font-size: 10px; font-weight: 700; letter-spacing: 2px; margin-top: 4px; }
-  .brand-divider { height: 34px; width: 1px; background: #cbd8ce; }
-  .brand-tagline { color: #52685a; font-size: 13px; font-weight: 600; }
-  .hero { background: #123d2b; color: white; }
-  .hero-inner { max-width: 1120px; margin: auto; padding: 43px 24px 48px; }
-  .eyebrow { color: #75d69d; font-size: 10px; font-weight: 800; letter-spacing: 1.5px; }
-  .hero h1 { margin: 12px 0 10px; max-width: 800px; font-size: clamp(29px, 5vw, 42px); line-height: 1.12; letter-spacing: -1.5px; }
-  .hero p { max-width: 720px; margin: 0; color: #d4e6da; font-size: 15px; line-height: 1.65; }
-  .content { max-width: 1000px; margin: 0 auto; padding: 0 24px; }
-  .intro { padding: 28px 0 17px; }
-  .intro h2 { margin: 0 0 7px; font-size: 19px; letter-spacing: -.35px; }
-  .intro p { margin: 0; color: #65756a; font-size: 13px; line-height: 1.65; }
-  .mode-switch { display: flex; width: fit-content; padding: 4px; gap: 4px; background: #e9f0ea; border-radius: 8px; margin-bottom: 14px; }
-  .mode-button { border: 0; border-radius: 6px; padding: 9px 15px; background: transparent; color: #637469; font-size: 12px; font-weight: 700; }
-  .mode-button.active { background: #fff; color: #176b3e; box-shadow: 0 1px 4px #183c2615; }
-  .notice { padding: 12px 14px; margin-bottom: 16px; border-radius: 8px; background: #f0f7f2; border: 1px solid #dce9df; color: #52685a; font-size: 11px; line-height: 1.6; }
-  .notice strong { color: #24553a; }
-  .panel { background: #fff; border: 1px solid #e1e9e2; border-radius: 12px; padding: 22px; margin-bottom: 15px; box-shadow: 0 3px 12px rgba(19, 55, 35, .035); }
-  .section-heading { display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; margin-bottom: 20px; }
-  .section-heading > div { display: flex; align-items: center; gap: 10px; }
-  .section-heading h2 { margin: 0; font-size: 18px; letter-spacing: -.3px; }
-  .section-heading p { color: #748177; font-size: 11px; line-height: 1.5; max-width: 340px; text-align: right; margin: 3px 0 0; }
-  .step { display: grid; place-items: center; width: 27px; height: 27px; flex-shrink: 0; border-radius: 8px; background: #eaf6ee; color: #187343; font-size: 11px; font-weight: 800; }
-  .field-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 18px; }
-  .field label { display: block; color: #405449; font-size: 12px; font-weight: 700; margin-bottom: 7px; }
-  .field input, .field select { width: 100%; height: 43px; box-sizing: border-box; border: 1px solid #dce5dd; border-radius: 7px; padding: 0 12px; background: #fff; color: #1e3327; outline: none; font-size: 13px; }
-  .field input:focus, .field select:focus { border-color: #29965c; box-shadow: 0 0 0 3px rgba(41, 150, 92, .1); }
-  .input-wrap { position: relative; display: flex; align-items: center; }
-  .input-wrap input { min-width: 0; }
-  .currency-symbol { position: absolute; left: 12px; color: #718177; font-size: 13px; pointer-events: none; }
-  .input-wrap:has(.currency-symbol) input { padding-left: 27px; }
-  .suffix { position: absolute; right: 12px; color: #718177; font-size: 11px; pointer-events: none; }
-  .policy-section { margin-top: 20px; padding-top: 17px; border-top: 1px solid #e9efea; }
-  .policy-section h3 { color: #28533a; font-size: 13px; margin: 0 0 13px; }
-  .coverage-row { padding: 15px 0; border-bottom: 1px solid #edf1ed; }
-  .coverage-row:last-child { border-bottom: 0; }
-  .coverage-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
-  .coverage-toggle { display: flex; align-items: center; gap: 10px; color: #334d3c; font-size: 12px; font-weight: 750; cursor: pointer; }
-  .coverage-toggle input { accent-color: #16824a; width: 16px; height: 16px; }
-  .coverage-tag { color: #718578; font-size: 9px; font-weight: 700; }
-  .coverage-row:not(:has(.requirement-enabled:checked)) .field-grid { opacity: .45; }
-  .note-box { margin-top: 18px; padding: 12px 14px; border-radius: 7px; background: #f0f7f2; color: #587060; font-size: 11px; line-height: 1.6; }
-  .actions { display: flex; align-items: center; gap: 15px; margin: 20px 0 25px; }
-  button { cursor: pointer; font: inherit; }
-  .primary-button { border: 0; border-radius: 7px; background: #16824a; color: white; padding: 13px 21px; font-size: 13px; font-weight: 750; }
-  .primary-button:hover { background: #116c3d; }
-  .reset-button { border: 0; background: transparent; color: #617468; font-size: 12px; font-weight: 650; padding: 10px 4px; }
-  .error-message { background: #fff2ef; border: 1px solid #efc9c1; color: #9b4032; border-radius: 7px; padding: 12px 14px; font-size: 12px; margin: 0 0 16px; }
-  .results { background: #fff; border: 1px solid #dce9df; border-radius: 12px; padding: 22px; margin-bottom: 22px; }
-  .results-heading { margin-bottom: 17px; }
-  .results-heading h2 { font-size: 22px; margin: 5px 0; letter-spacing: -.5px; }
-  .results-heading p { font-size: 11px; color: #78867c; line-height: 1.55; margin: 0; }
-  .summary-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
-  .summary-card { border: 1px solid #e4ebe5; border-radius: 8px; padding: 14px; }
-  .summary-card span { display: block; color: #68796e; font-size: 10px; font-weight: 650; min-height: 29px; }
-  .summary-card strong { display: block; color: #294b36; font-size: 25px; margin-top: 6px; }
-  .match-card { background: #eff8f1; border-color: #d7eadb; }
-  .gap-card { background: #fff4f1; border-color: #f0d8d2; }
-  .review-card { background: #fff9ed; border-color: #efe4c8; }
-  .expiry-panel { margin-top: 13px; border: 1px solid #e2e9e3; border-radius: 8px; background: #f6f9f6; padding: 14px; }
-  .expiry-panel strong { color: #28563a; font-size: 12px; }
-  .expiry-panel p { color: #68796e; font-size: 11px; line-height: 1.55; margin: 5px 0 0; }
-  .comparison-panel { margin-top: 19px; }
-  .comparison-heading { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 11px; }
-  .comparison-heading h3, .next-steps h3 { margin: 0; font-size: 13px; }
-  .comparison-legend { color: #89958c; font-size: 9px; }
-  .comparison-item { border: 1px solid #e7ede8; border-radius: 8px; padding: 13px; margin: 8px 0; }
-  .comparison-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
-  .comparison-top strong { color: #344d3c; font-size: 12px; }
-  .status-pill { border-radius: 20px; padding: 5px 9px; font-size: 9px; font-weight: 800; white-space: nowrap; }
-  .status-match { color: #187343; background: #eaf6ee; }
-  .status-gap { color: #a14335; background: #fff0ec; }
-  .status-review { color: #916b21; background: #fff6df; }
-  .comparison-details { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
-  .comparison-details span { display: block; color: #87938a; font-size: 9px; margin-bottom: 3px; }
-  .comparison-details strong { color: #53675a; font-size: 11px; font-weight: 650; overflow-wrap: anywhere; }
-  .comparison-explanation { color: #78867c; font-size: 10px; line-height: 1.5; margin: 10px 0 0; }
-  .next-steps { background: #f5f8f5; border: 1px solid #e5ece6; border-radius: 8px; padding: 16px; margin-top: 15px; }
-  .next-steps ul { padding-left: 18px; margin: 9px 0 0; }
-  .next-steps li { color: #64766a; font-size: 11px; line-height: 1.6; margin: 5px 0; }
-  .report-actions { margin-top: 15px; }
-  .result-disclaimer { color: #89938c; font-size: 10px; line-height: 1.6; margin: 13px 0 0; }
-  .guide { padding: 20px 0 24px; }
-  .guide h2, .faq h2 { font-size: 18px; margin: 0 0 13px; letter-spacing: -.3px; }
-  .guide-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 13px; }
-  .guide-grid article { background: #fff; border: 1px solid #e4ebe5; border-radius: 9px; padding: 15px; }
-  .guide-grid h3 { margin: 0 0 7px; font-size: 12px; color: #28563a; }
-  .guide-grid p { margin: 0; color: #718076; font-size: 11px; line-height: 1.6; }
-  .faq { border-top: 1px solid #e1e9e2; padding: 22px 0; }
-  .faq details { background: #fff; border: 1px solid #e4ebe5; border-radius: 8px; padding: 13px 15px; margin: 8px 0; }
-  .faq summary { color: #344d3c; cursor: pointer; font-size: 12px; font-weight: 700; }
-  .faq details p { color: #718076; font-size: 11px; line-height: 1.6; margin: 10px 0 0; }
-  .tool-footer { border-top: 1px solid #e1e9e2; padding: 17px 0 0; display: flex; justify-content: space-between; gap: 15px; align-items: center; }
-  .tool-footer p { max-width: 620px; color: #8a958d; font-size: 10px; line-height: 1.5; margin: 0; }
-  .tool-footer a { color: #187746; font-size: 11px; font-weight: 700; text-decoration: none; white-space: nowrap; }
-  .detailed-only { display: none; }
-  .compliance-page.detailed .detailed-only { display: block; }
-  @media (max-width: 700px) {
-    .brand-header { padding: 16px 18px; gap: 12px; }
-    .brand-name { font-size: 21px; }
-    .brand-tagline { font-size: 11px; }
-    .hero-inner { padding: 34px 19px 38px; }
-    .content { padding: 0 15px; }
-    .panel { padding: 17px 14px; }
-    .section-heading { display: block; }
-    .section-heading p { text-align: left; margin: 8px 0 0 37px; }
-    .summary-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    .guide-grid { grid-template-columns: 1fr; }
-  }
-  @media (max-width: 420px) {
-    .brand-divider { height: 28px; }
-    .brand-tagline { max-width: 105px; line-height: 1.3; }
-    .field-grid { grid-template-columns: 1fr; }
-    .actions { align-items: flex-start; flex-direction: column; gap: 4px; }
-    .primary-button { width: 100%; }
-    .tool-footer { align-items: flex-start; flex-direction: column; }
-    .mode-switch { width: 100%; }
-    .mode-button { flex: 1; }
-    .comparison-details { grid-template-columns: 1fr 1fr; }
-  }
-  @media print {
-    :global(body) { background: #fff; }
-    .brand-header, .hero, .intro, .mode-switch, .notice, .panel, .actions, .guide, .faq, .tool-footer, .report-actions { display: none !important; }
-    .content { max-width: none; padding: 0; }
-    .results { display: block !important; border: 0; padding: 0; }
-    .result-disclaimer { color: #333; }
-    .comparison-item, .summary-card, .expiry-panel, .next-steps { break-inside: avoid; }
-  }
+.tool-page{color:#18271e;background:#fff;font-family:Inter,system-ui,sans-serif}.tool-page *{box-sizing:border-box}.tool-header{background:#103d29;color:white}.header-inner,.wrap{width:min(1240px,100%);margin:auto;padding:0 28px}.header-inner{min-height:62px;display:flex;align-items:center}.header-inner span{font-size:clamp(20px,2.4vw,27px);font-weight:750}.hero{background:#103d29;color:white;padding:39px 0 43px}.hero h1{font-size:clamp(29px,4vw,43px);line-height:1.13;margin:0 0 10px;letter-spacing:-1px}.hero p{font-size:16px;line-height:1.6;color:#d8e9de;margin:0;max-width:880px}.main{padding-top:26px;padding-bottom:50px}.intro{padding:5px 0 20px}.intro h2{font-size:23px;margin:0 0 8px}.intro p{font-size:14px;line-height:1.6;color:#68776d}.notice,.note-box{padding:15px 17px;border-radius:8px;background:#eff6f0;color:#536c5b;font-size:14px;line-height:1.6;margin:0 0 18px}.mode-switch{display:flex;gap:5px;background:#edf3ee;padding:4px;border-radius:8px;width:fit-content;margin-bottom:17px}.mode-button{border:0;background:transparent;padding:10px 16px;border-radius:6px;font-size:14px;font-weight:700;color:#637469;cursor:pointer}.mode-button.active{background:white;color:#176b40;box-shadow:0 1px 4px #183c2615}.panel{border:1px solid #dfe8e1;border-radius:11px;padding:24px;margin-bottom:18px;background:#fff}.panel h2{font-size:22px;margin:0 0 7px}.panel>p{font-size:14px;color:#68776d;line-height:1.55}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}.fields label{display:grid;gap:7px;font-size:14px;font-weight:700;color:#34483a;min-width:0}.fields input,.fields select{height:46px;width:100%;border:1px solid #cfdbd1;border-radius:7px;padding:0 12px;background:#fff;color:#18271e;font:inherit;font-size:15px}.coverage-row{border:1px solid #e2eae3;border-radius:9px;padding:17px;margin:13px 0}.toggle{display:flex;align-items:center;gap:11px;cursor:pointer;margin-bottom:15px}.toggle input{width:19px;height:19px;accent-color:#187747}.toggle strong{font-size:16px;color:#244c32}.subsection{border-top:1px solid #e5ece6;margin-top:20px;padding-top:18px}.subsection h3{font-size:17px;color:#205a38;margin:0 0 14px}.note-box{margin:18px 0 0}.detailed-only{display:none}.tool-page.detailed .detailed-only{display:block}.tool-page.detailed .coverage-row.detailed-only{display:block}.actions{display:flex;gap:13px;margin:21px 0}.primary,.secondary{min-height:48px;padding:0 21px;border-radius:7px;font-size:14px;font-weight:750;cursor:pointer}.primary{background:#187747;color:white;border:1px solid #187747}.secondary{background:white;color:#31523d;border:1px solid #cbd9ce}.error{padding:12px;background:#fff0ed;color:#9d382d;border-radius:7px}.results{border:1px solid #dfe8e1;border-radius:11px;padding:24px;margin:22px 0;background:white}.report-heading>span{font-size:12px;color:#176b40;font-weight:800;letter-spacing:1px}.report-heading h2{font-size:25px;margin:7px 0}.report-heading p{font-size:14px;color:#68776d}.summary-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:20px 0}.summary-grid article{border:1px solid #dfe8e1;border-radius:9px;padding:16px}.summary-grid span{display:block;font-size:13px;color:#627268}.summary-grid strong{display:block;font-size:28px;color:#214d32;margin-top:7px}.summary-grid .match{background:#eff8f1}.summary-grid .gap{background:#fff3f0}.summary-grid .review{background:#fff9ed}.expiry-panel,.next-steps{border:1px solid #dfe8e1;border-radius:9px;padding:17px;margin:16px 0;background:#f5f8f5}.expiry-panel h3,.next-steps h3{margin:0 0 7px;font-size:17px;color:#28563a}.expiry-panel p{font-size:14px;line-height:1.6;color:#65756a;margin:0}.comparison-panel{margin-top:22px}.comparison-panel>h3{font-size:18px}.comparison-item{border:1px solid #e1e9e2;border-radius:9px;padding:16px;margin:11px 0}.comparison-top{display:flex;justify-content:space-between;align-items:center;gap:12px}.comparison-top strong{font-size:15px;color:#294b36}.status-pill{border-radius:20px;padding:6px 10px;font-size:11px;font-weight:800;white-space:nowrap}.status-match{color:#187343;background:#eaf6ee}.status-gap{color:#a14335;background:#fff0ec}.status-review{color:#916b21;background:#fff6df}.comparison-details{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:13px}.comparison-details span{display:block;font-size:12px;color:#78867c;margin-bottom:4px}.comparison-details strong{font-size:14px;color:#344d3c;overflow-wrap:anywhere}.comparison-explanation{font-size:13px;line-height:1.55;color:#68776d;margin:12px 0 0}.next-steps ul{padding-left:20px;margin:9px 0 0}.next-steps li{font-size:14px;line-height:1.6;color:#64766a;margin:6px 0}.disclaimer{font-size:12px;line-height:1.6;color:#77847b;margin:17px 0}.guide,.faq{padding:25px 0}.guide h2,.faq h2{font-size:22px;margin:0 0 15px}.guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.guide-grid article{border:1px solid #dfe8e1;border-radius:9px;padding:18px}.guide-grid h3{font-size:16px;color:#205b38;margin:0 0 8px}.guide-grid p,.faq details p{font-size:14px;line-height:1.6;color:#68776d;margin:0}.faq details{padding:17px 0;border-bottom:1px solid #dfe8e1}.faq summary{font-size:15px;font-weight:750;cursor:pointer}.faq details p{margin-top:10px}@media(max-width:700px){.header-inner,.wrap{padding-left:18px;padding-right:18px}.hero{padding:31px 0}.panel,.results{padding:18px}.fields,.summary-grid,.guide-grid{grid-template-columns:1fr}.actions{flex-direction:column}.actions button{width:100%}.comparison-top{align-items:flex-start;flex-direction:column}.comparison-details{grid-template-columns:1fr}.mode-switch{width:100%}.mode-button{flex:1}}@media print{.tool-header,.hero,.intro,.notice,.mode-switch,.panel,.actions,.guide,.faq,.print-button{display:none!important}.main{padding:0}.results{display:block!important;border:0;padding:0}.results:before{content:"Contract and Lease Insurance Comparison";font-size:22px;font-weight:bold}.comparison-item,.summary-grid article,.expiry-panel,.next-steps{break-inside:avoid}}
 </style>
 
 <script>
-  // @ts-nocheck
-  const page = document.querySelector(".compliance-page");
-  const get = (id) => document.getElementById(id);
-  const symbols = { USD: "$", GBP: "£", CAD: "$", AUD: "$" };
-  let mode = "quick";
-
-  const money = (value) => new Intl.NumberFormat("en-US", {
-    style: "currency",
-    currency: get("currency")?.value || "USD",
-    maximumFractionDigits: 0
-  }).format(Number.isFinite(value) ? value : 0);
-
-  function updateCurrency() {
-    document.querySelectorAll(".currency-symbol").forEach((node) => {
-      node.textContent = symbols[get("currency")?.value] || "$";
-    });
+const page=document.getElementById("compliancePage"),$=id=>document.getElementById(id);
+let mode="quick";
+const symbols={USD:"$",GBP:"£",CAD:"$",AUD:"$"};
+const money=n=>new Intl.NumberFormat("en-US",{style:"currency",currency:$("currency").value,maximumFractionDigits:0}).format(Number.isFinite(n)?n:0);
+function setMode(next){mode=next;page.classList.toggle("detailed",mode==="detailed");$("quickMode").classList.toggle("active",mode==="quick");$("detailedMode").classList.toggle("active",mode==="detailed");$("results").hidden=true;$("errorMessage").hidden=true;}
+function read(input,label){if(!input)return 0;const n=Number(input.value);if(input.value.trim()===""||!Number.isFinite(n)||n<0)throw new Error(`${label} must be a valid amount of zero or more.`);return n;}
+function result(name,required,policy,status,explanation){return{name,required,policy,status,explanation};}
+function compareLimit(name,required,policy){
+ if(required===0)return result(name,"No minimum entered",money(policy),"review","The requirement is enabled, but its limit is zero. Confirm the intended contract requirement.");
+ if(policy>=required)return result(name,money(required),money(policy),"match","The entered policy limit meets or exceeds the entered requirement. Check the policy wording, exclusions and conditions.");
+ if(policy>0)return result(name,money(required),money(policy),"gap",`The entered policy limit is ${money(required-policy)} below the contract requirement.`);
+ return result(name,money(required),money(policy),"gap","No applicable policy limit was entered.");
+}
+function compareStatus(name,required,policy){
+ if(required==="no")return result(name,"Not required",policy,"match","This requirement was marked as not required.");
+ if(policy==="unknown")return result(name,"Required","Not confirmed","review","Confirm this coverage or endorsement with your insurer or broker.");
+ if(policy==="exempt")return result(name,"Required","Business believes it is exempt","review","The exemption has not been verified. Confirm applicable law and the contract requirement.");
+ if(policy==="yes")return result(name,"Required","Reported as confirmed","match","The entered status indicates the coverage or endorsement is confirmed. Check the actual policy and endorsement wording.");
+ return result(name,"Required","Not included","gap","The required coverage or endorsement is reported as not included.");
+}
+function dateReview(){
+ const start=$("policyStart").value,end=$("policyExpiry").value;
+ if(!start||!end)return{title:"Policy dates need verification",text:"One or both policy dates are missing. Enter the effective and expiration dates and confirm that the policy covers the contract period."};
+ const a=new Date(start+"T00:00:00"),b=new Date(end+"T00:00:00"),today=new Date();today.setHours(0,0,0,0);
+ if(Number.isNaN(a.getTime())||Number.isNaN(b.getTime())||b<a)throw new Error("Check the policy dates. The expiration date cannot be earlier than the effective date.");
+ if(today<a)return{title:"Policy is not yet effective",text:`The entered policy begins on ${start}. It is not yet effective.`};
+ if(today>b)return{title:"Policy appears expired",text:`The entered policy expired on ${end}. Confirm renewal or replacement coverage.`};
+ const days=Math.ceil((b-today)/86400000);
+ if(days<=30)return{title:"Policy expiration is approaching",text:`The policy expires on ${end}, in ${days} day(s). Confirm renewal and contract coverage dates.`};
+ return{title:"Policy dates appear current",text:`The entered policy dates run from ${start} to ${end}. This does not confirm that the policy covers the full contract period.`};
+}
+function compare(){
+ $("errorMessage").hidden=true;
+ try{
+ const results=[];
+ document.querySelectorAll("#requirementsList .coverage-row").forEach(row=>{
+  if(mode==="quick"&&row.classList.contains("detailed-only"))return;
+  if(!row.querySelector(".requirement-enabled").checked)return;
+  const key=row.dataset.key;
+  const names={gl:"Commercial general liability",products:"Products and completed operations",auto:"Commercial automobile liability",employers:"Employers’ liability",workers:"Workers’ compensation",insured:"Additional insured endorsement",waiver:"Waiver of subrogation",umbrella:"Umbrella or excess liability",other:"User-defined insurance requirement"};
+  const name=key==="other"?(row.querySelector(".other-description").value.trim()||names.other):names[key];
+  if(["gl","products","auto","employers","umbrella","other"].includes(key)){
+   const required=read(row.querySelector(".required-limit"),`${name} requirement`);
+   if(key==="gl"){
+    const aggregate=read(row.querySelector(".required-aggregate"),"General aggregate requirement");
+    results.push(compareLimit("General liability per occurrence",required,read($("glLimit"),"General liability per-occurrence policy limit")));
+    results.push(compareLimit("General liability aggregate",aggregate,read($("glAggregate"),"General aggregate policy limit")));
+   }else{
+    const ids={products:"productsLimit",auto:"autoLimit",employers:"employersLimit",umbrella:"umbrellaLimit",other:"otherLimit"};
+    results.push(compareLimit(name,required,read($(ids[key]),`${name} policy limit`)));
+    if(key==="umbrella"&&row.querySelector(".umbrella-allowed").value==="no"&&results[results.length-1].status==="match"){
+     results[results.length-1].status="review";results[results.length-1].explanation="The entered umbrella limit meets the numerical amount, but the contract requires a separate underlying limit. Confirm how the contract applies.";
+    }
+   }
+  }else{
+   const requirement=row.querySelector(".required-status").value;
+   const policy=key==="workers"?$("workersStatus").value:key==="insured"?$("additionalInsured").value:$("waiverStatus").value;
+   results.push(compareStatus(name,requirement,policy));
   }
-
-  function setMode(next) {
-    mode = next;
-    page.classList.toggle("detailed", mode === "detailed");
-    get("quickMode").classList.toggle("active", mode === "quick");
-    get("detailedMode").classList.toggle("active", mode === "detailed");
-    get("results").hidden = true;
-    get("errorMessage").hidden = true;
-  }
-
-  function readLimit(input, label) {
-    if (!input) return 0;
-    const value = Number(input.value);
-    if (input.value.trim() === "" || !Number.isFinite(value) || value < 0) {
-      throw new Error(`${label} must be a valid amount of zero or more.`);
-    }
-    return value;
-  }
-
-  function makeResult(name, required, policy, status, explanation) {
-    return { name, required, policy, status, explanation };
-  }
-
-  function compareLimit(name, required, policy, umbrella = 0, umbrellaAllowed = false) {
-    if (required === 0) {
-      return makeResult(name, "No minimum entered", money(policy), "review", "The requirement is enabled, but its required limit is zero. Confirm the intended contract requirement.");
-    }
-    const available = policy + (umbrellaAllowed ? umbrella : 0);
-    if (available >= required) {
-      return makeResult(name, money(required), money(available), "match", umbrellaAllowed && umbrella > 0
-        ? "The entered primary and potentially qualifying umbrella limits meet the numerical requirement. Confirm that the umbrella policy follows the required coverage and is permitted by the contract."
-        : "The entered policy limit meets or exceeds the entered requirement. Check policy terms and exclusions.");
-    }
-    if (available > 0) {
-      return makeResult(name, money(required), money(available), "gap", `The entered limit is ${money(required - available)} below the requirement.`);
-    }
-    return makeResult(name, money(required), money(available), "gap", "No applicable policy limit was entered for this requirement.");
-  }
-
-  function compareStatus(name, required, policyValue) {
-    if (required === "no") {
-      return makeResult(name, "Not required", policyValue, "match", "This requirement was marked as not required.");
-    }
-    if (policyValue === "unknown") {
-      return makeResult(name, "Required", "Not confirmed", "review", "Confirm this coverage or endorsement with your insurer or broker.");
-    }
-    if (policyValue === "exempt") {
-      return makeResult(name, "Required", "Business believes it is exempt", "review", "An exemption has not been verified. Confirm applicable state rules and the contract's requirements.");
-    }
-    if (policyValue === "yes") {
-      return makeResult(name, "Required", "Reported as confirmed", "match", "The entered status indicates coverage or an endorsement is confirmed. Verify the actual policy and applicable endorsement wording.");
-    }
-    return makeResult(name, "Required", "Not included", "gap", "The required coverage or endorsement is reported as not included.");
-  }
-
-  function getPolicyDateStatus() {
-    const start = get("policyStart").value;
-    const expiry = get("policyExpiry").value;
-    const today = new Date();
-    today.setHours(0, 0, 0, 0);
-
-    if (!start || !expiry) {
-      return {
-        title: "Policy dates need verification",
-        text: "One or both policy dates are missing. Enter the effective and expiration dates and verify that the policy covers the relevant contract period."
-      };
-    }
-
-    const startDate = new Date(`${start}T00:00:00`);
-    const expiryDate = new Date(`${expiry}T00:00:00`);
-
-    if (Number.isNaN(startDate.getTime()) || Number.isNaN(expiryDate.getTime()) || expiryDate < startDate) {
-      throw new Error("Check the policy effective and expiration dates. The expiration date cannot be earlier than the effective date.");
-    }
-
-    if (today < startDate) {
-      return {
-        title: "Policy is not yet effective",
-        text: `The entered policy begins on ${start}. It is not yet effective as of today's date.`
-      };
-    }
-
-    if (today > expiryDate) {
-      return {
-        title: "Policy appears expired",
-        text: `The entered policy expired on ${expiry}. Confirm renewal or replacement coverage before relying on it.`
-      };
-    }
-
-    const days = Math.ceil((expiryDate - today) / 86400000);
-    if (days <= 30) {
-      return {
-        title: "Policy expiration is approaching",
-        text: `The policy expires on ${expiry}, in ${days} day(s). Confirm renewal and any contract-specific coverage dates.`
-      };
-    }
-
-    return {
-      title: "Policy dates appear current",
-      text: `The entered policy dates run from ${start} to ${expiry}. This does not verify that coverage applies to the contract's required period.`
-    };
-  }
-
-  function compare() {
-    const error = get("errorMessage");
-    error.hidden = true;
-
-    try {
-      const results = [];
-      const rows = [...document.querySelectorAll("#requirementsList .coverage-row")];
-
-      rows.forEach((row) => {
-        if (mode === "quick" && row.classList.contains("detailed-only")) return;
-
-        const enabled = row.querySelector(".requirement-enabled").checked;
-        if (!enabled) return;
-
-        const key = row.dataset.key;
-        const nameInput = row.querySelector(".other-description");
-        const name = key === "other" && nameInput?.value.trim()
-          ? nameInput.value.trim()
-          : ({
-              gl: "General liability per occurrence and aggregate",
-              products: "Products and completed operations",
-              auto: "Commercial automobile liability",
-              employers: "Employers' liability",
-              workers: "Workers' compensation",
-              insured: "Additional insured endorsement",
-              waiver: "Waiver of subrogation",
-              umbrella: "Umbrella / excess liability",
-              other: "Other insurance requirement"
-            }[key] || "Insurance requirement");
-
-        if (["gl", "products", "auto", "employers", "umbrella", "other"].includes(key)) {
-          const inputs = row.querySelectorAll(".required-limit");
-          const required = readLimit(inputs[0], `${name} requirement`);
-
-          if (key === "gl") {
-            const aggregate = readLimit(row.querySelector(".required-aggregate"), "General aggregate requirement");
-            results.push(compareLimit("General liability per occurrence", required, readLimit(get("glLimit"), "General liability per occurrence policy limit")));
-            results.push(compareLimit("General liability aggregate", aggregate, readLimit(get("glAggregate"), "General aggregate policy limit")));
-          } else if (key === "products") {
-            results.push(compareLimit(name, required, readLimit(get("productsLimit"), "Products and completed operations policy limit")));
-          } else if (key === "auto") {
-            results.push(compareLimit(name, required, readLimit(get("autoLimit"), "Commercial auto policy limit")));
-          } else if (key === "employers") {
-            results.push(compareLimit(name, required, readLimit(get("employersLimit"), "Employers' liability policy limit")));
-          } else if (key === "umbrella") {
-            const allowed = row.querySelector(".umbrella-allowed").value === "yes";
-            results.push(compareLimit(name, required, readLimit(get("umbrellaLimit"), "Umbrella / excess policy limit"), 0, allowed));
-          } else {
-            results.push(compareLimit(name, required, readLimit(get("otherLimit"), "Other policy limit")));
-          }
-        } else if (key === "workers") {
-          const requirement = row.querySelector(".required-status").value;
-          const status = get("workersStatus").value;
-          results.push(compareStatus(name, requirement === "statutory" ? "yes" : "yes", status));
-        } else if (key === "insured") {
-          results.push(compareStatus(name, row.querySelector(".required-status").value, get("additionalInsured").value));
-        } else if (key === "waiver") {
-          results.push(compareStatus(name, row.querySelector(".required-status").value, get("waiverStatus").value));
-        }
-      });
-
-      if (results.length === 0) throw new Error("Select at least one insurance requirement to check.");
-
-      const dateStatus = getPolicyDateStatus();
-      const counts = { match: 0, gap: 0, review: 0 };
-      results.forEach((item) => counts[item.status]++);
-
-      setText("totalCount", results.length);
-      setText("matchCount", counts.match);
-      setText("gapCount", counts.gap);
-      setText("reviewCount", counts.review);
-
-      setText("resultContext",
-        `${get("contractType").value}${get("requestingParty").value.trim() ? ` • Requested by ${get("requestingParty").value.trim()}` : ""} • ${mode === "quick" ? "Quick check" : "Detailed review"}`
-      );
-
-      setText("expiryTitle", dateStatus.title);
-      setText("expiryText", dateStatus.text);
-
-      const expiryPanel = get("expiryPanel");
-      expiryPanel.style.background = dateStatus.title.includes("expired") || dateStatus.title.includes("not yet")
-        ? "#fff4f1" : dateStatus.title.includes("verification") || dateStatus.title.includes("approaching")
-          ? "#fff9ed" : "#f0f7f2";
-
-      const comparisonRows = get("comparisonRows");
-      comparisonRows.innerHTML = "";
-
-      results.forEach((item) => {
-        const article = document.createElement("article");
-        article.className = "comparison-item";
-
-        const top = document.createElement("div");
-        top.className = "comparison-top";
-
-        const title = document.createElement("strong");
-        title.textContent = item.name;
-
-        const badge = document.createElement("span");
-        badge.className = `status-pill status-${item.status}`;
-        badge.textContent = item.status === "match" ? "APPARENT MATCH" : item.status === "gap" ? "COVERAGE GAP" : "NEEDS VERIFICATION";
-
-        top.append(title, badge);
-
-        const details = document.createElement("div");
-        details.className = "comparison-details";
-
-        [["Contract requirement", item.required], ["Entered policy information", item.policy]].forEach(([label, value]) => {
-          const block = document.createElement("div");
-          const caption = document.createElement("span");
-          caption.textContent = label;
-          const strong = document.createElement("strong");
-          strong.textContent = value;
-          block.append(caption, strong);
-          details.appendChild(block);
-        });
-
-        const explanation = document.createElement("p");
-        explanation.className = "comparison-explanation";
-        explanation.textContent = item.explanation;
-
-        article.append(top, details, explanation);
-        comparisonRows.appendChild(article);
-      });
-
-      const steps = [];
-      if (counts.gap > 0) {
-        steps.push("Discuss each identified coverage gap with your insurance broker before submitting the certificate or signing the agreement.");
-      }
-      if (counts.review > 0) {
-        steps.push("Confirm all unverified coverage, exemptions and endorsement details against the actual policy documents.");
-      }
-      if (dateStatus.title.includes("expired") || dateStatus.title.includes("not yet") || dateStatus.title.includes("approaching") || dateStatus.title.includes("verification")) {
-        steps.push("Confirm that your policy is active for the entire period required by the contract.");
-      }
-      steps.push("Check the actual endorsement wording, exclusions, insured parties and contract conditions. A certificate alone does not establish these details.");
-      steps.push("Ask the contracting party to clarify any ambiguous or unusual insurance requirement.");
-
-      const nextSteps = get("nextSteps");
-      nextSteps.innerHTML = "";
-      steps.forEach((step) => {
-        const li = document.createElement("li");
-        li.textContent = step;
-        nextSteps.appendChild(li);
-      });
-
-      get("results").hidden = false;
-      get("results").scrollIntoView({ behavior: "smooth", block: "start" });
-    } catch (err) {
-      error.textContent = err.message || "Please check your entries and try again.";
-      error.hidden = false;
-    }
-  }
-
-  function setText(id, value) {
-    get(id).textContent = value;
-  }
-
-  function reset() {
-    get("contractType").value = "Commercial lease";
-    get("businessName").value = "";
-    get("requestingParty").value = "";
-    get("contractReference").value = "";
-    get("policyStart").value = "";
-    get("policyExpiry").value = "";
-    get("glLimit").value = "1000000";
-    get("glAggregate").value = "2000000";
-    get("productsLimit").value = "0";
-    get("autoLimit").value = "1000000";
-    get("employersLimit").value = "500000";
-    get("workersStatus").value = "unknown";
-    get("additionalInsured").value = "unknown";
-    get("waiverStatus").value = "unknown";
-    get("umbrellaLimit").value = "0";
-    get("otherLimit").value = "0";
-
-    document.querySelectorAll(".requirement-enabled").forEach((checkbox) => {
-      checkbox.checked = false;
-    });
-
-    const defaults = { gl: true, auto: true, workers: true, insured: true };
-    Object.entries(defaults).forEach(([key, value]) => {
-      const row = document.querySelector(`.coverage-row[data-key="${key}"]`);
-      if (row) row.querySelector(".requirement-enabled").checked = value;
-    });
-
-    document.querySelector('[data-key="gl"] .required-limit').value = "1000000";
-    document.querySelector('[data-key="gl"] .required-aggregate').value = "2000000";
-    document.querySelector('[data-key="auto"] .required-limit').value = "1000000";
-
-    setMode("quick");
-    get("results").hidden = true;
-    get("errorMessage").hidden = true;
-  }
-
-  get("quickMode").addEventListener("click", () => setMode("quick"));
-  get("detailedMode").addEventListener("click", () => setMode("detailed"));
-  get("checkCompliance").addEventListener("click", compare);
-  get("reset").addEventListener("click", reset);
-  get("printReport").addEventListener("click", () => window.print());
-
-  updateCurrency();
+ });
+ if(!results.length)throw new Error("Select at least one insurance requirement to check.");
+ const date=dateReview(),counts={match:0,gap:0,review:0};results.forEach(r=>counts[r.status]++);
+ $("totalCount").textContent=results.length;$("matchCount").textContent=counts.match;$("gapCount").textContent=counts.gap;$("reviewCount").textContent=counts.review;
+ const meta=[$("contractType").value,$("businessName").value.trim()?`Business: ${$("businessName").value.trim()}`:"",$("requestingParty").value.trim()?`Requested by: ${$("requestingParty").value.trim()}`:"",$("contractReference").value.trim()?`Reference: ${$("contractReference").value.trim()}`:"",mode==="quick"?"Quick check":"Detailed review"].filter(Boolean);
+ $("resultContext").textContent=meta.join(" • ");$("expiryTitle").textContent=date.title;$("expiryText").textContent=date.text;
+ $("comparisonRows").innerHTML="";
+ results.forEach(item=>{
+  const article=document.createElement("article");article.className="comparison-item";
+  const top=document.createElement("div");top.className="comparison-top";
+  const heading=document.createElement("strong");heading.textContent=item.name;
+  const badge=document.createElement("span");badge.className=`status-pill status-${item.status}`;badge.textContent=item.status==="match"?"APPARENT MATCH":item.status==="gap"?"COVERAGE GAP":"NEEDS VERIFICATION";
+  top.append(heading,badge);
+  const details=document.createElement("div");details.className="comparison-details";
+  [["Contract requirement",item.required],["Entered policy information",item.policy]].forEach(([label,value])=>{const block=document.createElement("div"),caption=document.createElement("span"),strong=document.createElement("strong");caption.textContent=label;strong.textContent=value;block.append(caption,strong);details.append(block);});
+  const explanation=document.createElement("p");explanation.className="comparison-explanation";explanation.textContent=item.explanation;
+  article.append(top,details,explanation);$("comparisonRows").append(article);
+ });
+ const steps=[];
+ if(counts.gap)steps.push("Discuss each identified coverage gap with your insurance broker before submitting the certificate or signing the agreement.");
+ if(counts.review)steps.push("Confirm unverified coverage, exemptions and endorsement details against the actual policy documents.");
+ if(date.title.includes("expired")||date.title.includes("not yet")||date.title.includes("approaching")||date.title.includes("verification"))steps.push("Confirm that your policy is active for the entire period required by the contract.");
+ steps.push("Check exclusions, endorsements, insured parties and contract conditions. A certificate alone does not establish these details.");
+ steps.push("Ask the contracting party to clarify ambiguous or unusual insurance requirements.");
+ $("nextSteps").innerHTML="";steps.forEach(s=>{const li=document.createElement("li");li.textContent=s;$("nextSteps").append(li);});
+ $("results").hidden=false;$("results").scrollIntoView({behavior:"smooth",block:"start"});
+ }catch(e){$("errorMessage").textContent=e.message||"Check your entries and try again.";$("errorMessage").hidden=false;}
+}
+function reset(){
+ $("contractType").value="Commercial lease";["businessName","requestingParty","contractReference","policyStart","policyExpiry"].forEach(id=>$(id).value="");
+ $("glLimit").value="1000000";$("glAggregate").value="2000000";$("productsLimit").value="0";$("autoLimit").value="1000000";$("employersLimit").value="500000";$("workersStatus").value="unknown";$("additionalInsured").value="unknown";$("waiverStatus").value="unknown";$("umbrellaLimit").value="0";$("otherLimit").value="0";$("currency").value="USD";
+ document.querySelectorAll(".requirement-enabled").forEach(c=>c.checked=false);
+ const defaults={gl:true,auto:true,workers:true,insured:true};Object.entries(defaults).forEach(([key,value])=>{const row=document.querySelector(`[data-key="${key}"]`);if(row)row.querySelector(".requirement-enabled").checked=value;});
+ document.querySelector('[data-key="gl"] .required-limit').value="1000000";document.querySelector('[data-key="gl"] .required-aggregate').value="2000000";document.querySelector('[data-key="auto"] .required-limit').value="1000000";
+ setMode("quick");$("results").hidden=true;$("errorMessage").hidden=true;
+}
+$("quickMode").addEventListener("click",()=>setMode("quick"));$("detailedMode").addEventListener("click",()=>setMode("detailed"));$("checkCompliance").addEventListener("click",compare);$("reset").addEventListener("click",reset);$("printReport").addEventListener("click",()=>window.print());
 </script>
-
+</Base>
