@@ -1,3 +1,4 @@
+
 ---
 import Posts from "@/components/Posts.astro";
 import Base from "@/layouts/Base.astro";
@@ -57,13 +58,25 @@ const totalPages = Math.ceil(sortedPosts.length / PAGE_SIZE);
   }
 
   .inkglobe-intro {
-    padding-top: 42px !important;
-    padding-bottom: 20px !important;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding-top: 54px !important;
+    padding-bottom: 42px !important;
+    background-color: #eff6f0;
+    background-image:
+      linear-gradient(rgb(24 116 67 / 7%) 1px, transparent 1px),
+      linear-gradient(90deg, rgb(24 116 67 / 7%) 1px, transparent 1px),
+      radial-gradient(ellipse at 50% 0%, rgb(255 255 255 / 88%), transparent 72%);
+    background-size: 34px 34px, 34px 34px, 100% 100%;
+    border-top: 1px solid #e1eee4;
+    border-bottom: 1px solid #d8e7dc;
   }
 
   .inkglobe-intro h1 {
     margin: 0;
     text-align: center;
+    color: #123b2a;
     font-size: clamp(36px, 4.5vw, 52px);
     font-weight: 800;
     line-height: 1.12;
@@ -71,11 +84,13 @@ const totalPages = Math.ceil(sortedPosts.length / PAGE_SIZE);
   }
 
   .inkglobe-guides {
-    padding-top: 20px !important;
+    padding-top: 34px !important;
+    background: linear-gradient(180deg, #fbfdfb 0%, #ffffff 240px);
   }
 
   .inkglobe-guides h2 {
     margin-bottom: 32px;
+    color: #123b2a;
     text-align: left;
     font-size: clamp(23px, 2.4vw, 29px);
     font-weight: 700;
@@ -99,7 +114,8 @@ const totalPages = Math.ceil(sortedPosts.length / PAGE_SIZE);
     }
 
     .inkglobe-intro {
-      padding-top: 30px !important;
+      padding-top: 38px !important;
+      padding-bottom: 32px !important;
     }
   }
 </style>
