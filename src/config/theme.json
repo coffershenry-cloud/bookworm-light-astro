@@ -1,17 +1,18 @@
+
 {
   "colors": {
     "default": {
       "theme_color": {
-        "primary": "#01AD9F",
-        "body": "#fff",
-        "border": "#D5D5D5",
-        "light": "#FAFAFA",
-        "dark": "#152035"
+        "primary": "#187443",
+        "body": "#FBFDFB",
+        "border": "#D8E7DC",
+        "light": "#EFF6F0",
+        "dark": "#123B2A"
       },
       "text_color": {
-        "text": "#747577",
-        "text-dark": "#152035",
-        "text-light": "#a1a5ae"
+        "text": "#526257",
+        "text-dark": "#123B2A",
+        "text-light": "#899A8E"
       }
     }
   },
