@@ -1,3 +1,4 @@
+
 ---
 import Posts from "@/components/Posts.astro";
 import Base from "@/layouts/Base.astro";
@@ -34,7 +35,6 @@ const totalPages = Math.ceil(sortedPosts.length / PAGE_SIZE);
   :root {
     --inkglobe-accent: #91B642;
     --inkglobe-text: #152035;
-    --inkglobe-header-height: 74px;
   }
 
   .container,
@@ -49,33 +49,7 @@ const totalPages = Math.ceil(sortedPosts.length / PAGE_SIZE);
     padding-right: clamp(20px, 4vw, 52px) !important;
   }
 
-  .navbar {
-    flex-wrap: nowrap;
-  }
-
-  .navbar-nav {
-    gap: 2px;
-  }
-
-  .navbar .nav-link {
-    padding: 10px 9px !important;
-    font-size: 15px !important;
-    white-space: nowrap;
-    color: var(--inkglobe-text) !important;
-  }
-
-  .navbar .nav-link:hover {
-    color: var(--inkglobe-text) !important;
-    text-decoration: underline;
-    text-decoration-color: var(--inkglobe-accent);
-    text-decoration-thickness: 3px;
-    text-underline-offset: 5px;
-  }
-
   .inkglobe-intro {
-    position: relative;
-    isolation: isolate;
-    overflow: hidden;
     padding-top: 19px !important;
     padding-bottom: 19px !important;
     background: #FFFFFF !important;
@@ -83,33 +57,7 @@ const totalPages = Math.ceil(sortedPosts.length / PAGE_SIZE);
     border-bottom: 1px solid #E2E8D5;
   }
 
-  .inkglobe-intro::before {
-    content: "";
-    position: absolute;
-    z-index: -1;
-    inset: 0;
-    background-image:
-      linear-gradient(var(--inkglobe-accent) 1.3px, transparent 1.3px),
-      linear-gradient(90deg, var(--inkglobe-accent) 1.3px, transparent 1.3px);
-    background-size: 8px 8px;
-    background-position: center center;
-    opacity: 0.72;
-    -webkit-mask-image: radial-gradient(
-      ellipse 48% 95% at center,
-      #000000 8%,
-      rgb(0 0 0 / 75%) 48%,
-      transparent 100%
-    );
-    mask-image: radial-gradient(
-      ellipse 48% 95% at center,
-      #000000 8%,
-      rgb(0 0 0 / 75%) 48%,
-      transparent 100%
-    );
-  }
-
   .inkglobe-intro h1 {
-    position: relative;
     margin: 0;
     text-align: center;
     color: #111111 !important;
@@ -152,35 +100,9 @@ const totalPages = Math.ceil(sortedPosts.length / PAGE_SIZE);
   }
 
   @media (max-width: 767px) {
-    :root {
-      --inkglobe-header-height: 74px;
-    }
-
-    .navbar {
-      flex-wrap: wrap;
-    }
-
-    .navbar .nav-link {
-      white-space: normal;
-    }
-
     .inkglobe-intro {
       padding-top: 15px !important;
       padding-bottom: 15px !important;
-    }
-
-    .inkglobe-intro::before {
-      background-size: 7px 7px;
-      -webkit-mask-image: radial-gradient(
-        ellipse 68% 90% at center,
-        #000000 5%,
-        transparent 100%
-      );
-      mask-image: radial-gradient(
-        ellipse 68% 90% at center,
-        #000000 5%,
-        transparent 100%
-      );
     }
 
     .inkglobe-guides {
