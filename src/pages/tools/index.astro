@@ -2,181 +2,31 @@
 import Base from "@/layouts/Base.astro";
 
 const tools = [
-  {
-    name: "1099 vs. W-2 True Cost Calculator",
-    slug: "1099-vs-w2-true-cost-calculator",
-    category: "Finance",
-    description: "Compare the real cost of hiring an independent contractor with employing a W-2 worker.",
-    icon: "▦"
-  },
-  {
-    name: "Booth Rental vs. Commission Calculator",
-    slug: "booth-rental-vs-commission-calculator",
-    category: "Finance",
-    description: "Compare booth rental income with commission-based arrangements for beauty professionals.",
-    icon: "%"
-  },
-  {
-    name: "Business Invoice Factoring Calculator",
-    slug: "business-invoice-factoring-calculator",
-    category: "Finance",
-    description: "Estimate the cost of invoice factoring and how much cash your business could receive.",
-    icon: "↗"
-  },
-  {
-    name: "Business Loan Readiness Grader",
-    slug: "business-loan-readiness-grader",
-    category: "Finance",
-    description: "Assess key business and financial factors that lenders may consider before approving a loan.",
-    icon: "✓"
-  },
-  {
-    name: "Business Valuation & SBA Affordability Calculator",
-    slug: "business-valuation-sba-affordability-calculator",
-    category: "Finance",
-    description: "Estimate business value and assess whether a potential acquisition may fit your financing capacity.",
-    icon: "$"
-  },
-  {
-    name: "Ecommerce Landed Cost & Tariffs Calculator",
-    slug: "ecommerce-landed-cost-calculator",
-    category: "Finance",
-    description: "Estimate the full cost of importing products, including shipping, duties and tariffs.",
-    icon: "▤"
-  },
-  {
-    name: "Freelancer Pricing Calculator",
-    slug: "freelancer-pricing-calculator",
-    category: "Finance",
-    description: "Calculate a sustainable freelance rate based on expenses, working hours and income goals.",
-    icon: "$"
-  },
-  {
-    name: "Independent Contractor Agreement Builder",
-    slug: "independent-contractor-agreement-builder",
-    category: "Finance",
-    description: "Prepare a basic independent contractor agreement using the details of your working arrangement.",
-    icon: "▧"
-  },
-  {
-    name: "Invoice & Quote Generator",
-    slug: "invoice-quote-generator",
-    category: "Finance",
-    description: "Create a clear business invoice or quote with services, quantities and payment details.",
-    icon: "▤"
-  },
-  {
-    name: "LLC vs. S-Corp Tax Savings Calculator",
-    slug: "llc-vs-s-corp-tax-savings-calculator",
-    category: "Finance",
-    description: "Compare estimated tax outcomes for an LLC and an S corporation using your business figures.",
-    icon: "%"
-  },
-  {
-    name: "MCA Debt Stacking Simulator",
-    slug: "mca-debt-stacking-simulator",
-    category: "Finance",
-    description: "Model how multiple merchant cash advances can affect business cash flow and repayment obligations.",
-    icon: "▥"
-  },
-  {
-    name: "Merchant Statement Audit Calculator",
-    slug: "merchant-statement-audit-calculator",
-    category: "Finance",
-    description: "Review payment processing charges and estimate the effective cost of accepting card payments.",
-    icon: "▦"
-  },
-  {
-    name: "Payroll Burden & Employee Cost Calculator",
-    slug: "payroll-burden-calculator",
-    category: "Finance",
-    description: "Estimate the full cost of an employee, including wages, payroll taxes and benefits.",
-    icon: "$"
-  },
-  {
-    name: "Profit First Allocation Calculator",
-    slug: "profit-first-allocation-calculator",
-    category: "Finance",
-    description: "Allocate business revenue across profit, owner's pay, taxes and operating expenses.",
-    icon: "%"
-  },
-  {
-    name: "Quarterly Estimated Tax Calculator",
-    slug: "quarterly-estimated-tax-calculator",
-    category: "Finance",
-    description: "Estimate quarterly tax payments based on projected business income and tax obligations.",
-    icon: "$"
-  },
-  {
-    name: "Section 179 & Bonus Depreciation Calculator",
-    slug: "section-179-bonus-depreciation-calculator",
-    category: "Finance",
-    description: "Estimate potential first-year deductions for qualifying business equipment purchases.",
-    icon: "▦"
-  },
-  {
-    name: "Service Business Hourly Rate Calculator",
-    slug: "service-business-hourly-rate-calculator",
-    category: "Finance",
-    description: "Work out an hourly rate that accounts for labour, overhead, expenses and desired profit.",
-    icon: "$"
-  },
-  {
-    name: "Service Business Job Margin Calculator",
-    slug: "service-business-job-margin-calculator",
-    category: "Finance",
-    description: "Calculate the gross margin on a service job using labour, materials and other direct costs.",
-    icon: "%"
-  },
-  {
-    name: "Small Business Cash Flow Runway Calculator",
-    slug: "small-business-cash-flow-runway-calculator",
-    category: "Finance",
-    description: "Estimate how long available business cash can cover expenses at your current spending rate.",
-    icon: "↗"
-  },
-  {
-    name: "Commercial Lease NNN Monthly Rent Calculator",
-    slug: "commercial-lease-nnn-true-monthly-rent-calculator",
-    category: "Finance",
-    description: "Estimate the monthly cost of a commercial triple-net lease, including additional charges.",
-    icon: "▤"
-  },
-  {
-    name: "Certificate of Insurance Request Generator",
-    slug: "coi-request-generator",
-    category: "Insurance",
-    description: "Prepare a certificate of insurance request with the relevant holder and coverage details.",
-    icon: "▧"
-  },
-  {
-    name: "Contract & Lease Insurance Compliance Checker",
-    slug: "contract-lease-insurance-compliance-checker",
-    category: "Insurance",
-    description: "Review common insurance requirements in business contracts and commercial leases.",
-    icon: "✓"
-  },
-  {
-    name: "Workers' Compensation Premium Audit Calculator",
-    slug: "workers-compensation-premium-audit-calculator",
-    category: "Insurance",
-    description: "Estimate workers' compensation premium adjustments using payroll and classification details.",
-    icon: "%"
-  },
-  {
-    name: "Payroll Software Migration Timeline Generator",
-    slug: "payroll-software-migration-timeline-generator",
-    category: "Software",
-    description: "Build a practical timeline for moving payroll data and processes to a new platform.",
-    icon: "↗"
-  },
-  {
-    name: "POS Total Cost of Ownership Builder",
-    slug: "pos-total-cost-of-ownership-builder",
-    category: "Software",
-    description: "Compare the full cost of a point-of-sale system, including hardware, software and processing fees.",
-    icon: "$"
-  }
+  { name: "1099 vs. W-2 True Cost Calculator", slug: "1099-vs-w2-true-cost-calculator", category: "Finance", description: "Compare the real cost of hiring an independent contractor with employing a W-2 worker." },
+  { name: "Booth Rental vs. Commission Calculator", slug: "booth-rental-vs-commission-calculator", category: "Finance", description: "Compare booth rental income with commission-based arrangements for beauty professionals." },
+  { name: "Business Invoice Factoring Calculator", slug: "business-invoice-factoring-calculator", category: "Finance", description: "Estimate the cost of invoice factoring and how much cash your business could receive." },
+  { name: "Business Loan Readiness Grader", slug: "business-loan-readiness-grader", category: "Finance", description: "Assess key business and financial factors that lenders may consider before approving a loan." },
+  { name: "Business Valuation & SBA Affordability Calculator", slug: "business-valuation-sba-affordability-calculator", category: "Finance", description: "Estimate business value and assess whether a potential acquisition may fit your financing capacity." },
+  { name: "Ecommerce Landed Cost & Tariffs Calculator", slug: "ecommerce-landed-cost-calculator", category: "Finance", description: "Estimate the full cost of importing products, including shipping, duties and tariffs." },
+  { name: "Freelancer Pricing Calculator", slug: "freelancer-pricing-calculator", category: "Finance", description: "Calculate a sustainable freelance rate based on expenses, working hours and income goals." },
+  { name: "Independent Contractor Agreement Builder", slug: "independent-contractor-agreement-builder", category: "Finance", description: "Prepare a basic independent contractor agreement using the details of your working arrangement." },
+  { name: "Invoice & Quote Generator", slug: "invoice-quote-generator", category: "Finance", description: "Create a clear business invoice or quote with services, quantities and payment details." },
+  { name: "LLC vs. S-Corp Tax Savings Calculator", slug: "llc-vs-s-corp-tax-savings-calculator", category: "Finance", description: "Compare estimated tax outcomes for an LLC and an S corporation using your business figures." },
+  { name: "MCA Debt Stacking Simulator", slug: "mca-debt-stacking-simulator", category: "Finance", description: "Model how multiple merchant cash advances can affect business cash flow and repayment obligations." },
+  { name: "Merchant Statement Audit Calculator", slug: "merchant-statement-audit-calculator", category: "Finance", description: "Review payment processing charges and estimate the effective cost of accepting card payments." },
+  { name: "Payroll Burden & Employee Cost Calculator", slug: "payroll-burden-calculator", category: "Finance", description: "Estimate the full cost of an employee, including wages, payroll taxes and benefits." },
+  { name: "Profit First Allocation Calculator", slug: "profit-first-allocation-calculator", category: "Finance", description: "Allocate business revenue across profit, owner's pay, taxes and operating expenses." },
+  { name: "Quarterly Estimated Tax Calculator", slug: "quarterly-estimated-tax-calculator", category: "Finance", description: "Estimate quarterly tax payments based on projected business income and tax obligations." },
+  { name: "Section 179 & Bonus Depreciation Calculator", slug: "section-179-bonus-depreciation-calculator", category: "Finance", description: "Estimate potential first-year deductions for qualifying business equipment purchases." },
+  { name: "Service Business Hourly Rate Calculator", slug: "service-business-hourly-rate-calculator", category: "Finance", description: "Work out an hourly rate that accounts for labour, overhead, expenses and desired profit." },
+  { name: "Service Business Job Margin Calculator", slug: "service-business-job-margin-calculator", category: "Finance", description: "Calculate the gross margin on a service job using labour, materials and other direct costs." },
+  { name: "Small Business Cash Flow Runway Calculator", slug: "small-business-cash-flow-runway-calculator", category: "Finance", description: "Estimate how long available business cash can cover expenses at your current spending rate." },
+  { name: "Commercial Lease NNN Monthly Rent Calculator", slug: "commercial-lease-nnn-true-monthly-rent-calculator", category: "Finance", description: "Estimate the monthly cost of a commercial triple-net lease, including additional charges." },
+  { name: "Certificate of Insurance Request Generator", slug: "coi-request-generator", category: "Insurance", description: "Prepare a certificate of insurance request with the relevant holder and coverage details." },
+  { name: "Contract & Lease Insurance Compliance Checker", slug: "contract-lease-insurance-compliance-checker", category: "Insurance", description: "Review common insurance requirements in business contracts and commercial leases." },
+  { name: "Workers' Compensation Premium Audit Calculator", slug: "workers-compensation-premium-audit-calculator", category: "Insurance", description: "Estimate workers' compensation premium adjustments using payroll and classification details." },
+  { name: "Payroll Software Migration Timeline Generator", slug: "payroll-software-migration-timeline-generator", category: "Software", description: "Build a practical timeline for moving payroll data and processes to a new platform." },
+  { name: "POS Total Cost of Ownership Builder", slug: "pos-total-cost-of-ownership-builder", category: "Software", description: "Compare the full cost of a point-of-sale system, including hardware, software and processing fees." }
 ];
 
 const categories = ["All Tools", "Finance", "Insurance", "Software"];
@@ -201,7 +51,8 @@ const itemListSchema = {
 
   <main class="tools-page">
     <section class="tools-hero">
-      <div class="tools-container">
+      <div class="tools-hero-pattern" aria-hidden="true"></div>
+      <div class="tools-container tools-hero-content">
         <p class="hero-eyebrow">INKGLOBE TOOLS</p>
         <h1>Practical Tools for Small Businesses</h1>
         <p class="hero-description">
@@ -222,7 +73,7 @@ const itemListSchema = {
 
         <div class="tools-controls">
           <label class="search-box">
-            <span aria-hidden="true">⌕</span>
+            <span class="search-square" aria-hidden="true"></span>
             <input
               id="tool-search"
               type="search"
@@ -239,6 +90,7 @@ const itemListSchema = {
                 data-category={category}
                 aria-pressed={category === "All Tools" ? "true" : "false"}
               >
+                <span class="filter-square" aria-hidden="true"></span>
                 {category}
               </button>
             ))}
@@ -257,7 +109,12 @@ const itemListSchema = {
               data-search={`${tool.name} ${tool.category} ${tool.description}`.toLowerCase()}
             >
               <div class="tool-card-top">
-                <span class="tool-icon" aria-hidden="true">{tool.icon}</span>
+                <span class="tool-icon" aria-hidden="true">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </span>
                 <span class="tool-category">{tool.category}</span>
               </div>
 
@@ -265,7 +122,7 @@ const itemListSchema = {
               <p>{tool.description}</p>
 
               <a href={`/tools/${tool.slug}/`} class="tool-link">
-                Open tool <span aria-hidden="true">→</span>
+                Open tool
               </a>
             </article>
           ))}
@@ -280,13 +137,19 @@ const itemListSchema = {
 
     <section class="tools-bottom">
       <div class="tools-container">
+        <div class="bottom-square-pattern" aria-hidden="true">
+          <span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span>
+          <span></span><span></span><span></span><span></span>
+        </div>
+
         <h2>Make more informed business decisions</h2>
         <p>
           Explore practical guidance and resources designed to help small businesses manage their finances,
           insurance and software decisions.
         </p>
         <a href="/categories/finance/" class="tools-bottom-link">
-          Explore business finance guides <span aria-hidden="true">→</span>
+          Explore business finance guides
         </a>
       </div>
     </section>
@@ -295,8 +158,9 @@ const itemListSchema = {
 
 <style>
   .tools-page {
-    --inkglobe-lemon: #C7F36B;
-    color: #172033;
+    --inkglobe-accent: #A8C95A;
+    --inkglobe-text: #172033;
+    color: var(--inkglobe-text);
     background: #FFFFFF;
   }
 
@@ -307,26 +171,61 @@ const itemListSchema = {
     padding: 0 28px;
   }
 
-  /* Solid lemon-green banner */
+  /* Small square pattern clustered behind the heading, fading horizontally */
   .tools-hero {
-    padding: 46px 0;
-    background: #C7F36B;
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    padding: 42px 0;
+    background: #FFFFFF;
+    border-top: 1px solid #F0F1EC;
+    border-bottom: 1px solid #F0F1EC;
     text-align: center;
   }
 
+  .tools-hero-pattern {
+    position: absolute;
+    z-index: -1;
+    inset: 0;
+    background-image:
+      linear-gradient(var(--inkglobe-accent) 1px, transparent 1px),
+      linear-gradient(90deg, var(--inkglobe-accent) 1px, transparent 1px);
+    background-size: 8px 8px;
+    background-position: center center;
+    opacity: 0.55;
+    -webkit-mask-image: radial-gradient(
+      ellipse 48% 95% at center,
+      #000000 8%,
+      rgb(0 0 0 / 75%) 48%,
+      transparent 100%
+    );
+    mask-image: radial-gradient(
+      ellipse 48% 95% at center,
+      #000000 8%,
+      rgb(0 0 0 / 75%) 48%,
+      transparent 100%
+    );
+  }
+
+  .tools-hero-content {
+    position: relative;
+  }
+
   .hero-eyebrow {
-    margin: 0 0 12px;
-    color: #172033;
-    font-size: 12px;
+    display: table;
+    margin: 0 auto 10px;
+    padding: 3px 8px;
+    background: #FFFFFF;
+    color: #475467;
+    font-size: 11px;
     font-weight: 800;
     letter-spacing: 2px;
   }
 
   .tools-hero h1 {
-    max-width: 800px;
     margin: 0 auto;
     color: #111111;
-    font-size: clamp(29px, 4vw, 42px);
+    font-size: clamp(28px, 4vw, 40px);
     font-weight: 800;
     line-height: 1.2;
     letter-spacing: -0.8px;
@@ -334,14 +233,16 @@ const itemListSchema = {
 
   .hero-description {
     max-width: 650px;
-    margin: 14px auto 0;
-    color: #172033;
-    font-size: 16px;
+    margin: 12px auto 0;
+    padding: 2px 8px;
+    background: #FFFFFF;
+    color: #667085;
+    font-size: 15px;
     line-height: 1.7;
   }
 
   .tools-section {
-    padding: 52px 0 64px;
+    padding: 48px 0 60px;
     background: #FFFFFF;
   }
 
@@ -350,13 +251,13 @@ const itemListSchema = {
     align-items: flex-end;
     justify-content: space-between;
     gap: 20px;
-    margin-bottom: 28px;
+    margin-bottom: 26px;
   }
 
   .tools-heading h2 {
     margin: 0 0 7px;
-    color: #172033;
-    font-size: 28px;
+    color: var(--inkglobe-text);
+    font-size: 27px;
     font-weight: 800;
   }
 
@@ -368,11 +269,11 @@ const itemListSchema = {
 
   .tools-total {
     flex-shrink: 0;
-    padding: 7px 13px;
-    border: 1px solid #C7F36B;
+    padding: 6px 12px;
+    border: 1px solid var(--inkglobe-accent);
     border-radius: 20px;
-    background: #C7F36B;
-    color: #172033;
+    background: #FFFFFF;
+    color: var(--inkglobe-text);
     font-size: 13px;
     font-weight: 700;
   }
@@ -383,25 +284,27 @@ const itemListSchema = {
     justify-content: space-between;
     flex-wrap: wrap;
     gap: 16px;
-    margin-bottom: 20px;
+    margin-bottom: 18px;
   }
 
   .search-box {
     display: flex;
     align-items: center;
-    gap: 10px;
+    gap: 11px;
     width: min(100%, 340px);
-    min-height: 46px;
-    padding: 0 14px;
+    min-height: 44px;
+    padding: 0 13px;
     border: 1px solid #D7DCE2;
-    border-radius: 8px;
+    border-radius: 7px;
     background: #FFFFFF;
   }
 
-  .search-box span {
-    color: #172033;
-    font-size: 23px;
-    line-height: 1;
+  .search-square {
+    width: 10px;
+    height: 10px;
+    flex: 0 0 10px;
+    border: 1px solid var(--inkglobe-accent);
+    border-radius: 1px;
   }
 
   .search-box input {
@@ -409,14 +312,14 @@ const itemListSchema = {
     border: 0;
     outline: 0;
     background: transparent;
-    color: #172033;
+    color: var(--inkglobe-text);
     font: inherit;
     font-size: 14px;
   }
 
   .search-box:focus-within {
-    border-color: #C7F36B;
-    outline: 2px solid #C7F36B;
+    border-color: var(--inkglobe-accent);
+    outline: 2px solid var(--inkglobe-accent);
     outline-offset: 1px;
   }
 
@@ -427,9 +330,12 @@ const itemListSchema = {
   }
 
   .category-filter {
-    padding: 9px 15px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
     border: 1px solid #D7DCE2;
-    border-radius: 7px;
+    border-radius: 6px;
     background: #FFFFFF;
     color: #344054;
     cursor: pointer;
@@ -438,15 +344,28 @@ const itemListSchema = {
     font-weight: 700;
   }
 
+  .filter-square {
+    width: 10px;
+    height: 10px;
+    flex: 0 0 10px;
+    border: 1px solid var(--inkglobe-accent);
+    border-radius: 1px;
+    background: #FFFFFF;
+  }
+
   .category-filter:hover,
   .category-filter.active {
-    border-color: #C7F36B;
-    background: #C7F36B;
-    color: #172033;
+    border-color: var(--inkglobe-accent);
+    background: #FFFFFF;
+    color: var(--inkglobe-text);
+  }
+
+  .category-filter.active .filter-square {
+    background: var(--inkglobe-accent);
   }
 
   .results-count {
-    margin: 0 0 18px;
+    margin: 0 0 17px;
     color: #667085;
     font-size: 13px;
   }
@@ -454,16 +373,16 @@ const itemListSchema = {
   .tools-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 20px;
+    gap: 18px;
   }
 
   .tool-card {
     display: flex;
     flex-direction: column;
-    min-height: 238px;
-    padding: 22px;
+    min-height: 230px;
+    padding: 21px;
     border: 1px solid #E2E5E9;
-    border-radius: 10px;
+    border-radius: 9px;
     background: #FFFFFF;
   }
 
@@ -472,71 +391,85 @@ const itemListSchema = {
     align-items: center;
     justify-content: space-between;
     gap: 12px;
-    margin-bottom: 17px;
+    margin-bottom: 16px;
   }
 
+  /* Minimal geometric square icon, built entirely with CSS */
   .tool-icon {
-    display: inline-flex;
-    align-items: center;
+    display: grid;
+    grid-template-columns: repeat(2, 6px);
+    grid-template-rows: repeat(2, 6px);
+    gap: 3px;
+    align-content: center;
     justify-content: center;
-    width: 43px;
-    height: 43px;
-    border-radius: 8px;
-    background: #C7F36B;
-    color: #172033;
-    font-size: 22px;
-    font-weight: 800;
+    width: 36px;
+    height: 36px;
+    border: 1px solid var(--inkglobe-accent);
+    border-radius: 6px;
+    background: #FFFFFF;
+  }
+
+  .tool-icon span {
+    width: 6px;
+    height: 6px;
+    border: 1px solid var(--inkglobe-accent);
+    background: var(--inkglobe-accent);
+    border-radius: 1px;
+  }
+
+  .tool-icon span:nth-child(2),
+  .tool-icon span:nth-child(3) {
+    background: #FFFFFF;
   }
 
   .tool-category {
-    color: #172033;
+    color: #667085;
     font-size: 12px;
     font-weight: 800;
   }
 
   .tool-card h3 {
     margin: 0 0 9px;
-    color: #172033;
+    color: var(--inkglobe-text);
     font-size: 17px;
     font-weight: 800;
     line-height: 1.4;
   }
 
   .tool-card p {
-    margin: 0 0 20px;
+    margin: 0 0 18px;
     color: #667085;
     font-size: 14px;
     line-height: 1.65;
   }
 
   .tool-link {
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
+    display: inline-block;
+    width: fit-content;
     margin-top: auto;
-    color: #172033;
+    color: var(--inkglobe-text);
     font-size: 14px;
     font-weight: 800;
     text-decoration: underline;
-    text-decoration-color: #C7F36B;
-    text-decoration-thickness: 3px;
+    text-decoration-color: var(--inkglobe-accent);
+    text-decoration-thickness: 2px;
     text-underline-offset: 4px;
   }
 
   .tool-link:hover {
-    color: #172033;
+    color: var(--inkglobe-text);
   }
 
   .no-results {
-    padding: 40px 20px;
+    padding: 38px 20px;
     border: 1px solid #E2E5E9;
-    border-radius: 10px;
+    border-radius: 9px;
     text-align: center;
   }
 
   .no-results h3 {
     margin: 0 0 8px;
-    color: #172033;
+    color: var(--inkglobe-text);
   }
 
   .no-results p {
@@ -545,22 +478,42 @@ const itemListSchema = {
   }
 
   .tools-bottom {
-    padding: 48px 0;
+    padding: 38px 0 42px;
     background: #FFFFFF;
-    border-top: 1px solid #E2E5E9;
+    border-top: 1px solid #F0F1EC;
     text-align: center;
   }
 
+  .bottom-square-pattern {
+    display: grid;
+    grid-template-columns: repeat(4, 7px);
+    gap: 4px;
+    justify-content: center;
+    margin: 0 auto 17px;
+  }
+
+  .bottom-square-pattern span {
+    width: 7px;
+    height: 7px;
+    border: 1px solid var(--inkglobe-accent);
+    border-radius: 1px;
+  }
+
+  .bottom-square-pattern span:nth-child(4n + 1),
+  .bottom-square-pattern span:nth-child(4n + 4) {
+    background: var(--inkglobe-accent);
+  }
+
   .tools-bottom h2 {
-    margin: 0 0 12px;
-    color: #172033;
-    font-size: clamp(23px, 3vw, 30px);
+    margin: 0 0 10px;
+    color: var(--inkglobe-text);
+    font-size: clamp(22px, 3vw, 29px);
     font-weight: 800;
   }
 
   .tools-bottom p {
     max-width: 700px;
-    margin: 0 auto 20px;
+    margin: 0 auto 18px;
     color: #667085;
     font-size: 15px;
     line-height: 1.7;
@@ -568,18 +521,19 @@ const itemListSchema = {
 
   .tools-bottom-link {
     display: inline-block;
-    padding: 10px 16px;
-    border: 1px solid #C7F36B;
-    border-radius: 7px;
-    background: #C7F36B;
-    color: #172033;
+    padding: 9px 15px;
+    border: 1px solid var(--inkglobe-accent);
+    border-radius: 6px;
+    background: #FFFFFF;
+    color: var(--inkglobe-text);
     font-size: 14px;
     font-weight: 800;
     text-decoration: none;
   }
 
   .tools-bottom-link:hover {
-    color: #172033;
+    background: var(--inkglobe-accent);
+    color: var(--inkglobe-text);
   }
 
   @media (max-width: 900px) {
@@ -599,17 +553,31 @@ const itemListSchema = {
     }
 
     .tools-hero {
-      padding: 34px 0;
+      padding: 32px 0;
+    }
+
+    .tools-hero-pattern {
+      background-size: 7px 7px;
+      -webkit-mask-image: radial-gradient(
+        ellipse 68% 90% at center,
+        #000000 5%,
+        transparent 100%
+      );
+      mask-image: radial-gradient(
+        ellipse 68% 90% at center,
+        #000000 5%,
+        transparent 100%
+      );
     }
 
     .tools-section {
-      padding: 36px 0 44px;
+      padding: 34px 0 42px;
     }
 
     .tools-heading {
       align-items: flex-start;
       flex-direction: column;
-      gap: 12px;
+      gap: 11px;
     }
 
     .tools-heading h2 {
@@ -622,7 +590,7 @@ const itemListSchema = {
 
     .tools-grid {
       grid-template-columns: 1fr;
-      gap: 14px;
+      gap: 13px;
     }
 
     .tool-card {
@@ -630,7 +598,7 @@ const itemListSchema = {
     }
 
     .tools-bottom {
-      padding: 38px 0;
+      padding: 32px 0 36px;
     }
   }
 </style>
