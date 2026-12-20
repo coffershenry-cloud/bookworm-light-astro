@@ -1,0 +1,122 @@
+
+---
+import Base from "@/layouts/Base.astro";
+const pageTitle = "Profit First Allocation Calculator | InkGlobe";
+const pageDescription = "Allocate small-business revenue between profit, owner's compensation, tax reserves and operating expenses with this free Profit First calculator.";
+---
+<Base title={pageTitle} meta_title={pageTitle} description={pageDescription}>
+<div class="tool">
+<header class="hero"><div class="hero-inner"><div class="brand">Made for Small Businesses</div><h1>Profit First Allocation Calculator</h1><p class="intro">See how much of your business revenue to allocate to profit, owner's compensation, taxes and operating expenses using your own target percentages.</p></div></header>
+<section class="calculator">
+<div class="topline"><div><h2>Calculate your revenue allocations</h2><p>Enter your revenue, direct costs and allocation targets.</p></div><div class="currency"><label for="currency">Currency</label><select id="currency"><option value="USD">USD ($)</option><option value="GBP">GBP (£)</option><option value="CAD">CAD ($)</option><option value="AUD">AUD ($)</option></select></div></div>
+<div class="layout">
+<div class="inputs">
+<section class="group"><h3><span>01</span> Business revenue</h3>
+<div class="field"><label for="revenue">Monthly revenue received</label><div class="input-wrap"><b class="symbol">$</b><input id="revenue" type="number" min="0" value="30000"></div></div>
+<div class="field"><label for="materials">Direct materials and pass-through costs</label><div class="input-wrap"><b class="symbol">$</b><input id="materials" type="number" min="0" value="6000"></div><small>Examples include materials purchased for customer jobs, subcontracted production costs and other direct pass-through expenses. Avoid deducting the same expense twice.</small></div>
+<div class="field"><label for="months">Planning period</label><select id="months"><option value="1">Monthly</option><option value="3">Quarterly</option><option value="12" selected>Annual projection</option></select><small>Monthly inputs are projected across the selected period.</small></div>
+</section>
+<section class="group"><h3><span>02</span> Allocation percentages</h3>
+<p class="section-note">Set the percentage of real revenue assigned to each account. All four percentages must total 100%.</p>
+<div class="field"><div class="range-heading"><label for="profitPct">Profit allocation</label><strong id="profitPctValue">5%</strong></div><input id="profitPct" class="range" type="range" min="0" max="100" step="1" value="5"></div>
+<div class="field"><div class="range-heading"><label for="ownerPct">Owner's compensation</label><strong id="ownerPctValue">50%</strong></div><input id="ownerPct" class="range" type="range" min="0" max="100" step="1" value="50"></div>
+<div class="field"><div class="range-heading"><label for="taxPct">Tax reserve</label><strong id="taxPctValue">15%</strong></div><input id="taxPct" class="range" type="range" min="0" max="100" step="1" value="15"></div>
+<div class="field"><div class="range-heading"><label for="opexPct">Operating expenses</label><strong id="opexPctValue">30%</strong></div><input id="opexPct" class="range" type="range" min="0" max="100" step="1" value="30"></div>
+<div class="allocation-total"><span>Total allocation</span><strong id="allocationTotal">100%</strong></div>
+</section>
+<section class="group"><h3><span>03</span> Compare with current spending</h3>
+<div class="field"><label for="currentOpex">Current monthly operating expenses</label><div class="input-wrap"><b class="symbol">$</b><input id="currentOpex" type="number" min="0" value="8500"></div><small>Enter your current monthly operating expense total to compare it with the planned allocation.</small></div>
+</section>
+<button type="button" id="resetButton" class="reset">Reset calculator</button>
+</div>
+<aside class="results" aria-live="polite">
+<div class="result-heading">YOUR RESULTS</div>
+<div class="main-result"><p>Real revenue available for allocation</p><strong id="realRevenue">$-</strong><small>Revenue after the direct costs entered above.</small></div>
+<div class="allocation-card">
+<div class="allocation-heading"><span>Profit</span><strong id="profitAmount">$-</strong></div><div class="bar"><span id="profitBar"></span></div><small id="profitLabel">5% allocation</small>
+<div class="allocation-heading"><span>Owner's compensation</span><strong id="ownerAmount">$-</strong></div><div class="bar"><span id="ownerBar"></span></div><small id="ownerLabel">50% allocation</small>
+<div class="allocation-heading"><span>Tax reserve</span><strong id="taxAmount">$-</strong></div><div class="bar"><span id="taxBar"></span></div><small id="taxLabel">15% allocation</small>
+<div class="allocation-heading"><span>Operating expenses</span><strong id="opexAmount">$-</strong></div><div class="bar"><span id="opexBar"></span></div><small id="opexLabel">30% allocation</small>
+</div>
+<div class="result-line"><div><span>Total allocated</span></div><strong id="totalAllocated">$-</strong></div>
+<div class="result-line"><div><span>Operating expense budget</span><small>Planned allocation for the selected period</small></div><strong id="opexBudget">$-</strong></div>
+<div class="result-line"><div><span>Current operating expenses</span><small>Compared over the selected period</small></div><strong id="currentOpexResult">$-</strong></div>
+<div class="result-line"><div><span>Operating expense difference</span><small>Budget minus current expenses</small></div><strong id="opexDifference">$-</strong></div>
+<p id="statusMessage" class="status"></p>
+<p id="errorMessage" class="error" role="alert" hidden></p>
+<p class="disclaimer">This is a cash-allocation planning tool, not a tax calculation or accounting statement. Tax reserves are not a substitute for a tax estimate.</p>
+</aside>
+</div>
+</section>
+<section class="guide">
+<h2>How the Profit First calculator works</h2>
+<p class="guide-intro">Profit First is a cash-management approach that assigns business receipts to different purposes. This calculator uses your own allocation percentages to show how available revenue could be divided.</p>
+<div class="guide-grid">
+<div><b>01</b><h3>Enter revenue</h3><p>Start with the money received by the business during a typical month.</p></div>
+<div><b>02</b><h3>Remove direct costs</h3><p>Subtract materials and other qualifying direct pass-through costs to estimate real revenue.</p></div>
+<div><b>03</b><h3>Set allocation targets</h3><p>Choose percentages for profit, owner compensation, taxes and operating expenses.</p></div>
+<div><b>04</b><h3>Review the accounts</h3><p>See the planned dollar amount for each allocation and compare the operating budget with current spending.</p></div>
+</div>
+<div class="guide-note">
+<h3>What is real revenue?</h3>
+<p>In the Profit First framework, real revenue is generally the money left after subtracting direct materials and other direct costs that pass through the business. The exact treatment of direct costs depends on the business model. Do not subtract ordinary operating expenses twice.</p>
+<h3>What are the four main allocations?</h3>
+<p>Profit is the amount reserved for business profit. Owner's compensation is the amount allocated to pay the owner. The tax reserve is money set aside for anticipated tax obligations. Operating expenses cover the remaining costs of running the business.</p>
+<h3>What percentages should a small business use?</h3>
+<p>There is no single allocation percentage that works for every business. A new business with high operating costs may need a different allocation from an established business with strong margins. Start with actual cash flow, tax obligations, payroll needs and operating expenses, then adjust targets gradually.</p>
+<h3>Does the tax allocation calculate what I owe?</h3>
+<p>No. The tax allocation is a cash reserve based on the percentage you enter. Your actual tax liability depends on taxable income, business structure, deductions, credits, location and other tax rules. Use a separate tax projection to estimate what the business or owner owes.</p>
+<h3>How often should allocations be made?</h3>
+<p>Many businesses use a regular allocation schedule based on money received. Consistency matters more than treating the percentages as a substitute for bookkeeping. Reconcile accounts, monitor cash requirements and adjust allocations when the business changes.</p>
+</div>
+</section>
+</div>
+</Base>
+<style>
+.tool{--green:#527b43;--deep:#263d2b;--pale:#f0f5e8;--line:#e3e9df;color:#17231b;background:#fff;font-family:Inter,ui-sans-serif,system-ui,sans-serif}.tool *{box-sizing:border-box}.hero{background:linear-gradient(115deg,#f1f6d9,#e8f0c9);padding:34px 28px 38px;border-bottom:1px solid #dfe8c9}.hero-inner,.calculator,.guide{width:min(1240px,100%);margin:auto}.brand{text-align:center;font-size:clamp(25px,3vw,34px);font-weight:850;letter-spacing:-.04em;color:#314b2e;margin:0 0 30px}.hero h1{font-size:clamp(30px,4vw,43px);line-height:1.13;letter-spacing:-.035em;margin:0 0 10px;color:#1d3020}.intro{max-width:760px;color:#485b43;line-height:1.65;margin:0}.calculator{padding:38px 28px 48px}.topline{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:24px}.topline h2,.guide h2{font-size:clamp(23px,2.5vw,28px);margin:0 0 7px;font-weight:800}.topline p{margin:0;color:#5f6e63;font-size:14px}.currency{width:145px;flex:0 0 145px}.currency label,.field label{display:block;margin-bottom:8px;font-size:13px;font-weight:750;color:#26382c}.currency select,.field select{width:100%;height:46px;border:1px solid #d5dfd7;border-radius:7px;background:#fff;padding:0 12px}.layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(340px,.9fr);gap:24px;align-items:start}.inputs{padding:25px;border:1px solid var(--line);border-radius:10px}.group+.group{margin-top:26px;padding-top:24px;border-top:1px solid var(--line)}.group h3{display:flex;align-items:center;gap:11px;margin:0 0 17px;font-size:17px}.group h3 span{display:grid;place-items:center;width:29px;height:29px;border-radius:6px;background:var(--pale);color:var(--green);font-size:12px}.field{margin-top:17px}.field small{display:block;margin-top:7px;color:#5f6e63;font-size:12px;line-height:1.55}.section-note{font-size:13px;color:#536458;line-height:1.6}.input-wrap{display:flex;align-items:center;min-height:46px;border:1px solid #d5dfd7;border-radius:7px;overflow:hidden}.input-wrap:focus-within{border-color:var(--green);box-shadow:0 0 0 3px #527b4318}.input-wrap input{width:100%;min-width:0;height:44px;padding:0 12px;border:0;outline:0;font:inherit;font-weight:650}.symbol{height:44px;display:grid;place-items:center;padding:0 12px;border-right:1px solid var(--line);background:#f6f9f6;color:#536458;font-size:13px}.range-heading{display:flex;justify-content:space-between;align-items:center}.range-heading strong{color:var(--green);font-size:15px}.range{width:100%;margin:10px 0 0;accent-color:var(--green)}.allocation-total{display:flex;justify-content:space-between;margin-top:20px;padding:14px;background:var(--pale);border-radius:7px;font-size:14px;font-weight:750}.allocation-total strong{color:var(--green)}.reset{margin-top:24px;border:0;background:none;color:#536458;font-weight:750;cursor:pointer}.results{position:sticky;top:18px;padding:25px;border-radius:10px;background:#263d2b;color:#fff}.result-heading{font-size:12px;font-weight:800;letter-spacing:.1em;color:#e6eee2}.main-result{margin-top:19px;padding:21px;border:1px solid #637a60;border-radius:8px;background:#344e36}.main-result p{margin:0;font-size:14px}.main-result strong{display:block;margin:8px 0;color:#e0efbd;font-size:clamp(34px,4vw,46px);overflow-wrap:anywhere}.main-result small{color:#e6eee2;font-size:12px}.allocation-card{margin-top:18px;padding:17px;border-radius:8px;background:#344e36}.allocation-heading{display:flex;justify-content:space-between;gap:10px;margin-top:14px;font-size:13px}.allocation-heading strong{text-align:right;color:#e0efbd}.bar{height:7px;margin-top:8px;background:#60735f;border-radius:10px;overflow:hidden}.bar span{display:block;height:100%;width:0;background:#d9e9b7;border-radius:10px}.allocation-card>small{display:block;margin-top:5px;color:#dce6d8;font-size:11px}.result-line{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:15px 0;border-bottom:1px solid #526653}.result-line span{font-size:13px}.result-line small{display:block;margin-top:4px;color:#dce6d8;font-size:11px}.result-line strong{text-align:right;font-size:14px;overflow-wrap:anywhere}.status{margin:15px 0 0;padding:11px;border-radius:6px;background:#344e36;color:#e5edda;font-size:12px;line-height:1.6}.disclaimer{font-size:11px;line-height:1.6;color:#dce6d8;margin:15px 0 0}.error{padding:11px;background:#7c302b;border-radius:6px;color:#fff;font-size:13px}.guide{padding:0 28px 48px}.guide-intro{max-width:850px;color:#536458;font-size:14px;line-height:1.7}.guide-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.guide-grid>div{padding:18px;border:1px solid var(--line);border-radius:8px}.guide-grid b{color:var(--green);font-size:12px}.guide-grid h3{font-size:15px;margin:11px 0 7px}.guide-grid p,.guide-note p{font-size:13px;color:#536458;line-height:1.7;margin:0}.guide-note{max-width:900px;margin-top:28px}.guide-note h3{margin:22px 0 7px;font-size:18px;color:#263d2b}@media(max-width:800px){.layout{grid-template-columns:1fr}.results{position:static}.guide-grid{grid-template-columns:1fr 1fr}}@media(max-width:520px){.hero{padding:29px 18px 32px}.brand{font-size:24px;margin-bottom:23px}.hero h1{font-size:31px}.intro{font-size:14px}.calculator{padding:29px 15px 36px}.topline{align-items:flex-start;flex-direction:column}.currency{width:100%}.inputs,.results{padding:17px}.guide{padding:0 15px 36px}.guide-grid{grid-template-columns:1fr}}
+</style>
+<script>
+const defaults={revenue:30000,materials:6000,months:"12",profitPct:5,ownerPct:50,taxPct:15,opexPct:30,currentOpex:8500,currency:"USD"};
+const locales={USD:"en-US",GBP:"en-GB",CAD:"en-CA",AUD:"en-AU"};
+function initCalculator(){
+ const root=document.querySelector(".tool");if(!root||root.dataset.ready==="true")return;root.dataset.ready="true";
+ const $=id=>root.querySelector("#"+id),ids=Object.keys(defaults),f=Object.fromEntries(ids.map(id=>[id,$(id)]));
+ const out=Object.fromEntries(["realRevenue","profitAmount","ownerAmount","taxAmount","opexAmount","totalAllocated","opexBudget","currentOpexResult","opexDifference","allocationTotal","statusMessage","errorMessage"].map(id=>[id,$(id)]));
+ const money=n=>new Intl.NumberFormat(locales[f.currency.value]||"en-US",{style:"currency",currency:locales[f.currency.value]?f.currency.value:"USD"}).format(n);
+ const pctIds=["profitPct","ownerPct","taxPct","opexPct"];
+ function calc(){
+  const revenue=Number(f.revenue.value),materials=Number(f.materials.value),currentOpex=Number(f.currentOpex.value);
+  if([revenue,materials,currentOpex].some(v=>!Number.isFinite(v)||v<0)){out.errorMessage.hidden=false;out.errorMessage.textContent="Enter valid non-negative amounts for revenue, direct costs and operating expenses.";return;}
+  out.errorMessage.hidden=true;
+  const pcts=pctIds.map(id=>Number(f[id].value));
+  const totalPct=pcts.reduce((a,b)=>a+b,0);
+  out.allocationTotal.textContent=totalPct+"%";
+  out.allocationTotal.style.color=totalPct===100?"":"#a33a32";
+  pctIds.forEach(id=>$(id+"Value").textContent=f[id].value+"%");
+  if(materials>revenue){out.errorMessage.hidden=false;out.errorMessage.textContent="Direct materials and pass-through costs cannot exceed revenue.";return;}
+  const realRevenue=revenue-materials;
+  const factor=Number(f.months.value);
+  const allocations=pcts.map(p=>realRevenue*p/100);
+  const [profit,owner,tax,opex]=allocations;
+  const total=allocations.reduce((a,b)=>a+b,0);
+  const budget=opex*factor,current=currentOpex*factor;
+  const diff=budget-current;
+  out.realRevenue.textContent=money(realRevenue);
+  out.profitAmount.textContent=money(profit);out.ownerAmount.textContent=money(owner);out.taxAmount.textContent=money(tax);out.opexAmount.textContent=money(opex);
+  out.totalAllocated.textContent=money(total*factor);
+  out.opexBudget.textContent=money(budget);out.currentOpexResult.textContent=money(current);
+  out.opexDifference.textContent=(diff>=0?"+":"")+money(diff);
+  ["profit","owner","tax","opex"].forEach((name,i)=>{
+   $(name+"Bar").style.width=pcts[i]+"%";
+   $(name+"Label").textContent=pcts[i]+"% allocation · "+money(allocations[i])+" per month";
+  });
+  if(totalPct!==100){out.statusMessage.textContent=`Your allocations currently total ${totalPct}%. Adjust the four percentages until they equal exactly 100%. The dollar allocations shown are provisional.`;}
+  else if(diff<0){out.statusMessage.textContent=`Your operating expense allocation is ${money(Math.abs(diff))} below the current expense estimate over the selected period. Review spending or adjust the allocation percentages.`;}
+  else{out.statusMessage.textContent=`Your operating expense allocation is ${money(diff)} above the current expense estimate over the selected period. This is a planning comparison, not proof that all bills are covered.`;}
+ }
+ function reset(){ids.forEach(id=>f[id].value=defaults[id]);calc();}
+ ids.forEach(id=>f[id].addEventListener(id==="currency"||id==="months"?"change":"input",calc));
+ $("resetButton").addEventListener("click",reset);calc();
+}
+document.addEventListener("astro:page-load",initCalculator);initCalculator();
+</script>
