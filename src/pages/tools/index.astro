@@ -1,6 +1,6 @@
-
 ---
 import Base from "@/layouts/Base.astro";
+import LatestCategoryArticles from "@/components/LatestCategoryArticles.astro";
 
 const tools = [
   { name: "1099 vs. W-2 True Cost Calculator", slug: "1099-vs-w2-true-cost-calculator", category: "Finance", description: "Compare the real cost of hiring an independent contractor with employing a W-2 worker." },
@@ -31,24 +31,6 @@ const tools = [
 ];
 
 const categories = ["All Tools", "Finance", "Insurance", "Software"];
-
-const suggestedArticles = [
-  {
-    title: "Best Invoicing Software for Small Businesses",
-    description: "Compare invoicing platforms, features and pricing for small businesses.",
-    url: "/blog/best-invoicing-software-for-small/"
-  },
-  {
-    title: "Best Payroll Software for Small Businesses in 2027",
-    description: "Explore payroll platforms and compare the features small businesses need.",
-    url: "/blog/best-payroll-software-for-small/"
-  },
-  {
-    title: "How to Keep Track of Business Expenses",
-    description: "Practical ways to organize business spending and maintain better financial records.",
-    url: "/blog/how-to-keep-track-of-business-expenses/"
-  }
-];
 
 const itemListSchema = {
   "@context": "https://schema.org",
@@ -126,10 +108,7 @@ const itemListSchema = {
             >
               <div class="tool-card-top">
                 <span class="tool-icon" aria-hidden="true">
-                  <span></span>
-                  <span></span>
-                  <span></span>
-                  <span></span>
+                  <span></span><span></span><span></span><span></span>
                 </span>
                 <span class="tool-category">{tool.category}</span>
               </div>
@@ -153,29 +132,10 @@ const itemListSchema = {
 
     <section class="suggested-reading">
       <div class="tools-container">
-        <div class="suggested-heading">
-          <div>
-            <h2>Suggested Reading</h2>
-            <p>More practical guidance related to these tools.</p>
-          </div>
-        </div>
-
-        <div class="suggested-grid">
-          {suggestedArticles.map((article, index) => (
-            <article class="suggested-card">
-              <span class="suggested-number">
-                {String(index + 1).padStart(2, "0")}
-              </span>
-              <h3>
-                <a href={article.url}>{article.title}</a>
-              </h3>
-              <p>{article.description}</p>
-              <a class="suggested-link" href={article.url}>
-                Read article
-              </a>
-            </article>
-          ))}
-        </div>
+        <LatestCategoryArticles
+          title="Suggested Reading"
+          description="The latest published articles in Finance, Insurance and Software."
+        />
       </div>
     </section>
   </main>
@@ -498,88 +458,8 @@ const itemListSchema = {
     border-top: 1px solid #E2E8D5;
   }
 
-  .suggested-heading {
-    margin-bottom: 22px;
-  }
-
-  .suggested-heading h2 {
-    margin: 0 0 7px;
-    color: var(--inkglobe-text);
-    font-size: 25px;
-    font-weight: 800;
-  }
-
-  .suggested-heading p {
-    margin: 0;
-    color: #667085;
-    font-size: 15px;
-  }
-
-  .suggested-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 18px;
-  }
-
-  .suggested-card {
-    display: flex;
-    flex-direction: column;
-    min-height: 190px;
-    padding: 21px;
-    border: 1px solid #DCE4CE;
-    border-radius: 8px;
-    background: #FFFFFF;
-  }
-
-  .suggested-number {
-    margin-bottom: 13px;
-    color: #789A35;
-    font-size: 12px;
-    font-weight: 800;
-    letter-spacing: 1px;
-  }
-
-  .suggested-card h3 {
-    margin: 0 0 9px;
-    font-size: 17px;
-    font-weight: 800;
-    line-height: 1.4;
-  }
-
-  .suggested-card h3 a {
-    color: var(--inkglobe-text);
-    text-decoration: none;
-  }
-
-  .suggested-card h3 a:hover {
-    text-decoration: underline;
-    text-decoration-color: var(--inkglobe-accent);
-    text-decoration-thickness: 2px;
-    text-underline-offset: 4px;
-  }
-
-  .suggested-card p {
-    margin: 0 0 18px;
-    color: #667085;
-    font-size: 14px;
-    line-height: 1.6;
-  }
-
-  .suggested-link {
-    width: fit-content;
-    margin-top: auto;
-    color: var(--inkglobe-text);
-    font-size: 14px;
-    font-weight: 800;
-    text-decoration: underline;
-    text-decoration-color: var(--inkglobe-accent);
-    text-decoration-thickness: 2px;
-    text-underline-offset: 4px;
-  }
-
   @media (max-width: 900px) {
-    .tools-grid,
-    .suggested-grid {
+    .tools-grid {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
@@ -636,8 +516,7 @@ const itemListSchema = {
       width: 100%;
     }
 
-    .tools-grid,
-    .suggested-grid {
+    .tools-grid {
       grid-template-columns: 1fr;
       gap: 13px;
     }
