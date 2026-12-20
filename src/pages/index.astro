@@ -32,7 +32,7 @@ const totalPages = Math.ceil(sortedPosts.length / PAGE_SIZE);
 
 <style is:global>
   :root {
-    --inkglobe-lemon: #C7F36B;
+    --inkglobe-accent: #A8C95A;
     --inkglobe-text: #152035;
   }
 
@@ -64,26 +64,36 @@ const totalPages = Math.ceil(sortedPosts.length / PAGE_SIZE);
   }
 
   .navbar .nav-link:hover {
-    color: #152035 !important;
+    color: var(--inkglobe-text) !important;
     text-decoration: underline;
-    text-decoration-color: var(--inkglobe-lemon);
+    text-decoration-color: var(--inkglobe-accent);
     text-decoration-thickness: 3px;
     text-underline-offset: 5px;
   }
 
-  /* Solid lemon-green homepage banner */
+  /* White banner with a subtle pattern of small green squares */
   .inkglobe-intro {
     position: relative;
     isolation: isolate;
     overflow: hidden;
-    padding-top: 14px !important;
-    padding-bottom: 14px !important;
-    background: var(--inkglobe-lemon) !important;
-    border: 0 !important;
+    padding-top: 18px !important;
+    padding-bottom: 18px !important;
+    background-color: #FFFFFF !important;
+    background-image:
+      linear-gradient(var(--inkglobe-accent) 1px, transparent 1px),
+      linear-gradient(90deg, var(--inkglobe-accent) 1px, transparent 1px);
+    background-size: 24px 24px;
+    border-top: 1px solid #E6EAD9;
+    border-bottom: 1px solid #E6EAD9;
   }
 
   .inkglobe-intro h1 {
-    margin: 0;
+    position: relative;
+    z-index: 1;
+    display: table;
+    margin: 0 auto;
+    padding: 5px 18px;
+    background: #FFFFFF;
     text-align: center;
     color: #111111 !important;
     font-size: clamp(25px, 3.2vw, 35px);
@@ -111,8 +121,8 @@ const totalPages = Math.ceil(sortedPosts.length / PAGE_SIZE);
   }
 
   .inkglobe-guides a:hover {
-    color: #111111;
-    text-decoration-color: var(--inkglobe-lemon);
+    color: var(--inkglobe-text);
+    text-decoration-color: var(--inkglobe-accent);
   }
 
   img,
@@ -133,8 +143,12 @@ const totalPages = Math.ceil(sortedPosts.length / PAGE_SIZE);
     }
 
     .inkglobe-intro {
-      padding-top: 12px !important;
-      padding-bottom: 12px !important;
+      padding-top: 14px !important;
+      padding-bottom: 14px !important;
+    }
+
+    .inkglobe-intro h1 {
+      padding: 5px 10px;
     }
 
     .inkglobe-guides {
