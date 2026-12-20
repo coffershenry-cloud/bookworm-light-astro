@@ -59,30 +59,31 @@ const totalPages = Math.ceil(sortedPosts.length / PAGE_SIZE);
   }
 
   .navbar .nav-link:hover {
-    color: #187443 !important;
+    color: #238B3D !important;
   }
 
+  /* Compact homepage headline panel */
   .inkglobe-intro {
     position: relative;
     isolation: isolate;
     overflow: hidden;
-    padding-top: 25px !important;
-    padding-bottom: 25px !important;
-    background-color: #F1F7E5;
+    padding-top: 14px !important;
+    padding-bottom: 14px !important;
+    background-color: #EAF8D5;
     background-image:
-      linear-gradient(rgb(24 116 67 / 9%) 1px, transparent 1px),
-      linear-gradient(90deg, rgb(24 116 67 / 9%) 1px, transparent 1px),
-      linear-gradient(115deg, #F5F9DF 0%, #E6F2D9 55%, #D8EDC8 100%);
-    background-size: 30px 30px, 30px 30px, 100% 100%;
-    border-top: 1px solid #DCE8D5;
-    border-bottom: 1px solid #C9DEBD;
+      linear-gradient(rgb(93 174 40 / 15%) 1px, transparent 1px),
+      linear-gradient(90deg, rgb(93 174 40 / 15%) 1px, transparent 1px),
+      linear-gradient(115deg, #F3FBDD 0%, #E2F5C9 55%, #C9ED9E 100%);
+    background-size: 27px 27px, 27px 27px, 100% 100%;
+    border-top: 1px solid #D5EAB9;
+    border-bottom: 1px solid #B9DD91;
   }
 
   .inkglobe-intro h1 {
     margin: 0;
     text-align: center;
-    color: #152035 !important;
-    font-size: clamp(27px, 3.5vw, 38px);
+    color: #111111 !important;
+    font-size: clamp(25px, 3.2vw, 35px);
     font-weight: 800;
     line-height: 1.2;
     letter-spacing: -0.7px;
@@ -107,7 +108,7 @@ const totalPages = Math.ceil(sortedPosts.length / PAGE_SIZE);
   }
 
   .inkglobe-guides a:hover {
-    color: #187443;
+    color: #238B3D;
   }
 
   img,
@@ -128,8 +129,8 @@ const totalPages = Math.ceil(sortedPosts.length / PAGE_SIZE);
     }
 
     .inkglobe-intro {
-      padding-top: 21px !important;
-      padding-bottom: 21px !important;
+      padding-top: 12px !important;
+      padding-bottom: 12px !important;
     }
 
     .inkglobe-guides {
