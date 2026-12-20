@@ -1,0 +1,911 @@
+
+---
+import Base from "@/layouts/Base.astro";
+
+const pageTitle = "POS Total Cost of Ownership Calculator | InkGlobe";
+const pageDescription =
+  "Compare the true cost of POS systems over one, two or three years. Estimate hardware, software subscriptions, payment processing fees and add-on costs for your small business.";
+---
+
+<Base title={pageTitle} meta_title={pageTitle} description={pageDescription}>
+  <div class="tool">
+    <header class="hero">
+      <div class="hero-inner">
+        <div class="brand">Made for Small Businesses</div>
+        <h1>POS Total Cost of Ownership Builder</h1>
+        <p class="intro">
+          Compare the real cost of point-of-sale systems, including hardware,
+          software subscriptions, payment processing and additional fees.
+        </p>
+      </div>
+    </header>
+
+    <main>
+      <section class="calculator">
+        <div class="topline">
+          <div>
+            <h2>Compare your POS costs</h2>
+            <p>Enter your business figures and the costs of each POS option.</p>
+          </div>
+          <div class="currency">
+            <label for="currency">Currency</label>
+            <select id="currency">
+              <option value="USD">USD ($)</option>
+              <option value="GBP">GBP (£)</option>
+              <option value="CAD">CAD ($)</option>
+              <option value="AUD">AUD ($)</option>
+            </select>
+          </div>
+        </div>
+
+        <section class="group business-group">
+          <h3><span>01</span> Your business</h3>
+          <div class="business-grid">
+            <div class="field">
+              <label for="businessType">Business type</label>
+              <select id="businessType">
+                <option value="Retail">Retail store</option>
+                <option value="Restaurant">Restaurant or café</option>
+                <option value="Service">Service business</option>
+                <option value="Other">Other small business</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="locations">Number of locations</label>
+              <div class="input-wrap">
+                <input id="locations" type="number" min="1" max="1000" value="1" />
+                <b class="suffix">locations</b>
+              </div>
+            </div>
+            <div class="field">
+              <label for="volume">Monthly card sales</label>
+              <div class="input-wrap">
+                <b class="symbol">$</b>
+                <input id="volume" type="number" min="0" max="1000000000" step="100" value="50000" />
+              </div>
+            </div>
+            <div class="field">
+              <label for="transactions">Monthly card transactions</label>
+              <div class="input-wrap">
+                <input id="transactions" type="number" min="0" max="100000000" value="1000" />
+                <b class="suffix">transactions</b>
+              </div>
+            </div>
+            <div class="field">
+              <label for="period">Comparison period</label>
+              <select id="period">
+                <option value="12">1 year</option>
+                <option value="24">2 years</option>
+                <option value="36" selected>3 years</option>
+              </select>
+            </div>
+          </div>
+          <p class="helper">
+            Enter total card sales and transactions across all your locations.
+            POS hardware and location-based software costs are multiplied by
+            the number of locations.
+          </p>
+        </section>
+
+        <div class="options-heading">
+          <div>
+            <h2>POS system costs</h2>
+            <p>Enter the figures from provider quotes or your current statements.</p>
+          </div>
+          <span class="optional-tag">Up to 3 options</span>
+        </div>
+
+        <div class="options-grid">
+          <section class="option-card" data-option="a">
+            <div class="option-heading">
+              <span class="option-number">OPTION 1</span>
+              <h3>POS system A</h3>
+              <p>Your first system or current provider.</p>
+            </div>
+            <div class="field">
+              <label for="nameA">System name</label>
+              <input id="nameA" type="text" maxlength="50" value="Current POS system" />
+            </div>
+            <div class="field">
+              <label for="hardwareA">Hardware cost per location</label>
+              <div class="input-wrap"><b class="symbol">$</b><input id="hardwareA" type="number" min="0" max="100000000" value="800" /></div>
+            </div>
+            <div class="field">
+              <label for="setupA">One-time setup cost per location</label>
+              <div class="input-wrap"><b class="symbol">$</b><input id="setupA" type="number" min="0" max="100000000" value="100" /></div>
+            </div>
+            <div class="field">
+              <label for="softwareA">Monthly software subscription per location</label>
+              <div class="input-wrap"><b class="symbol">$</b><input id="softwareA" type="number" min="0" max="100000000" value="60" /></div>
+            </div>
+            <div class="field">
+              <label for="addonsA">Monthly add-ons per location</label>
+              <div class="input-wrap"><b class="symbol">$</b><input id="addonsA" type="number" min="0" max="100000000" value="20" /></div>
+            </div>
+            <div class="field">
+              <label for="otherA">Other monthly fees per location</label>
+              <div class="input-wrap"><b class="symbol">$</b><input id="otherA" type="number" min="0" max="100000000" value="0" /></div>
+            </div>
+            <div class="field">
+              <label for="terminationA">One-time contract or cancellation fee</label>
+              <div class="input-wrap"><b class="symbol">$</b><input id="terminationA" type="number" min="0" max="100000000" value="0" /></div>
+              <small>Enter a fee only if it applies to your situation.</small>
+            </div>
+            <div class="processing-section">
+              <h4>Payment processing</h4>
+              <div class="field">
+                <label for="modelA">Pricing structure</label>
+                <select id="modelA">
+                  <option value="flat">Flat-rate processing</option>
+                  <option value="interchange">Interchange-plus estimate</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="flatA">Flat processing rate</label>
+                <div class="input-wrap"><input id="flatA" type="number" min="0" max="100" step="0.01" value="2.6" /><b class="suffix">%</b></div>
+              </div>
+              <div class="field interchange-field">
+                <label for="interchangeA">Estimated interchange and assessment rate</label>
+                <div class="input-wrap"><input id="interchangeA" type="number" min="0" max="100" step="0.01" value="1.8" /><b class="suffix">%</b></div>
+              </div>
+              <div class="field interchange-field">
+                <label for="markupA">Processor markup</label>
+                <div class="input-wrap"><input id="markupA" type="number" min="0" max="100" step="0.01" value="0.3" /><b class="suffix">%</b></div>
+              </div>
+              <div class="field">
+                <label for="perTransactionA">Additional fee per transaction</label>
+                <div class="input-wrap"><b class="symbol">$</b><input id="perTransactionA" type="number" min="0" max="100000" step="0.01" value="0.10" /></div>
+              </div>
+            </div>
+          </section>
+
+          <section class="option-card" data-option="b">
+            <div class="option-heading">
+              <span class="option-number">OPTION 2</span>
+              <h3>POS system B</h3>
+              <p>Compare another provider or quote.</p>
+            </div>
+            <div class="field">
+              <label for="nameB">System name</label>
+              <input id="nameB" type="text" maxlength="50" value="Alternative POS system" />
+            </div>
+            <div class="field">
+              <label for="hardwareB">Hardware cost per location</label>
+              <div class="input-wrap"><b class="symbol">$</b><input id="hardwareB" type="number" min="0" max="100000000" value="500" /></div>
+            </div>
+            <div class="field">
+              <label for="setupB">One-time setup cost per location</label>
+              <div class="input-wrap"><b class="symbol">$</b><input id="setupB" type="number" min="0" max="100000000" value="50" /></div>
+            </div>
+            <div class="field">
+              <label for="softwareB">Monthly software subscription per location</label>
+              <div class="input-wrap"><b class="symbol">$</b><input id="softwareB" type="number" min="0" max="100000000" value="80" /></div>
+            </div>
+            <div class="field">
+              <label for="addonsB">Monthly add-ons per location</label>
+              <div class="input-wrap"><b class="symbol">$</b><input id="addonsB" type="number" min="0" max="100000000" value="10" /></div>
+            </div>
+            <div class="field">
+              <label for="otherB">Other monthly fees per location</label>
+              <div class="input-wrap"><b class="symbol">$</b><input id="otherB" type="number" min="0" max="100000000" value="0" /></div>
+            </div>
+            <div class="field">
+              <label for="terminationB">One-time contract or cancellation fee</label>
+              <div class="input-wrap"><b class="symbol">$</b><input id="terminationB" type="number" min="0" max="100000000" value="0" /></div>
+              <small>Enter a fee only if it applies to your situation.</small>
+            </div>
+            <div class="processing-section">
+              <h4>Payment processing</h4>
+              <div class="field">
+                <label for="modelB">Pricing structure</label>
+                <select id="modelB">
+                  <option value="flat">Flat-rate processing</option>
+                  <option value="interchange">Interchange-plus estimate</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="flatB">Flat processing rate</label>
+                <div class="input-wrap"><input id="flatB" type="number" min="0" max="100" step="0.01" value="2.5" /><b class="suffix">%</b></div>
+              </div>
+              <div class="field interchange-field">
+                <label for="interchangeB">Estimated interchange and assessment rate</label>
+                <div class="input-wrap"><input id="interchangeB" type="number" min="0" max="100" step="0.01" value="1.8" /><b class="suffix">%</b></div>
+              </div>
+              <div class="field interchange-field">
+                <label for="markupB">Processor markup</label>
+                <div class="input-wrap"><input id="markupB" type="number" min="0" max="100" step="0.01" value="0.2" /><b class="suffix">%</b></div>
+              </div>
+              <div class="field">
+                <label for="perTransactionB">Additional fee per transaction</label>
+                <div class="input-wrap"><b class="symbol">$</b><input id="perTransactionB" type="number" min="0" max="100000" step="0.01" value="0.10" /></div>
+              </div>
+            </div>
+          </section>
+
+          <section class="option-card" data-option="c">
+            <div class="option-heading">
+              <span class="option-number">OPTION 3</span>
+              <h3>POS system C</h3>
+              <p>Add a third system if you need one.</p>
+            </div>
+            <div class="field">
+              <label for="nameC">System name</label>
+              <input id="nameC" type="text" maxlength="50" value="Third POS system" />
+            </div>
+            <div class="field">
+              <label for="hardwareC">Hardware cost per location</label>
+              <div class="input-wrap"><b class="symbol">$</b><input id="hardwareC" type="number" min="0" max="100000000" value="1000" /></div>
+            </div>
+            <div class="field">
+              <label for="setupC">One-time setup cost per location</label>
+              <div class="input-wrap"><b class="symbol">$</b><input id="setupC" type="number" min="0" max="100000000" value="150" /></div>
+            </div>
+            <div class="field">
+              <label for="softwareC">Monthly software subscription per location</label>
+              <div class="input-wrap"><b class="symbol">$</b><input id="softwareC" type="number" min="0" max="100000000" value="50" /></div>
+            </div>
+            <div class="field">
+              <label for="addonsC">Monthly add-ons per location</label>
+              <div class="input-wrap"><b class="symbol">$</b><input id="addonsC" type="number" min="0" max="100000000" value="25" /></div>
+            </div>
+            <div class="field">
+              <label for="otherC">Other monthly fees per location</label>
+              <div class="input-wrap"><b class="symbol">$</b><input id="otherC" type="number" min="0" max="100000000" value="0" /></div>
+            </div>
+            <div class="field">
+              <label for="terminationC">One-time contract or cancellation fee</label>
+              <div class="input-wrap"><b class="symbol">$</b><input id="terminationC" type="number" min="0" max="100000000" value="0" /></div>
+              <small>Enter a fee only if it applies to your situation.</small>
+            </div>
+            <div class="processing-section">
+              <h4>Payment processing</h4>
+              <div class="field">
+                <label for="modelC">Pricing structure</label>
+                <select id="modelC">
+                  <option value="flat">Flat-rate processing</option>
+                  <option value="interchange">Interchange-plus estimate</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="flatC">Flat processing rate</label>
+                <div class="input-wrap"><input id="flatC" type="number" min="0" max="100" step="0.01" value="2.7" /><b class="suffix">%</b></div>
+              </div>
+              <div class="field interchange-field">
+                <label for="interchangeC">Estimated interchange and assessment rate</label>
+                <div class="input-wrap"><input id="interchangeC" type="number" min="0" max="100" step="0.01" value="1.8" /><b class="suffix">%</b></div>
+              </div>
+              <div class="field interchange-field">
+                <label for="markupC">Processor markup</label>
+                <div class="input-wrap"><input id="markupC" type="number" min="0" max="100" step="0.01" value="0.4" /><b class="suffix">%</b></div>
+              </div>
+              <div class="field">
+                <label for="perTransactionC">Additional fee per transaction</label>
+                <div class="input-wrap"><b class="symbol">$</b><input id="perTransactionC" type="number" min="0" max="100000" step="0.01" value="0.10" /></div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+        <div class="action-row">
+          <button type="button" id="calculateButton" class="calculate-button">Compare total costs</button>
+          <button type="button" id="resetButton" class="reset">Reset calculator</button>
+        </div>
+
+        <p id="errorMessage" class="error" role="alert" hidden></p>
+
+        <section class="results" id="results" aria-live="polite">
+          <div class="results-top">
+            <div>
+              <span class="eyebrow">YOUR COMPARISON</span>
+              <h2>POS ownership costs</h2>
+              <p id="periodLabel">Estimated total cost over 3 years.</p>
+            </div>
+            <button type="button" id="printButton" class="print-button">Print results</button>
+          </div>
+
+          <div id="winnerNotice" class="winner-notice">
+            Enter your figures and select Compare total costs to see the results.
+          </div>
+
+          <div class="result-grid">
+            <article class="result-card featured">
+              <span id="nameResultA" class="result-name">Current POS system</span>
+              <small>Total cost over selected period</small>
+              <strong id="totalA">$0.00</strong>
+              <span id="monthlyA" class="monthly">Monthly average: $0.00</span>
+            </article>
+            <article class="result-card">
+              <span id="nameResultB" class="result-name">Alternative POS system</span>
+              <small>Total cost over selected period</small>
+              <strong id="totalB">$0.00</strong>
+              <span id="monthlyB" class="monthly">Monthly average: $0.00</span>
+            </article>
+            <article class="result-card">
+              <span id="nameResultC" class="result-name">Third POS system</span>
+              <small>Total cost over selected period</small>
+              <strong id="totalC">$0.00</strong>
+              <span id="monthlyC" class="monthly">Monthly average: $0.00</span>
+            </article>
+          </div>
+
+          <div class="breakdown">
+            <h3>Cost breakdown</h3>
+            <p class="breakdown-intro">
+              These estimates separate payment processing from other ownership costs.
+            </p>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Cost category</th>
+                    <th id="tableNameA">System A</th>
+                    <th id="tableNameB">System B</th>
+                    <th id="tableNameC">System C</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Hardware and setup</td><td id="hardwareResultA">$0.00</td><td id="hardwareResultB">$0.00</td><td id="hardwareResultC">$0.00</td></tr>
+                  <tr><td>Software and add-ons</td><td id="softwareResultA">$0.00</td><td id="softwareResultB">$0.00</td><td id="softwareResultC">$0.00</td></tr>
+                  <tr><td>Payment processing</td><td id="processingResultA">$0.00</td><td id="processingResultB">$0.00</td><td id="processingResultC">$0.00</td></tr>
+                  <tr><td>Other and contract fees</td><td id="otherResultA">$0.00</td><td id="otherResultB">$0.00</td><td id="otherResultC">$0.00</td></tr>
+                  <tr class="total-row"><td>Total estimated cost</td><td id="tableTotalA">$0.00</td><td id="tableTotalB">$0.00</td><td id="tableTotalC">$0.00</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="insight-grid">
+            <div class="insight-card">
+              <span>Lowest estimated total cost</span>
+              <strong id="lowestCost">$0.00</strong>
+              <small id="lowestName">System name</small>
+            </div>
+            <div class="insight-card">
+              <span>Difference between highest and lowest</span>
+              <strong id="costDifference">$0.00</strong>
+              <small>Over the selected comparison period</small>
+            </div>
+            <div class="insight-card">
+              <span>Estimated processing cost per month</span>
+              <strong id="processingAverage">$0.00</strong>
+              <small>For the lowest-cost option</small>
+            </div>
+          </div>
+
+          <p class="disclaimer">
+            Estimates are based only on the figures entered. Actual fees may vary
+            by card type, transaction method, provider agreement, location and
+            business eligibility. This comparison does not assess POS features,
+            service quality or contract suitability.
+          </p>
+        </section>
+      </section>
+
+      <section class="guide">
+        <h2>How the POS total cost calculator works</h2>
+        <p class="guide-intro">
+          A POS system's advertised subscription price is only one part of its
+          cost. This calculator brings the major expenses together so you can
+          compare different systems using the same business assumptions.
+        </p>
+        <div class="guide-grid">
+          <div><b>01</b><h3>Enter business activity</h3><p>Add monthly card sales, transaction volume and the number of business locations.</p></div>
+          <div><b>02</b><h3>Enter system costs</h3><p>Include hardware, setup, subscriptions, add-ons and other recurring fees.</p></div>
+          <div><b>03</b><h3>Estimate processing</h3><p>Choose flat-rate or interchange-plus pricing and enter the applicable rates.</p></div>
+          <div><b>04</b><h3>Compare ownership costs</h3><p>Review the estimated total and cost breakdown over your selected period.</p></div>
+        </div>
+
+        <div class="guide-note">
+          <h3>What is the total cost of owning a POS system?</h3>
+          <p>
+            The total cost of ownership is the combined cost of acquiring,
+            operating and maintaining a point-of-sale system over a period of
+            time. It can include payment terminals, tablets, printers, setup,
+            software subscriptions, add-ons, payment processing and contractual
+            charges. The exact costs depend on the provider and the needs of
+            the business.
+          </p>
+
+          <h3>Why payment processing fees matter</h3>
+          <p>
+            Payment processing can become a substantial expense for a business
+            with regular card sales. A small difference in the effective
+            processing rate can add up as monthly sales increase. A useful
+            comparison should therefore consider both the subscription price
+            and the processing fees charged on transactions.
+          </p>
+
+          <h3>Flat-rate versus interchange-plus pricing</h3>
+          <p>
+            Flat-rate pricing applies a stated percentage to eligible payment
+            volume, sometimes with an additional fixed fee per transaction.
+            Interchange-plus pricing separates estimated interchange and
+            assessment costs from the processor's markup. Actual interchange
+            varies by card, transaction type and other factors, so the
+            interchange-plus result in this calculator is an estimate rather
+            than a statement of actual charges.
+          </p>
+
+          <h3>How to compare POS providers fairly</h3>
+          <p>
+            Use the same monthly sales, transaction count, location count and
+            comparison period for every option. Check whether quoted hardware
+            prices are one-time purchases or rentals, whether software features
+            require paid add-ons, and whether any contract fees apply. Confirm
+            all figures against the provider's current written quote or
+            merchant statement before making a purchasing decision.
+          </p>
+        </div>
+
+        <div class="faq">
+          <h2>Frequently asked questions</h2>
+          <details>
+            <summary>What costs should I include when comparing POS systems?</summary>
+            <p>Include hardware, setup, software subscriptions, paid add-ons, payment processing, other recurring fees and any applicable contract or cancellation charges.</p>
+          </details>
+          <details>
+            <summary>Does the calculator use live POS provider prices?</summary>
+            <p>No. You enter the prices and rates from your own provider quotes or statements. This avoids treating changing or negotiated provider prices as universal rates.</p>
+          </details>
+          <details>
+            <summary>Can I compare flat-rate and interchange-plus processing?</summary>
+            <p>Yes. Each option can use either pricing structure. For interchange-plus, enter an estimated interchange and assessment rate together with the processor markup.</p>
+          </details>
+          <details>
+            <summary>Does the calculator include hardware rentals?</summary>
+            <p>Enter a hardware rental in the monthly fees field if it is charged per location. Enter a one-time hardware purchase in the hardware cost field.</p>
+          </details>
+          <details>
+            <summary>Does the lowest-cost POS system mean it is the best choice?</summary>
+            <p>Not necessarily. This calculator compares estimated costs only. Features, reliability, integrations, support, contract terms and business requirements should also influence your decision.</p>
+          </details>
+          <details>
+            <summary>Can I use this calculator for a restaurant or retail store?</summary>
+            <p>Yes. It can be used for retail stores, restaurants, cafés, service businesses and other small businesses that accept card payments.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+  </div>
+</Base>
+
+<style>
+  .tool {
+    --green: #527b43;
+    --deep: #263d2b;
+    --pale: #f0f5e8;
+    --line: #e3e9df;
+    color: #17231b;
+    background: #fff;
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+  .tool * { box-sizing: border-box; }
+  .hero {
+    width: 100%;
+    background: linear-gradient(115deg, #f1f6d9, #e8f0c9);
+    color: #1d3020;
+    padding: 34px 28px 38px;
+    border-bottom: 1px solid #dfe8c9;
+  }
+  .hero-inner { width: min(1240px, 100%); margin: auto; }
+  .brand {
+    display: block;
+    width: 100%;
+    margin: 0 0 30px;
+    color: #314b2e;
+    text-align: center;
+    font-size: clamp(25px, 3vw, 34px);
+    line-height: 1.2;
+    font-weight: 850;
+    letter-spacing: -.04em;
+  }
+  .hero h1 {
+    max-width: 950px;
+    margin: 0 0 10px;
+    color: #1d3020;
+    font-size: clamp(30px, 4vw, 43px);
+    font-weight: 800;
+    line-height: 1.13;
+    letter-spacing: -.035em;
+    text-align: left;
+  }
+  .hero .intro { max-width: 760px; margin: 0; color: #485b43; font-size: 16px; line-height: 1.65; }
+  .calculator, .guide { width: min(1240px, 100%); margin: auto; }
+  .calculator { padding: 38px 28px 48px; }
+  .topline, .options-heading { display: flex; justify-content: space-between; align-items: end; gap: 20px; margin-bottom: 24px; }
+  .topline h2, .options-heading h2, .guide h2 { margin: 0 0 7px; font-size: clamp(23px, 2.5vw, 28px); font-weight: 800; letter-spacing: -.035em; }
+  .topline p, .options-heading p { margin: 0; color: #5f6e63; font-size: 14px; }
+  .currency { width: 145px; flex: 0 0 145px; }
+  .currency label, .field label { display: block; margin-bottom: 8px; font-size: 13px; font-weight: 750; color: #26382c; }
+  .currency select, .field select, .field > input {
+    width: 100%; min-height: 44px; padding: 0 11px; border: 1px solid #d5dfd7;
+    border-radius: 7px; background: white; color: #17231b; font: inherit; font-size: 14px;
+  }
+  .field > input { padding: 0 12px; font-weight: 650; }
+  .field select:focus, .field > input:focus, .currency select:focus { outline: 2px solid #527b4360; border-color: var(--green); }
+  .group { padding: 25px; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+  .group h3 { display: flex; align-items: center; gap: 11px; margin: 0 0 17px; font-size: 17px; font-weight: 800; }
+  .group h3 span { display: grid; width: 29px; height: 29px; place-items: center; border-radius: 6px; background: var(--pale); color: var(--green); font-size: 12px; }
+  .business-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px 18px; }
+  .field { margin-top: 17px; min-width: 0; }
+  .field small, .helper { display: block; margin-top: 7px; color: #5f6e63; font-size: 12px; line-height: 1.55; }
+  .input-wrap { display: flex; align-items: center; min-height: 46px; overflow: hidden; border: 1px solid #d5dfd7; border-radius: 7px; background: #fff; }
+  .input-wrap:focus-within { border-color: var(--green); box-shadow: 0 0 0 3px #527b4318; }
+  .input-wrap input { width: 100%; min-width: 0; height: 44px; padding: 0 12px; border: 0; outline: 0; background: transparent; color: #17231b; font: inherit; font-size: 15px; font-weight: 650; }
+  .input-wrap input:focus { outline: none; box-shadow: none; }
+  .symbol, .suffix { padding: 0 12px; color: #536458; font-size: 13px; font-weight: 600; }
+  .symbol { height: 44px; display: grid; place-items: center; border-right: 1px solid var(--line); background: #f6f9f6; }
+  .suffix { white-space: nowrap; }
+  .helper { margin: 15px 0 0; }
+  .options-heading { margin: 38px 0 20px; align-items: center; }
+  .optional-tag { padding: 7px 11px; border-radius: 20px; background: var(--pale); color: var(--green); font-size: 11px; font-weight: 800; white-space: nowrap; }
+  .options-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 15px; align-items: start; }
+  .option-card { min-width: 0; padding: 20px; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+  .option-heading { min-height: 83px; padding-bottom: 15px; border-bottom: 1px solid var(--line); }
+  .option-number { color: var(--green); font-size: 11px; font-weight: 850; letter-spacing: .09em; }
+  .option-heading h3 { margin: 7px 0 4px; color: #263d2b; font-size: 19px; font-weight: 800; }
+  .option-heading p { margin: 0; color: #657268; font-size: 12px; line-height: 1.5; }
+  .processing-section { margin-top: 22px; padding-top: 19px; border-top: 1px solid var(--line); }
+  .processing-section h4 { margin: 0; color: #263d2b; font-size: 15px; font-weight: 800; }
+  .interchange-field { display: none; }
+  .option-card.interchange .interchange-field { display: block; }
+  .action-row { display: flex; align-items: center; gap: 18px; margin: 25px 0 0; }
+  .calculate-button { min-height: 47px; padding: 0 23px; border: 0; border-radius: 7px; background: #365f35; color: #fff; font-size: 14px; font-weight: 800; cursor: pointer; }
+  .calculate-button:hover { background: #294b2c; }
+  .reset { padding: 9px 0; border: 0; background: transparent; color: #536458; font-size: 13px; font-weight: 750; cursor: pointer; }
+  .reset:hover { color: var(--green); }
+  .error { margin: 18px 0 0; padding: 12px 14px; border-radius: 7px; background: #fff0ed; color: #8b3028; font-size: 13px; line-height: 1.5; }
+  .results { margin-top: 35px; padding: 25px; border-radius: 10px; background: #263d2b; color: white; }
+  .results-top { display: flex; align-items: center; justify-content: space-between; gap: 15px; }
+  .eyebrow { color: #dce8d5; font-size: 11px; font-weight: 800; letter-spacing: .1em; }
+  .results-top h2 { margin: 7px 0 4px; color: #fff; font-size: 25px; font-weight: 800; letter-spacing: -.03em; }
+  .results-top p { margin: 0; color: #dce6d8; font-size: 13px; }
+  .print-button { padding: 9px 13px; border: 1px solid #82947e; border-radius: 6px; background: transparent; color: #fff; font-size: 12px; font-weight: 750; cursor: pointer; }
+  .winner-notice { margin: 21px 0; padding: 13px 15px; border: 1px solid #637a60; border-radius: 7px; background: #344e36; color: #f1f5eb; font-size: 13px; line-height: 1.55; }
+  .result-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .result-card { min-width: 0; padding: 18px; border: 1px solid #61775e; border-radius: 8px; background: #304831; }
+  .result-card.featured { border-color: #d5e6b4; background: #3a563a; }
+  .result-name { display: block; min-height: 21px; color: #f4f6ef; font-size: 14px; font-weight: 800; overflow-wrap: anywhere; }
+  .result-card small { display: block; margin-top: 12px; color: #dce6d8; font-size: 11px; }
+  .result-card strong { display: block; margin: 7px 0; color: #e0efbd; font-size: clamp(23px, 2.6vw, 31px); font-weight: 850; letter-spacing: -.035em; overflow-wrap: anywhere; }
+  .monthly { display: block; color: #e2eadf; font-size: 11px; }
+  .breakdown { margin-top: 28px; }
+  .breakdown h3 { margin: 0 0 6px; font-size: 18px; font-weight: 800; }
+  .breakdown-intro { margin: 0 0 13px; color: #dce6d8; font-size: 12px; }
+  .table-wrap { width: 100%; overflow-x: auto; }
+  table { width: 100%; min-width: 620px; border-collapse: collapse; font-size: 12px; }
+  th, td { padding: 12px 10px; border-bottom: 1px solid #526653; text-align: right; }
+  th { color: #e3ecd9; font-weight: 800; }
+  th:first-child, td:first-child { text-align: left; }
+  td { color: #f2f5ef; }
+  .total-row td { color: #e0efbd; font-weight: 850; }
+  .insight-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 24px; }
+  .insight-card { padding: 16px; border: 1px solid #61775e; border-radius: 8px; background: #304831; }
+  .insight-card span { display: block; color: #e3ecd9; font-size: 11px; }
+  .insight-card strong { display: block; margin: 8px 0 4px; color: #e0efbd; font-size: 23px; overflow-wrap: anywhere; }
+  .insight-card small { color: #dce6d8; font-size: 11px; }
+  .disclaimer { margin: 19px 0 0; color: #dce6d8; font-size: 11px; line-height: 1.65; }
+  .guide { padding: 0 28px 48px; }
+  .guide h2 { margin-bottom: 10px; }
+  .guide-intro { max-width: 850px; margin: 0 0 19px; color: #536458; font-size: 14px; line-height: 1.7; }
+  .guide-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 13px; }
+  .guide-grid > div { padding: 18px; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+  .guide-grid b { color: var(--green); font-size: 12px; }
+  .guide-grid h3 { margin: 11px 0 7px; font-size: 15px; font-weight: 800; }
+  .guide-grid p { margin: 0; color: #536458; font-size: 13px; line-height: 1.6; }
+  .guide-note { max-width: 950px; margin-top: 28px; }
+  .guide-note h3 { margin: 22px 0 7px; color: #263d2b; font-size: 18px; }
+  .guide-note p { margin: 0; color: #536458; font-size: 14px; line-height: 1.75; }
+  .faq { max-width: 950px; margin-top: 35px; }
+  .faq h2 { margin-bottom: 15px; }
+  .faq details { padding: 15px 0; border-bottom: 1px solid var(--line); }
+  .faq summary { color: #263d2b; font-size: 14px; font-weight: 800; cursor: pointer; }
+  .faq details p { margin: 10px 0 0; color: #536458; font-size: 13px; line-height: 1.7; }
+  @media (max-width: 1000px) {
+    .options-grid { grid-template-columns: 1fr 1fr; }
+    .option-card:last-child { grid-column: 1 / -1; }
+    .guide-grid { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 700px) {
+    .options-grid { grid-template-columns: 1fr; }
+    .option-card:last-child { grid-column: auto; }
+    .result-grid, .insight-grid { grid-template-columns: 1fr; }
+    .results-top { align-items: flex-start; flex-direction: column; }
+  }
+  @media (max-width: 520px) {
+    .hero { padding: 29px 18px 32px; }
+    .brand { font-size: 24px; margin-bottom: 23px; }
+    .hero h1 { font-size: 31px; }
+    .hero .intro { font-size: 14px; }
+    .calculator { padding: 29px 15px 36px; }
+    .topline { align-items: flex-start; flex-direction: column; }
+    .currency { width: 100%; }
+    .group, .option-card, .results { padding: 17px; }
+    .business-grid { grid-template-columns: 1fr; }
+    .options-heading { align-items: flex-start; flex-direction: column; }
+    .action-row { align-items: flex-start; flex-direction: column; gap: 8px; }
+    .calculate-button { width: 100%; }
+    .guide { padding: 0 15px 36px; }
+    .guide-grid { grid-template-columns: 1fr; gap: 9px; }
+  }
+  @media print {
+    body * { visibility: hidden !important; }
+    #results, #results * { visibility: visible !important; }
+    #results { position: absolute; inset: 0; width: 100%; margin: 0; background: #fff !important; color: #17231b !important; }
+    #results .results-top h2, #results .results-top p, #results .eyebrow,
+    #results .winner-notice, #results .result-name, #results .result-card small,
+    #results .monthly, #results .breakdown h3, #results .breakdown-intro,
+    #results th, #results td, #results .insight-card span,
+    #results .insight-card small, #results .disclaimer { color: #17231b !important; }
+    #results .result-card, #results .result-card.featured, #results .insight-card,
+    #results .winner-notice { background: #fff !important; border: 1px solid #bbb !important; }
+    #results .result-card strong, #results .insight-card strong, #results .total-row td { color: #17231b !important; }
+    #results th, #results td { border-color: #ccc !important; }
+    #results .print-button { display: none !important; }
+  }
+</style>
+
+<script>
+  // @ts-nocheck
+
+  const optionIds = ["A", "B", "C"];
+  const currencyLocales = {
+    USD: "en-US",
+    GBP: "en-GB",
+    CAD: "en-CA",
+    AUD: "en-AU"
+  };
+
+  const defaults = {
+    businessType: "Retail",
+    locations: 1,
+    volume: 50000,
+    transactions: 1000,
+    period: 36,
+    currency: "USD"
+  };
+
+  const optionDefaults = {
+    A: { name: "Current POS system", hardware: 800, setup: 100, software: 60, addons: 20, other: 0, termination: 0, model: "flat", flat: 2.6, interchange: 1.8, markup: 0.3, perTransaction: 0.10 },
+    B: { name: "Alternative POS system", hardware: 500, setup: 50, software: 80, addons: 10, other: 0, termination: 0, model: "flat", flat: 2.5, interchange: 1.8, markup: 0.2, perTransaction: 0.10 },
+    C: { name: "Third POS system", hardware: 1000, setup: 150, software: 50, addons: 25, other: 0, termination: 0, model: "flat", flat: 2.7, interchange: 1.8, markup: 0.4, perTransaction: 0.10 }
+  };
+
+  function initPosCalculator() {
+    const root = document.querySelector(".tool");
+    if (!root || root.dataset.posReady === "true") return;
+    root.dataset.posReady = "true";
+
+    const $ = id => root.querySelector(`#${id}`);
+    const money = value => {
+      const code = $("currency").value;
+      return new Intl.NumberFormat(currencyLocales[code] || "en-US", {
+        style: "currency",
+        currency: currencyLocales[code] ? code : "USD",
+        minimumFractionDigits: 2,
+        maximumFractionDigits: 2
+      }).format(Number.isFinite(value) ? value : 0);
+    };
+
+    const readNumber = id => {
+      const element = $(id);
+      const raw = element?.value?.trim();
+      if (raw === "" || raw === undefined) return null;
+      const value = Number(raw);
+      return Number.isFinite(value) ? value : null;
+    };
+
+    const readOption = (letter, key) => {
+      const value = key === "name" || key === "model"
+        ? $(`${key}${letter}`).value
+        : readNumber(`${key}${letter}`);
+      return value;
+    };
+
+    function showError(message) {
+      $("errorMessage").hidden = false;
+      $("errorMessage").textContent = message;
+    }
+
+    function clearError() {
+      $("errorMessage").hidden = true;
+      $("errorMessage").textContent = "";
+    }
+
+    function updateCurrencySymbols() {
+      const code = $("currency").value;
+      const symbol = new Intl.NumberFormat(currencyLocales[code] || "en-US", {
+        style: "currency",
+        currency: currencyLocales[code] ? code : "USD"
+      }).formatToParts(0).find(part => part.type === "currency")?.value || "$";
+      root.querySelectorAll(".symbol").forEach(el => el.textContent = symbol);
+    }
+
+    function togglePricingFields(letter) {
+      const card = root.querySelector(`[data-option="${letter.toLowerCase()}"]`);
+      if (!card) return;
+      card.classList.toggle("interchange", $(`model${letter}`).value === "interchange");
+    }
+
+    function validate() {
+      const locations = readNumber("locations");
+      const volume = readNumber("volume");
+      const transactions = readNumber("transactions");
+
+      if (locations === null || locations < 1 || locations > 1000 || !Number.isInteger(locations)) {
+        return "Enter a whole number of locations between 1 and 1,000.";
+      }
+      if (volume === null || volume < 0 || volume > 1000000000) {
+        return "Enter valid monthly card sales between zero and 1 billion.";
+      }
+      if (transactions === null || transactions < 0 || transactions > 100000000 || !Number.isInteger(transactions)) {
+        return "Enter a valid whole number of monthly transactions.";
+      }
+
+      for (const letter of optionIds) {
+        const name = readOption(letter, "name").trim();
+        if (!name) return `Enter a name for POS option ${letter}.`;
+
+        const fields = ["hardware", "setup", "software", "addons", "other", "termination", "perTransaction"];
+        if (readOption(letter, "model") === "flat") fields.push("flat");
+        if (readOption(letter, "model") === "interchange") fields.push("interchange", "markup");
+
+        for (const key of fields) {
+          const value = readOption(letter, key);
+          if (value === null || value < 0 || value > 100000000) {
+            return `Enter a valid non-negative value for ${key.replace(/([A-Z])/g, " $1").toLowerCase()} in POS option ${letter}.`;
+          }
+        }
+
+        if (["flat", "interchange", "markup"].some(key => fields.includes(key) && readOption(letter, key) > 100)) {
+          return `Processing rates for POS option ${letter} cannot exceed 100%.`;
+        }
+      }
+
+      return null;
+    }
+
+    function calculateOption(letter, locations, volume, transactions, months) {
+      const hardware = readOption(letter, "hardware") * locations;
+      const setup = readOption(letter, "setup") * locations;
+      const softwareMonthly = readOption(letter, "software") * locations;
+      const addonsMonthly = readOption(letter, "addons") * locations;
+      const otherMonthly = readOption(letter, "other") * locations;
+      const termination = readOption(letter, "termination");
+
+      const model = readOption(letter, "model");
+      const percentageRate = model === "flat"
+        ? readOption(letter, "flat")
+        : readOption(letter, "interchange") + readOption(letter, "markup");
+
+      const processingMonthly =
+        volume * (percentageRate / 100) +
+        transactions * readOption(letter, "perTransaction");
+
+      const hardwareAndSetup = hardware + setup;
+      const softwareAndAddons = (softwareMonthly + addonsMonthly) * months;
+      const otherFees = otherMonthly * months + termination;
+      const processing = processingMonthly * months;
+      const total = hardwareAndSetup + softwareAndAddons + otherFees + processing;
+
+      return {
+        letter,
+        name: readOption(letter, "name").trim(),
+        hardwareAndSetup,
+        softwareAndAddons,
+        processing,
+        otherFees,
+        total,
+        monthlyAverage: total / months,
+        processingMonthly,
+        processingRate: percentageRate,
+        model
+      };
+    }
+
+    function renderOption(result) {
+      const letter = result.letter;
+      $(`nameResult${letter}`).textContent = result.name;
+      $(`total${letter}`).textContent = money(result.total);
+      $(`monthly${letter}`).textContent = `Monthly average: ${money(result.monthlyAverage)}`;
+      $(`tableName${letter}`).textContent = result.name;
+      $(`hardwareResult${letter}`).textContent = money(result.hardwareAndSetup);
+      $(`softwareResult${letter}`).textContent = money(result.softwareAndAddons);
+      $(`processingResult${letter}`).textContent = money(result.processing);
+      $(`otherResult${letter}`).textContent = money(result.otherFees);
+      $(`tableTotal${letter}`).textContent = money(result.total);
+    }
+
+    function calculate() {
+      const issue = validate();
+      if (issue) {
+        showError(issue);
+        return;
+      }
+      clearError();
+
+      const locations = readNumber("locations");
+      const volume = readNumber("volume");
+      const transactions = readNumber("transactions");
+      const months = Number($("period").value);
+
+      const results = optionIds.map(letter =>
+        calculateOption(letter, locations, volume, transactions, months)
+      );
+
+      results.forEach(renderOption);
+
+      const sorted = [...results].sort((a, b) => a.total - b.total);
+      const lowest = sorted[0];
+      const highest = sorted[sorted.length - 1];
+      const difference = highest.total - lowest.total;
+
+      $("periodLabel").textContent = `Estimated total cost over ${months / 12} ${months === 12 ? "year" : "years"}.`;
+      $("winnerNotice").textContent =
+        `${lowest.name} has the lowest estimated total cost at ${money(lowest.total)} over ${months / 12} ${months === 12 ? "year" : "years"}. The difference between the highest- and lowest-cost options is ${money(difference)}. This is a cost comparison, not a recommendation about features or service quality.`;
+
+      $("lowestCost").textContent = money(lowest.total);
+      $("lowestName").textContent = lowest.name;
+      $("costDifference").textContent = money(difference);
+      $("processingAverage").textContent = money(lowest.processingMonthly);
+
+      results.forEach(result => {
+        const card = root.querySelector(`[data-option="${result.letter.toLowerCase()}"]`);
+        const resultCard = $(`total${result.letter}`).closest(".result-card");
+        if (card && resultCard) {
+          resultCard.classList.toggle("featured", result.letter === lowest.letter);
+        }
+      });
+    }
+
+    function reset() {
+      Object.entries(defaults).forEach(([key, value]) => {
+        $(key).value = value;
+      });
+
+      optionIds.forEach(letter => {
+        Object.entries(optionDefaults[letter]).forEach(([key, value]) => {
+          $(`${key}${letter}`).value = value;
+        });
+        togglePricingFields(letter);
+      });
+
+      updateCurrencySymbols();
+      calculate();
+    }
+
+    optionIds.forEach(letter => {
+      $(`model${letter}`).addEventListener("change", () => {
+        togglePricingFields(letter);
+        calculate();
+      });
+
+      const card = root.querySelector(`[data-option="${letter.toLowerCase()}"]`);
+      card.querySelectorAll("input, select").forEach(input => {
+        input.addEventListener("input", calculate);
+        input.addEventListener("change", calculate);
+      });
+      togglePricingFields(letter);
+    });
+
+    ["locations", "volume", "transactions", "period"].forEach(id => {
+      $(id).addEventListener("input", calculate);
+      $(id).addEventListener("change", calculate);
+    });
+
+    $("currency").addEventListener("change", () => {
+      updateCurrencySymbols();
+      calculate();
+    });
+
+    $("calculateButton").addEventListener("click", calculate);
+    $("resetButton").addEventListener("click", reset);
+    $("printButton").addEventListener("click", () => window.print());
+
+    updateCurrencySymbols();
+    calculate();
+  }
+
+  document.addEventListener("astro:page-load", initPosCalculator);
+  initPosCalculator();
+</script>
