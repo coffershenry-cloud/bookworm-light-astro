@@ -1,0 +1,120 @@
+
+---
+import Base from "@/layouts/Base.astro";
+
+const pageTitle = "Plumbing Service Call Calculator | InkGlobe";
+const pageDescription = "Estimate plumbing service call prices using technician labour, travel costs, parts markup, overhead and target profit margin.";
+---
+
+<Base title={pageTitle} meta_title={pageTitle} description={pageDescription}>
+  <div class="tool">
+    <header class="hero">
+      <div class="brand">Made for Small Businesses</div>
+      <h1>Plumbing Service Call Calculator</h1>
+      <p>Estimate a customer price for a plumbing job while accounting for labour, travel, parts and operating costs.</p>
+    </header>
+    <main class="wrap">
+      <section class="panel">
+        <h2>Job cost inputs</h2>
+        <div class="grid">
+          <label>Number of technicians<input id="techs" type="number" min="1" max="50" value="1"></label>
+          <label>Hours per technician<input id="hours" type="number" min="0" max="1000" step=".25" value="2"></label>
+          <label>Hourly labour cost per technician<input id="wage" type="number" min="0" step=".01" value="32"></label>
+          <label>Labour burden (%)<input id="burden" type="number" min="0" max="200" value="25"></label>
+          <label>Travel cost to business<input id="travelCost" type="number" min="0" step=".01" value="25"></label>
+          <label>Travel charge to customer<input id="travelCharge" type="number" min="0" step=".01" value="45"></label>
+          <label>Parts and materials cost<input id="parts" type="number" min="0" step=".01" value="120"></label>
+          <label>Parts markup (%)<input id="markup" type="number" min="0" max="500" value="30"></label>
+          <label>Other direct job costs<input id="other" type="number" min="0" step=".01" value="15"></label>
+          <label>Allocated overhead<input id="overhead" type="number" min="0" step=".01" value="35"></label>
+          <label>Target gross margin (%)<input id="margin" type="number" min="0" max="90" value="25"></label>
+          <label>Currency
+            <select id="currency">
+              <option value="USD">USD ($)</option><option value="GBP">GBP (£)</option><option value="CAD">CAD ($)</option><option value="AUD">AUD ($)</option>
+            </select>
+          </label>
+        </div>
+        <button type="button" id="reset" class="secondary">Reset calculator</button>
+      </section>
+      <section class="results" aria-live="polite">
+        <p class="eyebrow">ESTIMATED CUSTOMER QUOTE</p>
+        <strong class="big" id="quote">—</strong>
+        <div class="rows">
+          <div><span>Loaded technician labour</span><b id="labour">—</b></div>
+          <div><span>Parts price after markup</span><b id="partsPrice">—</b></div>
+          <div><span>Travel charge</span><b id="travel">—</b></div>
+          <div><span>Total estimated business cost</span><b id="cost">—</b></div>
+          <div><span>Estimated gross profit</span><b id="profit">—</b></div>
+          <div><span>Estimated gross margin</span><b id="actualMargin">—</b></div>
+        </div>
+        <p id="error" class="error" role="alert" hidden></p>
+        <p class="note">This is a job-pricing estimate, not a market-rate recommendation. Check local licensing, taxes, permit charges and customer-contract requirements separately. Currency changes display format only.</p>
+      </section>
+      <section class="guide">
+        <h2>How plumbing service-call pricing works</h2>
+        <p>Loaded labour is technician count multiplied by hours, hourly labour cost and (1 + labour burden). Labour burden can include employer payroll costs and other employment-related costs.</p>
+        <p>Parts are priced by applying the entered markup to their cost. The travel charge is the amount billed to the customer, while travel cost remains a business expense. Other direct costs and allocated overhead are also included.</p>
+        <p>The calculator applies the target gross margin to labour, other direct costs and overhead. The parts markup and customer travel charge are added separately. Actual margin is then calculated against the complete quote and complete estimated job cost.</p>
+      </section>
+    </main>
+  </div>
+</Base>
+
+<style>
+.tool{--green:#527b43;--dark:#263d2b;color:#17231b;font-family:Inter,ui-sans-serif,system-ui,sans-serif}.tool *{box-sizing:border-box}
+.hero{padding:34px max(22px,calc((100% - 1160px)/2)) 38px;background:#eef4d7;border-bottom:1px solid #dfe8c9}.brand{text-align:center;color:#314b2e;font-size:clamp(25px,3vw,34px);font-weight:850;letter-spacing:-.04em;margin-bottom:28px}
+.hero h1{max-width:950px;margin:0 0 10px;font-size:clamp(29px,4vw,42px);line-height:1.13;color:#1d3020}.hero p{max-width:760px;margin:0;color:#485b43;line-height:1.65}
+.wrap{max-width:1160px;margin:auto;padding:34px 22px 50px}.panel{padding:24px;margin-bottom:20px;border:1px solid #e3e9df;border-radius:10px}.panel h2,.guide h2{margin:0 0 18px;font-size:22px;color:#263d2b}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}label{display:block;font-size:13px;font-weight:700;color:#344639}
+input,select{display:block;width:100%;height:45px;margin-top:7px;padding:0 12px;border:1px solid #d5dfd7;border-radius:7px;background:white;color:#17231b;font:inherit;font-size:15px}
+input:focus,select:focus{outline:2px solid #8da77c;outline-offset:1px}.secondary{margin-top:18px;padding:10px 15px;border:1px solid #d5dfd7;border-radius:7px;background:white;color:#344639;font-weight:700;cursor:pointer}
+.results{padding:25px;border-radius:10px;background:#263d2b;color:white}.eyebrow{margin:0 0 12px;color:#e6eee2;font-size:12px;font-weight:800;letter-spacing:.1em}.big{display:block;color:#e0efbd;font-size:clamp(36px,5vw,48px);overflow-wrap:anywhere}
+.rows{margin-top:20px}.rows div{display:flex;justify-content:space-between;gap:15px;padding:13px 0;border-top:1px solid #526653;font-size:13px}.rows span{color:#e6eee2}.rows b{text-align:right;overflow-wrap:anywhere}
+.note{margin:16px 0 0;color:#dce6d8;font-size:12px;line-height:1.6}.error{padding:10px;border-radius:6px;background:#7c302b;color:white}
+.guide{max-width:850px;padding-top:30px}.guide h2{margin-bottom:10px}.guide p{color:#536458;font-size:14px;line-height:1.75}
+@media(max-width:600px){.hero{padding:28px 18px}.brand{font-size:24px}.wrap{padding:25px 15px 38px}.panel,.results{padding:17px}.grid{grid-template-columns:1fr}.rows div{font-size:12px}}
+</style>
+
+<script>
+const initPlumbing = () => {
+  const root = document.querySelector(".tool");
+  if (!root || root.dataset.ready === "true") return;
+  root.dataset.ready = "true";
+  const $ = id => root.querySelector(`#${id}`);
+  const defaults = {techs:1,hours:2,wage:32,burden:25,travelCost:25,travelCharge:45,parts:120,markup:30,other:15,overhead:35,margin:25};
+  const limits = {techs:[1,50],hours:[0,1000],wage:[0,1e6],burden:[0,200],travelCost:[0,1e6],travelCharge:[0,1e6],parts:[0,1e7],markup:[0,500],other:[0,1e6],overhead:[0,1e6],margin:[0,90]};
+  const locale = {USD:"en-US",GBP:"en-GB",CAD:"en-CA",AUD:"en-AU"};
+  const money = n => new Intl.NumberFormat(locale[$("currency").value] || "en-US",{style:"currency",currency:$("currency").value,maximumFractionDigits:2}).format(n);
+  const calculate = () => {
+    const v = {};
+    for (const [id,range] of Object.entries(limits)) {
+      const raw = $(id).value.trim(), n = raw === "" ? NaN : Number(raw);
+      if (!Number.isFinite(n) || n < range[0] || n > range[1]) {
+        $("error").hidden=false;$("error").textContent=`Enter a valid ${id} between ${range[0]} and ${range[1]}.`;return;
+      }
+      v[id]=n;
+    }
+    const labour = v.techs*v.hours*v.wage*(1+v.burden/100);
+    const partsPrice = v.parts*(1+v.markup/100);
+    const cost = labour+v.travelCost+v.parts+v.other+v.overhead;
+    const margin = v.margin/100;
+    const quote = (labour+v.other+v.overhead)/(1-margin)+v.travelCharge+partsPrice;
+    const profit = quote-cost;
+    const actualMargin = quote>0 ? profit/quote*100 : 0;
+    $("error").hidden=true;
+    $("quote").textContent=money(quote);
+    $("labour").textContent=money(labour);
+    $("partsPrice").textContent=money(partsPrice);
+    $("travel").textContent=money(v.travelCharge);
+    $("cost").textContent=money(cost);
+    $("profit").textContent=money(profit);
+    $("actualMargin").textContent=`${actualMargin.toFixed(1)}%`;
+  };
+  Object.keys(defaults).forEach(id=>$(id).addEventListener("input",calculate));
+  $("currency").addEventListener("change",calculate);
+  $("reset").addEventListener("click",()=>{Object.entries(defaults).forEach(([id,v])=>$(id).value=v);$("currency").value="USD";calculate();});
+  calculate();
+};
+document.addEventListener("astro:page-load",initPlumbing);
+initPlumbing();
+</script>
