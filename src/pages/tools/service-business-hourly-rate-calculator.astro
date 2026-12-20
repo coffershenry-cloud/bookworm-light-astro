@@ -4,25 +4,19 @@ import Base from "@/layouts/Base.astro";
 
 const pageTitle =
   "Service Business Hourly Rate & Job Margin Calculator | InkGlobe";
-
 const pageDescription =
   "Calculate your service business hourly rate, job quote, operating costs and estimated profit with this free calculator.";
 ---
 
-<Base
-  title={pageTitle}
-  meta_title={pageTitle}
-  description={pageDescription}
->
+<Base title={pageTitle} meta_title={pageTitle} description={pageDescription}>
   <div class="pricing-tool">
     <section class="tool-hero">
       <div class="hero-inner">
         <div class="eyebrow"><span class="eyebrow-line"></span> INKGLOBE BUSINESS TOOLS</div>
         <h1>Know your rate.<br /><span>Protect your profit.</span></h1>
         <p class="hero-description">
-          Calculate what your business needs to charge per hour, price
-          individual jobs properly and understand how much profit you
-          could actually make.
+          Calculate what your business needs to charge per hour, price individual
+          jobs properly and understand how much profit you could actually make.
         </p>
         <div class="hero-meta">
           <span><i></i> Free calculator</span>
@@ -132,10 +126,7 @@ const pageDescription =
                 <span>0% — Break-even</span>
                 <span>70% — Higher margin</span>
               </div>
-              <small>
-                Your desired profit as a percentage of the selling price,
-                not a markup on cost.
-              </small>
+              <small>Your desired profit as a percentage of the selling price, not a markup on cost.</small>
             </div>
           </div>
 
@@ -323,9 +314,7 @@ const pageDescription =
     overflow: hidden;
     padding: 88px 24px 82px;
     color: #fff;
-    background:
-      radial-gradient(ellipse at 85% 20%, rgba(255,255,255,.10), transparent 38%),
-      linear-gradient(135deg, #111 0%, #191919 55%, #080808 100%);
+    background: radial-gradient(ellipse at 85% 20%, rgba(255,255,255,.10), transparent 38%), linear-gradient(135deg, #111 0%, #191919 55%, #080808 100%);
   }
 
   .tool-hero::after {
@@ -337,8 +326,7 @@ const pageDescription =
     border: 1px solid rgba(255,255,255,.09);
     border-radius: 50%;
     content: "";
-    box-shadow: 0 0 0 50px rgba(255,255,255,.025),
-      0 0 0 100px rgba(255,255,255,.02);
+    box-shadow: 0 0 0 50px rgba(255,255,255,.025), 0 0 0 100px rgba(255,255,255,.02);
     pointer-events: none;
   }
 
@@ -373,9 +361,7 @@ const pageDescription =
     letter-spacing: -.055em;
   }
 
-  .tool-hero h1 span {
-    color: #a9a9a9;
-  }
+  .tool-hero h1 span { color: #a9a9a9; }
 
   .hero-description {
     max-width: 590px;
@@ -394,7 +380,8 @@ const pageDescription =
     font-size: 12px;
   }
 
-  .hero-meta span {
+  .hero-meta span,
+  .live-indicator {
     display: flex;
     align-items: center;
     gap: 8px;
@@ -408,9 +395,7 @@ const pageDescription =
     background: #fff;
   }
 
-  .calculator-section {
-    padding: 72px 24px 82px;
-  }
+  .calculator-section { padding: 72px 24px 82px; }
 
   .section-heading {
     display: flex;
@@ -420,9 +405,7 @@ const pageDescription =
     margin-bottom: 32px;
   }
 
-  .dark-eyebrow {
-    color: #777;
-  }
+  .dark-eyebrow { color: #777; }
 
   .section-heading h2,
   .explainer-inner h2 {
@@ -439,9 +422,7 @@ const pageDescription =
     font-size: 14px;
   }
 
-  .currency-control {
-    min-width: 145px;
-  }
+  .currency-control { min-width: 145px; }
 
   .currency-control label,
   .field label {
@@ -516,9 +497,7 @@ const pageDescription =
     line-height: 1.6;
   }
 
-  .field {
-    margin-top: 19px;
-  }
+  .field { margin-top: 19px; }
 
   .field small {
     display: block;
@@ -558,10 +537,7 @@ const pageDescription =
     box-shadow: none;
   }
 
-  .input-wrap input:focus {
-    outline: none;
-    box-shadow: none;
-  }
+  .input-wrap input:focus { outline: none; box-shadow: none; }
 
   .currency-symbol,
   .input-suffix {
@@ -575,9 +551,7 @@ const pageDescription =
     background: #fafafa;
   }
 
-  .input-suffix {
-    white-space: nowrap;
-  }
+  .input-suffix { white-space: nowrap; }
 
   .two-fields {
     display: grid;
@@ -592,9 +566,7 @@ const pageDescription =
     gap: 10px;
   }
 
-  .label-row strong {
-    font-size: 13px;
-  }
+  .label-row strong { font-size: 13px; }
 
   .range-input {
     display: block;
@@ -627,13 +599,8 @@ const pageDescription =
     cursor: pointer;
   }
 
-  .reset-button:hover {
-    color: #000;
-  }
-
-  .reset-button span {
-    font-size: 18px;
-  }
+  .reset-button:hover { color: #000; }
+  .reset-button span { font-size: 18px; }
 
   .results-panel {
     position: sticky;
@@ -651,22 +618,13 @@ const pageDescription =
     gap: 12px;
   }
 
-  .result-eyebrow {
-    color: #aaa;
-  }
+  .result-eyebrow { color: #aaa; }
 
   .live-indicator {
-    display: inline-flex;
-    align-items: center;
-    gap: 7px;
     color: #ccc;
     font-size: 9px;
     font-weight: 700;
     letter-spacing: .08em;
-  }
-
-  .live-indicator i {
-    background: #fff;
   }
 
   .primary-result {
@@ -797,14 +755,10 @@ const pageDescription =
   .explainer-section {
     padding: 75px 24px 85px;
     border-top: 1px solid #ededed;
-    background:
-      radial-gradient(ellipse at 90% 10%, #ededed 0, transparent 35%),
-      #f8f8f7;
+    background: radial-gradient(ellipse at 90% 10%, #ededed 0, transparent 35%), #f8f8f7;
   }
 
-  .explainer-inner h2 {
-    margin-top: 13px;
-  }
+  .explainer-inner h2 { margin-top: 13px; }
 
   .explainer-intro {
     max-width: 620px;
@@ -879,76 +833,35 @@ const pageDescription =
     line-height: 1.7;
   }
 
-  .bottom-note strong {
-    color: #111;
-  }
+  .bottom-note strong { color: #111; }
 
   @media (max-width: 850px) {
-    .calculator-grid {
-      grid-template-columns: 1fr;
-    }
-
-    .results-panel {
-      position: static;
-    }
-
-    .formula-grid {
-      grid-template-columns: repeat(2, 1fr);
-    }
+    .calculator-grid { grid-template-columns: 1fr; }
+    .results-panel { position: static; }
+    .formula-grid { grid-template-columns: repeat(2, 1fr); }
   }
 
   @media (max-width: 560px) {
-    .tool-hero {
-      padding: 65px 21px 60px;
-    }
-
-    .hero-meta {
-      gap: 12px 18px;
-    }
-
-    .calculator-section {
-      padding: 48px 16px 58px;
-    }
-
-    .section-heading {
-      align-items: flex-start;
-      flex-direction: column;
-    }
-
-    .currency-control {
-      width: 100%;
-    }
-
-    .input-panel,
-    .results-panel {
-      padding: 20px;
-    }
-
-    .two-fields {
-      grid-template-columns: 1fr;
-      gap: 0;
-    }
-
-    .formula-grid {
-      grid-template-columns: 1fr;
-    }
-
-    .explainer-section {
-      padding: 55px 18px 60px;
-    }
-
-    .formula-card {
-      min-height: auto;
-    }
-
-    .results-top {
-      align-items: flex-start;
-      flex-wrap: wrap;
-    }
+    .tool-hero { padding: 65px 21px 60px; }
+    .hero-meta { gap: 12px 18px; }
+    .calculator-section { padding: 48px 16px 58px; }
+    .section-heading { align-items: flex-start; flex-direction: column; }
+    .currency-control { width: 100%; }
+    .input-panel, .results-panel { padding: 20px; }
+    .two-fields { grid-template-columns: 1fr; gap: 0; }
+    .formula-grid { grid-template-columns: 1fr; }
+    .explainer-section { padding: 55px 18px 60px; }
+    .formula-card { min-height: auto; }
+    .results-top { align-items: flex-start; flex-wrap: wrap; }
   }
 </style>
 
 <script>
+  // @ts-nocheck
+  // This calculator is plain browser JavaScript. Suppress Astro's
+  // TypeScript-only diagnostics for this script; runtime validation
+  // is handled below.
+
   const defaults = {
     ownerPay: 75000,
     overhead: 30000,
@@ -964,14 +877,14 @@ const pageDescription =
   };
 
   const fieldLimits = {
-    ownerPay: { min: 0, max: 100000000 },
-    overhead: { min: 0, max: 100000000 },
-    weeks: { min: 1, max: 52 },
-    hours: { min: 1, max: 168 },
-    jobHours: { min: 0, max: 100000 },
-    materials: { min: 0, max: 100000000 },
-    subcontractors: { min: 0, max: 100000000 },
-    otherCosts: { min: 0, max: 100000000 },
+    ownerPay: { min: 0, max: 100000000, label: "your annual pay" },
+    overhead: { min: 0, max: 100000000, label: "other annual overhead" },
+    weeks: { min: 1, max: 52, label: "working weeks" },
+    hours: { min: 1, max: 168, label: "hours per week" },
+    jobHours: { min: 0, max: 100000, label: "estimated labour hours" },
+    materials: { min: 0, max: 100000000, label: "materials and supplies" },
+    subcontractors: { min: 0, max: 100000000, label: "subcontractor costs" },
+    otherCosts: { min: 0, max: 100000000, label: "other direct job costs" },
   };
 
   const currencySettings = {
@@ -983,6 +896,7 @@ const pageDescription =
 
   function initializeCalculator() {
     const root = document.querySelector(".pricing-tool");
+
     if (!root || root.dataset.calculatorReady === "true") return;
 
     root.dataset.calculatorReady = "true";
@@ -1009,9 +923,20 @@ const pageDescription =
     ];
 
     const outputs = {};
+
     outputIds.forEach((id) => {
       outputs[id] = root.querySelector(`#${id}`);
     });
+
+    // Stop safely if the page markup is incomplete.
+    if (
+      ids.some((id) => !elements[id]) ||
+      outputIds.some((id) => !outputs[id]) ||
+      !root.querySelector("#resetButton")
+    ) {
+      console.error("Calculator setup failed: a required element is missing.");
+      return;
+    }
 
     const formatMoney = (value) => {
       const currency = elements.currency.value;
@@ -1019,7 +944,7 @@ const pageDescription =
 
       return new Intl.NumberFormat(settings.locale, {
         style: "currency",
-        currency,
+        currency: currencySettings[currency] ? currency : "USD",
         minimumFractionDigits: 2,
         maximumFractionDigits: 2,
       }).format(Number.isFinite(value) ? value : 0);
@@ -1046,9 +971,7 @@ const pageDescription =
       if (raw === "") return null;
 
       const value = Number(raw);
-      if (!Number.isFinite(value)) return null;
-
-      return value;
+      return Number.isFinite(value) ? value : null;
     };
 
     const validateInputs = () => {
@@ -1056,11 +979,11 @@ const pageDescription =
         const value = readNumber(id);
 
         if (value === null) {
-          return `Please enter a valid number for "${id === "ownerPay" ? "your annual pay" : id === "overhead" ? "other annual overhead" : id === "weeks" ? "working weeks" : id === "hours" ? "hours per week" : id === "jobHours" ? "estimated labour hours" : id === "materials" ? "materials and supplies" : id === "subcontractors" ? "subcontractor costs" : "other direct job costs"}".`;
+          return `Please enter a valid number for ${limits.label}.`;
         }
 
         if (value < limits.min || value > limits.max) {
-          return `${id === "weeks" ? "Working weeks" : id === "hours" ? "Weekly hours" : id === "jobHours" ? "Job labour hours" : "The entered amount"} must be between ${limits.min.toLocaleString("en-US")} and ${limits.max.toLocaleString("en-US")}.`;
+          return `${limits.label.charAt(0).toUpperCase() + limits.label.slice(1)} must be between ${limits.min.toLocaleString("en-US")} and ${limits.max.toLocaleString("en-US")}.`;
         }
       }
 
@@ -1108,7 +1031,7 @@ const pageDescription =
         return;
       }
 
-      if (margin < 0 || margin >= 1) {
+      if (!Number.isFinite(margin) || margin < 0 || margin >= 1) {
         showError("Your target profit margin must be at least 0% and below 100%.");
         return;
       }
@@ -1117,9 +1040,8 @@ const pageDescription =
       const hourlyRate = breakEvenRate / (1 - margin);
       const revenueTarget = annualCost / (1 - margin);
 
-      // The break-even hourly rate allocates annual owner compensation
-      // and overhead to billable labour. Do not add annual overhead again
-      // to the job's direct costs.
+      // Annual overhead and owner pay are allocated through the
+      // break-even labour rate. Do not add them again to job costs.
       const allocatedLabourCost = breakEvenRate * jobHours;
       const jobCost =
         allocatedLabourCost + materials + subcontractors + otherCosts;
@@ -1141,7 +1063,6 @@ const pageDescription =
 
       outputs.utilizationValue.textContent =
         `${Number(elements.utilization.value)}%`;
-
       outputs.marginValue.textContent =
         `${Number(elements.margin.value)}%`;
     };
@@ -1176,3 +1097,4 @@ const pageDescription =
   document.addEventListener("astro:page-load", initializeCalculator);
   initializeCalculator();
 </script>
+
