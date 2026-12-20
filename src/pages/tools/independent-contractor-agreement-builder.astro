@@ -1,0 +1,220 @@
+
+---
+import Base from "@/layouts/Base.astro";
+
+const title = "Independent Contractor Agreement Builder | InkGlobe";
+const description = "Create a customizable starting draft for an independent contractor agreement and scope of work.";
+---
+
+<Base title={title} description={description}>
+  <main class="tool">
+    <header class="intro">
+      <p class="eyebrow">INKGLOBE BUSINESS TOOL</p>
+      <h1>Independent Contractor Agreement &amp; Scope-of-Work Builder</h1>
+      <p>Prepare a working draft that records the parties, project responsibilities, payment terms and other important business arrangements.</p>
+    </header>
+
+    <section class="panel">
+      <h2>1. Parties and project</h2>
+      <div class="fields">
+        <label>Client's legal name<input id="client" placeholder="Client's full legal name"></label>
+        <label>Contractor's legal name<input id="contractor" placeholder="Contractor's full legal name"></label>
+        <label>Client's address<textarea id="clientAddress" rows="2"></textarea></label>
+        <label>Contractor's address<textarea id="contractorAddress" rows="2"></textarea></label>
+        <label>Project or engagement title<input id="project" placeholder="Project title"></label>
+        <label>Agreement effective date<input id="effective" type="date"></label>
+        <label>Project start date<input id="start" type="date"></label>
+        <label>Project end date<input id="end" type="date"></label>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>2. Scope of work</h2>
+      <label>Services and responsibilities<textarea id="scope" rows="5" placeholder="Describe the work the contractor is expected to perform."></textarea></label>
+      <label>Deliverables and acceptance criteria<textarea id="deliverables" rows="4" placeholder="List deliverables, deadlines and how the client will review or accept the work."></textarea></label>
+    </section>
+
+    <section class="panel">
+      <h2>3. Fees and payment</h2>
+      <div class="fields">
+        <label>Fee arrangement
+          <select id="feeType">
+            <option value="Fixed project fee">Fixed project fee</option>
+            <option value="Hourly rate">Hourly rate</option>
+            <option value="Daily rate">Daily rate</option>
+            <option value="Milestone-based fee">Milestone-based fee</option>
+            <option value="Other agreed fee">Other agreed fee</option>
+          </select>
+        </label>
+        <label>Fee amount and currency<input id="fee" placeholder="e.g. USD 2,500"></label>
+        <label>Payment schedule<textarea id="payment" rows="3" placeholder="e.g. 40% upfront, 60% on completion"></textarea></label>
+        <label>Expense reimbursement policy<textarea id="expenses" rows="3" placeholder="State which expenses require approval and how they are reimbursed."></textarea></label>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>4. Project terms</h2>
+      <div class="fields">
+        <label>Included revisions<textarea id="revisions" rows="3" placeholder="e.g. Two rounds of reasonable revisions"></textarea></label>
+        <label>Termination notice period<input id="notice" placeholder="e.g. 14 calendar days"></label>
+        <label>Confidentiality terms<textarea id="confidentiality" rows="3" placeholder="Describe information that must remain confidential."></textarea></label>
+        <label>Intellectual property ownership<textarea id="ip" rows="3" placeholder="State who owns the work product and when ownership transfers."></textarea></label>
+        <label>Governing law / jurisdiction<input id="law" placeholder="Country, state or province"></label>
+      </div>
+      <div class="checks">
+        <label><input type="checkbox" id="change"> Require written approval for changes to the scope of work</label>
+        <label><input type="checkbox" id="subcontract"> Require client consent before subcontracting</label>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>5. Generate your draft</h2>
+      <div class="actions">
+        <button id="generate" type="button">Generate agreement draft</button>
+        <button id="copy" type="button" class="secondary">Copy draft</button>
+        <button id="print" type="button" class="secondary">Print draft</button>
+        <button id="reset" type="button" class="secondary">Reset</button>
+      </div>
+      <textarea id="output" rows="28" readonly placeholder="Your agreement draft will appear here."></textarea>
+    </section>
+
+    <p class="disclaimer">This is a general drafting starting point, not legal advice or a guarantee that an agreement is enforceable. Worker classification depends on the actual working relationship and applicable law, not simply the label used in a contract. Have the draft reviewed for the relevant jurisdiction and circumstances before signing.</p>
+  </main>
+</Base>
+
+<style>
+.tool{max-width:900px;margin:0 auto;padding:42px 20px 70px;color:var(--text-color,#222)}
+.intro{margin-bottom:28px}.eyebrow{font-size:12px;font-weight:700;letter-spacing:1.5px;color:var(--primary-color,#477b68)}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.15;margin:10px 0 14px}
+.intro p:last-child{color:var(--text-muted,#777);line-height:1.7}
+.panel{border:1px solid var(--border-color,#ddd);border-radius:12px;padding:24px;margin:22px 0}
+h2{font-size:21px;margin:0 0 18px}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}
+label{display:flex;flex-direction:column;gap:7px;font-size:14px;font-weight:600;margin-bottom:15px}
+input:not([type=checkbox]),textarea,select{width:100%;padding:11px;border:1px solid #ccc;border-radius:7px;font:inherit;background:transparent;color:inherit}
+.checks{display:grid;gap:12px;margin-top:15px}.checks label{display:flex;flex-direction:row;align-items:center;font-weight:500}
+input[type=checkbox]{width:17px;height:17px;accent-color:var(--primary-color,#477b68)}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0}
+button{padding:12px 18px;border:0;border-radius:7px;background:var(--primary-color,#477b68);color:white;font-weight:700;cursor:pointer}
+button.secondary{background:#e9e9e9;color:#222}
+#output{line-height:1.65;margin-top:12px;resize:vertical}
+.disclaimer{font-size:13px;line-height:1.7;color:var(--text-muted,#777)}
+@media(max-width:600px){.fields{grid-template-columns:1fr}.panel{padding:18px}}
+@media print{body *{visibility:hidden}.tool #output,.tool #output *{visibility:visible}.tool #output{position:absolute;left:0;top:0;width:100%;height:auto;border:0}}
+</style>
+
+<script>
+const root=document.querySelector(".tool");
+const val=id=>root.querySelector("#"+id).value.trim();
+const yes=id=>root.querySelector("#"+id).checked;
+
+function generate(){
+  const client=val("client"),contractor=val("contractor"),project=val("project");
+  if(!client||!contractor||!project){alert("Enter the client, contractor and project title.");return;}
+  const start=val("start"),end=val("end");
+  if(start&&end&&end<start){alert("The project end date cannot be before the start date.");return;}
+
+  const lines=[
+    "INDEPENDENT CONTRACTOR AGREEMENT",
+    "",
+    "This draft agreement is prepared for discussion between the following parties:",
+    "",
+    "CLIENT",
+    "Legal name: "+client,
+    "Address: "+(val("clientAddress")||"To be completed"),
+    "",
+    "CONTRACTOR",
+    "Legal name: "+contractor,
+    "Address: "+(val("contractorAddress")||"To be completed"),
+    "",
+    "PROJECT",
+    "Project title: "+project,
+    "Agreement effective date: "+(val("effective")||"To be agreed"),
+    "Project start date: "+(start||"To be agreed"),
+    "Project end date: "+(end||"To be agreed"),
+    "",
+    "1. SERVICES AND SCOPE OF WORK",
+    val("scope")||"The parties will define the services in a written scope before work begins.",
+    "",
+    "2. DELIVERABLES AND ACCEPTANCE",
+    val("deliverables")||"The parties will agree on deliverables and reasonable acceptance criteria in writing.",
+    "",
+    "3. FEES AND PAYMENT",
+    "Fee arrangement: "+val("feeType"),
+    "Fee: "+(val("fee")||"To be agreed in writing"),
+    "Payment schedule: "+(val("payment")||"To be agreed in writing"),
+    "",
+    "4. EXPENSES",
+    val("expenses")||"Expenses will require prior written agreement between the parties.",
+    "",
+    "5. REVISIONS AND ADDITIONAL WORK",
+    val("revisions")||"The parties will agree in writing on included revisions and any additional fees before extra work begins.",
+    "",
+    "6. CHANGES TO SCOPE",
+    yes("change")?"Changes to the agreed scope must be documented and approved in writing by both parties before the additional work begins.":"Any changes to the scope should be agreed by both parties in writing.",
+    "",
+    "7. INDEPENDENT CONTRACTOR RELATIONSHIP",
+    "The parties intend to establish an independent contractor arrangement. The contractor is responsible for their own business obligations, taxes and required registrations to the extent provided by applicable law. Nothing in this draft overrides legal tests governing worker classification or creates a particular legal status by label alone.",
+    "",
+    "8. SUBCONTRACTING",
+    yes("subcontract")?"The contractor must obtain the client's prior written consent before subcontracting any part of the services.":"Subcontracting arrangements should be agreed by the parties in writing and remain subject to applicable law.",
+    "",
+    "9. CONFIDENTIALITY",
+    val("confidentiality")||"The parties should agree on appropriate protections for confidential business, customer and project information.",
+    "",
+    "10. INTELLECTUAL PROPERTY",
+    val("ip")||"The parties should specify in writing ownership and permitted use of deliverables, pre-existing materials and any third-party materials.",
+    "",
+    "11. TERMINATION",
+    "Either party may propose termination by providing "+(val("notice")||"the notice period agreed in writing")+" notice, subject to any applicable contractual obligations and law. The parties should document payment for work completed and the handling of unfinished work.",
+    "",
+    "12. GOVERNING LAW",
+    val("law")||"To be completed by the parties after considering the relevant jurisdiction.",
+    "",
+    "13. ENTIRE AGREEMENT AND AMENDMENTS",
+    "The parties should record the final agreed terms in a complete signed agreement. Amendments should be made in writing and accepted by both parties.",
+    "",
+    "SIGNATURES",
+    "",
+    "CLIENT",
+    "Name: "+client,
+    "Signature: ______________________________",
+    "Date: ___________________________________",
+    "",
+    "CONTRACTOR",
+    "Name: "+contractor,
+    "Signature: ______________________________",
+    "Date: ___________________________________",
+    "",
+    "DRAFTING NOTE: This document is a general starting point for review and negotiation. It is not a substitute for jurisdiction-specific legal advice."
+  ];
+  root.querySelector("#output").value=lines.join("\n");
+}
+
+root.querySelector("#generate").addEventListener("click",generate);
+root.querySelector("#copy").addEventListener("click",async()=>{
+  const output=root.querySelector("#output");
+  if(!output.value){alert("Generate the draft first.");return;}
+  try{await navigator.clipboard.writeText(output.value);alert("Draft copied.");}
+  catch{output.select();alert("Select and copy the draft manually.");}
+});
+root.querySelector("#print").addEventListener("click",()=>{
+  if(!root.querySelector("#output").value){alert("Generate the draft first.");return;}
+  const content=root.querySelector("#output").value;
+  const win=window.open("","_blank");
+  if(!win){alert("Allow pop-ups to print the draft.");return;}
+  const pre=win.document.createElement("pre");
+  pre.textContent=content;
+  pre.style.cssText="white-space:pre-wrap;font:12pt/1.6 Arial,sans-serif;padding:25px";
+  win.document.body.appendChild(pre);
+  win.document.title="Independent Contractor Agreement Draft";
+  win.print();
+});
+root.querySelector("#reset").addEventListener("click",()=>{
+  root.querySelectorAll("input,textarea").forEach(el=>{
+    if(el.type==="checkbox")el.checked=false;
+    else el.value="";
+  });
+  root.querySelector("#feeType").selectedIndex=0;
+  root.querySelector("#output").value="";
+});
+</script>
