@@ -1,1 +1,174 @@
 
+---
+import { getSinglePage } from "@/lib/contentParser.astro";
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = "Latest Articles",
+  description = "The newest published guide in each category.",
+} = Astro.props;
+
+const categories = ["Finance", "Insurance", "Software"];
+const posts = await getSinglePage("posts");
+
+const latestByCategory = categories.map((category) => {
+  const matchingPosts = posts
+    .filter((post) =>
+      post.data.categories.some(
+        (value) => value.trim().toLowerCase() === category.toLowerCase(),
+      ),
+    )
+    .sort(
+      (a, b) =>
+        (b.data.date?.getTime() ?? 0) -
+        (a.data.date?.getTime() ?? 0),
+    );
+
+  return {
+    category,
+    post: matchingPosts[0] ?? null,
+  };
+});
+---
+
+<section class="latest-category-section">
+  <div class="latest-category-container">
+    <div class="latest-category-heading">
+      <h2>{title}</h2>
+      <p>{description}</p>
+    </div>
+
+    <div class="latest-category-grid">
+      {latestByCategory.map(({ category, post }) => (
+        <article class="latest-category-card">
+          <span class="latest-category-label">{category}</span>
+
+          {post ? (
+            <>
+              <h3>
+                <a href={`/blog/${post.id}/`}>{post.data.title}</a>
+              </h3>
+              {post.data.description && <p>{post.data.description}</p>}
+              <a class="latest-category-link" href={`/blog/${post.id}/`}>
+                Read article
+              </a>
+            </>
+          ) : (
+            <p>A new article in this category will appear here when published.</p>
+          )}
+        </article>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .latest-category-section {
+    padding: 38px 0 44px;
+    background: #fff;
+    border-top: 1px solid #e2e8d5;
+    border-bottom: 1px solid #e2e8d5;
+  }
+
+  .latest-category-container {
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+    padding: 0 clamp(20px, 4vw, 52px);
+  }
+
+  .latest-category-heading {
+    margin-bottom: 20px;
+  }
+
+  .latest-category-heading h2 {
+    margin: 0 0 7px;
+    color: #152035;
+    font-size: clamp(22px, 2.4vw, 28px);
+    font-weight: 800;
+  }
+
+  .latest-category-heading p {
+    margin: 0;
+    color: #667085;
+    font-size: 14px;
+  }
+
+  .latest-category-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .latest-category-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 190px;
+    padding: 20px;
+    border: 1px solid #dce4ce;
+    border-radius: 8px;
+    background: #fff;
+  }
+
+  .latest-category-label {
+    margin-bottom: 12px;
+    color: #6f9132;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  .latest-category-card h3 {
+    margin: 0 0 9px;
+    font-size: 17px;
+    font-weight: 800;
+    line-height: 1.4;
+  }
+
+  .latest-category-card h3 a {
+    color: #152035;
+    text-decoration: none;
+  }
+
+  .latest-category-card h3 a:hover {
+    text-decoration: underline;
+    text-decoration-color: #91b642;
+    text-underline-offset: 4px;
+  }
+
+  .latest-category-card p {
+    margin: 0 0 16px;
+    color: #667085;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .latest-category-card .latest-category-link {
+    width: fit-content;
+    margin-top: auto;
+    color: #152035;
+    font-size: 14px;
+    font-weight: 800;
+    text-decoration: underline;
+    text-decoration-color: #91b642;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+  }
+
+  @media (max-width: 700px) {
+    .latest-category-grid {
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    .latest-category-card {
+      min-height: 0;
+    }
+  }
+</style>
+
