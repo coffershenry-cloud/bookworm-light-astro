@@ -71,29 +71,46 @@ const totalPages = Math.ceil(sortedPosts.length / PAGE_SIZE);
     text-underline-offset: 5px;
   }
 
-  /* White banner with a subtle pattern of small green squares */
+  /* Compact white banner with tiny squares clustered behind the headline */
   .inkglobe-intro {
     position: relative;
     isolation: isolate;
     overflow: hidden;
-    padding-top: 18px !important;
-    padding-bottom: 18px !important;
-    background-color: #FFFFFF !important;
+    padding-top: 19px !important;
+    padding-bottom: 19px !important;
+    background: #FFFFFF !important;
+    border-top: 1px solid #F0F1EC;
+    border-bottom: 1px solid #F0F1EC;
+  }
+
+  .inkglobe-intro::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    inset: 0;
     background-image:
       linear-gradient(var(--inkglobe-accent) 1px, transparent 1px),
       linear-gradient(90deg, var(--inkglobe-accent) 1px, transparent 1px);
-    background-size: 24px 24px;
-    border-top: 1px solid #E6EAD9;
-    border-bottom: 1px solid #E6EAD9;
+    background-size: 8px 8px;
+    background-position: center center;
+    opacity: 0.55;
+    -webkit-mask-image: radial-gradient(
+      ellipse 48% 95% at center,
+      #000000 8%,
+      rgb(0 0 0 / 75%) 48%,
+      transparent 100%
+    );
+    mask-image: radial-gradient(
+      ellipse 48% 95% at center,
+      #000000 8%,
+      rgb(0 0 0 / 75%) 48%,
+      transparent 100%
+    );
   }
 
   .inkglobe-intro h1 {
     position: relative;
-    z-index: 1;
-    display: table;
-    margin: 0 auto;
-    padding: 5px 18px;
-    background: #FFFFFF;
+    margin: 0;
     text-align: center;
     color: #111111 !important;
     font-size: clamp(25px, 3.2vw, 35px);
@@ -143,12 +160,22 @@ const totalPages = Math.ceil(sortedPosts.length / PAGE_SIZE);
     }
 
     .inkglobe-intro {
-      padding-top: 14px !important;
-      padding-bottom: 14px !important;
+      padding-top: 15px !important;
+      padding-bottom: 15px !important;
     }
 
-    .inkglobe-intro h1 {
-      padding: 5px 10px;
+    .inkglobe-intro::before {
+      background-size: 7px 7px;
+      -webkit-mask-image: radial-gradient(
+        ellipse 68% 90% at center,
+        #000000 5%,
+        transparent 100%
+      );
+      mask-image: radial-gradient(
+        ellipse 68% 90% at center,
+        #000000 5%,
+        transparent 100%
+      );
     }
 
     .inkglobe-guides {
