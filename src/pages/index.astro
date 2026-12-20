@@ -1,4 +1,3 @@
-
 ---
 import Posts from "@/components/Posts.astro";
 import Base from "@/layouts/Base.astro";
@@ -60,24 +59,19 @@ const totalPages = Math.ceil(sortedPosts.length / PAGE_SIZE);
   }
 
   .navbar .nav-link:hover {
-    color: #238B3D !important;
+    color: #245B35 !important;
   }
 
-  /* Compact green homepage banner */
+  /* Solid, consistent deep-green homepage banner */
   .inkglobe-intro {
     position: relative;
     isolation: isolate;
     overflow: hidden;
     padding-top: 14px !important;
     padding-bottom: 14px !important;
-    background-color: #EAF8D5;
-    background-image:
-      linear-gradient(rgb(93 174 40 / 15%) 1px, transparent 1px),
-      linear-gradient(90deg, rgb(93 174 40 / 15%) 1px, transparent 1px),
-      linear-gradient(115deg, #F3FBDD 0%, #E2F5C9 55%, #C9ED9E 100%);
-    background-size: 27px 27px, 27px 27px, 100% 100%;
-    border-top: 1px solid #D5EAB9;
-    border-bottom: 1px solid #B9DD91;
+    background: #245B35 !important;
+    border-top: 1px solid #245B35;
+    border-bottom: 1px solid #245B35;
   }
 
   .inkglobe-intro h1 {
@@ -92,7 +86,7 @@ const totalPages = Math.ceil(sortedPosts.length / PAGE_SIZE);
 
   .inkglobe-guides {
     padding-top: 30px !important;
-    background: #FFFFFF;
+    background: #FFFFFF !important;
   }
 
   .inkglobe-guides h2 {
@@ -109,7 +103,7 @@ const totalPages = Math.ceil(sortedPosts.length / PAGE_SIZE);
   }
 
   .inkglobe-guides a:hover {
-    color: #238B3D;
+    color: #245B35;
   }
 
   img,
