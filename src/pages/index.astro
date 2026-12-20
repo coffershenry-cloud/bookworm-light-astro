@@ -1,6 +1,6 @@
+
 ---
 import Posts from "@/components/Posts.astro";
-import LatestCategoryArticles from "@/components/LatestCategoryArticles.astro";
 import Base from "@/layouts/Base.astro";
 import Pagination from "@/layouts/components/Pagination.astro";
 import { getSinglePage } from "@/lib/contentParser.astro";
@@ -24,11 +24,6 @@ const totalPages = Math.ceil(sortedPosts.length / PAGE_SIZE);
 
   <section class="section inkglobe-guides">
     <div class="inkglobe-wide">
-      <LatestCategoryArticles
-        title="Latest Articles"
-        description="The newest published articles in Finance, Insurance and Software."
-      />
-
       <h2 class="latest-guides-heading">Latest Guides</h2>
       <Posts posts={currentPosts} className="mb-16" />
       <Pagination totalPages={totalPages} currentPage={1} />
@@ -79,9 +74,6 @@ const totalPages = Math.ceil(sortedPosts.length / PAGE_SIZE);
   }
 
   .inkglobe-intro {
-    position: sticky;
-    top: var(--inkglobe-header-height);
-    z-index: 900;
     isolation: isolate;
     overflow: hidden;
     padding-top: 19px !important;
