@@ -1,9 +1,11 @@
-
 ---
 import Base from "@/layouts/Base.astro";
+
 const title = "Workers’ Compensation Premium & Audit Calculator";
+const pageTitle = `${title} | InkGlobe`;
+const pageDescription = "Estimate workers’ compensation premiums using employee payroll classifications, insurance rates and experience modification. Compare estimated and actual payroll with this free workers’ compensation audit calculator.";
 ---
-<Base title={`${title} | InkGlobe`} description="Estimate workers' compensation premiums using payroll classifications, rates and experience modification. Compare estimated and actual payroll.">
+<Base title={pageTitle} description={pageDescription}>
 <div class="tool-page" id="wcPage">
 <header class="tool-header"><div class="header-inner"><span>Made for Small Businesses</span></div></header>
 <section class="hero"><div class="wrap"><h1>{title}</h1><p>Estimate your workers’ compensation premium and compare projected costs with actual payroll figures.</p></div></section>
@@ -81,13 +83,106 @@ const title = "Workers’ Compensation Premium & Audit Calculator";
 <p class="disclaimer">This is an estimate, not an insurer's premium audit. Actual premiums may include state assessments, minimum premiums, expense constants, classification rules, payroll exclusions, special rating programmes and other policy adjustments not represented here.</p>
 <button id="printReport" class="secondary print-button" type="button">Print results</button>
 </section>
-<section class="guide"><h2>How the estimate works</h2><div class="guide-grid"><article><h3>Classification premium</h3><p>Payroll divided by 100, multiplied by the applicable classification rate.</p></article><article><h3>Experience modification</h3><p>The combined base premium is multiplied by the experience modification factor entered.</p></article><article><h3>Audit comparison</h3><p>The calculator repeats the estimate using actual payroll and compares the result with the original estimate.</p></article></div></section>
+<section class="guide"><h2>How the workers’ compensation premium calculator works</h2><div class="guide-grid"><article><h3>Classification premium</h3><p>Payroll divided by 100, multiplied by the applicable classification rate.</p></article><article><h3>Experience modification</h3><p>The combined base premium is multiplied by the experience modification factor entered.</p></article><article><h3>Audit comparison</h3><p>The calculator repeats the estimate using actual payroll and compares the result with the original estimate.</p></article></div></section>
 <section class="faq"><h2>Frequently asked questions</h2><details><summary>What is a workers’ compensation premium audit?</summary><p>An insurer reviews payroll and other policy information for the coverage period to determine the final premium under the policy rules.</p></details><details><summary>Why can my final premium be higher than the estimate?</summary><p>Actual payroll may be higher than projected, classifications may differ, or other policy adjustments may apply.</p></details><details><summary>What is an experience modification factor?</summary><p>It is a rating factor used for eligible experience-rated policies. A factor above 1.00 generally increases the premium component to which it applies; a factor below 1.00 generally reduces it.</p></details><details><summary>Does this calculator provide official rates?</summary><p>No. Enter the rates supplied by your insurer, broker or applicable rating authority. The calculator does not retrieve live rates or determine employee classifications.</p></details></section>
 </main></div>
 </Base>
+
 <style>
-.tool-page{color:#18271e;background:#fff;font-family:Inter,system-ui,sans-serif}.tool-page *{box-sizing:border-box}.tool-header{background:#103d29;color:white}.header-inner,.wrap{width:min(1240px,100%);margin:auto;padding:0 28px}.header-inner{min-height:62px;display:flex;align-items:center}.header-inner span{font-size:clamp(20px,2.4vw,27px);font-weight:750}.hero{background:#103d29;color:white;padding:39px 0 43px}.hero h1{font-size:clamp(29px,4vw,43px);line-height:1.13;margin:0 0 10px;letter-spacing:-1px}.hero p{font-size:16px;line-height:1.6;color:#d8e9de;margin:0;max-width:850px}.main{padding-top:26px;padding-bottom:50px}.intro{padding:5px 0 20px}.intro h2{font-size:23px;margin:0 0 8px}.intro p,.panel>p{font-size:14px;line-height:1.6;color:#68776d}.panel{border:1px solid #dfe8e1;border-radius:11px;padding:24px;margin-bottom:18px;background:#fff}.panel h2,.guide h2,.faq h2{font-size:22px;margin:0 0 7px}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}.fields label{display:grid;gap:7px;font-size:14px;font-weight:700;color:#34483a;min-width:0}.fields input,.fields select{height:46px;width:100%;border:1px solid #cfdbd1;border-radius:7px;padding:0 12px;background:#fff;color:#18271e;font:inherit;font-size:15px}.fields small{font-size:12px;color:#748177;line-height:1.45;font-weight:400}.note{font-size:13px;color:#68786d;line-height:1.55}.mode-switch{display:flex;gap:5px;background:#edf3ee;padding:4px;border-radius:8px;width:fit-content;margin:0 0 17px}.mode-button{border:0;background:transparent;padding:10px 16px;border-radius:6px;font-size:14px;font-weight:700;color:#637469;cursor:pointer}.mode-button.active{background:#fff;color:#176b40;box-shadow:0 1px 4px #183c2615}.panel-heading{display:flex;align-items:center;justify-content:space-between;gap:15px}.add-button{border:1px solid #cfe1d2;background:#f0f7f1;color:#176b40;padding:10px 13px;border-radius:7px;font-weight:750;cursor:pointer;white-space:nowrap}.note-box{background:#eff6f0;padding:14px;border-radius:8px;color:#5d7162;font-size:13px;line-height:1.6;margin:15px 0}.classification-row{border:1px solid #e2eae3;padding:17px;border-radius:9px;margin:12px 0;background:#fcfdfc}.row-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:13px;color:#205a38}.remove-row{border:0;background:none;color:#a34b3e;cursor:pointer;font-weight:700}.remove-row:disabled{opacity:.35}.detailed-only{display:none}.tool-page.detailed .detailed-only{display:block}.tool-page.detailed .classification-row.detailed-only{display:block}.actions{display:flex;gap:13px;margin:21px 0}.primary,.secondary{min-height:48px;padding:0 21px;border-radius:7px;font-size:14px;font-weight:750;cursor:pointer}.primary{background:#187747;color:white;border:1px solid #187747}.secondary{background:white;color:#31523d;border:1px solid #cbd9ce}.error{padding:12px;background:#fff0ed;color:#9d382d;border-radius:7px}.results{border:1px solid #dfe8e1;border-radius:11px;padding:24px;margin:22px 0;background:white}.results>p{color:#68776d;font-size:14px}.result-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin:20px 0}.result-card{border:1px solid #e0e9e2;border-radius:9px;padding:17px;min-width:0}.result-card span{display:block;font-size:13px;color:#627268;font-weight:650;min-height:34px}.result-card strong{display:block;font-size:clamp(20px,2.5vw,28px);color:#194d30;margin-top:8px;overflow-wrap:anywhere}.featured{background:#edf6ef;border-color:#cfe2d3}.audit-status{padding:17px;background:#eff6f0;border:1px solid #dce9df;border-radius:9px;margin:17px 0}.audit-status h3{margin:0 0 7px;color:#205b38}.audit-status p{font-size:14px;line-height:1.6;color:#617267;margin:0}.table-wrap{overflow-x:auto;margin:20px 0}.table-wrap h3,.breakdown h3{font-size:17px}.table-wrap table{border-collapse:collapse;width:100%;min-width:720px;font-size:13px}.table-wrap th,.table-wrap td{text-align:left;padding:11px;border-bottom:1px solid #e6ede7}.table-wrap th{background:#f2f6f2;color:#53675a}.table-wrap td{color:#35483b}.breakdown{border:1px solid #e1e9e2;border-radius:9px;padding:17px}.breakdown h3{margin:0 0 10px}.breakdown div{display:flex;justify-content:space-between;gap:15px;padding:10px 0;border-bottom:1px solid #edf1ed;font-size:14px}.breakdown div:last-child{border:0}.breakdown span{color:#69786e}.breakdown strong{text-align:right;color:#214d32}.disclaimer{font-size:12px;line-height:1.6;color:#77847b;margin:17px 0}.print-button{margin-top:5px}.guide,.faq{padding:25px 0}.guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.guide-grid article{border:1px solid #dfe8e1;border-radius:9px;padding:18px}.guide-grid h3{font-size:16px;color:#205b38;margin:0 0 8px}.guide-grid p,.faq details p{font-size:14px;line-height:1.6;color:#68776d;margin:0}.faq details{padding:17px 0;border-bottom:1px solid #dfe8e1}.faq summary{font-size:15px;font-weight:750;cursor:pointer}.faq details p{margin-top:10px}@media(max-width:700px){.header-inner,.wrap{padding-left:18px;padding-right:18px}.hero{padding:31px 0}.panel,.results{padding:18px}.fields,.result-grid,.guide-grid{grid-template-columns:1fr}.panel-heading{align-items:flex-start;flex-direction:column}.actions{flex-direction:column}.actions button{width:100%}.result-card span{min-height:0}.mode-switch{width:100%}.mode-button{flex:1}}@media print{.tool-header,.hero,.intro,.mode-switch,.panel,.actions,.guide,.faq,.print-button{display:none!important}.results{display:block!important;border:0}.main{padding:0}}
+.tool-page{color:#18271e;background:#fff;font-family:Inter,system-ui,sans-serif}
+.tool-page *{box-sizing:border-box}
+.tool-header{background:#eef4d7;color:#263d2b;border-bottom:1px solid #dfe8c9}
+.header-inner,.wrap{width:min(1240px,100%);margin:auto;padding:0 28px}
+.header-inner{min-height:76px;display:flex;align-items:center;justify-content:center;text-align:center}
+.header-inner span{font-size:clamp(24px,3vw,33px);font-weight:850;letter-spacing:-.04em;color:#314b2e;line-height:1.2}
+.hero{background:#fff;color:#1d3020;padding:30px 0 34px}
+.hero h1{font-size:clamp(30px,4vw,43px);line-height:1.13;margin:0 0 10px;letter-spacing:-1px;color:#1d3020;text-align:left}
+.hero p{font-size:16px;line-height:1.6;color:#596b58;margin:0;max-width:850px}
+.main{padding-top:26px;padding-bottom:50px}
+.intro{padding:5px 0 20px}
+.intro h2{font-size:23px;margin:0 0 8px}
+.intro p,.panel>p{font-size:14px;line-height:1.6;color:#68776d}
+.panel{border:1px solid #dfe8e1;border-radius:11px;padding:24px;margin-bottom:18px;background:#fff}
+.panel h2,.guide h2,.faq h2{font-size:22px;margin:0 0 7px}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}
+.fields label{display:grid;gap:7px;font-size:14px;font-weight:700;color:#34483a;min-width:0}
+.fields input,.fields select{height:46px;width:100%;border:1px solid #cfdbd1;border-radius:7px;padding:0 12px;background:#fff;color:#18271e;font:inherit;font-size:15px}
+.fields small{font-size:12px;color:#748177;line-height:1.45;font-weight:400}
+.note{font-size:13px;color:#68786d;line-height:1.55}
+.mode-switch{display:flex;gap:5px;background:#edf3ee;padding:4px;border-radius:8px;width:fit-content;margin:0 0 17px}
+.mode-button{border:0;background:transparent;padding:10px 16px;border-radius:6px;font-size:14px;font-weight:700;color:#637469;cursor:pointer}
+.mode-button.active{background:#fff;color:#176b40;box-shadow:0 1px 4px #183c2615}
+.panel-heading{display:flex;align-items:center;justify-content:space-between;gap:15px}
+.add-button{border:1px solid #cfe1d2;background:#f0f7f1;color:#176b40;padding:10px 13px;border-radius:7px;font-weight:750;cursor:pointer;white-space:nowrap}
+.note-box{background:#eff6f0;padding:14px;border-radius:8px;color:#5d7162;font-size:13px;line-height:1.6;margin:15px 0}
+.classification-row{border:1px solid #e2eae3;padding:17px;border-radius:9px;margin:12px 0;background:#fcfdfc}
+.row-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:13px;color:#205a38}
+.remove-row{border:0;background:none;color:#a34b3e;cursor:pointer;font-weight:700}
+.remove-row:disabled{opacity:.35}
+.detailed-only{display:none}
+.tool-page.detailed .detailed-only{display:block}
+.tool-page.detailed .classification-row.detailed-only{display:block}
+.actions{display:flex;gap:13px;margin:21px 0}
+.primary,.secondary{min-height:48px;padding:0 21px;border-radius:7px;font-size:14px;font-weight:750;cursor:pointer}
+.primary{background:#527b43;color:white;border:1px solid #527b43}
+.primary:hover{background:#3e6536}
+.secondary{background:white;color:#31523d;border:1px solid #cbd9ce}
+.error{padding:12px;background:#fff0ed;color:#9d382d;border-radius:7px}
+.results{border:1px solid #dfe8e1;border-radius:11px;padding:24px;margin:22px 0;background:white}
+.results>p{color:#68776d;font-size:14px}
+.result-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin:20px 0}
+.result-card{border:1px solid #e0e9e2;border-radius:9px;padding:17px;min-width:0}
+.result-card span{display:block;font-size:13px;color:#627268;font-weight:650;min-height:34px}
+.result-card strong{display:block;font-size:clamp(20px,2.5vw,28px);color:#194d30;margin-top:8px;overflow-wrap:anywhere}
+.featured{background:#edf6ef;border-color:#cfe2d3}
+.audit-status{padding:17px;background:#eff6f0;border:1px solid #dce9df;border-radius:9px;margin:17px 0}
+.audit-status h3{margin:0 0 7px;color:#205b38}
+.audit-status p{font-size:14px;line-height:1.6;color:#617267;margin:0}
+.table-wrap{overflow-x:auto;margin:20px 0}
+.table-wrap h3,.breakdown h3{font-size:17px}
+.table-wrap table{border-collapse:collapse;width:100%;min-width:720px;font-size:13px}
+.table-wrap th,.table-wrap td{text-align:left;padding:11px;border-bottom:1px solid #e6ede7}
+.table-wrap th{background:#f2f6f2;color:#53675a}
+.table-wrap td{color:#35483b}
+.breakdown{border:1px solid #e1e9e2;border-radius:9px;padding:17px}
+.breakdown h3{margin:0 0 10px}
+.breakdown div{display:flex;justify-content:space-between;gap:15px;padding:10px 0;border-bottom:1px solid #edf1ed;font-size:14px}
+.breakdown div:last-child{border:0}
+.breakdown span{color:#69786e}
+.breakdown strong{text-align:right;color:#214d32}
+.disclaimer{font-size:12px;line-height:1.6;color:#77847b;margin:17px 0}
+.print-button{margin-top:5px}
+.guide,.faq{padding:25px 0}
+.guide-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.guide-grid article{border:1px solid #dfe8e1;border-radius:9px;padding:18px}
+.guide-grid h3{font-size:16px;color:#205b38;margin:0 0 8px}
+.guide-grid p,.faq details p{font-size:14px;line-height:1.6;color:#68776d;margin:0}
+.faq details{padding:17px 0;border-bottom:1px solid #dfe8e1}
+.faq summary{font-size:15px;font-weight:750;cursor:pointer}
+.faq details p{margin-top:10px}
+@media(max-width:700px){
+.header-inner,.wrap{padding-left:18px;padding-right:18px}
+.header-inner{min-height:68px}
+.header-inner span{font-size:24px}
+.hero{padding:26px 0 30px}
+.hero h1{font-size:31px}
+.hero p{font-size:14px}
+.panel,.results{padding:18px}
+.fields,.result-grid,.guide-grid{grid-template-columns:1fr}
+.panel-heading{align-items:flex-start;flex-direction:column}
+.actions{flex-direction:column}
+.actions button{width:100%}
+.result-card span{min-height:0}
+.mode-switch{width:100%}
+.mode-button{flex:1}
+}
+@media print{
+.tool-header,.hero,.intro,.mode-switch,.panel,.actions,.guide,.faq,.print-button{display:none!important}
+.results{display:block!important;border:0}
+.main{padding:0}
+}
 </style>
+
 <script>
 const page=document.getElementById("wcPage"),$=id=>document.getElementById(id),list=$("classificationList");
 let mode="quick";
@@ -115,7 +210,7 @@ function calculate(){
  $("results").hidden=false;$("results").scrollIntoView({behavior:"smooth",block:"start"});
  }catch(e){$("error").textContent=e.message;$("error").hidden=false;}
 }
-function reset(){ $("businessType").value="Contractor";$("state").value="";$("policyStart").value="";$("policyEnd").value="";$("experienceMod").value="1.00";$("adjustment").value="0";$("policyFees").value="150";$("premiumPaid").value="0";$("currency").value="USD";list.innerHTML=`<div class="classification-row"><div class="row-heading"><strong>Classification 1</strong><button type="button" class="remove-row" disabled>Remove</button></div><div class="fields"><label>Job classification<input class="class-name" value="Field employees"></label><label>Estimated annual payroll<input class="estimated-payroll" type="number" min="0" value="180000"></label><label class="detailed-only">Actual annual payroll<input class="actual-payroll" type="number" min="0" placeholder="Leave blank to use estimated payroll"></label><label>Rate per $100 of payroll<input class="class-rate" type="number" min="0" max="1000" step=".01" value="3.50"></label></div></div><div class="classification-row detailed-only"><div class="row-heading"><strong>Classification 2</strong><button type="button" class="remove-row">Remove</button></div><div class="fields"><label>Job classification<input class="class-name" value="Office employees"></label><label>Estimated annual payroll<input class="estimated-payroll" type="number" min="0" value="45000"></label><label class="detailed-only">Actual annual payroll<input class="actual-payroll" type="number" min="0" placeholder="Leave blank to use estimated payroll"></label><label>Rate per $100 of payroll<input class="class-rate" type="number" min="0" max="1000" step=".01" value=".25"></label></div></div>`;setMode("quick");$("results").hidden=true;$("error").hidden=true;updateRows();}
+function reset(){ $("businessType").value="Contractor";$("state").value="";$("policyStart").value="";$("policyEnd").value="";$("experienceMod").value="1.00";$("adjustment").value="0";$("policyFees").value="150";$("premiumPaid").value="0";$("currency").value="USD";list.innerHTML=`<div class="classification-row"><div class="row-heading"><strong>Classification 1</strong><button type="button" class="remove-row" disabled>Remove</button></div><div class="fields"><label>Job classification<input class="class-name" value="Field employees"></label><label>Estimated annual payroll<input class="estimated-payroll" type="number" min="0" value="180000"></label><label class="detailed-only">Actual annual payroll<input class="actual-payroll" type="number" min="0" placeholder="Leave blank to use estimated payroll"></label><label>Rate per $100 of payroll<input class="class-rate" type="number" min="0" max="1000" step=".01" value="3.50"></label></div></div><div class="classification-row detailed-only"><div class="row-heading"><strong>Classification 2</strong><button type="button" class="remove-row">Remove</button></div><div class="fields"><label>Job classification<input class="class-name" value="Office employees"></label><label>Estimated annual payroll<input class="estimated-payroll" type="number" min="0" value="45000"></label><label class="detailed-only">Actual annual payroll<input class="actual-payroll" type="number" min="0" placeholder="Leave blank to use estimate"></label><label>Rate per $100 of payroll<input class="class-rate" type="number" min="0" max="1000" step=".01" value=".25"></label></div></div>`;setMode("quick");$("results").hidden=true;$("error").hidden=true;updateRows();}
 $("quickMode").addEventListener("click",()=>setMode("quick"));$("detailedMode").addEventListener("click",()=>setMode("detailed"));$("addClassification").addEventListener("click",addRow);$("calculate").addEventListener("click",calculate);$("reset").addEventListener("click",reset);$("printReport").addEventListener("click",()=>window.print());list.addEventListener("click",e=>{const b=e.target.closest(".remove-row");if(b&&!b.disabled){b.closest(".classification-row").remove();updateRows();}});updateRows();
 </script>
 </Base>
