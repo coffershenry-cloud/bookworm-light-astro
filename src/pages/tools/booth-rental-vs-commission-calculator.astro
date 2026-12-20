@@ -1,0 +1,118 @@
+
+---
+import Base from "@/layouts/Base.astro";
+
+const pageTitle = "Booth Rental vs. Commission Calculator | InkGlobe";
+const pageDescription = "Compare salon or barber booth rental with commission pay. Estimate monthly take-home income and the revenue break-even point.";
+---
+
+<Base title={pageTitle} meta_title={pageTitle} description={pageDescription}>
+  <div class="tool">
+    <header class="hero">
+      <div class="brand">Made for Small Businesses</div>
+      <h1>Booth Rental vs. Commission Calculator</h1>
+      <p>Compare the estimated monthly income from renting a salon or barber booth with working under a commission arrangement.</p>
+    </header>
+    <main class="wrap">
+      <section class="panel">
+        <h2>Enter your monthly figures</h2>
+        <div class="grid">
+          <label>Monthly service revenue<input id="revenue" type="number" min="0" step="100" value="8000"></label>
+          <label>Commission rate (%)<input id="commission" type="number" min="0" max="100" value="40"></label>
+          <label>Monthly booth rent<input id="rent" type="number" min="0" step="50" value="1200"></label>
+          <label>Monthly supplies and product costs<input id="supplies" type="number" min="0" step="10" value="400"></label>
+          <label>Other monthly business costs<input id="other" type="number" min="0" step="10" value="250"></label>
+          <label>Currency
+            <select id="currency">
+              <option value="USD">USD ($)</option><option value="GBP">GBP (£)</option><option value="CAD">CAD ($)</option><option value="AUD">AUD ($)</option>
+            </select>
+          </label>
+        </div>
+        <button id="reset" type="button" class="secondary">Reset calculator</button>
+      </section>
+      <section class="results" aria-live="polite">
+        <p class="eyebrow">MONTHLY COMPARISON</p>
+        <div class="compare">
+          <div><span>Commission arrangement</span><strong id="commissionNet">—</strong><small>After commission and entered costs</small></div>
+          <div><span>Booth rental arrangement</span><strong id="boothNet">—</strong><small>After booth rent and entered costs</small></div>
+        </div>
+        <div class="winner" id="winner">—</div>
+        <div class="rows">
+          <div><span>Commission paid</span><b id="commissionPaid">—</b></div>
+          <div><span>Booth rent</span><b id="rentOut">—</b></div>
+          <div><span>Shared monthly costs</span><b id="sharedCosts">—</b></div>
+          <div><span>Revenue where rent equals commission</span><b id="breakEven">—</b></div>
+          <div><span>Difference between arrangements</span><b id="difference">—</b></div>
+        </div>
+        <p id="error" class="error" role="alert" hidden></p>
+        <p class="note">This is a simplified financial comparison. It does not determine whether a worker is legally an employee or an independent contractor. Taxes, benefits, insurance, payment processing and other costs may differ between arrangements.</p>
+      </section>
+      <section class="guide">
+        <h2>How booth rental compares with commission</h2>
+        <p>Under a commission arrangement, the commission percentage is applied to monthly service revenue. Under booth rental, the fixed rent is deducted instead.</p>
+        <p>The break-even revenue is booth rent divided by the commission rate. Above that revenue, fixed rent is lower than the commission amount; below it, commission is lower than rent. This comparison assumes both arrangements have the same other monthly costs.</p>
+      </section>
+    </main>
+  </div>
+</Base>
+
+<style>
+.tool{--dark:#263d2b;color:#17231b;font-family:Inter,ui-sans-serif,system-ui,sans-serif}.tool *{box-sizing:border-box}
+.hero{padding:34px max(22px,calc((100% - 1160px)/2)) 38px;background:#eef4d7;border-bottom:1px solid #dfe8c9}.brand{text-align:center;color:#314b2e;font-size:clamp(25px,3vw,34px);font-weight:850;letter-spacing:-.04em;margin-bottom:28px}
+.hero h1{max-width:950px;margin:0 0 10px;font-size:clamp(29px,4vw,42px);line-height:1.13;color:#1d3020}.hero p{max-width:760px;margin:0;color:#485b43;line-height:1.65}
+.wrap{max-width:1160px;margin:auto;padding:34px 22px 50px}.panel{padding:24px;margin-bottom:20px;border:1px solid #e3e9df;border-radius:10px}.panel h2,.guide h2{margin:0 0 18px;font-size:22px;color:#263d2b}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}label{display:block;font-size:13px;font-weight:700;color:#344639}
+input,select{display:block;width:100%;height:45px;margin-top:7px;padding:0 12px;border:1px solid #d5dfd7;border-radius:7px;background:white;color:#17231b;font:inherit;font-size:15px}
+input:focus,select:focus{outline:2px solid #8da77c;outline-offset:1px}.secondary{margin-top:18px;padding:10px 15px;border:1px solid #d5dfd7;border-radius:7px;background:white;color:#344639;font-weight:700;cursor:pointer}
+.results{padding:25px;border-radius:10px;background:#263d2b;color:white}.eyebrow{margin:0 0 15px;color:#e6eee2;font-size:12px;font-weight:800;letter-spacing:.1em}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:12px}.compare>div{padding:20px;border:1px solid #637a60;border-radius:8px;background:#344e36}.compare span,.compare small{display:block;color:#e6eee2}.compare span{font-size:13px}.compare strong{display:block;margin:10px 0;color:#e0efbd;font-size:clamp(24px,3vw,34px);overflow-wrap:anywhere}.compare small{font-size:11px}
+.winner{margin-top:14px;padding:13px;border-radius:7px;background:#e0efbd;color:#263d2b;font-weight:800;font-size:14px}
+.rows{margin-top:14px}.rows div{display:flex;justify-content:space-between;gap:15px;padding:13px 0;border-top:1px solid #526653;font-size:13px}.rows span{color:#e6eee2}.rows b{text-align:right;overflow-wrap:anywhere}
+.note{margin:16px 0 0;color:#dce6d8;font-size:12px;line-height:1.6}.error{padding:10px;border-radius:6px;background:#7c302b;color:white}
+.guide{max-width:850px;padding-top:30px}.guide h2{margin-bottom:10px}.guide p{color:#536458;font-size:14px;line-height:1.75}
+@media(max-width:600px){.hero{padding:28px 18px}.brand{font-size:24px}.wrap{padding:25px 15px 38px}.panel,.results{padding:17px}.grid,.compare{grid-template-columns:1fr}.rows div{font-size:12px}}
+</style>
+
+<script>
+const initBooth = () => {
+  const root=document.querySelector(".tool");
+  if(!root||root.dataset.ready==="true")return;
+  root.dataset.ready="true";
+  const $=id=>root.querySelector(`#${id}`);
+  const defaults={revenue:8000,commission:40,rent:1200,supplies:400,other:250};
+  const bounds={revenue:[0,1e9],commission:[0,100],rent:[0,1e7],supplies:[0,1e7],other:[0,1e7]};
+  const locales={USD:"en-US",GBP:"en-GB",CAD:"en-CA",AUD:"en-AU"};
+  const money=n=>new Intl.NumberFormat(locales[$("currency").value]||"en-US",{style:"currency",currency:$("currency").value,maximumFractionDigits:2}).format(n);
+  const calculate=()=>{
+    const v={};
+    for(const [id,range] of Object.entries(bounds)){
+      const raw=$(id).value.trim(),n=raw===""?NaN:Number(raw);
+      if(!Number.isFinite(n)||n<range[0]||n>range[1]){
+        $("error").hidden=false;$("error").textContent=`Enter a valid ${id} within the permitted range.`;return;
+      }
+      v[id]=n;
+    }
+    const commissionPaid=v.revenue*v.commission/100;
+    const shared=v.supplies+v.other;
+    const commissionNet=v.revenue-commissionPaid-shared;
+    const boothNet=v.revenue-v.rent-shared;
+    const breakEven=v.commission>0?v.rent/(v.commission/100):null;
+    const difference=boothNet-commissionNet;
+    $("error").hidden=true;
+    $("commissionNet").textContent=money(commissionNet);
+    $("boothNet").textContent=money(boothNet);
+    $("commissionPaid").textContent=money(commissionPaid);
+    $("rentOut").textContent=money(v.rent);
+    $("sharedCosts").textContent=money(shared);
+    $("breakEven").textContent=breakEven===null?"No commission charged":money(breakEven);
+    $("difference").textContent=money(Math.abs(difference));
+    $("winner").textContent=Math.abs(difference)<0.005?"Both arrangements produce the same estimated monthly amount.":difference>0?"Booth rental leaves more after the entered costs.":"Commission leaves more after the entered costs.";
+  };
+  Object.keys(defaults).forEach(id=>$(id).addEventListener("input",calculate));
+  $("currency").addEventListener("change",calculate);
+  $("reset").addEventListener("click",()=>{Object.entries(defaults).forEach(([id,v])=>$(id).value=v);$("currency").value="USD";calculate();});
+  calculate();
+};
+document.addEventListener("astro:page-load",initBooth);
+initBooth();
+</script>
