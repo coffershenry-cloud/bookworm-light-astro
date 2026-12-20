@@ -16,7 +16,7 @@ const industries = getIndustries(posts);
 
     <input id="nav-toggle" type="checkbox" class="nav-toggle" />
 
-    <label for="nav-toggle" class="mobile-menu-button" aria-label="Open navigation">
+    <label for="nav-toggle" class="mobile-menu-button" aria-label="Toggle navigation">
       <span></span>
       <span></span>
       <span></span>
@@ -25,6 +25,7 @@ const industries = getIndustries(posts);
     <ul class="inkglobe-nav-links">
       <li><a href="/categories/finance/">Finance</a></li>
       <li><a href="/categories/insurance/">Insurance</a></li>
+      <li><a href="/categories/software/">Software</a></li>
 
       <li class="industries-nav-item">
         <details class="industries-dropdown">
@@ -62,6 +63,16 @@ const industries = getIndustries(posts);
       </li>
 
       <li><a href="/tools/">Tools</a></li>
+
+      <li class="search-nav-item">
+        <a href="/search/" class="search-link" aria-label="Search articles" title="Search">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="10.8" cy="10.8" r="6.8" />
+            <path d="m16 16 5 5" />
+          </svg>
+          <span class="search-mobile-label">Search</span>
+        </a>
+      </li>
     </ul>
   </nav>
 </header>
@@ -103,14 +114,12 @@ const industries = getIndustries(posts);
     box-sizing: border-box;
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    flex-wrap: nowrap;
-    gap: 28px;
     width: 100%;
-    max-width: 1240px;
-    min-height: 74px;
+    max-width: 1380px;
+    min-height: 76px;
     margin: 0 auto;
     padding: 10px clamp(20px, 4vw, 52px);
+    gap: clamp(24px, 3.5vw, 54px);
   }
 
   .inkglobe-brand {
@@ -123,10 +132,11 @@ const industries = getIndustries(posts);
   .inkglobe-nav-links {
     display: flex;
     align-items: center;
-    justify-content: flex-end;
+    justify-content: space-between;
     flex: 1 1 auto;
     flex-wrap: nowrap;
-    gap: 25px;
+    gap: clamp(16px, 2.2vw, 32px);
+    min-width: 0;
     margin: 0;
     padding: 0;
     list-style: none;
@@ -163,7 +173,8 @@ const industries = getIndustries(posts);
   }
 
   .nav-toggle,
-  .mobile-menu-button {
+  .mobile-menu-button,
+  .search-mobile-label {
     display: none;
   }
 
@@ -199,6 +210,7 @@ const industries = getIndustries(posts);
     top: calc(100% + 8px);
     left: 50%;
     z-index: 1001;
+    box-sizing: border-box;
     width: 300px;
     max-height: 420px;
     overflow-y: auto;
@@ -264,6 +276,54 @@ const industries = getIndustries(posts);
     text-decoration: none;
   }
 
+  .search-nav-item {
+    margin-left: clamp(4px, 1vw, 14px) !important;
+  }
+
+  .inkglobe-nav-links .search-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    padding: 0;
+    border: 1px solid #E2E5E9;
+    border-radius: 50%;
+    background: #FFFFFF;
+  }
+
+  .search-link svg {
+    width: 19px;
+    height: 19px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .inkglobe-nav-links .search-link:hover {
+    background: #F7F8F5;
+    text-decoration: none;
+  }
+
+  @media (max-width: 900px) and (min-width: 768px) {
+    .inkglobe-navbar {
+      gap: 18px;
+      padding-right: 20px;
+      padding-left: 20px;
+    }
+
+    .inkglobe-nav-links {
+      gap: 15px;
+    }
+
+    .inkglobe-nav-links > li > a,
+    .industries-dropdown > summary {
+      font-size: 14px;
+    }
+  }
+
   @media (max-width: 767px) {
     .inkglobe-navbar {
       min-height: 68px;
@@ -276,8 +336,8 @@ const industries = getIndustries(posts);
       flex-direction: column;
       justify-content: center;
       gap: 5px;
-      width: 28px;
-      height: 28px;
+      width: 30px;
+      height: 30px;
       margin-left: auto;
       cursor: pointer;
     }
@@ -311,11 +371,28 @@ const industries = getIndustries(posts);
 
     .industries-panel {
       position: static;
-      width: auto;
+      width: 100%;
       max-height: 320px;
       margin: 4px 0 10px;
       transform: none;
       box-shadow: none;
+    }
+
+    .search-nav-item {
+      margin-left: 0 !important;
+    }
+
+    .inkglobe-nav-links .search-link {
+      justify-content: flex-start;
+      width: 100%;
+      height: auto;
+      border: 0;
+      border-radius: 0;
+      background: transparent;
+    }
+
+    .search-mobile-label {
+      display: inline;
     }
   }
 </style>
