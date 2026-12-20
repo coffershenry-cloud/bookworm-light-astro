@@ -1,0 +1,144 @@
+
+---
+import Base from "@/layouts/Base.astro";
+
+const pageTitle = "Business Invoice Factoring Calculator | InkGlobe";
+const pageDescription = "Calculate invoice factoring advances, reserve payments, fees, net cash received and the effective cost of factoring an unpaid business invoice.";
+---
+
+<Base title={pageTitle} meta_title={pageTitle} description={pageDescription}>
+  <div class="tool">
+    <header class="hero">
+      <div class="brand">Made for Small Businesses</div>
+      <h1>Business Invoice Factoring Calculator</h1>
+      <p>Estimate the upfront cash, reserve release, factoring fees and total amount your business receives from an invoice factoring arrangement.</p>
+    </header>
+    <main class="wrap">
+      <div class="intro">
+        <div><h2>Calculate your factoring costs</h2><p>Enter the invoice amount and the terms offered by the factoring company.</p></div>
+        <label class="currency">Currency<select id="currency"><option value="USD">USD ($)</option><option value="GBP">GBP (£)</option><option value="CAD">CAD ($)</option><option value="AUD">AUD ($)</option></select></label>
+      </div>
+      <div class="layout">
+        <section class="panel inputs">
+          <h3><i>01</i> Invoice details</h3>
+          <label class="full">Invoice face value <span class="money"><b data-symbol>$</b><input id="invoice" type="number" min="0.01" max="1000000000" step="0.01" value="50000"></span></label>
+          <div class="grid">
+            <label>Advance rate (%)<input id="advanceRate" type="number" min="1" max="99.9" step="0.1" value="85"></label>
+            <label>Factoring fee (%)<input id="factorRate" type="number" min="0" max="100" step="0.01" value="3"></label>
+          </div>
+          <p class="hint">The advance rate determines the amount paid upfront. The factoring fee is calculated as a percentage of the invoice face value in this estimate.</p>
+
+          <h3><i>02</i> Other charges</h3>
+          <div class="grid">
+            <label>Upfront charges <span class="money"><b data-symbol>$</b><input id="upfrontFees" type="number" min="0" max="100000000" step="0.01" value="100"></span></label>
+            <label>Settlement charges <span class="money"><b data-symbol>$</b><input id="settlementFees" type="number" min="0" max="100000000" step="0.01" value="50"></span></label>
+          </div>
+          <p class="hint">Upfront charges are deducted from the initial advance. Settlement charges and the factoring fee are deducted from the reserve where possible. Any amount exceeding the reserve is shown as a balance due.</p>
+
+          <h3><i>03</i> Optional comparison</h3>
+          <label class="full">Alternative financing cost (%)<input id="alternativeRate" type="number" min="0" max="100" step="0.1" value="0"></label>
+          <p class="hint">Optional comparison rate only. Enter the estimated total cost of another financing option as a percentage of the same invoice amount. Leave at zero if you do not have a comparable offer.</p>
+          <button id="reset" type="button" class="reset">Reset calculator</button>
+          <p id="error" class="error" role="alert" hidden></p>
+        </section>
+
+        <aside class="panel results" aria-live="polite">
+          <span class="eyebrow">FACTORING RESULTS</span>
+          <div class="hero-result"><span>Net cash received after all charges</span><strong id="netProceeds">$0.00</strong><small>Upfront cash plus reserve paid, less any settlement balance due.</small></div>
+          <div class="result"><span>Initial advance</span><b id="advance">$0.00</b></div>
+          <div class="result"><span>Upfront cash after charges</span><b id="upfrontCash">$0.00</b></div>
+          <div class="result"><span>Reserve held back</span><b id="reserve">$0.00</b></div>
+          <div class="result"><span>Factoring fee</span><b id="factorFee">$0.00</b></div>
+          <div class="result"><span>Reserve paid to your business</span><b id="reservePaid">$0.00</b></div>
+          <div class="result"><span>Balance due at settlement</span><b id="balanceDue">$0.00</b></div>
+          <div class="quote-box">
+            <span>TOTAL COST OF FACTORING</span>
+            <strong id="totalCost">$0.00</strong>
+            <div class="result"><span>Effective cost as % of invoice</span><b id="effectiveRate">0.00%</b></div>
+            <div class="result"><span>Upfront charges</span><b id="upfrontFeeDisplay">$0.00</b></div>
+            <div class="result"><span>Settlement charges</span><b id="settlementFeeDisplay">$0.00</b></div>
+            <p id="comparison">Enter an alternative financing rate to compare costs.</p>
+          </div>
+          <p class="disclaimer">This estimate assumes the customer pays the full invoice and the factoring company deducts the stated charges as described. Contract terms may differ.</p>
+        </aside>
+      </div>
+
+      <section class="guide">
+        <h2>How invoice factoring works</h2>
+        <p>Invoice factoring allows a business to receive cash against an unpaid customer invoice. The factoring company generally pays an agreed percentage upfront and holds back the remaining amount as a reserve. Once the customer pays, the factoring company deducts its fees and releases any remaining reserve.</p>
+        <div class="formula">
+          <b>Initial advance</b><code>Invoice face value × Advance rate</code>
+          <b>Reserve</b><code>Invoice face value − Initial advance</code>
+          <b>Factoring fee</b><code>Invoice face value × Factoring fee rate</code>
+          <b>Reserve paid</b><code>Maximum of zero or (Reserve − Factoring fee − Settlement charges)</code>
+          <b>Balance due</b><code>Maximum of zero or (Factoring fee + Settlement charges − Reserve)</code>
+          <b>Net cash received</b><code>Upfront cash + Reserve paid − Balance due</code>
+        </div>
+        <h3>What is an invoice factoring advance rate?</h3>
+        <p>The advance rate is the percentage of an approved invoice that the factoring company pays before the customer settles the invoice. For example, an 85% advance on a $10,000 invoice produces an initial advance of $8,500 before any upfront deductions.</p>
+        <h3>What is the factoring reserve?</h3>
+        <p>The reserve is the portion of the invoice that the factoring company holds back until the customer pays. The reserve is not automatically the factoring company's fee. The company deducts the agreed fees and charges, then releases the remaining amount if one is available.</p>
+        <h3>What affects the cost of invoice factoring?</h3>
+        <p>Costs can include a factoring fee, charges for processing or administration, minimum fees, credit checks, wire fees and other contract-specific deductions. Some factoring fees increase with the time an invoice remains unpaid. This calculator uses a single percentage fee and does not model daily or weekly fee schedules.</p>
+      </section>
+    </main>
+  </div>
+</Base>
+
+<style>
+.tool{--green:#527b43;--dark:#263d2b;--pale:#f0f5e8;--line:#e3e9df;color:#17231b;font-family:Inter,system-ui,sans-serif}.tool *{box-sizing:border-box}.hero{background:#eef4d5;padding:34px max(22px,calc((100% - 1180px)/2)) 38px;border-bottom:1px solid #dfe8c9}.brand{text-align:center;color:#314b2e;font-size:clamp(25px,3vw,34px);font-weight:850;letter-spacing:-.04em;margin-bottom:28px}.hero h1{font-size:clamp(30px,4vw,42px);line-height:1.12;letter-spacing:-.035em;margin:0 0 10px;color:#1d3020}.hero p{max-width:800px;color:#485b43;line-height:1.65;margin:0}.wrap{max-width:1180px;margin:auto;padding:35px 22px 50px}.intro{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:22px}.intro h2,.guide h2{font-size:26px;letter-spacing:-.03em;margin:0 0 7px}.intro p{margin:0;color:#617064;font-size:14px}.currency{font-size:13px;font-weight:700;min-width:135px}.currency select{display:block;width:100%;margin-top:7px;padding:11px;border:1px solid #d5dfd7;border-radius:7px;background:#fff}.layout{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:start}.panel{border:1px solid var(--line);border-radius:10px;padding:24px;background:#fff}.inputs h3{display:flex;align-items:center;gap:10px;font-size:17px;margin:0 0 16px}.inputs h3:not(:first-child){border-top:1px solid var(--line);padding-top:23px;margin-top:25px}.inputs h3 i{font-style:normal;display:grid;place-items:center;width:28px;height:28px;border-radius:6px;background:var(--pale);color:var(--green);font-size:12px}.full{display:block;font-size:13px;font-weight:700;color:#304034;margin-bottom:15px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.grid label{display:block;font-size:13px;font-weight:700;color:#304034}.grid input{width:100%;height:43px;margin-top:7px;padding:0 11px;border:1px solid #d5dfd7;border-radius:7px;font:inherit;font-weight:600;color:#17231b;min-width:0}.money{display:flex;align-items:center;margin-top:7px;border:1px solid #d5dfd7;border-radius:7px;overflow:hidden}.money b{padding:0 11px;color:#536458;background:#f6f9f6;border-right:1px solid var(--line)}.money input{border:0;margin:0}.hint{font-size:12px;line-height:1.55;color:#667568;margin:10px 0 0}.reset{margin-top:22px;border:0;background:none;color:var(--green);font-weight:750;cursor:pointer}.results{background:var(--dark);color:#fff;position:sticky;top:15px}.eyebrow{font-size:11px;letter-spacing:.1em;font-weight:800;color:#e3ecdc}.hero-result{margin:18px 0;padding:20px;background:#344e36;border:1px solid #637a60;border-radius:8px}.hero-result span,.hero-result small{display:block;color:#e6eee2;font-size:13px}.hero-result strong{display:block;font-size:clamp(30px,4vw,42px);color:#e0efbd;letter-spacing:-.04em;margin:8px 0;overflow-wrap:anywhere}.result{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #526653;font-size:13px}.result span{color:#e6eee2}.result b{text-align:right;overflow-wrap:anywhere}.quote-box{background:#fff;color:#183b27;border-radius:8px;padding:17px;margin-top:20px}.quote-box>span{font-size:11px;font-weight:800;color:#526c5b;letter-spacing:.07em}.quote-box>strong{display:block;font-size:25px;margin:8px 0}.quote-box .result{border-color:#e4ece4}.quote-box .result span{color:#536b5b}.quote-box .result b{color:#193e29}.quote-box p{font-size:12px;line-height:1.5;color:#526c5b;margin:12px 0 0}.disclaimer{font-size:11px;line-height:1.6;color:#dce6d8;margin:15px 0 0}.guide{margin-top:36px;max-width:900px}.guide p{font-size:14px;line-height:1.75;color:#536458}.guide h3{font-size:18px;margin:25px 0 5px}.formula{display:grid;gap:8px;padding:19px;background:#f6f8f3;border:1px solid var(--line);border-radius:8px}.formula b{font-size:13px}.formula code{white-space:normal;font-size:13px;color:#365f35;margin-bottom:7px}.error{background:#fff0ef;color:#9c2924;padding:11px;border-radius:6px;font-size:13px}.tool input:focus,.tool select:focus{outline:2px solid #83a76d;outline-offset:1px}@media(max-width:800px){.layout{grid-template-columns:1fr}.results{position:static}}@media(max-width:520px){.hero{padding:28px 17px}.brand{font-size:24px}.wrap{padding:27px 14px 38px}.intro{align-items:stretch;flex-direction:column}.currency{width:100%}.panel{padding:17px}.grid{grid-template-columns:1fr;gap:12px}}
+</style>
+
+<script>
+const root=document.querySelector(".tool");
+if(root&&!root.dataset.ready){
+ root.dataset.ready="1";
+ const $=id=>root.querySelector("#"+id);
+ const ids=["invoice","advanceRate","factorRate","upfrontFees","settlementFees","alternativeRate"];
+ const defaults={invoice:50000,advanceRate:85,factorRate:3,upfrontFees:100,settlementFees:50,alternativeRate:0};
+ const limits={invoice:[.01,1e9],advanceRate:[1,99.9],factorRate:[0,100],upfrontFees:[0,1e8],settlementFees:[0,1e8],alternativeRate:[0,100]};
+ const locales={USD:"en-US",GBP:"en-GB",CAD:"en-CA",AUD:"en-AU"};
+ const read=id=>{const s=$(id).value.trim();if(!s)return null;const n=Number(s);return Number.isFinite(n)?n:null};
+ const fmt=n=>new Intl.NumberFormat(locales[$("currency").value],{style:"currency",currency:$("currency").value,minimumFractionDigits:2,maximumFractionDigits:2}).format(Number.isFinite(n)?n:0);
+ function calculate(){
+  const err=$("error");
+  for(const id of ids){const v=read(id);if(v===null||v<limits[id][0]||v>limits[id][1]){err.hidden=false;err.textContent="Enter a valid "+id+" value within the permitted range.";return}}
+  const invoice=read("invoice"),advanceRate=read("advanceRate")/100,factorRate=read("factorRate")/100;
+  const upfrontFees=read("upfrontFees"),settlementFees=read("settlementFees");
+  const alternativeRate=read("alternativeRate")/100;
+  const advance=invoice*advanceRate;
+  const reserve=invoice-advance;
+  const factorFee=invoice*factorRate;
+  const upfrontCash=advance-upfrontFees;
+  const reserveDeductions=factorFee+settlementFees;
+  const reservePaid=Math.max(0,reserve-reserveDeductions);
+  const balanceDue=Math.max(0,reserveDeductions-reserve);
+  const totalCost=upfrontFees+factorFee+settlementFees;
+  const netProceeds=upfrontCash+reservePaid-balanceDue;
+  const effectiveRate=totalCost/invoice*100;
+  $("advance").textContent=fmt(advance);
+  $("upfrontCash").textContent=fmt(upfrontCash);
+  $("reserve").textContent=fmt(reserve);
+  $("factorFee").textContent=fmt(factorFee);
+  $("reservePaid").textContent=fmt(reservePaid);
+  $("balanceDue").textContent=fmt(balanceDue);
+  $("totalCost").textContent=fmt(totalCost);
+  $("effectiveRate").textContent=effectiveRate.toFixed(2)+"%";
+  $("upfrontFeeDisplay").textContent=fmt(upfrontFees);
+  $("settlementFeeDisplay").textContent=fmt(settlementFees);
+  $("netProceeds").textContent=fmt(netProceeds);
+  if(alternativeRate>0){
+   const alternativeCost=invoice*alternativeRate;
+   const difference=alternativeCost-totalCost;
+   $("comparison").textContent="Alternative estimated cost: "+fmt(alternativeCost)+". Factoring is "+(difference>=0?"less expensive by ":"more expensive by ")+fmt(Math.abs(difference))+" based only on the rates entered.";
+  }else{$("comparison").textContent="Enter an alternative financing rate to compare costs."}
+  err.hidden=true;err.textContent="";
+ }
+ function symbols(){const code=$("currency").value;const sym=new Intl.NumberFormat(locales[code],{style:"currency",currency:code}).formatToParts(0).find(p=>p.type==="currency")?.value||"$";root.querySelectorAll("[data-symbol]").forEach(el=>el.textContent=sym)}
+ ids.forEach(id=>$(id).addEventListener("input",calculate));
+ $("currency").addEventListener("change",()=>{symbols();calculate()});
+ $("reset").addEventListener("click",()=>{ids.forEach(id=>$(id).value=defaults[id]);$("currency").value="USD";symbols();calculate()});
+ symbols();calculate();
+}
+</script>
+</Base>
