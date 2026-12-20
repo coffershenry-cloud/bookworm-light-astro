@@ -4,15 +4,15 @@
     "default": {
       "theme_color": {
         "primary": "#187443",
-        "body": "#FBFDFB",
-        "border": "#D8E7DC",
-        "light": "#EFF6F0",
-        "dark": "#123B2A"
+        "body": "#FFFFFF",
+        "border": "#DCE8D5",
+        "light": "#F1F7E5",
+        "dark": "#152035"
       },
       "text_color": {
-        "text": "#526257",
-        "text-dark": "#123B2A",
-        "text-light": "#899A8E"
+        "text": "#747577",
+        "text-dark": "#152035",
+        "text-light": "#A1A5AE"
       }
     }
   },
