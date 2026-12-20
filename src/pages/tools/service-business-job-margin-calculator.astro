@@ -1,0 +1,136 @@
+
+---
+import Base from "@/layouts/Base.astro";
+
+const pageTitle = "Service Business Job Margin Calculator | InkGlobe";
+const pageDescription = "Calculate the full cost, recommended quote, gross profit and profit margin for a service business job. Include labour burden, materials, subcontractors, travel and overhead.";
+---
+
+<Base title={pageTitle} meta_title={pageTitle} description={pageDescription}>
+  <div class="tool">
+    <header class="hero">
+      <div class="brand">Made for Small Businesses</div>
+      <h1>Service Business Job Margin Calculator</h1>
+      <p>Work out what a job really costs, what to charge and how much profit remains after your job expenses.</p>
+    </header>
+
+    <main class="wrap">
+      <div class="intro">
+        <div><h2>Calculate your job price</h2><p>Enter the costs for one customer job. Use the same currency for every amount.</p></div>
+        <label class="currency">Currency
+          <select id="currency">
+            <option value="USD">USD ($)</option><option value="GBP">GBP (£)</option>
+            <option value="CAD">CAD ($)</option><option value="AUD">AUD ($)</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="layout">
+        <section class="panel inputs">
+          <h3><i>01</i> Labour costs</h3>
+          <div class="grid">
+            <label>Number of workers<input id="workers" type="number" min="0" max="500" step="1" value="2"></label>
+            <label>Hours per worker<input id="hours" type="number" min="0" max="10000" step="0.25" value="6"></label>
+            <label>Average hourly wage <span class="money"><b data-symbol>$</b><input id="wage" type="number" min="0" max="1000000" step="0.01" value="28"></span></label>
+            <label>Payroll burden (%)<input id="burden" type="number" min="0" max="300" step="0.1" value="20"></label>
+          </div>
+          <p class="hint">Payroll burden can include employer payroll taxes, workers' compensation, benefits and other employment costs. Do not include an expense twice.</p>
+
+          <h3><i>02</i> Direct job expenses</h3>
+          <div class="grid">
+            <label>Materials and supplies <span class="money"><b data-symbol>$</b><input id="materials" type="number" min="0" max="100000000" step="0.01" value="450"></span></label>
+            <label>Subcontractors <span class="money"><b data-symbol>$</b><input id="subcontractors" type="number" min="0" max="100000000" step="0.01" value="150"></span></label>
+            <label>Travel and vehicle costs <span class="money"><b data-symbol>$</b><input id="travel" type="number" min="0" max="100000000" step="0.01" value="45"></span></label>
+            <label>Other direct expenses <span class="money"><b data-symbol>$</b><input id="other" type="number" min="0" max="100000000" step="0.01" value="35"></span></label>
+          </div>
+
+          <h3><i>03</i> Overhead and pricing</h3>
+          <div class="grid">
+            <label>Overhead allocated to this job <span class="money"><b data-symbol>$</b><input id="overhead" type="number" min="0" max="100000000" step="0.01" value="120"></span></label>
+            <label>Target profit margin (%)<input id="margin" type="number" min="0" max="95" step="0.1" value="25"></label>
+            <label>Customer quote (optional) <span class="money"><b data-symbol>$</b><input id="quote" type="number" min="0" max="100000000" step="0.01" placeholder="Enter an existing quote"></span></label>
+          </div>
+          <p class="hint">Overhead should be the share of business running costs assigned to this job, not your entire annual overhead.</p>
+          <button id="reset" type="button" class="reset">Reset calculator</button>
+          <p id="error" class="error" role="alert" hidden></p>
+        </section>
+
+        <aside class="panel results" aria-live="polite">
+          <span class="eyebrow">JOB PRICING RESULTS</span>
+          <div class="hero-result"><span>Recommended customer quote</span><strong id="recommended">$0.00</strong><small>Price required to achieve your target margin.</small></div>
+          <div class="result"><span>Total job cost</span><b id="totalCost">$0.00</b></div>
+          <div class="result"><span>Estimated job profit</span><b id="profit">$0.00</b></div>
+          <div class="result"><span>Profit margin at recommended price</span><b id="actualMargin">0.0%</b></div>
+          <div class="result"><span>Labour cost including burden</span><b id="labourCost">$0.00</b></div>
+          <div class="result"><span>Direct costs before overhead</span><b id="directCost">$0.00</b></div>
+          <div class="quote-box">
+            <span>YOUR ENTERED QUOTE</span><strong id="enteredQuote">Not entered</strong>
+            <div class="result"><span>Profit at entered quote</span><b id="enteredProfit">—</b></div>
+            <div class="result"><span>Margin at entered quote</span><b id="enteredMargin">—</b></div>
+            <p id="quoteStatus">Enter a customer quote to compare it with your target.</p>
+          </div>
+          <p class="disclaimer">Estimates only. Actual costs may differ. This calculator does not determine tax treatment or guarantee a job's final profitability.</p>
+        </aside>
+      </div>
+
+      <section class="guide">
+        <h2>How the job margin calculation works</h2>
+        <p>Labour cost is calculated from the number of workers, hours per worker and hourly wage. Payroll burden is then added to the wage cost. Materials, subcontractors, travel, other direct expenses and allocated overhead are added to find the full job cost.</p>
+        <div class="formula">
+          <b>Total labour cost</b>
+          <code>Workers × Hours × Hourly wage × (1 + Burden rate)</code>
+          <b>Recommended quote</b>
+          <code>Total job cost ÷ (1 − Target profit margin)</code>
+          <b>Profit margin</b>
+          <code>(Customer price − Total job cost) ÷ Customer price × 100</code>
+        </div>
+        <h3>Why markup and profit margin are different</h3>
+        <p>A 25% profit margin means profit is 25% of the final selling price. It is not the same as adding 25% to cost. For example, a job costing $1,000 needs a $1,333.33 quote to produce a 25% margin before any additional costs.</p>
+        <h3>What should count as overhead?</h3>
+        <p>Overhead includes operating expenses that are not directly assigned to one job, such as office costs, software, general insurance and business administration. Allocate a reasonable share to each job. Avoid including the same expense in both direct costs and overhead.</p>
+      </section>
+    </main>
+  </div>
+</Base>
+
+<style>
+.tool{--green:#527b43;--dark:#263d2b;--pale:#f0f5e8;--line:#e3e9df;color:#17231b;font-family:Inter,system-ui,sans-serif}.tool *{box-sizing:border-box}.hero{background:#eef4d5;padding:34px max(22px,calc((100% - 1180px)/2)) 38px;border-bottom:1px solid #dfe8c9}.brand{text-align:center;color:#314b2e;font-size:clamp(25px,3vw,34px);font-weight:850;letter-spacing:-.04em;margin-bottom:28px}.hero h1{font-size:clamp(30px,4vw,42px);line-height:1.12;letter-spacing:-.035em;margin:0 0 10px;color:#1d3020}.hero p{max-width:760px;color:#485b43;line-height:1.65;margin:0}.wrap{max-width:1180px;margin:auto;padding:35px 22px 50px}.intro{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:22px}.intro h2,.guide h2{font-size:26px;letter-spacing:-.03em;margin:0 0 7px}.intro p{margin:0;color:#617064;font-size:14px}.currency{font-size:13px;font-weight:700;min-width:135px}.currency select{display:block;width:100%;margin-top:7px;padding:11px;border:1px solid #d5dfd7;border-radius:7px;background:#fff}.layout{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:start}.panel{border:1px solid var(--line);border-radius:10px;padding:24px;background:#fff}.inputs h3{display:flex;align-items:center;gap:10px;font-size:17px;margin:0 0 16px}.inputs h3:not(:first-child){border-top:1px solid var(--line);padding-top:23px;margin-top:25px}.inputs h3 i{font-style:normal;display:grid;place-items:center;width:28px;height:28px;border-radius:6px;background:var(--pale);color:var(--green);font-size:12px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.grid label{display:block;font-size:13px;font-weight:700;color:#304034}.grid input{width:100%;height:43px;margin-top:7px;padding:0 11px;border:1px solid #d5dfd7;border-radius:7px;font:inherit;font-weight:600;color:#17231b;min-width:0}.money{display:flex;align-items:center;margin-top:7px;border:1px solid #d5dfd7;border-radius:7px;overflow:hidden}.money b{padding:0 11px;color:#536458;background:#f6f9f6;border-right:1px solid var(--line)}.money input{border:0;margin:0}.hint{font-size:12px;line-height:1.55;color:#667568;margin:10px 0 0}.reset{margin-top:22px;border:0;background:none;color:var(--green);font-weight:750;cursor:pointer}.results{background:var(--dark);color:#fff;position:sticky;top:15px}.eyebrow{font-size:11px;letter-spacing:.1em;font-weight:800;color:#e3ecdc}.hero-result{margin:18px 0;padding:20px;background:#344e36;border:1px solid #637a60;border-radius:8px}.hero-result span,.hero-result small{display:block;color:#e6eee2;font-size:13px}.hero-result strong{display:block;font-size:clamp(31px,4vw,43px);color:#e0efbd;letter-spacing:-.04em;margin:8px 0;overflow-wrap:anywhere}.result{display:flex;justify-content:space-between;gap:12px;padding:13px 0;border-bottom:1px solid #526653;font-size:13px}.result span{color:#e6eee2}.result b{text-align:right;overflow-wrap:anywhere}.quote-box{background:#fff;color:#183b27;border-radius:8px;padding:17px;margin-top:20px}.quote-box>span{font-size:11px;font-weight:800;color:#526c5b;letter-spacing:.07em}.quote-box>strong{display:block;font-size:25px;margin:8px 0}.quote-box .result{border-color:#e4ece4}.quote-box .result span{color:#536b5b}.quote-box .result b{color:#193e29}.quote-box p{font-size:12px;line-height:1.5;color:#526c5b;margin:12px 0 0}.disclaimer{font-size:11px;line-height:1.6;color:#dce6d8;margin:15px 0 0}.guide{margin-top:36px;max-width:900px}.guide p{font-size:14px;line-height:1.75;color:#536458}.guide h3{font-size:18px;margin:25px 0 5px}.formula{display:grid;gap:8px;padding:19px;background:#f6f8f3;border:1px solid var(--line);border-radius:8px}.formula b{font-size:13px}.formula code{white-space:normal;font-size:13px;color:#365f35;margin-bottom:7px}.error{background:#fff0ef;color:#9c2924;padding:11px;border-radius:6px;font-size:13px}.tool input:focus,.tool select:focus{outline:2px solid #83a76d;outline-offset:1px}@media(max-width:800px){.layout{grid-template-columns:1fr}.results{position:static}}@media(max-width:520px){.hero{padding:28px 17px}.brand{font-size:24px}.wrap{padding:27px 14px 38px}.intro{align-items:stretch;flex-direction:column}.currency{width:100%}.panel{padding:17px}.grid{grid-template-columns:1fr;gap:12px}}
+</style>
+
+<script>
+const root=document.querySelector(".tool");
+if(root&&!root.dataset.ready){
+  root.dataset.ready="1";
+  const $=id=>root.querySelector("#"+id);
+  const ids=["workers","hours","wage","burden","materials","subcontractors","travel","other","overhead","margin","quote"];
+  const defaults={workers:2,hours:6,wage:28,burden:20,materials:450,subcontractors:150,travel:45,other:35,overhead:120,margin:25,quote:""};
+  const limits={workers:[0,500],hours:[0,10000],wage:[0,1000000],burden:[0,300],materials:[0,100000000],subcontractors:[0,100000000],travel:[0,100000000],other:[0,100000000],overhead:[0,100000000],margin:[0,95],quote:[0,100000000]};
+  const currencies={USD:"en-US",GBP:"en-GB",CAD:"en-CA",AUD:"en-AU"};
+  const read=id=>{const s=$(id).value.trim();if(s==="")return id==="quote"?null:null;const n=Number(s);return Number.isFinite(n)?n:null};
+  const fmt=n=>new Intl.NumberFormat(currencies[$("currency").value]||"en-US",{style:"currency",currency:$("currency").value,maximumFractionDigits:2}).format(n);
+  function calculate(){
+    const error=$("error");
+    for(const id of ids){const v=read(id);if(v===null&&!(id==="quote"&&$("quote").value.trim()==="")){error.hidden=false;error.textContent="Enter a valid number for "+id+".";return}if(v!==null&&(v<limits[id][0]||v>limits[id][1])){error.hidden=false;error.textContent=id+" is outside the allowed range.";return}}
+    const workers=read("workers"),hours=read("hours"),wage=read("wage"),burden=read("burden")/100;
+    const materials=read("materials"),subs=read("subcontractors"),travel=read("travel"),other=read("other"),overhead=read("overhead"),margin=read("margin")/100;
+    const labour=workers*hours*wage*(1+burden);
+    const direct=labour+materials+subs+travel+other;
+    const cost=direct+overhead;
+    const price=cost/(1-margin);
+    const profit=price-cost;
+    $("recommended").textContent=fmt(price);$("totalCost").textContent=fmt(cost);$("profit").textContent=fmt(profit);
+    $("actualMargin").textContent=(price>0?(profit/price*100):0).toFixed(1)+"%";
+    $("labourCost").textContent=fmt(labour);$("directCost").textContent=fmt(direct);
+    const q=read("quote");
+    if(q===null){$("enteredQuote").textContent="Not entered";$("enteredProfit").textContent="—";$("enteredMargin").textContent="—";$("quoteStatus").textContent="Enter a customer quote to compare it with your target."}
+    else{const p=q-cost,m=q>0?p/q*100:0;$("enteredQuote").textContent=fmt(q);$("enteredProfit").textContent=fmt(p);$("enteredMargin").textContent=q>0?m.toFixed(1)+"%":"Not available";$("quoteStatus").textContent=q<cost?"This quote is below your estimated job cost.":m<margin*100?"This quote is profitable but below your target margin.":"This quote meets or exceeds your target margin."}
+    error.hidden=true;error.textContent="";
+  }
+  function symbols(){const sym=new Intl.NumberFormat(currencies[$("currency").value],{style:"currency",currency:$("currency").value}).formatToParts(0).find(p=>p.type==="currency")?.value||"$";root.querySelectorAll("[data-symbol]").forEach(el=>el.textContent=sym)}
+  ids.forEach(id=>$(id).addEventListener("input",calculate));
+  $("currency").addEventListener("change",()=>{symbols();calculate()});
+  $("reset").addEventListener("click",()=>{ids.forEach(id=>$(id).value=defaults[id]);$("currency").value="USD";symbols();calculate()});
+  symbols();calculate();
+}
+</script>
+</Base>
