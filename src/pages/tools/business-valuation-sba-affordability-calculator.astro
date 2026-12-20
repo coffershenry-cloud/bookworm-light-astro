@@ -1,0 +1,143 @@
+
+---
+import Base from "@/layouts/Base.astro";
+
+const pageTitle = "Business Valuation & SBA Buyer Affordability Calculator | InkGlobe";
+const pageDescription = "Estimate a small business purchase price, buyer down payment, loan payments and debt-service coverage using earnings and valuation assumptions.";
+---
+
+<Base title={pageTitle} meta_title={pageTitle} description={pageDescription}>
+  <div class="tool">
+    <header class="hero">
+      <div class="brand">Made for Small Businesses</div>
+      <h1>Business Valuation &amp; SBA Buyer Affordability Calculator</h1>
+      <p>Estimate what a business may be worth and whether a buyer's cash and projected earnings could support the purchase financing.</p>
+    </header>
+    <main class="wrap">
+      <div class="intro">
+        <div><h2>Estimate the deal</h2><p>Enter business earnings, purchase assumptions and buyer financing details.</p></div>
+        <label class="currency">Currency<select id="currency"><option value="USD">USD ($)</option><option value="GBP">GBP (£)</option><option value="CAD">CAD ($)</option><option value="AUD">AUD ($)</option></select></label>
+      </div>
+      <div class="layout">
+        <section class="panel inputs">
+          <h3><i>01</i> Business valuation</h3>
+          <label>Valuation earnings basis<select id="basis"><option value="SDE">Seller's discretionary earnings (SDE)</option><option value="EBITDA">EBITDA</option></select></label>
+          <div class="grid">
+            <label>Annual earnings <span class="money"><b data-symbol>$</b><input id="earnings" type="number" min="0" max="1000000000" step="1000" value="300000"></span></label>
+            <label>Valuation multiple<input id="multiple" type="number" min="0.1" max="30" step="0.1" value="3"></label>
+            <label>Existing business debt <span class="money"><b data-symbol>$</b><input id="debt" type="number" min="0" max="1000000000" step="1000" value="50000"></span></label>
+            <label>Excess cash included <span class="money"><b data-symbol>$</b><input id="cash" type="number" min="0" max="1000000000" step="1000" value="20000"></span></label>
+          </div>
+          <p class="hint">The multiple is an assumption you supply, not a market valuation opinion. The estimate assumes debt is deducted and excess cash is added to enterprise value to estimate equity purchase price.</p>
+
+          <h3><i>02</i> Buyer funding</h3>
+          <div class="grid">
+            <label>Buyer down payment (%)<input id="downPct" type="number" min="0" max="99.9" step="0.1" value="10"></label>
+            <label>Closing and transaction costs <span class="money"><b data-symbol>$</b><input id="fees" type="number" min="0" max="100000000" step="500" value="15000"></span></label>
+            <label>Buyer cash available <span class="money"><b data-symbol>$</b><input id="available" type="number" min="0" max="1000000000" step="1000" value="100000"></span></label>
+            <label>Interest rate (annual %)<input id="rate" type="number" min="0" max="50" step="0.1" value="10.5"></label>
+            <label>Loan term (years)<input id="term" type="number" min="1" max="30" step="1" value="10"></label>
+            <label>Other annual debt payments <span class="money"><b data-symbol>$</b><input id="otherDebt" type="number" min="0" max="100000000" step="500" value="0"></span></label>
+            <label>Target DSCR<input id="targetDscr" type="number" min="1" max="5" step="0.05" value="1.25"></label>
+          </div>
+          <p class="hint">Other annual debt payments are included in the buyer's total debt-service coverage calculation. Enter only obligations not already included in the proposed acquisition loan payment.</p>
+          <button id="reset" type="button" class="reset">Reset calculator</button>
+          <p id="error" class="error" role="alert" hidden></p>
+        </section>
+
+        <aside class="panel results" aria-live="polite">
+          <span class="eyebrow">ESTIMATED DEAL RESULTS</span>
+          <div class="hero-result"><span>Estimated equity purchase price</span><strong id="price">$0</strong><small>Enterprise value adjusted for debt and excess cash.</small></div>
+          <div class="result"><span>Estimated enterprise value</span><b id="enterprise">$0</b></div>
+          <div class="result"><span>Buyer down payment</span><b id="down">$0</b></div>
+          <div class="result"><span>Estimated loan amount</span><b id="loan">$0</b></div>
+          <div class="result"><span>Estimated monthly loan payment</span><b id="monthly">$0</b></div>
+          <div class="result"><span>Annual acquisition loan payments</span><b id="annual">$0</b></div>
+          <div class="result"><span>Estimated DSCR</span><b id="dscr">—</b></div>
+          <div class="result"><span>Cash required, including costs</span><b id="cashRequired">$0</b></div>
+          <div class="result"><span>Buyer cash surplus / shortfall</span><b id="cashGap">$0</b></div>
+          <div class="quote-box">
+            <span>DSCR-BASED FINANCING CHECK</span>
+            <strong id="maxLoan">$0</strong>
+            <p id="dscrStatus">Estimated maximum loan supported by the selected DSCR assumption.</p>
+            <div class="result"><span>Loan above / below estimate</span><b id="loanGap">$0</b></div>
+          </div>
+          <p class="disclaimer">This is an illustrative planning estimate, not an SBA loan quote, eligibility decision, appraisal or financing approval.</p>
+        </aside>
+      </div>
+
+      <section class="guide">
+        <h2>How the business valuation estimate works</h2>
+        <p>The calculator multiplies the annual earnings figure you enter by the valuation multiple you select. It then adjusts enterprise value for the debt and excess cash entered to estimate the equity purchase price.</p>
+        <div class="formula">
+          <b>Enterprise value</b><code>Annual earnings × Valuation multiple</code>
+          <b>Estimated equity purchase price</b><code>Enterprise value − Existing debt + Excess cash</code>
+          <b>Estimated monthly loan payment</b><code>Amortizing payment using loan amount, interest rate and term</code>
+          <b>Debt-service coverage ratio</b><code>Annual earnings ÷ (Annual acquisition loan payments + Other annual debt payments)</code>
+        </div>
+        <h3>What is DSCR?</h3>
+        <p>Debt-service coverage ratio compares earnings available for debt service with the debt payments being assessed. A ratio of 1.25 means the entered earnings are 1.25 times the assessed annual debt payments. Lenders may define cash flow, debt service and required coverage differently.</p>
+        <h3>Why the valuation is only an estimate</h3>
+        <p>Actual business value can depend on industry, customer concentration, owner involvement, recurring revenue, working capital, assets, liabilities, market conditions and the quality of financial records. A valuation multiple should be supported by relevant comparable transactions and professional analysis.</p>
+        <h3>Important SBA financing note</h3>
+        <p>SBA financing requirements depend on the loan program, lender, transaction structure and borrower. This calculator does not determine whether a buyer or business qualifies, whether a down payment is acceptable, or whether a lender will approve the loan.</p>
+      </section>
+    </main>
+  </div>
+</Base>
+
+<style>
+.tool{--green:#527b43;--dark:#263d2b;--pale:#f0f5e8;--line:#e3e9df;color:#17231b;font-family:Inter,system-ui,sans-serif}.tool *{box-sizing:border-box}.hero{background:#eef4d5;padding:34px max(22px,calc((100% - 1180px)/2)) 38px;border-bottom:1px solid #dfe8c9}.brand{text-align:center;color:#314b2e;font-size:clamp(25px,3vw,34px);font-weight:850;letter-spacing:-.04em;margin-bottom:28px}.hero h1{font-size:clamp(29px,4vw,42px);line-height:1.12;letter-spacing:-.035em;margin:0 0 10px;color:#1d3020}.hero p{max-width:800px;color:#485b43;line-height:1.65;margin:0}.wrap{max-width:1180px;margin:auto;padding:35px 22px 50px}.intro{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:22px}.intro h2,.guide h2{font-size:26px;letter-spacing:-.03em;margin:0 0 7px}.intro p{margin:0;color:#617064;font-size:14px}.currency{font-size:13px;font-weight:700;min-width:135px}.currency select,.inputs select{display:block;width:100%;margin-top:7px;padding:11px;border:1px solid #d5dfd7;border-radius:7px;background:#fff}.layout{display:grid;grid-template-columns:1.1fr .9fr;gap:22px;align-items:start}.panel{border:1px solid var(--line);border-radius:10px;padding:24px;background:#fff}.inputs h3{display:flex;align-items:center;gap:10px;font-size:17px;margin:0 0 16px}.inputs h3:not(:first-child){border-top:1px solid var(--line);padding-top:23px;margin-top:25px}.inputs h3 i{font-style:normal;display:grid;place-items:center;width:28px;height:28px;border-radius:6px;background:var(--pale);color:var(--green);font-size:12px}.inputs>label{display:block;font-size:13px;font-weight:700;margin-bottom:16px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.grid label{display:block;font-size:13px;font-weight:700;color:#304034}.grid input{width:100%;height:43px;margin-top:7px;padding:0 11px;border:1px solid #d5dfd7;border-radius:7px;font:inherit;font-weight:600;color:#17231b;min-width:0}.money{display:flex;align-items:center;margin-top:7px;border:1px solid #d5dfd7;border-radius:7px;overflow:hidden}.money b{padding:0 11px;color:#536458;background:#f6f9f6;border-right:1px solid var(--line)}.money input{border:0;margin:0}.hint{font-size:12px;line-height:1.55;color:#667568;margin:10px 0 0}.reset{margin-top:22px;border:0;background:none;color:var(--green);font-weight:750;cursor:pointer}.results{background:var(--dark);color:#fff;position:sticky;top:15px}.eyebrow{font-size:11px;letter-spacing:.1em;font-weight:800;color:#e3ecdc}.hero-result{margin:18px 0;padding:20px;background:#344e36;border:1px solid #637a60;border-radius:8px}.hero-result span,.hero-result small{display:block;color:#e6eee2;font-size:13px}.hero-result strong{display:block;font-size:clamp(30px,4vw,42px);color:#e0efbd;letter-spacing:-.04em;margin:8px 0;overflow-wrap:anywhere}.result{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid #526653;font-size:13px}.result span{color:#e6eee2}.result b{text-align:right;overflow-wrap:anywhere}.quote-box{background:#fff;color:#183b27;border-radius:8px;padding:17px;margin-top:20px}.quote-box>span{font-size:11px;font-weight:800;color:#526c5b;letter-spacing:.07em}.quote-box>strong{display:block;font-size:25px;margin:8px 0}.quote-box p{font-size:12px;line-height:1.5;color:#526c5b;margin:10px 0}.quote-box .result{border-color:#e4ece4}.quote-box .result span{color:#536b5b}.quote-box .result b{color:#193e29}.disclaimer{font-size:11px;line-height:1.6;color:#dce6d8;margin:15px 0 0}.guide{margin-top:36px;max-width:900px}.guide p{font-size:14px;line-height:1.75;color:#536458}.guide h3{font-size:18px;margin:25px 0 5px}.formula{display:grid;gap:8px;padding:19px;background:#f6f8f3;border:1px solid var(--line);border-radius:8px}.formula b{font-size:13px}.formula code{white-space:normal;font-size:13px;color:#365f35;margin-bottom:7px}.error{background:#fff0ef;color:#9c2924;padding:11px;border-radius:6px;font-size:13px}.tool input:focus,.tool select:focus{outline:2px solid #83a76d;outline-offset:1px}@media(max-width:800px){.layout{grid-template-columns:1fr}.results{position:static}}@media(max-width:520px){.hero{padding:28px 17px}.brand{font-size:24px}.wrap{padding:27px 14px 38px}.intro{align-items:stretch;flex-direction:column}.currency{width:100%}.panel{padding:17px}.grid{grid-template-columns:1fr;gap:12px}}
+</style>
+
+<script>
+const root=document.querySelector(".tool");
+if(root&&!root.dataset.ready){
+ root.dataset.ready="1";
+ const $=id=>root.querySelector("#"+id);
+ const ids=["earnings","multiple","debt","cash","downPct","fees","available","rate","term","otherDebt","targetDscr"];
+ const defaults={earnings:300000,multiple:3,debt:50000,cash:20000,downPct:10,fees:15000,available:100000,rate:10.5,term:10,otherDebt:0,targetDscr:1.25};
+ const limits={earnings:[0,1e9],multiple:[.1,30],debt:[0,1e9],cash:[0,1e9],downPct:[0,99.9],fees:[0,1e8],available:[0,1e9],rate:[0,50],term:[1,30],otherDebt:[0,1e8],targetDscr:[1,5]};
+ const locales={USD:"en-US",GBP:"en-GB",CAD:"en-CA",AUD:"en-AU"};
+ const fmt=n=>new Intl.NumberFormat(locales[$("currency").value],{style:"currency",currency:$("currency").value,maximumFractionDigits:0}).format(Number.isFinite(n)?n:0);
+ const read=id=>{const s=$(id).value.trim();if(!s)return null;const n=Number(s);return Number.isFinite(n)?n:null};
+ function payment(principal,annualRate,years){if(principal<=0)return 0;const n=years*12,r=annualRate/1200;if(r===0)return principal/n;const factor=Math.pow(1+r,n);return principal*r*factor/(factor-1)}
+ function presentValue(monthlyPayment,annualRate,years){if(monthlyPayment<=0)return 0;const n=years*12,r=annualRate/1200;if(r===0)return monthlyPayment*n;return monthlyPayment*(1-Math.pow(1+r,-n))/r}
+ function calculate(){
+  const err=$("error");
+  for(const id of ids){const v=read(id);if(v===null||v<limits[id][0]||v>limits[id][1]){err.hidden=false;err.textContent="Enter a valid "+id+" value within the permitted range.";return}}
+  const earnings=read("earnings"),multiple=read("multiple"),debt=read("debt"),cash=read("cash");
+  const downPct=read("downPct")/100,fees=read("fees"),available=read("available"),rate=read("rate"),term=read("term"),otherDebt=read("otherDebt"),target=read("targetDscr");
+  const enterprise=earnings*multiple;
+  const price=enterprise-debt+cash;
+  if(price<0){err.hidden=false;err.textContent="The debt entered is greater than the estimated enterprise value plus excess cash. Review the valuation inputs.";return}
+  const down=price*downPct;
+  const loan=price-down;
+  const monthly=payment(loan,rate,term);
+  const annual=monthly*12;
+  const totalDebtService=annual+otherDebt;
+  const dscr=totalDebtService>0?earnings/totalDebtService:(earnings>0?Infinity:null);
+  const cashRequired=down+fees;
+  const cashGap=available-cashRequired;
+  const maxAnnualAcquisitionService=Math.max(0,earnings/target-otherDebt);
+  const maxMonthly=maxAnnualAcquisitionService/12;
+  const maxLoan=presentValue(maxMonthly,rate,term);
+  const loanGap=maxLoan-loan;
+  $("enterprise").textContent=fmt(enterprise);$("price").textContent=fmt(price);
+  $("down").textContent=fmt(down);$("loan").textContent=fmt(loan);
+  $("monthly").textContent=fmt(monthly);$("annual").textContent=fmt(annual);
+  $("dscr").textContent=dscr===Infinity?"No debt service entered":dscr===null?"Not available":dscr.toFixed(2)+"x";
+  $("cashRequired").textContent=fmt(cashRequired);$("cashGap").textContent=(cashGap<0?"Shortfall: ":"Surplus: ")+fmt(Math.abs(cashGap));
+  $("maxLoan").textContent=fmt(maxLoan);$("loanGap").textContent=(loanGap>=0?"Below limit by ":"Above limit by ")+fmt(Math.abs(loanGap));
+  $("dscrStatus").textContent=loan<=maxLoan?"The estimated acquisition loan is within the loan amount supported by the selected DSCR assumption.":"The estimated acquisition loan exceeds the amount supported by the selected DSCR assumption.";
+  if(cashGap<0)$("cashGap").style.color="#ffd0ca";else $("cashGap").style.color="#e0efbd";
+  err.hidden=true;err.textContent="";
+ }
+ function symbols(){const code=$("currency").value;const sym=new Intl.NumberFormat(locales[code],{style:"currency",currency:code}).formatToParts(0).find(p=>p.type==="currency")?.value||"$";root.querySelectorAll("[data-symbol]").forEach(el=>el.textContent=sym)}
+ ids.forEach(id=>$(id).addEventListener("input",calculate));
+ $("currency").addEventListener("change",()=>{symbols();calculate()});
+ $("reset").addEventListener("click",()=>{ids.forEach(id=>$(id).value=defaults[id]);$("basis").value="SDE";$("currency").value="USD";symbols();calculate()});
+ symbols();calculate();
+}
+</script>
+</Base>
