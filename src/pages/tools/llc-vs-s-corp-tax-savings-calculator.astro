@@ -1,0 +1,717 @@
+
+---
+import Base from "@/layouts/Base.astro";
+
+const pageTitle = "LLC vs S-Corp Tax Savings Calculator | InkGlobe";
+const pageDescription =
+  "Compare estimated self-employment taxes with S-Corp payroll taxes. Model reasonable salary, distributions, payroll costs and potential tax savings for a US small business.";
+---
+
+<Base title={pageTitle} meta_title={pageTitle} description={pageDescription}>
+  <div class="tool">
+    <header class="hero">
+      <div class="hero-inner">
+        <div class="brand">Made for Small Businesses</div>
+        <h1>LLC vs. S-Corp Tax Savings Calculator</h1>
+        <p class="intro">
+          Estimate how S-Corp tax treatment could change your Social Security
+          and Medicare taxes, payroll costs and business cash flow.
+        </p>
+      </div>
+    </header>
+
+    <main>
+      <section class="calculator">
+        <div class="topline">
+          <div>
+            <h2>Compare your tax treatment</h2>
+            <p>Enter your business profit, salary and estimated operating costs.</p>
+          </div>
+          <div class="tax-year">
+            <span>Tax year</span>
+            <strong>2026</strong>
+          </div>
+        </div>
+
+        <div class="notice">
+          <strong>Important distinction</strong>
+          <p>
+            An LLC is a legal business structure. An S-Corp is a federal tax
+            election. This calculator compares a default-taxed single-member
+            LLC or sole proprietorship with an LLC or corporation taxed as an
+            S-Corp.
+          </p>
+        </div>
+
+        <section class="group">
+          <h3><span>01</span> Business income and activity</h3>
+          <div class="field-grid">
+            <div class="field">
+              <label for="profit">Annual business profit before owner compensation</label>
+              <div class="input-wrap"><b class="symbol">$</b><input id="profit" type="number" min="0" max="100000000" step="1000" value="150000" /></div>
+              <small>Use business profit after ordinary operating expenses, but before any S-Corp owner salary or employer payroll taxes.</small>
+            </div>
+            <div class="field">
+              <label for="otherWages">Other annual W-2 wages subject to Social Security</label>
+              <div class="input-wrap"><b class="symbol">$</b><input id="otherWages" type="number" min="0" max="100000000" step="1000" value="0" /></div>
+              <small>Include other employment wages that use part of your annual Social Security wage base.</small>
+            </div>
+          </div>
+        </section>
+
+        <section class="group">
+          <h3><span>02</span> S-Corp salary and operating costs</h3>
+          <div class="field-grid">
+            <div class="field">
+              <label for="salary">Proposed annual owner salary</label>
+              <div class="input-wrap"><b class="symbol">$</b><input id="salary" type="number" min="0" max="100000000" step="1000" value="70000" /></div>
+              <small>Enter a reasonable compensation estimate for the work you perform in the business.</small>
+            </div>
+            <div class="field">
+              <label for="payrollCost">Annual payroll administration cost</label>
+              <div class="input-wrap"><b class="symbol">$</b><input id="payrollCost" type="number" min="0" max="100000000" step="50" value="1200" /></div>
+              <small>Payroll software, payroll services and related administration.</small>
+            </div>
+            <div class="field">
+              <label for="accountingCost">Additional annual accounting and tax preparation</label>
+              <div class="input-wrap"><b class="symbol">$</b><input id="accountingCost" type="number" min="0" max="100000000" step="50" value="1000" /></div>
+            </div>
+            <div class="field">
+              <label for="stateCost">Additional annual state and filing costs</label>
+              <div class="input-wrap"><b class="symbol">$</b><input id="stateCost" type="number" min="0" max="100000000" step="50" value="500" /></div>
+              <small>Enter your estimated additional state fees, franchise taxes or filing costs.</small>
+            </div>
+          </div>
+        </section>
+
+        <section class="group">
+          <h3><span>03</span> Tax assumptions</h3>
+          <div class="field-grid">
+            <div class="field">
+              <label for="wageBase">2026 Social Security wage base</label>
+              <div class="input-wrap"><b class="symbol">$</b><input id="wageBase" type="number" min="0" max="100000000" step="100" value="184500" /></div>
+              <small>The annual maximum earnings subject to Social Security tax. Update this field when modelling another tax year.</small>
+            </div>
+            <div class="field">
+              <label for="filingStatus">Federal filing status</label>
+              <select id="filingStatus">
+                <option value="single">Single</option>
+                <option value="hoh">Head of household</option>
+                <option value="mfj">Married filing jointly</option>
+                <option value="mfs">Married filing separately</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="medicareThreshold">Additional Medicare Tax threshold</label>
+              <div class="input-wrap"><b class="symbol">$</b><input id="medicareThreshold" type="number" min="0" max="100000000" step="1000" value="200000" /></div>
+              <small>Automatically changes with filing status. You can edit it if required.</small>
+            </div>
+          </div>
+          <div class="assumptions">
+            <div><span>Social Security tax</span><strong>12.4%</strong></div>
+            <div><span>Medicare tax</span><strong>2.9%</strong></div>
+            <div><span>Additional Medicare tax</span><strong>0.9%</strong></div>
+            <div><span>Self-employment earnings factor</span><strong>92.35%</strong></div>
+          </div>
+        </section>
+
+        <div class="action-row">
+          <button type="button" id="calculateButton" class="calculate-button">Calculate tax comparison</button>
+          <button type="button" id="resetButton" class="reset">Reset calculator</button>
+        </div>
+
+        <p id="errorMessage" class="error" role="alert" hidden></p>
+
+        <section class="results" id="results" aria-live="polite">
+          <div class="results-top">
+            <div>
+              <span class="eyebrow">YOUR RESULTS</span>
+              <h2>Estimated tax comparison</h2>
+              <p>Default LLC tax treatment versus S-Corp election.</p>
+            </div>
+            <button type="button" id="printButton" class="print-button">Print results</button>
+          </div>
+
+          <div class="savings-panel">
+            <span id="savingsLabel">Estimated annual net savings</span>
+            <strong id="netSavings">$0.00</strong>
+            <small id="savingsMessage">After estimated additional S-Corp operating costs.</small>
+          </div>
+
+          <div class="result-grid">
+            <article class="result-card">
+              <span class="result-name">Default LLC / sole proprietor</span>
+              <small>Estimated self-employment taxes</small>
+              <strong id="llcTax">$0.00</strong>
+              <span class="result-sub">Social Security and Medicare</span>
+            </article>
+            <article class="result-card">
+              <span class="result-name">S-Corp election</span>
+              <small>Combined employer and employee payroll taxes</small>
+              <strong id="sCorpTax">$0.00</strong>
+              <span class="result-sub">On the proposed owner salary</span>
+            </article>
+            <article class="result-card">
+              <span class="result-name">S-Corp running costs</span>
+              <small>Estimated additional annual costs</small>
+              <strong id="runningCosts">$0.00</strong>
+              <span class="result-sub">Payroll, accounting and state costs</span>
+            </article>
+          </div>
+
+          <div class="breakdown">
+            <h3>How the comparison is calculated</h3>
+            <div class="table-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Tax or cost</th>
+                    <th>Default LLC</th>
+                    <th>S-Corp</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Social Security tax</td><td id="llcSS">$0.00</td><td id="scorpSS">$0.00</td></tr>
+                  <tr><td>Medicare tax</td><td id="llcMedicare">$0.00</td><td id="scorpMedicare">$0.00</td></tr>
+                  <tr><td>Additional Medicare tax</td><td id="llcAdditional">$0.00</td><td id="scorpAdditional">$0.00</td></tr>
+                  <tr><td>Payroll administration</td><td>—</td><td id="payrollResult">$0.00</td></tr>
+                  <tr><td>Additional accounting</td><td>—</td><td id="accountingResult">$0.00</td></tr>
+                  <tr><td>State and filing costs</td><td>—</td><td id="stateResult">$0.00</td></tr>
+                  <tr class="total-row"><td>Total estimated tax and additional costs</td><td id="llcTotal">$0.00</td><td id="scorpTotal">$0.00</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="distribution-panel">
+            <h3>Estimated S-Corp income allocation</h3>
+            <div class="distribution-grid">
+              <div><span>Owner salary</span><strong id="salaryResult">$0.00</strong></div>
+              <div><span>Estimated employer payroll tax</span><strong id="employerTaxResult">$0.00</strong></div>
+              <div><span>Estimated remaining business profit</span><strong id="distributionResult">$0.00</strong></div>
+            </div>
+            <p>
+              Remaining profit is a simplified estimate before other
+              adjustments, shareholder distributions, income taxes and any
+              additional business expenses.
+            </p>
+          </div>
+
+          <div class="verdict" id="verdict">
+            Enter your figures to see whether the estimated payroll-tax savings exceed the additional costs.
+          </div>
+
+          <p class="disclaimer">
+            This is an educational estimate, not a tax return or a determination
+            of reasonable compensation. It does not calculate federal or state
+            income tax, qualified business income deductions, state-specific
+            S-Corp taxes, unemployment taxes, fringe benefits or every possible
+            payroll adjustment. Actual results depend on individual
+            circumstances and current tax rules.
+          </p>
+        </section>
+      </section>
+
+      <section class="guide">
+        <h2>How the LLC vs. S-Corp calculator works</h2>
+        <p class="guide-intro">
+          The calculator compares estimated Social Security and Medicare
+          obligations under two common federal tax treatments for an eligible
+          owner-operated business.
+        </p>
+        <div class="guide-grid">
+          <div><b>01</b><h3>Enter business profit</h3><p>Start with annual business profit before owner compensation and S-Corp payroll costs.</p></div>
+          <div><b>02</b><h3>Estimate owner salary</h3><p>Enter a proposed salary that reflects the services and responsibilities performed.</p></div>
+          <div><b>03</b><h3>Calculate payroll taxes</h3><p>Estimate self-employment taxes for the default treatment and payroll taxes for the S-Corp election.</p></div>
+          <div><b>04</b><h3>Subtract added costs</h3><p>Account for payroll, accounting and state expenses to estimate net savings or additional cost.</p></div>
+        </div>
+
+        <div class="guide-note">
+          <h3>What is the difference between an LLC and an S-Corp?</h3>
+          <p>
+            A limited liability company is a legal entity created under state
+            law. Its federal tax treatment depends on the number of owners and
+            any tax elections made. A qualifying LLC can elect to be taxed as
+            an S corporation. The election changes how business income and
+            owner compensation are treated for certain federal tax purposes,
+            but it does not remove the LLC's legal structure.
+          </p>
+
+          <h3>How does an S-Corp potentially reduce employment taxes?</h3>
+          <p>
+            A sole proprietor or a default-taxed single-member LLC owner
+            generally pays self-employment tax on eligible net business
+            earnings. An S-Corp shareholder who performs services for the
+            business is generally treated as an employee and must receive
+            reasonable compensation. Payroll taxes apply to that salary.
+            Qualifying non-wage distributions are generally not subject to
+            Social Security and Medicare payroll taxes. The potential
+            difference depends on business profit, salary and other factors.
+          </p>
+
+          <h3>What is reasonable compensation?</h3>
+          <p>
+            Reasonable compensation is the amount an S corporation should pay
+            a shareholder-employee for services performed for the company.
+            Relevant factors include duties, experience, training, time spent,
+            responsibilities and comparable compensation for similar work.
+            It is not a figure that should be chosen only to minimise taxes.
+          </p>
+
+          <h3>Why does an S-Corp have additional costs?</h3>
+          <p>
+            An S-Corp election can involve payroll administration, additional
+            accounting, separate business tax filings and state-specific
+            charges. These expenses can reduce or eliminate the apparent
+            employment-tax savings, particularly for businesses with lower
+            profits.
+          </p>
+
+          <h3>Does an S-Corp eliminate income tax?</h3>
+          <p>
+            No. S corporations are generally pass-through entities for federal
+            income-tax purposes. Business income may still be reported on the
+            shareholder's individual return. This calculator focuses on
+            Social Security and Medicare taxes and the additional costs
+            entered by the user. It does not calculate total income-tax
+            liability.
+          </p>
+        </div>
+
+        <div class="faq">
+          <h2>Frequently asked questions</h2>
+          <details>
+            <summary>Can an LLC elect S-Corp tax treatment?</summary>
+            <p>Yes. An eligible LLC can generally elect to be taxed as an S corporation for federal tax purposes if it meets the applicable eligibility and filing requirements.</p>
+          </details>
+          <details>
+            <summary>Does an S-Corp owner have to receive a salary?</summary>
+            <p>A shareholder who performs more than minor services for an S corporation generally must receive reasonable compensation for those services before non-wage distributions are made.</p>
+          </details>
+          <details>
+            <summary>Are S-Corp distributions subject to self-employment tax?</summary>
+            <p>Qualifying non-wage S-Corp distributions generally are not subject to Social Security and Medicare payroll taxes. This does not mean all payments to an owner can be treated as distributions.</p>
+          </details>
+          <details>
+            <summary>Does this calculator determine the correct salary for an S-Corp owner?</summary>
+            <p>No. It models a salary you enter. Reasonable compensation depends on the owner's actual work, responsibilities, experience and other relevant facts.</p>
+          </details>
+          <details>
+            <summary>Does the calculator include state taxes?</summary>
+            <p>No. You can enter additional state and filing costs, but the calculator does not calculate state income tax, franchise tax or state-specific S-Corp rules.</p>
+          </details>
+          <details>
+            <summary>When might an S-Corp election not save money?</summary>
+            <p>Additional payroll, accounting and state expenses may exceed the estimated employment-tax difference. A low or inappropriate salary can also make a comparison misleading.</p>
+          </details>
+        </div>
+      </section>
+    </main>
+  </div>
+</Base>
+
+<style>
+  .tool {
+    --green: #527b43;
+    --deep: #263d2b;
+    --pale: #f0f5e8;
+    --line: #e3e9df;
+    color: #17231b;
+    background: #fff;
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+  .tool * { box-sizing: border-box; }
+  .hero {
+    width: 100%;
+    background: linear-gradient(115deg, #f1f6d9, #e8f0c9);
+    color: #1d3020;
+    padding: 34px 28px 38px;
+    border-bottom: 1px solid #dfe8c9;
+  }
+  .hero-inner { width: min(1240px, 100%); margin: auto; }
+  .brand {
+    display: block;
+    width: 100%;
+    margin: 0 0 30px;
+    color: #314b2e;
+    text-align: center;
+    font-size: clamp(25px, 3vw, 34px);
+    line-height: 1.2;
+    font-weight: 850;
+    letter-spacing: -.04em;
+  }
+  .hero h1 {
+    max-width: 950px;
+    margin: 0 0 10px;
+    color: #1d3020;
+    font-size: clamp(30px, 4vw, 43px);
+    font-weight: 800;
+    line-height: 1.13;
+    letter-spacing: -.035em;
+    text-align: left;
+  }
+  .hero .intro { max-width: 760px; margin: 0; color: #485b43; font-size: 16px; line-height: 1.65; }
+  .calculator, .guide { width: min(1240px, 100%); margin: auto; }
+  .calculator { padding: 38px 28px 48px; }
+  .topline { display: flex; justify-content: space-between; align-items: end; gap: 20px; margin-bottom: 22px; }
+  .topline h2, .guide h2 { margin: 0 0 7px; font-size: clamp(23px, 2.5vw, 28px); font-weight: 800; letter-spacing: -.035em; }
+  .topline p { margin: 0; color: #5f6e63; font-size: 14px; }
+  .tax-year { min-width: 100px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 8px; background: #f8faf6; }
+  .tax-year span, .tax-year strong { display: block; }
+  .tax-year span { color: #657268; font-size: 11px; font-weight: 700; }
+  .tax-year strong { margin-top: 3px; color: #263d2b; font-size: 19px; }
+  .notice { margin: 0 0 22px; padding: 16px 18px; border: 1px solid #dce8cc; border-left: 4px solid var(--green); border-radius: 7px; background: #f7faef; }
+  .notice strong { color: #314b2e; font-size: 14px; }
+  .notice p { margin: 6px 0 0; color: #526250; font-size: 13px; line-height: 1.65; }
+  .group { margin-top: 18px; padding: 25px; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+  .group h3 { display: flex; align-items: center; gap: 11px; margin: 0 0 17px; font-size: 17px; font-weight: 800; }
+  .group h3 span { display: grid; width: 29px; height: 29px; place-items: center; border-radius: 6px; background: var(--pale); color: var(--green); font-size: 12px; }
+  .field-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3px 20px; }
+  .field { margin-top: 17px; min-width: 0; }
+  .field label { display: block; margin-bottom: 8px; color: #26382c; font-size: 13px; font-weight: 750; }
+  .field small { display: block; margin-top: 7px; color: #5f6e63; font-size: 12px; line-height: 1.55; }
+  .field select { width: 100%; min-height: 46px; padding: 0 12px; border: 1px solid #d5dfd7; border-radius: 7px; background: white; color: #17231b; font: inherit; font-size: 14px; }
+  .input-wrap { display: flex; align-items: center; min-height: 46px; overflow: hidden; border: 1px solid #d5dfd7; border-radius: 7px; background: #fff; }
+  .input-wrap:focus-within { border-color: var(--green); box-shadow: 0 0 0 3px #527b4318; }
+  .input-wrap input { width: 100%; min-width: 0; height: 44px; padding: 0 12px; border: 0; outline: 0; background: transparent; color: #17231b; font: inherit; font-size: 15px; font-weight: 650; }
+  .input-wrap input:focus { outline: none; box-shadow: none; }
+  .symbol { height: 44px; display: grid; place-items: center; padding: 0 12px; border-right: 1px solid var(--line); background: #f6f9f6; color: #536458; font-size: 13px; font-weight: 600; }
+  .assumptions { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 22px; }
+  .assumptions > div { padding: 13px; border: 1px solid var(--line); border-radius: 7px; background: #f8faf7; }
+  .assumptions span, .assumptions strong { display: block; }
+  .assumptions span { color: #5c6c60; font-size: 11px; }
+  .assumptions strong { margin-top: 6px; color: #365f35; font-size: 18px; }
+  .action-row { display: flex; align-items: center; gap: 18px; margin: 25px 0 0; }
+  .calculate-button { min-height: 47px; padding: 0 23px; border: 0; border-radius: 7px; background: #365f35; color: #fff; font-size: 14px; font-weight: 800; cursor: pointer; }
+  .calculate-button:hover { background: #294b2c; }
+  .reset { padding: 9px 0; border: 0; background: transparent; color: #536458; font-size: 13px; font-weight: 750; cursor: pointer; }
+  .reset:hover { color: var(--green); }
+  .error { margin: 18px 0 0; padding: 12px 14px; border-radius: 7px; background: #fff0ed; color: #8b3028; font-size: 13px; line-height: 1.5; }
+  .results { margin-top: 35px; padding: 25px; border-radius: 10px; background: #263d2b; color: white; }
+  .results-top { display: flex; align-items: center; justify-content: space-between; gap: 15px; }
+  .eyebrow { color: #dce8d5; font-size: 11px; font-weight: 800; letter-spacing: .1em; }
+  .results-top h2 { margin: 7px 0 4px; color: #fff; font-size: 25px; font-weight: 800; letter-spacing: -.03em; }
+  .results-top p { margin: 0; color: #dce6d8; font-size: 13px; }
+  .print-button { padding: 9px 13px; border: 1px solid #82947e; border-radius: 6px; background: transparent; color: #fff; font-size: 12px; font-weight: 750; cursor: pointer; }
+  .savings-panel { margin: 22px 0 15px; padding: 22px; border: 1px solid #71866a; border-radius: 8px; background: #344e36; }
+  .savings-panel span, .savings-panel strong, .savings-panel small { display: block; }
+  .savings-panel span { color: #f0f4eb; font-size: 13px; font-weight: 700; }
+  .savings-panel strong { margin: 8px 0; color: #e0efbd; font-size: clamp(34px, 4vw, 46px); font-weight: 850; letter-spacing: -.04em; overflow-wrap: anywhere; }
+  .savings-panel small { color: #e2eadf; font-size: 12px; }
+  .result-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .result-card { min-width: 0; padding: 18px; border: 1px solid #61775e; border-radius: 8px; background: #304831; }
+  .result-name { display: block; min-height: 35px; color: #f4f6ef; font-size: 13px; font-weight: 800; }
+  .result-card small { display: block; margin-top: 9px; color: #dce6d8; font-size: 11px; }
+  .result-card strong { display: block; margin: 7px 0; color: #e0efbd; font-size: clamp(23px, 2.6vw, 31px); font-weight: 850; letter-spacing: -.035em; overflow-wrap: anywhere; }
+  .result-sub { display: block; color: #e2eadf; font-size: 11px; }
+  .breakdown { margin-top: 28px; }
+  .breakdown h3, .distribution-panel h3 { margin: 0 0 13px; font-size: 18px; font-weight: 800; }
+  .table-wrap { width: 100%; overflow-x: auto; }
+  table { width: 100%; min-width: 570px; border-collapse: collapse; font-size: 12px; }
+  th, td { padding: 12px 10px; border-bottom: 1px solid #526653; text-align: right; }
+  th { color: #e3ecd9; font-weight: 800; }
+  th:first-child, td:first-child { text-align: left; }
+  td { color: #f2f5ef; }
+  .total-row td { color: #e0efbd; font-weight: 850; }
+  .distribution-panel { margin-top: 28px; padding: 20px; border: 1px solid #61775e; border-radius: 8px; background: #304831; }
+  .distribution-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .distribution-grid span, .distribution-grid strong { display: block; }
+  .distribution-grid span { color: #e3ecd9; font-size: 11px; }
+  .distribution-grid strong { margin-top: 7px; color: #e0efbd; font-size: 19px; overflow-wrap: anywhere; }
+  .distribution-panel p { margin: 15px 0 0; color: #dce6d8; font-size: 11px; line-height: 1.6; }
+  .verdict { margin-top: 20px; padding: 14px 16px; border: 1px solid #71866a; border-radius: 7px; background: #344e36; color: #f2f5ef; font-size: 13px; line-height: 1.65; }
+  .disclaimer { margin: 19px 0 0; color: #dce6d8; font-size: 11px; line-height: 1.65; }
+  .guide { padding: 0 28px 48px; }
+  .guide h2 { margin-bottom: 10px; }
+  .guide-intro { max-width: 850px; margin: 0 0 19px; color: #536458; font-size: 14px; line-height: 1.7; }
+  .guide-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 13px; }
+  .guide-grid > div { padding: 18px; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+  .guide-grid b { color: var(--green); font-size: 12px; }
+  .guide-grid h3 { margin: 11px 0 7px; font-size: 15px; font-weight: 800; }
+  .guide-grid p { margin: 0; color: #536458; font-size: 13px; line-height: 1.6; }
+  .guide-note { max-width: 950px; margin-top: 28px; }
+  .guide-note h3 { margin: 22px 0 7px; color: #263d2b; font-size: 18px; }
+  .guide-note p { margin: 0; color: #536458; font-size: 14px; line-height: 1.75; }
+  .faq { max-width: 950px; margin-top: 35px; }
+  .faq h2 { margin-bottom: 15px; }
+  .faq details { padding: 15px 0; border-bottom: 1px solid var(--line); }
+  .faq summary { color: #263d2b; font-size: 14px; font-weight: 800; cursor: pointer; }
+  .faq details p { margin: 10px 0 0; color: #536458; font-size: 13px; line-height: 1.7; }
+  @media (max-width: 850px) {
+    .guide-grid { grid-template-columns: 1fr 1fr; }
+    .assumptions { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 700px) {
+    .result-grid { grid-template-columns: 1fr; }
+    .distribution-grid { grid-template-columns: 1fr; }
+    .results-top { align-items: flex-start; flex-direction: column; }
+  }
+  @media (max-width: 520px) {
+    .hero { padding: 29px 18px 32px; }
+    .brand { font-size: 24px; margin-bottom: 23px; }
+    .hero h1 { font-size: 31px; }
+    .hero .intro { font-size: 14px; }
+    .calculator { padding: 29px 15px 36px; }
+    .topline { align-items: flex-start; flex-direction: column; }
+    .group, .results { padding: 17px; }
+    .field-grid { grid-template-columns: 1fr; }
+    .assumptions { grid-template-columns: 1fr 1fr; }
+    .action-row { align-items: flex-start; flex-direction: column; gap: 8px; }
+    .calculate-button { width: 100%; }
+    .guide { padding: 0 15px 36px; }
+    .guide-grid { grid-template-columns: 1fr; gap: 9px; }
+  }
+  @media print {
+    body * { visibility: hidden !important; }
+    #results, #results * { visibility: visible !important; }
+    #results { position: absolute; inset: 0; width: 100%; margin: 0; background: #fff !important; color: #17231b !important; }
+    #results .results-top h2, #results .results-top p, #results .eyebrow,
+    #results .savings-panel span, #results .savings-panel small,
+    #results .result-name, #results .result-card small, #results .result-sub,
+    #results .breakdown h3, #results th, #results td,
+    #results .distribution-panel h3, #results .distribution-grid span,
+    #results .distribution-panel p, #results .verdict, #results .disclaimer { color: #17231b !important; }
+    #results .savings-panel, #results .result-card, #results .distribution-panel,
+    #results .verdict { background: #fff !important; border: 1px solid #bbb !important; }
+    #results .savings-panel strong, #results .result-card strong,
+    #results .distribution-grid strong, #results .total-row td { color: #17231b !important; }
+    #results th, #results td { border-color: #ccc !important; }
+    #results .print-button { display: none !important; }
+  }
+</style>
+
+<script>
+  // @ts-nocheck
+
+  const defaults = {
+    profit: 150000,
+    otherWages: 0,
+    salary: 70000,
+    payrollCost: 1200,
+    accountingCost: 1000,
+    stateCost: 500,
+    wageBase: 184500,
+    filingStatus: "single",
+    medicareThreshold: 200000
+  };
+
+  const statusThresholds = {
+    single: 200000,
+    hoh: 200000,
+    mfj: 250000,
+    mfs: 125000
+  };
+
+  const socialSecurityRate = 0.124;
+  const medicareRate = 0.029;
+  const additionalMedicareRate = 0.009;
+  const selfEmploymentFactor = 0.9235;
+
+  function initTaxCalculator() {
+    const root = document.querySelector(".tool");
+    if (!root || root.dataset.taxReady === "true") return;
+    root.dataset.taxReady = "true";
+
+    const $ = id => root.querySelector(`#${id}`);
+
+    const money = value => new Intl.NumberFormat("en-US", {
+      style: "currency",
+      currency: "USD",
+      minimumFractionDigits: 2,
+      maximumFractionDigits: 2
+    }).format(Number.isFinite(value) ? value : 0);
+
+    const read = id => {
+      const raw = $(id).value.trim();
+      if (raw === "") return null;
+      const value = Number(raw);
+      return Number.isFinite(value) ? value : null;
+    };
+
+    function showError(message) {
+      $("errorMessage").hidden = false;
+      $("errorMessage").textContent = message;
+    }
+
+    function clearError() {
+      $("errorMessage").hidden = true;
+      $("errorMessage").textContent = "";
+    }
+
+    function updateThreshold() {
+      const status = $("filingStatus").value;
+      $("medicareThreshold").value = statusThresholds[status];
+    }
+
+    function validate() {
+      const fields = [
+        ["profit", "annual business profit"],
+        ["otherWages", "other W-2 wages"],
+        ["salary", "proposed owner salary"],
+        ["payrollCost", "payroll administration cost"],
+        ["accountingCost", "additional accounting cost"],
+        ["stateCost", "state and filing costs"],
+        ["wageBase", "Social Security wage base"],
+        ["medicareThreshold", "Additional Medicare Tax threshold"]
+      ];
+
+      for (const [id, label] of fields) {
+        const value = read(id);
+        if (value === null || value < 0 || value > 100000000) {
+          return `Enter a valid non-negative amount for ${label}.`;
+        }
+      }
+
+      const profit = read("profit");
+      const salary = read("salary");
+
+      if (salary > profit) {
+        return "The proposed owner salary cannot exceed the business profit entered.";
+      }
+
+      return null;
+    }
+
+    function socialSecurityTax(earnings, otherWages, wageBase) {
+      const remainingBase = Math.max(0, wageBase - otherWages);
+      const taxableEarnings = Math.min(earnings, remainingBase);
+      return taxableEarnings * socialSecurityRate;
+    }
+
+    function medicareTax(earnings) {
+      return Math.max(0, earnings) * medicareRate;
+    }
+
+    function additionalMedicareTax(earnings, otherWages, threshold) {
+      const combinedIncome = Math.max(0, earnings) + otherWages;
+      const amountAboveThreshold = Math.max(0, combinedIncome - threshold);
+      return amountAboveThreshold * additionalMedicareRate;
+    }
+
+    function calculate() {
+      const issue = validate();
+      if (issue) {
+        showError(issue);
+        return;
+      }
+      clearError();
+
+      const profit = read("profit");
+      const otherWages = read("otherWages");
+      const salary = read("salary");
+      const payrollCost = read("payrollCost");
+      const accountingCost = read("accountingCost");
+      const stateCost = read("stateCost");
+      const wageBase = read("wageBase");
+      const threshold = read("medicareThreshold");
+
+      // Default-taxed sole proprietor / single-member LLC.
+      // Net earnings for SE tax are generally 92.35% of business profit.
+      const selfEmploymentEarnings = profit * selfEmploymentFactor;
+
+      const llcSS = socialSecurityTax(
+        selfEmploymentEarnings,
+        otherWages,
+        wageBase
+      );
+      const llcMedicare = medicareTax(selfEmploymentEarnings);
+      const llcAdditional = additionalMedicareTax(
+        selfEmploymentEarnings,
+        otherWages,
+        threshold
+      );
+      const llcTotal = llcSS + llcMedicare + llcAdditional;
+
+      // S-Corp shareholder-employee payroll taxes.
+      // Combined employer and employee FICA is modelled at 12.4% SS
+      // (subject to the wage base) and 2.9% Medicare.
+      const scorpSS = socialSecurityTax(salary, otherWages, wageBase);
+      const scorpMedicare = medicareTax(salary);
+      const scorpAdditional = additionalMedicareTax(
+        salary,
+        otherWages,
+        threshold
+      );
+      const scorpPayrollTax = scorpSS + scorpMedicare + scorpAdditional;
+
+      // Additional business costs required for the S-Corp comparison.
+      const additionalCosts = payrollCost + accountingCost + stateCost;
+      const scorpTotal = scorpPayrollTax + additionalCosts;
+      const netSavings = llcTotal - scorpTotal;
+      const employerPayrollTax = (scorpSS + scorpMedicare) / 2;
+      const remainingProfit = Math.max(
+        0,
+        profit - salary - employerPayrollTax - additionalCosts
+      );
+
+      $("llcTax").textContent = money(llcTotal);
+      $("sCorpTax").textContent = money(scorpPayrollTax);
+      $("runningCosts").textContent = money(additionalCosts);
+
+      $("llcSS").textContent = money(llcSS);
+      $("scorpSS").textContent = money(scorpSS);
+      $("llcMedicare").textContent = money(llcMedicare);
+      $("scorpMedicare").textContent = money(scorpMedicare);
+      $("llcAdditional").textContent = money(llcAdditional);
+      $("scorpAdditional").textContent = money(scorpAdditional);
+
+      $("payrollResult").textContent = money(payrollCost);
+      $("accountingResult").textContent = money(accountingCost);
+      $("stateResult").textContent = money(stateCost);
+      $("llcTotal").textContent = money(llcTotal);
+      $("scorpTotal").textContent = money(scorpTotal);
+
+      $("salaryResult").textContent = money(salary);
+      $("employerTaxResult").textContent = money(employerPayrollTax);
+      $("distributionResult").textContent = money(remainingProfit);
+
+      if (netSavings > 0) {
+        $("savingsLabel").textContent = "Estimated annual net savings";
+        $("netSavings").textContent = money(netSavings);
+        $("savingsMessage").textContent =
+          "The estimated payroll-tax difference exceeds the additional S-Corp costs entered.";
+        $("verdict").textContent =
+          `Based on these inputs, the S-Corp scenario has an estimated annual advantage of ${money(netSavings)} after the additional costs entered. This is not a guarantee of tax savings or confirmation that the proposed salary is reasonable.`;
+      } else if (netSavings < 0) {
+        $("savingsLabel").textContent = "Estimated additional annual cost";
+        $("netSavings").textContent = money(Math.abs(netSavings));
+        $("savingsMessage").textContent =
+          "The additional S-Corp costs exceed the estimated payroll-tax difference.";
+        $("verdict").textContent =
+          `Based on these inputs, the S-Corp scenario costs approximately ${money(Math.abs(netSavings))} more per year than the default LLC scenario in this simplified comparison.`;
+      } else {
+        $("savingsLabel").textContent = "Estimated annual difference";
+        $("netSavings").textContent = money(0);
+        $("savingsMessage").textContent = "The two scenarios have approximately equal estimated costs.";
+        $("verdict").textContent =
+          "The estimated payroll-tax difference and additional S-Corp costs are approximately equal.";
+      }
+    }
+
+    function reset() {
+      Object.entries(defaults).forEach(([key, value]) => {
+        $(key).value = value;
+      });
+      calculate();
+    }
+
+    Object.keys(defaults).forEach(id => {
+      $(id).addEventListener("input", calculate);
+      $(id).addEventListener("change", calculate);
+    });
+
+    $("filingStatus").addEventListener("change", () => {
+      updateThreshold();
+      calculate();
+    });
+
+    $("calculateButton").addEventListener("click", calculate);
+    $("resetButton").addEventListener("click", reset);
+    $("printButton").addEventListener("click", () => window.print());
+
+    calculate();
+  }
+
+  document.addEventListener("astro:page-load", initTaxCalculator);
+  initTaxCalculator();
+</script>
