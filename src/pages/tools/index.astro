@@ -1,5 +1,4 @@
 
-
 ---
 import Base from "@/layouts/Base.astro";
 import LatestCategoryArticles from "@/components/LatestCategoryArticles.astro";
@@ -54,9 +53,7 @@ const itemListSchema = {
 
   <main class="tools-page">
     <section class="tools-hero">
-      <div class="tools-hero-pattern" aria-hidden="true"></div>
-      <div class="tools-container tools-hero-content">
-        <p class="hero-eyebrow">INKGLOBE TOOLS</p>
+      <div class="tools-container">
         <h1>Practical Tools for Small Businesses</h1>
       </div>
     </section>
@@ -140,13 +137,13 @@ const itemListSchema = {
 
 <style>
   .tools-page {
-    --inkglobe-accent: #91B642;
     --inkglobe-text: #172033;
     color: var(--inkglobe-text);
     background: #FFFFFF;
   }
 
   .tools-container {
+    box-sizing: border-box;
     width: 100%;
     max-width: 1180px;
     margin: 0 auto;
@@ -154,53 +151,11 @@ const itemListSchema = {
   }
 
   .tools-hero {
-    position: relative;
-    isolation: isolate;
-    overflow: hidden;
     padding: 27px 0;
     background: #FFFFFF;
     border-top: 1px solid #E2E8D5;
     border-bottom: 1px solid #E2E8D5;
     text-align: center;
-  }
-
-  .tools-hero-pattern {
-    position: absolute;
-    z-index: -1;
-    inset: 0;
-    background-image:
-      linear-gradient(var(--inkglobe-accent) 1.3px, transparent 1.3px),
-      linear-gradient(90deg, var(--inkglobe-accent) 1.3px, transparent 1.3px);
-    background-size: 8px 8px;
-    background-position: center center;
-    opacity: 0.72;
-    -webkit-mask-image: radial-gradient(
-      ellipse 48% 95% at center,
-      #000000 8%,
-      rgb(0 0 0 / 75%) 48%,
-      transparent 100%
-    );
-    mask-image: radial-gradient(
-      ellipse 48% 95% at center,
-      #000000 8%,
-      rgb(0 0 0 / 75%) 48%,
-      transparent 100%
-    );
-  }
-
-  .tools-hero-content {
-    position: relative;
-  }
-
-  .hero-eyebrow {
-    display: table;
-    margin: 0 auto 8px;
-    padding: 3px 8px;
-    background: #FFFFFF;
-    color: #475467;
-    font-size: 11px;
-    font-weight: 800;
-    letter-spacing: 2px;
   }
 
   .tools-hero h1 {
@@ -424,20 +379,6 @@ const itemListSchema = {
       padding: 24px 0;
     }
 
-    .tools-hero-pattern {
-      background-size: 7px 7px;
-      -webkit-mask-image: radial-gradient(
-        ellipse 68% 90% at center,
-        #000000 5%,
-        transparent 100%
-      );
-      mask-image: radial-gradient(
-        ellipse 68% 90% at center,
-        #000000 5%,
-        transparent 100%
-      );
-    }
-
     .tools-section {
       padding: 30px 0 40px;
     }
@@ -504,9 +445,7 @@ const itemListSchema = {
 
       card.hidden = !isVisible;
 
-      if (isVisible) {
-        visibleCount += 1;
-      }
+      if (isVisible) visibleCount += 1;
     });
 
     if (resultsCount) {
@@ -514,13 +453,8 @@ const itemListSchema = {
         `Showing ${visibleCount} ${visibleCount === 1 ? "tool" : "tools"}`;
     }
 
-    if (noResults) {
-      noResults.hidden = visibleCount !== 0;
-    }
-
-    if (toolsGrid) {
-      toolsGrid.hidden = visibleCount === 0;
-    }
+    if (noResults) noResults.hidden = visibleCount !== 0;
+    if (toolsGrid) toolsGrid.hidden = visibleCount === 0;
   }
 
   searchInput?.addEventListener("input", filterTools);
@@ -531,7 +465,6 @@ const itemListSchema = {
 
       filterButtons.forEach((filterButton) => {
         const isActive = filterButton === button;
-
         filterButton.classList.toggle("active", isActive);
         filterButton.setAttribute("aria-pressed", String(isActive));
       });
