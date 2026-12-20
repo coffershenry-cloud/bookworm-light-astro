@@ -114,20 +114,14 @@ const industries = getIndustries(posts);
       </li>
 
       <li class="nav-item">
-        <a href="/tools/" class="nav-link block" aria-label="Small business tools and calculators">
+        <a
+          href="/tools/"
+          class="nav-link block"
+          aria-label="Small business tools and calculators"
+        >
           Tools
         </a>
       </li>
-
-      {
-        main.slice(3).map((item) => (
-          <li class="nav-item">
-            <a href={item.url} class="nav-link block">
-              {item.name}
-            </a>
-          </li>
-        ))
-      }
     </ul>
 
     <div class="order-1 ml-auto flex md:order-2 md:ml-0">
