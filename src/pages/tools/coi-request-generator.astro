@@ -1,0 +1,171 @@
+
+---
+import Base from "@/layouts/Base.astro";
+
+const title = "Certificate of Insurance Request Generator | InkGlobe";
+const description = "Prepare a detailed request for a certificate of insurance and relevant endorsements.";
+---
+
+<Base title={title} description={description}>
+  <main class="tool">
+    <header class="intro">
+      <p class="eyebrow">INKGLOBE BUSINESS TOOL</p>
+      <h1>Certificate of Insurance (COI) Request Generator</h1>
+      <p>Prepare a structured request for your insurance agent or insurer when a client, landlord or project requires proof of coverage.</p>
+    </header>
+
+    <section class="panel">
+      <h2>Business and certificate details</h2>
+      <div class="fields">
+        <label>Insured business name<input id="business" placeholder="Your legal business name"></label>
+        <label>Contact email<input id="email" type="email" placeholder="you@business.com"></label>
+        <label>Certificate holder name<input id="holder" placeholder="Client or organization"></label>
+        <label>Certificate holder address<textarea id="address" rows="3" placeholder="Full mailing address"></textarea></label>
+        <label>Project or job site<input id="project" placeholder="Project name or site address"></label>
+        <label>Policy effective date<input id="effective" type="date"></label>
+        <label>Policy expiry date<input id="expiry" type="date"></label>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Requested coverage limits</h2>
+      <p class="muted">Enter the limits required by the contract, if known.</p>
+      <div class="fields">
+        <label>General liability per occurrence ($)<input id="glOccurrence" placeholder="e.g. 1,000,000"></label>
+        <label>General liability aggregate ($)<input id="glAggregate" placeholder="e.g. 2,000,000"></label>
+        <label>Commercial auto liability ($)<input id="auto" placeholder="e.g. 1,000,000"></label>
+        <label>Workers' compensation ($ or statutory)<input id="workers" placeholder="Statutory"></label>
+        <label>Employers' liability ($)<input id="employers" placeholder="e.g. 500,000"></label>
+        <label>Professional / E&O liability ($)<input id="professional" placeholder="If applicable"></label>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Requested endorsements and wording</h2>
+      <div class="checks">
+        <label><input type="checkbox" id="additional"> Additional insured</label>
+        <label><input type="checkbox" id="waiver"> Waiver of subrogation</label>
+        <label><input type="checkbox" id="primary"> Primary and noncontributory wording</label>
+        <label><input type="checkbox" id="completed"> Completed operations coverage / endorsement</label>
+        <label><input type="checkbox" id="autoAdditional"> Auto additional insured, if available and applicable</label>
+      </div>
+      <label class="full">Additional contract requirements or exact wording
+        <textarea id="wording" rows="4" placeholder="Paste any additional insurance requirements from the contract."></textarea>
+      </label>
+      <div class="actions">
+        <button id="generate" type="button">Generate COI request</button>
+        <button id="reset" type="button" class="secondary">Reset</button>
+      </div>
+    </section>
+
+    <section class="panel output-panel" aria-live="polite">
+      <h2>Your request</h2>
+      <textarea id="output" rows="18" readonly placeholder="Your completed request will appear here."></textarea>
+      <button id="copy" type="button" class="secondary">Copy request</button>
+    </section>
+
+    <p class="disclaimer">This tool prepares a request only. It does not issue a certificate of insurance, change an insurance policy, confirm coverage or guarantee that an endorsement will be granted. Only the insurer or an authorized agent can issue the certificate and applicable endorsements. A certificate itself does not amend, extend or alter policy coverage. Review contract requirements with your insurance professional.</p>
+  </main>
+</Base>
+
+<style>
+.tool{max-width:900px;margin:0 auto;padding:42px 20px 70px;color:var(--text-color,#222)}
+.intro{margin-bottom:28px}.eyebrow{font-size:12px;font-weight:700;letter-spacing:1.5px;color:var(--primary-color,#477b68)}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.15;margin:10px 0 14px}
+.intro p:last-child,.muted{color:var(--text-muted,#777);line-height:1.7}
+.panel{border:1px solid var(--border-color,#ddd);border-radius:12px;padding:24px;margin:22px 0}
+h2{font-size:21px;margin:0 0 18px}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}
+label{display:flex;flex-direction:column;gap:7px;font-size:14px;font-weight:600}
+input:not([type=checkbox]),textarea{width:100%;padding:11px;border:1px solid #ccc;border-radius:7px;font:inherit;background:transparent;color:inherit}
+.checks{display:grid;gap:13px;margin-bottom:22px}
+.checks label{display:flex;flex-direction:row;align-items:center;font-weight:500}
+input[type=checkbox]{width:17px;height:17px;accent-color:var(--primary-color,#477b68)}
+.full{display:flex;flex-direction:column}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+button{padding:12px 18px;border:0;border-radius:7px;background:var(--primary-color,#477b68);color:white;font-weight:700;cursor:pointer}
+button.secondary{background:#e9e9e9;color:#222}
+#output{margin-bottom:12px;line-height:1.6;resize:vertical}
+.disclaimer{font-size:13px;line-height:1.7;color:var(--text-muted,#777)}
+@media(max-width:600px){.fields{grid-template-columns:1fr}.panel{padding:18px}}
+</style>
+
+<script>
+const root=document.querySelector(".tool");
+const val=id=>root.querySelector("#"+id).value.trim();
+const checked=id=>root.querySelector("#"+id).checked;
+
+function generate(){
+  const business=val("business"),email=val("email"),holder=val("holder");
+  if(!business||!holder){alert("Enter the insured business name and certificate holder name.");return;}
+  if(email&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){alert("Enter a valid contact email.");return;}
+  const effective=val("effective"),expiry=val("expiry");
+  if(effective&&expiry&&expiry<effective){alert("The policy expiry date cannot be before its effective date.");return;}
+
+  const requested=[];
+  const options=[
+    ["additional","Additional insured status"],
+    ["waiver","Waiver of subrogation"],
+    ["primary","Primary and noncontributory wording"],
+    ["completed","Completed operations coverage or endorsement"],
+    ["autoAdditional","Auto additional insured status, if available and applicable"]
+  ];
+  options.forEach(([id,text])=>{if(checked(id))requested.push("- "+text);});
+
+  const lines=[
+    "SUBJECT: Request for Certificate of Insurance and Applicable Endorsements",
+    "",
+    "Dear Insurance Agent / Broker,",
+    "",
+    "Please arrange for a certificate of insurance for the following insured business and certificate holder. Please also review the requirements below and advise whether the requested endorsements can be issued under the applicable policies.",
+    "",
+    "INSURED BUSINESS",
+    "Business name: "+business,
+    "Contact email: "+(email||"Not provided"),
+    "",
+    "CERTIFICATE HOLDER",
+    "Name: "+holder,
+    "Address: "+(val("address")||"Not provided"),
+    "Project / job site: "+(val("project")||"Not specified"),
+    "",
+    "POLICY PERIOD REQUESTED",
+    "Effective date: "+(effective||"Please confirm"),
+    "Expiry date: "+(expiry||"Please confirm"),
+    "",
+    "REQUESTED COVERAGE LIMITS",
+    "General liability per occurrence: "+(val("glOccurrence")||"As required by contract / please confirm"),
+    "General liability aggregate: "+(val("glAggregate")||"As required by contract / please confirm"),
+    "Commercial auto liability: "+(val("auto")||"If applicable / please confirm"),
+    "Workers' compensation: "+(val("workers")||"If applicable / statutory"),
+    "Employers' liability: "+(val("employers")||"If applicable / please confirm"),
+    "Professional / E&O liability: "+(val("professional")||"If applicable / please confirm"),
+    "",
+    "REQUESTED ENDORSEMENTS",
+    ...(requested.length?requested:["- No specific endorsements selected. Please review the contract requirements."]),
+    "",
+    "ADDITIONAL CONTRACT WORDING",
+    val("wording")||"No additional wording supplied.",
+    "",
+    "Please confirm which requirements are supported by the current policies, identify any gaps, and provide the certificate and copies of applicable endorsements where available. Please do not represent any coverage or endorsement as effective unless it has been confirmed and issued by the insurer.",
+    "",
+    "Thank you,",
+    business,
+    email||""
+  ];
+  root.querySelector("#output").value=lines.join("\n");
+}
+
+root.querySelector("#generate").addEventListener("click",generate);
+root.querySelector("#copy").addEventListener("click",async()=>{
+  const output=root.querySelector("#output");
+  if(!output.value){alert("Generate the request first.");return;}
+  try{await navigator.clipboard.writeText(output.value);alert("Request copied.");}
+  catch{output.select();alert("Select and copy the request manually.");}
+});
+root.querySelector("#reset").addEventListener("click",()=>{
+  root.querySelectorAll("input,textarea").forEach(el=>{
+    if(el.type==="checkbox")el.checked=false;
+    else el.value="";
+  });
+  root.querySelector("#output").value="";
+});
+</script>
