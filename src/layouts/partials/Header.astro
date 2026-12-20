@@ -1,3 +1,4 @@
+
 ---
 import Logo from "@/components/Logo.astro";
 import menu from "@/config/menu.json";
@@ -146,14 +147,6 @@ const industries = getIndustries(posts);
   </nav>
 </header>
 
-<nav class="inkglobe-category-nav" aria-label="Category navigation">
-  <div class="inkglobe-category-nav-inner">
-    <a href="/categories/finance">Finance</a>
-    <a href="/categories/insurance">Insurance</a>
-    <a href="/categories/software">Software</a>
-  </div>
-</nav>
-
 <script>
   function setupIndustrySearch() {
     const search = document.querySelector<HTMLInputElement>(
@@ -193,40 +186,6 @@ const industries = getIndustries(posts);
     box-shadow: 0 2px 8px rgb(0 0 0 / 4%);
   }
 
-  .inkglobe-category-nav {
-    position: sticky;
-    top: 74px;
-    z-index: 999;
-    width: 100%;
-    background: #FFFFFF;
-    border-bottom: 1px solid #E2E8D5;
-    box-shadow: 0 2px 6px rgb(0 0 0 / 3%);
-  }
-
-  .inkglobe-category-nav-inner {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: clamp(24px, 5vw, 64px);
-    max-width: 1240px;
-    min-height: 44px;
-    margin: 0 auto;
-    padding: 0 20px;
-  }
-
-  .inkglobe-category-nav a {
-    color: #152035;
-    font-size: 14px;
-    font-weight: 700;
-    text-decoration: none;
-  }
-
-  .inkglobe-category-nav a:hover {
-    text-decoration: underline;
-    text-decoration-color: #91B642;
-    text-underline-offset: 5px;
-  }
-
   .industries-dropdown {
     position: relative;
   }
@@ -242,19 +201,6 @@ const industries = getIndustries(posts);
 
   .industries-trigger::-webkit-details-marker {
     display: none;
-  }
-
-  .industries-chevron {
-    width: 17px;
-    height: 17px;
-    fill: none;
-    stroke: currentColor;
-    stroke-width: 1.8;
-    transition: transform 0.2s ease;
-  }
-
-  .industries-dropdown[open] .industries-chevron {
-    transform: rotate(180deg);
   }
 
   .industries-panel {
