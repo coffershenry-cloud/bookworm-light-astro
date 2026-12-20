@@ -1,0 +1,379 @@
+
+---
+import Base from "@/layouts/Base.astro";
+
+const pageTitle = "Payroll Software Migration & Tax-Filing Timeline Generator | InkGlobe";
+const pageDescription =
+  "Build a dated payroll migration checklist for switching providers. Plan payroll history transfers, tax records, filing responsibilities and your first payroll with a new provider.";
+---
+
+<Base title={pageTitle} meta_title={pageTitle} description={pageDescription}>
+  <div class="tool">
+    <header class="hero">
+      <div class="hero-inner">
+        <div class="brand">Made for Small Businesses</div>
+        <h1>Payroll Software Migration & Tax-Filing Timeline Generator</h1>
+        <p class="intro">Plan your move to a new payroll provider with a dated checklist for payroll records, tax filings, employee information and your first payroll run.</p>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="calculator">
+        <div class="section-heading">
+          <h2>Build your migration timeline</h2>
+          <p>Enter your provider details and the date you want the new system to process its first payroll.</p>
+        </div>
+
+        <div class="layout">
+          <div class="inputs">
+            <div class="group">
+              <h3><span>01</span> Migration details</h3>
+              <div class="field">
+                <label for="businessName">Business name</label>
+                <input id="businessName" type="text" maxlength="100" placeholder="Your business name" />
+              </div>
+              <div class="two">
+                <div class="field">
+                  <label for="currentProvider">Current payroll provider</label>
+                  <select id="currentProvider">
+                    <option value="">Select provider</option>
+                    <option>ADP</option>
+                    <option>Paychex</option>
+                    <option>Gusto</option>
+                    <option>QuickBooks Payroll</option>
+                    <option>Paylocity</option>
+                    <option>Rippling</option>
+                    <option>Paycom</option>
+                    <option>Other / in-house</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="newProvider">New payroll provider</label>
+                  <select id="newProvider">
+                    <option value="">Select provider</option>
+                    <option>Gusto</option>
+                    <option>ADP</option>
+                    <option>Paychex</option>
+                    <option>QuickBooks Payroll</option>
+                    <option>Rippling</option>
+                    <option>OnPay</option>
+                    <option>Patriot Payroll</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+              </div>
+              <div class="field">
+                <label for="switchDate">First pay date processed by the new provider</label>
+                <input id="switchDate" type="date" />
+                <small>Use the actual employee pay date, not just the date you plan to set up the new account.</small>
+              </div>
+              <div class="field">
+                <label for="payFrequency">Payroll frequency</label>
+                <select id="payFrequency">
+                  <option value="Weekly">Weekly</option>
+                  <option value="Biweekly" selected>Biweekly</option>
+                  <option value="Semimonthly">Semimonthly</option>
+                  <option value="Monthly">Monthly</option>
+                  <option value="Other">Other / varies</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="group">
+              <h3><span>02</span> Payroll and tax setup</h3>
+              <div class="field">
+                <label for="employees">Number of employees</label>
+                <input id="employees" type="number" min="1" max="100000" value="10" />
+              </div>
+              <div class="field">
+                <label for="states">States where employees work</label>
+                <input id="states" type="text" maxlength="250" placeholder="e.g. California, Texas" />
+                <small>List every state where you have payroll tax or unemployment registration obligations.</small>
+              </div>
+              <div class="checks">
+                <label class="check"><input id="midYear" type="checkbox" checked /> This is a mid-year provider change</label>
+                <label class="check"><input id="multiState" type="checkbox" /> We have employees in multiple states</label>
+                <label class="check"><input id="benefits" type="checkbox" /> We run benefits, retirement deductions or garnishments</label>
+                <label class="check"><input id="taxFiling" type="checkbox" checked /> The current provider handles tax deposits or filings</label>
+              </div>
+            </div>
+
+            <button type="button" id="generate" class="primary">Generate migration timeline</button>
+            <button type="button" id="reset" class="reset">Reset fields</button>
+            <p id="error" class="error" role="alert" hidden></p>
+          </div>
+
+          <aside class="summary">
+            <div class="summary-label">YOUR MIGRATION PLAN</div>
+            <h2 id="summaryTitle">Ready to plan your switch?</h2>
+            <p id="summaryText">Enter your first new-provider pay date to generate a schedule of tasks and target completion dates.</p>
+            <div class="summary-stat">
+              <span>First new-provider pay date</span>
+              <strong id="summaryDate">Not set</strong>
+            </div>
+            <div class="summary-stat">
+              <span>Checklist tasks</span>
+              <strong id="taskCount">0</strong>
+            </div>
+            <div class="summary-stat">
+              <span>Tasks completed</span>
+              <strong id="completedCount">0 of 0</strong>
+            </div>
+            <div class="progress"><span id="progressBar"></span></div>
+            <p class="summary-note">Dates are suggested planning targets relative to your selected first pay date. Confirm actual setup lead times and filing responsibilities with both providers.</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="timeline-section" id="timelineSection" hidden>
+        <div class="timeline-heading">
+          <div>
+            <h2>Your payroll migration checklist</h2>
+            <p id="timelineIntro">Work through each task and confirm responsibility with your providers.</p>
+          </div>
+          <button type="button" class="print" id="print">Print checklist</button>
+        </div>
+        <div class="provider-strip">
+          <div><small>Moving from</small><strong id="fromProvider">Not selected</strong></div>
+          <div><small>Moving to</small><strong id="toProvider">Not selected</strong></div>
+          <div><small>First new payroll</small><strong id="firstPay">Not set</strong></div>
+        </div>
+        <div id="taskList" class="task-list"></div>
+        <div class="handoff">
+          <h3>Final payroll handoff</h3>
+          <p>Before the first new payroll is approved, obtain written confirmation of which provider is responsible for each remaining tax deposit, quarterly return, year-end form, correction and tax notice. Do not assume the new provider automatically takes responsibility for periods processed by the old provider.</p>
+        </div>
+      </section>
+
+      <section class="guide">
+        <h2>How to switch payroll providers</h2>
+        <p>A payroll migration is more than moving employee names and pay rates. Your new provider may need year-to-date wages, tax withholdings, deductions, employer contributions and filing history so payroll reports and year-end forms can be reconciled.</p>
+        <div class="guide-grid">
+          <article><b>01</b><h3>Choose the cutoff</h3><p>Identify the last payroll the old provider will process and the first payroll the new provider will process.</p></article>
+          <article><b>02</b><h3>Collect payroll history</h3><p>Gather payroll registers, pay statements, tax deposits, quarterly returns and year-to-date employee wage records.</p></article>
+          <article><b>03</b><h3>Confirm filing ownership</h3><p>Agree who will handle remaining Forms 941, state returns, tax deposits, W-2s and any corrections.</p></article>
+          <article><b>04</b><h3>Test before approval</h3><p>Compare employee details, deductions, tax settings and a test payroll against your source records.</p></article>
+        </div>
+        <div class="guide-note">
+          <h3>Can you switch payroll providers in the middle of the year?</h3>
+          <p>Yes. A mid-year change requires careful transfer of year-to-date payroll history. Confirm how the new provider will handle earlier wages, withholding, unemployment wage bases and annual deduction limits. Also agree which provider will prepare year-end wage statements and which will handle any outstanding filings.</p>
+          <h3>Records to request before cancelling your old service</h3>
+          <p>Request employee and company payroll registers, quarterly and annual tax returns, tax payment confirmations, W-2 and W-3 records where applicable, state unemployment account details, deduction balances, garnishment instructions and copies of outstanding tax notices. Keep your own copies even if a provider says it retains the records.</p>
+        </div>
+        <p class="disclaimer">This tool creates a general US payroll migration planning checklist. It does not determine tax filing deadlines, transfer records, submit payroll, or assign legal responsibility between providers. Confirm requirements with your payroll providers and qualified tax professional.</p>
+      </section>
+    </main>
+  </div>
+</Base>
+
+<style>
+  .tool{--green:#527b43;--deep:#263d2b;--pale:#f0f5e8;--line:#e3e9df;color:#17231b;background:#fff;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+  .tool *{box-sizing:border-box}
+  .hero{background:linear-gradient(115deg,#f1f6d9,#e8f0c9);padding:34px 28px 38px;border-bottom:1px solid #dfe8c9}
+  .hero-inner,.container{width:min(1240px,100%);margin:auto}
+  .brand{text-align:center;color:#314b2e;font-size:clamp(25px,3vw,34px);font-weight:850;letter-spacing:-.04em;margin-bottom:30px}
+  .hero h1{max-width:950px;margin:0 0 10px;font-size:clamp(30px,4vw,43px);line-height:1.13;letter-spacing:-.035em;color:#1d3020}
+  .intro{max-width:780px;margin:0;color:#485b43;font-size:16px;line-height:1.65}
+  .calculator{padding:38px 28px 35px}
+  .section-heading{margin-bottom:24px}
+  h2{letter-spacing:-.03em}
+  .section-heading h2,.guide>h2,.timeline-heading h2{font-size:27px;margin:0 0 7px;font-weight:800}
+  .section-heading p,.timeline-heading p{margin:0;color:#607064;font-size:14px;line-height:1.6}
+  .layout{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(300px,.8fr);gap:24px;align-items:start}
+  .inputs{padding:25px;border:1px solid var(--line);border-radius:10px}
+  .group+.group{margin-top:25px;padding-top:23px;border-top:1px solid var(--line)}
+  .group h3{display:flex;align-items:center;gap:11px;margin:0 0 17px;font-size:17px}
+  .group h3 span{display:grid;place-items:center;width:29px;height:29px;border-radius:6px;background:var(--pale);color:var(--green);font-size:12px}
+  .field{margin-top:16px}
+  .field label{display:block;margin-bottom:7px;color:#26382c;font-size:13px;font-weight:750}
+  .field input,.field select{width:100%;height:45px;padding:0 11px;border:1px solid #d5dfd7;border-radius:7px;background:#fff;color:#17231b;font:inherit;font-size:14px}
+  .field input:focus,.field select:focus{outline:2px solid #527b4340;border-color:var(--green)}
+  .field small{display:block;margin-top:6px;color:#66746a;font-size:12px;line-height:1.5}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+  .checks{display:grid;gap:12px;margin-top:20px}
+  .check{display:flex;align-items:flex-start;gap:10px;color:#45564a;font-size:13px;line-height:1.5}
+  .check input{width:16px;height:16px;margin:1px 0 0;accent-color:var(--green);flex:0 0 auto}
+  .primary,.print{border:0;border-radius:7px;padding:13px 18px;background:var(--green);color:#fff;font-size:14px;font-weight:750;cursor:pointer}
+  .primary{width:100%;margin-top:25px}
+  .primary:hover,.print:hover{background:#3e6334}
+  .reset{display:block;margin-top:13px;padding:8px 0;border:0;background:transparent;color:#536458;font-weight:700;cursor:pointer}
+  .summary{position:sticky;top:18px;padding:25px;border-radius:10px;background:var(--deep);color:#fff}
+  .summary-label{font-size:11px;font-weight:800;letter-spacing:.1em;color:#dce8d7}
+  .summary h2{font-size:23px;margin:17px 0 8px;color:#fff}
+  .summary>p{font-size:13px;line-height:1.6;color:#dce6d8}
+  .summary-stat{display:flex;justify-content:space-between;gap:12px;padding:15px 0;border-bottom:1px solid #526653}
+  .summary-stat span{font-size:12px;color:#e1e9de}
+  .summary-stat strong{text-align:right;font-size:14px;color:#fff}
+  .progress{height:8px;margin-top:18px;background:#50644f;border-radius:10px;overflow:hidden}
+  .progress span{display:block;width:0;height:100%;background:#dcebb8;transition:width .2s}
+  .summary .summary-note{font-size:11px;color:#dce6d8;margin:15px 0 0}
+  .error{margin:14px 0 0;padding:11px;border-radius:6px;background:#fff0ed;color:#9a3025;font-size:13px}
+  .timeline-section{padding:8px 28px 45px}
+  .timeline-heading{display:flex;align-items:center;justify-content:space-between;gap:18px;margin-bottom:20px}
+  .provider-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:18px}
+  .provider-strip>div{padding:15px;border:1px solid var(--line);border-radius:8px;background:#f8faf7}
+  .provider-strip small,.provider-strip strong{display:block}
+  .provider-strip small{font-size:11px;color:#68766b;margin-bottom:6px}
+  .provider-strip strong{font-size:14px;color:#263d2b}
+  .task-list{display:grid;gap:10px}
+  .task{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;align-items:start;padding:17px;border:1px solid var(--line);border-radius:8px}
+  .task input{width:17px;height:17px;margin:2px 0 0;accent-color:var(--green)}
+  .task h3{font-size:14px;margin:0 0 5px}
+  .task p{font-size:12px;line-height:1.55;color:#5d6c61;margin:0}
+  .task-date{font-size:12px;font-weight:750;color:#385b35;text-align:right;white-space:nowrap}
+  .task.done{background:#f5f8f2}
+  .task.done h3{text-decoration:line-through;color:#758174}
+  .task.done .task-date{color:#7b897b}
+  .handoff{margin-top:20px;padding:20px;border-radius:8px;background:#f0f5e8}
+  .handoff h3{margin:0 0 7px;font-size:17px;color:#263d2b}
+  .handoff p{margin:0;color:#526454;font-size:13px;line-height:1.7}
+  .guide{padding:0 28px 50px}
+  .guide>p{max-width:950px;color:#536458;font-size:14px;line-height:1.75}
+  .guide-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-top:20px}
+  .guide-grid article{padding:18px;border:1px solid var(--line);border-radius:8px}
+  .guide-grid b{color:var(--green);font-size:12px}
+  .guide-grid h3{font-size:15px;margin:10px 0 7px}
+  .guide-grid p{font-size:13px;line-height:1.6;color:#536458;margin:0}
+  .guide-note{max-width:950px;margin-top:28px}
+  .guide-note h3{font-size:18px;color:#263d2b;margin:20px 0 7px}
+  .guide-note p{font-size:14px;line-height:1.75;color:#536458;margin:0}
+  .disclaimer{font-size:12px!important;color:#758075!important;border-top:1px solid var(--line);padding-top:16px;margin-top:24px}
+  @media(max-width:800px){.layout{grid-template-columns:1fr}.summary{position:static}.guide-grid{grid-template-columns:1fr 1fr}}
+  @media(max-width:540px){.hero{padding:28px 18px 32px}.brand{font-size:24px;margin-bottom:23px}.hero h1{font-size:30px}.intro{font-size:14px}.calculator{padding:28px 15px}.inputs,.summary{padding:17px}.two{grid-template-columns:1fr;gap:0}.timeline-section{padding:5px 15px 35px}.timeline-heading{align-items:flex-start;flex-direction:column}.provider-strip{grid-template-columns:1fr}.task{grid-template-columns:20px minmax(0,1fr)}.task-date{grid-column:2;text-align:left}.guide{padding:0 15px 35px}.guide-grid{grid-template-columns:1fr}}
+  @media print{.hero{padding:15px 20px}.calculator,.guide,.timeline-heading .print,.inputs,.summary{display:none!important}.timeline-section{display:block!important;padding:20px}.task{break-inside:avoid}.task input{print-color-adjust:exact}.handoff{break-inside:avoid}}
+</style>
+
+<script>
+  // @ts-nocheck
+  const initPayrollTimeline = () => {
+    const root = document.querySelector(".tool");
+    if (!root || root.dataset.payrollReady === "true") return;
+    root.dataset.payrollReady = "true";
+    const $ = id => root.querySelector(`#${id}`);
+    const dateInput = $("switchDate");
+    const today = new Date();
+    const defaultDate = new Date(today.getFullYear(), today.getMonth(), today.getDate() + 42);
+    const iso = d => `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
+    dateInput.value = iso(defaultDate);
+
+    const tasks = [
+      {days:42,phase:"Planning",title:"Review the current provider agreement and cancellation terms",detail:"Check notice periods, final billing, data-export access and any fees. Do not cancel access before all required records have been downloaded."},
+      {days:35,phase:"Records",title:"Request a complete payroll data export",detail:"Request employee records, payroll registers, pay statements, year-to-date wages, tax withholdings, employer contributions and deduction histories."},
+      {days:30,phase:"Records",title:"Collect prior-quarter and current-quarter tax records",detail:"Obtain copies of filed Forms 941, state payroll returns, tax payment confirmations and any outstanding notices. Confirm which filing periods are complete."},
+      {days:28,phase:"Account setup",title:"Confirm federal and state employer tax account details",detail:"Verify the employer EIN, state withholding accounts, state unemployment IDs, deposit schedules and agency access credentials with the new provider."},
+      {days:24,phase:"Account setup",title:"Transfer employee and company payroll settings",detail:"Check legal names, addresses, pay rates, employment status, work locations, pay schedules, tax withholding elections and direct-deposit details."},
+      {days:21,phase:"Payroll history",title:"Import year-to-date wage and tax history",detail:"For a mid-year move, transfer each employee's year-to-date gross wages, taxable wages, federal and state withholding, Social Security and Medicare wages and taxes."},
+      {days:18,phase:"Payroll history",title:"Transfer deductions, benefits and year-to-date limits",detail:"Reconcile retirement contributions, health benefits, HSA/FSA deductions, garnishments, paid leave balances and other deductions with annual limits."},
+      {days:14,phase:"Filing handoff",title:"Agree who files each remaining tax return and deposit",detail:"Get written confirmation of responsibility for every remaining federal, state and local tax deposit and return, including the current quarter's Form 941."},
+      {days:12,phase:"Filing handoff",title:"Confirm W-2 and year-end reporting responsibility",detail:"Ask which provider will prepare W-2s and W-3 for the year and how earlier payroll history will be included. Confirm treatment of any 1099 reporting if relevant."},
+      {days:10,phase:"Validation",title:"Reconcile imported payroll totals against source records",detail:"Compare employee-level year-to-date totals, tax liabilities, deductions and employer contributions with the old provider's reports and payment confirmations."},
+      {days:7,phase:"Validation",title:"Test payroll calculations and employee payment details",detail:"Review gross-to-net calculations, tax settings, deductions, direct deposit instructions, pay schedules and accounting integrations before approving live payroll."},
+      {days:5,phase:"Final cutoff",title:"Confirm the last payroll processed by the old provider",detail:"Document the final old-provider pay period and pay date. Confirm that no payroll run or tax filing will be duplicated or unintentionally skipped."},
+      {days:3,phase:"Final cutoff",title:"Confirm funding, approvals and first new-provider payroll",detail:"Verify bank funding, payroll approval permissions, employee payment methods and the new provider's processing cutoff for the first payroll."},
+      {days:0,phase:"Go live",title:"Review and approve the first payroll in the new system",detail:"Compare the payroll register with expected wages, deductions, taxes and net pay before submitting. Save the approved register and payment confirmation."},
+      {days:-7,phase:"After go-live",title:"Verify tax deposits, filings and employee payments",detail:"Check that employees were paid correctly and that scheduled tax deposits were made by the responsible party. Save confirmations and resolve discrepancies promptly."},
+      {days:-21,phase:"After go-live",title:"Archive records and close the old-provider account when safe",detail:"Keep payroll and tax records, filing confirmations, notices and provider correspondence. Close the old account only after all outstanding responsibilities are resolved."}
+    ];
+
+    let currentTasks = [];
+    const formatDate = d => new Intl.DateTimeFormat("en-US",{month:"short",day:"numeric",year:"numeric"}).format(d);
+    const dateAtOffset = (base, offset) => {
+      const d = new Date(base.getFullYear(),base.getMonth(),base.getDate());
+      d.setDate(d.getDate()-offset);
+      return d;
+    };
+    const escapeHTML = s => String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+    function updateProgress(){
+      const completed = currentTasks.filter(t=>t.done).length;
+      $("completedCount").textContent = `${completed} of ${currentTasks.length}`;
+      $("progressBar").style.width = currentTasks.length ? `${completed/currentTasks.length*100}%` : "0%";
+      currentTasks.forEach((task,i)=>{
+        const el = $("taskList").querySelector(`[data-index="${i}"]`);
+        if(el) el.classList.toggle("done",task.done);
+      });
+    }
+
+    function generate(){
+      const date = dateInput.value;
+      const employeeCount = Number($("employees").value);
+      if(!date){$("error").hidden=false;$("error").textContent="Choose the first pay date for the new provider.";return;}
+      if(!Number.isInteger(employeeCount)||employeeCount<1||employeeCount>100000){$("error").hidden=false;$("error").textContent="Enter a valid employee count between 1 and 100,000.";return;}
+      const [y,m,d] = date.split("-").map(Number);
+      const firstPay = new Date(y,m-1,d);
+      if(Number.isNaN(firstPay.getTime())){$("error").hidden=false;$("error").textContent="Enter a valid first pay date.";return;}
+      $("error").hidden=true;
+
+      const from = $("currentProvider").value || "Current provider";
+      const to = $("newProvider").value || "New provider";
+      $("fromProvider").textContent=from;
+      $("toProvider").textContent=to;
+      $("firstPay").textContent=formatDate(firstPay);
+      $("summaryDate").textContent=formatDate(firstPay);
+      $("summaryTitle").textContent="Your migration schedule is ready";
+      $("summaryText").textContent=`Plan the move from ${from} to ${to}. Work through the dated tasks and confirm each filing handoff.`;
+      $("taskCount").textContent=String(tasks.length);
+
+      const midYear=$("midYear").checked;
+      const multiState=$("multiState").checked;
+      const benefits=$("benefits").checked;
+      const taxFiling=$("taxFiling").checked;
+      const stateText=$("states").value.trim();
+      currentTasks=tasks.map(t=>({...t,done:false,date:dateAtOffset(firstPay,t.days)}));
+
+      if(!midYear){
+        currentTasks=currentTasks.filter(t=>!["Import year-to-date wage and tax history","Transfer deductions, benefits and year-to-date limits"].includes(t.title));
+        currentTasks.find(t=>t.title==="Collect prior-quarter and current-quarter tax records").detail="Collect prior-year payroll records and any current-year records needed for setup, employee histories and year-end reporting. Confirm the new provider's exact import requirements.";
+      }
+      if(!benefits) currentTasks=currentTasks.filter(t=>!t.title.includes("deductions, benefits"));
+      if(!taxFiling) currentTasks=currentTasks.filter(t=>!t.title.includes("Agree who files each remaining tax return"));
+      if(multiState||stateText) currentTasks.find(t=>t.title==="Confirm federal and state employer tax account details").detail+=` Verify every applicable state account${stateText?`: ${stateText}`:""} and local tax jurisdiction.`;
+      currentTasks.forEach((t,i)=>t.id=i);
+
+      $("taskList").innerHTML=currentTasks.map((t,i)=>`
+        <article class="task" data-index="${i}">
+          <input type="checkbox" aria-label="Mark ${escapeHTML(t.title)} complete" data-task="${i}">
+          <div><h3>${escapeHTML(t.title)}</h3><p>${escapeHTML(t.detail)}</p><p><strong>${escapeHTML(t.phase)}</strong></p></div>
+          <div class="task-date">${t.days>0?`${t.days} days before`:t.days<0?`${Math.abs(t.days)} days after`:"First pay date"}<br>${formatDate(t.date)}</div>
+        </article>`).join("");
+
+      $("taskList").querySelectorAll("[data-task]").forEach(input=>{
+        input.addEventListener("change",()=>{
+          currentTasks[Number(input.dataset.task)].done=input.checked;
+          updateProgress();
+        });
+      });
+      $("timelineSection").hidden=false;
+      $("timelineIntro").textContent=`${$("businessName").value.trim()||"Your business"} · ${$("payFrequency").value} payroll · ${employeeCount} employee${employeeCount===1?"":"s"}.`;
+      updateProgress();
+      $("timelineSection").scrollIntoView({behavior:"smooth",block:"start"});
+    }
+
+    $("generate").addEventListener("click",generate);
+    $("print").addEventListener("click",()=>window.print());
+    $("reset").addEventListener("click",()=>{
+      ["businessName","states"].forEach(id=>$(id).value="");
+      $("currentProvider").value="";
+      $("newProvider").value="";
+      $("payFrequency").value="Biweekly";
+      $("employees").value="10";
+      $("midYear").checked=true;
+      $("multiState").checked=false;
+      $("benefits").checked=false;
+      $("taxFiling").checked=true;
+      dateInput.value=iso(defaultDate);
+      $("timelineSection").hidden=true;
+      $("error").hidden=true;
+      $("summaryTitle").textContent="Ready to plan your switch?";
+      $("summaryText").textContent="Enter your first new-provider pay date to generate a schedule of tasks and target completion dates.";
+      $("summaryDate").textContent="Not set";
+      $("taskCount").textContent="0";
+      $("completedCount").textContent="0 of 0";
+      $("progressBar").style.width="0%";
+    });
+    generate();
+  };
+  document.addEventListener("astro:page-load",initPayrollTimeline);
+  initPayrollTimeline();
+</script>
+</Base>
