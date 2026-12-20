@@ -1,3 +1,4 @@
+
 ---
 import Base from "@/layouts/Base.astro";
 
@@ -31,6 +32,24 @@ const tools = [
 
 const categories = ["All Tools", "Finance", "Insurance", "Software"];
 
+const suggestedArticles = [
+  {
+    title: "Best Invoicing Software for Small Businesses",
+    description: "Compare invoicing platforms, features and pricing for small businesses.",
+    url: "/blog/best-invoicing-software-for-small/"
+  },
+  {
+    title: "Best Payroll Software for Small Businesses in 2027",
+    description: "Explore payroll platforms and compare the features small businesses need.",
+    url: "/blog/best-payroll-software-for-small/"
+  },
+  {
+    title: "How to Keep Track of Business Expenses",
+    description: "Practical ways to organize business spending and maintain better financial records.",
+    url: "/blog/how-to-keep-track-of-business-expenses/"
+  }
+];
+
 const itemListSchema = {
   "@context": "https://schema.org",
   "@type": "ItemList",
@@ -55,9 +74,6 @@ const itemListSchema = {
       <div class="tools-container tools-hero-content">
         <p class="hero-eyebrow">INKGLOBE TOOLS</p>
         <h1>Practical Tools for Small Businesses</h1>
-        <p class="hero-description">
-          Use practical calculators, generators and checkers to make more informed business decisions.
-        </p>
       </div>
     </section>
 
@@ -135,22 +151,31 @@ const itemListSchema = {
       </div>
     </section>
 
-    <section class="tools-bottom">
+    <section class="suggested-reading">
       <div class="tools-container">
-        <div class="bottom-square-pattern" aria-hidden="true">
-          <span></span><span></span><span></span><span></span>
-          <span></span><span></span><span></span><span></span>
-          <span></span><span></span><span></span><span></span>
+        <div class="suggested-heading">
+          <div>
+            <h2>Suggested Reading</h2>
+            <p>More practical guidance related to these tools.</p>
+          </div>
         </div>
 
-        <h2>Make more informed business decisions</h2>
-        <p>
-          Explore practical guidance and resources designed to help small businesses manage their finances,
-          insurance and software decisions.
-        </p>
-        <a href="/categories/finance/" class="tools-bottom-link">
-          Explore business finance guides
-        </a>
+        <div class="suggested-grid">
+          {suggestedArticles.map((article, index) => (
+            <article class="suggested-card">
+              <span class="suggested-number">
+                {String(index + 1).padStart(2, "0")}
+              </span>
+              <h3>
+                <a href={article.url}>{article.title}</a>
+              </h3>
+              <p>{article.description}</p>
+              <a class="suggested-link" href={article.url}>
+                Read article
+              </a>
+            </article>
+          ))}
+        </div>
       </div>
     </section>
   </main>
@@ -158,7 +183,7 @@ const itemListSchema = {
 
 <style>
   .tools-page {
-    --inkglobe-accent: #A8C95A;
+    --inkglobe-accent: #91B642;
     --inkglobe-text: #172033;
     color: var(--inkglobe-text);
     background: #FFFFFF;
@@ -171,15 +196,16 @@ const itemListSchema = {
     padding: 0 28px;
   }
 
-  /* Small square pattern clustered behind the heading, fading horizontally */
   .tools-hero {
-    position: relative;
+    position: sticky;
+    top: 74px;
+    z-index: 900;
     isolation: isolate;
     overflow: hidden;
-    padding: 42px 0;
+    padding: 27px 0;
     background: #FFFFFF;
-    border-top: 1px solid #F0F1EC;
-    border-bottom: 1px solid #F0F1EC;
+    border-top: 1px solid #E2E8D5;
+    border-bottom: 1px solid #E2E8D5;
     text-align: center;
   }
 
@@ -188,11 +214,11 @@ const itemListSchema = {
     z-index: -1;
     inset: 0;
     background-image:
-      linear-gradient(var(--inkglobe-accent) 1px, transparent 1px),
-      linear-gradient(90deg, var(--inkglobe-accent) 1px, transparent 1px);
+      linear-gradient(var(--inkglobe-accent) 1.3px, transparent 1.3px),
+      linear-gradient(90deg, var(--inkglobe-accent) 1.3px, transparent 1.3px);
     background-size: 8px 8px;
     background-position: center center;
-    opacity: 0.55;
+    opacity: 0.72;
     -webkit-mask-image: radial-gradient(
       ellipse 48% 95% at center,
       #000000 8%,
@@ -213,7 +239,7 @@ const itemListSchema = {
 
   .hero-eyebrow {
     display: table;
-    margin: 0 auto 10px;
+    margin: 0 auto 8px;
     padding: 3px 8px;
     background: #FFFFFF;
     color: #475467;
@@ -231,18 +257,8 @@ const itemListSchema = {
     letter-spacing: -0.8px;
   }
 
-  .hero-description {
-    max-width: 650px;
-    margin: 12px auto 0;
-    padding: 2px 8px;
-    background: #FFFFFF;
-    color: #667085;
-    font-size: 15px;
-    line-height: 1.7;
-  }
-
   .tools-section {
-    padding: 48px 0 60px;
+    padding: 40px 0 55px;
     background: #FFFFFF;
   }
 
@@ -303,7 +319,7 @@ const itemListSchema = {
     width: 10px;
     height: 10px;
     flex: 0 0 10px;
-    border: 1px solid var(--inkglobe-accent);
+    border: 1.3px solid var(--inkglobe-accent);
     border-radius: 1px;
   }
 
@@ -348,7 +364,7 @@ const itemListSchema = {
     width: 10px;
     height: 10px;
     flex: 0 0 10px;
-    border: 1px solid var(--inkglobe-accent);
+    border: 1.3px solid var(--inkglobe-accent);
     border-radius: 1px;
     background: #FFFFFF;
   }
@@ -394,7 +410,6 @@ const itemListSchema = {
     margin-bottom: 16px;
   }
 
-  /* Minimal geometric square icon, built entirely with CSS */
   .tool-icon {
     display: grid;
     grid-template-columns: repeat(2, 6px);
@@ -404,7 +419,7 @@ const itemListSchema = {
     justify-content: center;
     width: 36px;
     height: 36px;
-    border: 1px solid var(--inkglobe-accent);
+    border: 1.3px solid var(--inkglobe-accent);
     border-radius: 6px;
     background: #FFFFFF;
   }
@@ -412,7 +427,7 @@ const itemListSchema = {
   .tool-icon span {
     width: 6px;
     height: 6px;
-    border: 1px solid var(--inkglobe-accent);
+    border: 1.3px solid var(--inkglobe-accent);
     background: var(--inkglobe-accent);
     border-radius: 1px;
   }
@@ -477,67 +492,94 @@ const itemListSchema = {
     color: #667085;
   }
 
-  .tools-bottom {
-    padding: 38px 0 42px;
+  .suggested-reading {
+    padding: 42px 0 55px;
     background: #FFFFFF;
-    border-top: 1px solid #F0F1EC;
-    text-align: center;
+    border-top: 1px solid #E2E8D5;
   }
 
-  .bottom-square-pattern {
-    display: grid;
-    grid-template-columns: repeat(4, 7px);
-    gap: 4px;
-    justify-content: center;
-    margin: 0 auto 17px;
+  .suggested-heading {
+    margin-bottom: 22px;
   }
 
-  .bottom-square-pattern span {
-    width: 7px;
-    height: 7px;
-    border: 1px solid var(--inkglobe-accent);
-    border-radius: 1px;
-  }
-
-  .bottom-square-pattern span:nth-child(4n + 1),
-  .bottom-square-pattern span:nth-child(4n + 4) {
-    background: var(--inkglobe-accent);
-  }
-
-  .tools-bottom h2 {
-    margin: 0 0 10px;
+  .suggested-heading h2 {
+    margin: 0 0 7px;
     color: var(--inkglobe-text);
-    font-size: clamp(22px, 3vw, 29px);
+    font-size: 25px;
     font-weight: 800;
   }
 
-  .tools-bottom p {
-    max-width: 700px;
-    margin: 0 auto 18px;
+  .suggested-heading p {
+    margin: 0;
     color: #667085;
     font-size: 15px;
-    line-height: 1.7;
   }
 
-  .tools-bottom-link {
-    display: inline-block;
-    padding: 9px 15px;
-    border: 1px solid var(--inkglobe-accent);
-    border-radius: 6px;
+  .suggested-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .suggested-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 190px;
+    padding: 21px;
+    border: 1px solid #DCE4CE;
+    border-radius: 8px;
     background: #FFFFFF;
-    color: var(--inkglobe-text);
-    font-size: 14px;
+  }
+
+  .suggested-number {
+    margin-bottom: 13px;
+    color: #789A35;
+    font-size: 12px;
     font-weight: 800;
+    letter-spacing: 1px;
+  }
+
+  .suggested-card h3 {
+    margin: 0 0 9px;
+    font-size: 17px;
+    font-weight: 800;
+    line-height: 1.4;
+  }
+
+  .suggested-card h3 a {
+    color: var(--inkglobe-text);
     text-decoration: none;
   }
 
-  .tools-bottom-link:hover {
-    background: var(--inkglobe-accent);
+  .suggested-card h3 a:hover {
+    text-decoration: underline;
+    text-decoration-color: var(--inkglobe-accent);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+  }
+
+  .suggested-card p {
+    margin: 0 0 18px;
+    color: #667085;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .suggested-link {
+    width: fit-content;
+    margin-top: auto;
     color: var(--inkglobe-text);
+    font-size: 14px;
+    font-weight: 800;
+    text-decoration: underline;
+    text-decoration-color: var(--inkglobe-accent);
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
   }
 
   @media (max-width: 900px) {
-    .tools-grid {
+    .tools-grid,
+    .suggested-grid {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
@@ -547,13 +589,19 @@ const itemListSchema = {
     }
   }
 
+  @media (max-width: 767px) {
+    .tools-hero {
+      top: 74px;
+    }
+  }
+
   @media (max-width: 600px) {
     .tools-container {
       padding: 0 20px;
     }
 
     .tools-hero {
-      padding: 32px 0;
+      padding: 24px 0;
     }
 
     .tools-hero-pattern {
@@ -571,7 +619,7 @@ const itemListSchema = {
     }
 
     .tools-section {
-      padding: 34px 0 42px;
+      padding: 30px 0 40px;
     }
 
     .tools-heading {
@@ -588,7 +636,8 @@ const itemListSchema = {
       width: 100%;
     }
 
-    .tools-grid {
+    .tools-grid,
+    .suggested-grid {
       grid-template-columns: 1fr;
       gap: 13px;
     }
@@ -597,8 +646,8 @@ const itemListSchema = {
       min-height: 0;
     }
 
-    .tools-bottom {
-      padding: 32px 0 36px;
+    .suggested-reading {
+      padding: 32px 0 40px;
     }
   }
 </style>
