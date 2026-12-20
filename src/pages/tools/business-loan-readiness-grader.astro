@@ -1,0 +1,232 @@
+
+---
+import Base from "@/layouts/Base.astro";
+
+const title = "Business Loan Readiness Grader | InkGlobe";
+const description = "Review your business loan preparation with a practical documentation and repayment-readiness checklist.";
+---
+
+<Base title={title} description={description}>
+  <main class="tool">
+    <header class="intro">
+      <p class="eyebrow">INKGLOBE BUSINESS TOOL</p>
+      <h1>Business Loan Underwriting Readiness Grader</h1>
+      <p>Review your business's preparation before approaching a lender. Check your financial records, revenue information, existing debt and repayment plan.</p>
+    </header>
+
+    <section class="panel">
+      <h2>1. Business financial profile</h2>
+      <div class="fields">
+        <label>Time in business
+          <select id="time">
+            <option value="">Select</option>
+            <option>Less than 6 months</option>
+            <option>6–12 months</option>
+            <option>1–2 years</option>
+            <option>2–5 years</option>
+            <option>More than 5 years</option>
+          </select>
+        </label>
+        <label>Average monthly revenue ($)
+          <input id="revenue" type="number" min="0" step="100" placeholder="e.g. 25000">
+        </label>
+        <label>Average monthly cash flow after operating expenses ($)
+          <input id="cashflow" type="number" step="100" placeholder="e.g. 4000">
+        </label>
+        <label>Personal or business credit range
+          <select id="credit">
+            <option value="">Select</option>
+            <option>Excellent</option>
+            <option>Good</option>
+            <option>Fair</option>
+            <option>Poor</option>
+            <option>Limited or no credit history</option>
+            <option>Not sure</option>
+          </select>
+        </label>
+        <label>Existing monthly debt payments ($)
+          <input id="debt" type="number" min="0" step="100" placeholder="e.g. 1500">
+        </label>
+        <label>Financial recordkeeping
+          <select id="records">
+            <option value="">Select</option>
+            <option>Organized accounting records</option>
+            <option>Partial or inconsistent records</option>
+            <option>Records not yet organized</option>
+          </select>
+        </label>
+        <label>Business bank account
+          <select id="bank">
+            <option value="">Select</option>
+            <option>Dedicated business account</option>
+            <option>Personal and business funds are mixed</option>
+            <option>No separate business account</option>
+          </select>
+        </label>
+        <label>Planned loan use
+          <select id="purpose">
+            <option value="">Select</option>
+            <option>Working capital</option>
+            <option>Equipment or machinery</option>
+            <option>Inventory or supplies</option>
+            <option>Expansion or premises</option>
+            <option>Refinancing existing debt</option>
+            <option>Other</option>
+          </select>
+        </label>
+        <label class="full">How will the business repay the loan?
+          <textarea id="repayment" rows="4" placeholder="Describe the expected source of repayment and how the proposed payments fit the business cash flow."></textarea>
+        </label>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>2. Documentation checklist</h2>
+      <p class="muted">Select the documents you currently have prepared and can provide if requested.</p>
+      <div class="checks">
+        <label><input type="checkbox" class="document"> Recent business tax returns</label>
+        <label><input type="checkbox" class="document"> Recent business bank statements</label>
+        <label><input type="checkbox" class="document"> Current profit and loss statement</label>
+        <label><input type="checkbox" class="document"> Current balance sheet</label>
+        <label><input type="checkbox" class="document"> Existing debt schedule</label>
+        <label><input type="checkbox" class="document"> Business ownership and entity documents</label>
+        <label><input type="checkbox" class="document"> Required business licences and permits</label>
+        <label><input type="checkbox" class="document"> Written loan-use and repayment plan</label>
+      </div>
+      <div class="actions">
+        <button id="grade" type="button">Assess loan readiness</button>
+        <button id="reset" type="button" class="secondary">Reset</button>
+      </div>
+    </section>
+
+    <section class="panel results" aria-live="polite">
+      <h2>Your preparation assessment</h2>
+      <p class="score" id="score">—</p>
+      <h3 id="category">Complete the assessment to see your result.</h3>
+      <p id="summary" class="muted">Your result will be based on the information and documents you provide.</p>
+      <h3>Recommended next steps</h3>
+      <ul id="steps"><li>Complete the business profile and document checklist.</li></ul>
+      <p class="disclaimer">This is an educational preparation checklist, not a lender's underwriting model, credit score or loan approval decision. The score gives equal weight to eight document-preparation items only. Lenders use different criteria, and approval, rates and loan amounts depend on their own policies and your full financial circumstances.</p>
+    </section>
+  </main>
+</Base>
+
+<style>
+.tool{max-width:900px;margin:0 auto;padding:42px 20px 70px;color:var(--text-color,#222)}
+.intro{margin-bottom:28px}.eyebrow{font-size:12px;font-weight:700;letter-spacing:1.5px;color:var(--primary-color,#477b68)}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.15;margin:10px 0 14px}
+.intro p:last-child,.muted{color:var(--text-muted,#777);line-height:1.7}
+.panel{border:1px solid var(--border-color,#ddd);border-radius:12px;padding:24px;margin:22px 0}
+h2{font-size:21px;margin:0 0 18px}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}
+label{display:flex;flex-direction:column;gap:7px;font-size:14px;font-weight:600}
+input:not([type=checkbox]),textarea,select{width:100%;padding:11px;border:1px solid #ccc;border-radius:7px;font:inherit;background:transparent;color:inherit}
+.full{grid-column:1/-1}
+.checks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.checks label{display:flex;flex-direction:row;align-items:center;font-weight:500}
+input[type=checkbox]{width:17px;height:17px;accent-color:var(--primary-color,#477b68)}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+button{padding:12px 18px;border:0;border-radius:7px;background:var(--primary-color,#477b68);color:white;font-weight:700;cursor:pointer}
+button.secondary{background:#e9e9e9;color:#222}
+.results{background:var(--card-background,#f7f8f7)}
+.score{font-size:42px;font-weight:800;margin:0 0 5px}
+.results h3{margin:18px 0 9px}.results ul{line-height:1.8;padding-left:22px}
+.disclaimer{font-size:13px;line-height:1.7;color:var(--text-muted,#777);margin-top:22px}
+@media(max-width:600px){.fields,.checks{grid-template-columns:1fr}.full{grid-column:auto}.panel{padding:18px}}
+</style>
+
+<script>
+const root=document.querySelector(".tool");
+const val=id=>root.querySelector("#"+id).value.trim();
+
+function assess(){
+  const revenue=val("revenue"),cashflow=val("cashflow"),debt=val("debt");
+  if((revenue&&Number(revenue)<0)||(debt&&Number(debt)<0)){
+    alert("Revenue and debt payments cannot be negative.");return;
+  }
+
+  const documents=[...root.querySelectorAll(".document")];
+  const completed=documents.filter(item=>item.checked).length;
+  const total=documents.length;
+  const score=Math.round(completed/total*100);
+
+  let category,summary;
+  if(score===100){
+    category="Documentation checklist complete";
+    summary="You have checked every document category in this assessment. Review accuracy, dates and completeness before approaching a lender.";
+  }else if(score>=75){
+    category="Strong document preparation";
+    summary="Most of the listed documents are prepared. Address the remaining gaps and confirm which records your intended lender requires.";
+  }else if(score>=50){
+    category="Partial document preparation";
+    summary="You have a foundation, but several important document categories are still unchecked. Organize them before submitting an application.";
+  }else{
+    category="Preparation work needed";
+    summary="Several core document categories are not yet prepared. Start by organizing financial records and gathering basic business documents.";
+  }
+
+  const steps=[];
+  const missing=[
+    "Recent business tax returns",
+    "Recent business bank statements",
+    "Current profit and loss statement",
+    "Current balance sheet",
+    "Existing debt schedule",
+    "Business ownership and entity documents",
+    "Required business licences and permits",
+    "Written loan-use and repayment plan"
+  ];
+  documents.forEach((item,index)=>{
+    if(!item.checked)steps.push("Prepare or obtain: "+missing[index]+".");
+  });
+
+  const time=val("time"),credit=val("credit"),records=val("records");
+  const bank=val("bank"),purpose=val("purpose"),repayment=val("repayment");
+
+  if(!time)steps.push("Record how long the business has been operating. Lenders may consider operating history.");
+  if(!revenue)steps.push("Calculate average monthly revenue using reliable financial records.");
+  if(!cashflow)steps.push("Calculate average monthly cash flow after operating expenses.");
+  if(!credit)steps.push("Review the credit history relevant to the proposed loan.");
+  if(!debt)steps.push("List all current debt payments and outstanding obligations.");
+  if(records==="Partial or inconsistent records"||records==="Records not yet organized")steps.push("Bring accounting records up to date and reconcile them with bank statements.");
+  if(bank==="Personal and business funds are mixed"||bank==="No separate business account")steps.push("Ask your bank and accountant about maintaining a dedicated business account and clear transaction records.");
+  if(!purpose)steps.push("Specify exactly what the loan will fund and how the funds will be used.");
+  if(!repayment)steps.push("Write a realistic repayment plan based on expected business cash flow, not just projected sales.");
+
+  if(cashflow&&debt&&Number(cashflow)<=Number(debt)){
+    steps.push("Review existing debt commitments against cash flow. Your stated monthly cash flow does not exceed existing monthly debt payments.");
+  }
+  if(purpose==="Refinancing existing debt"){
+    steps.push("Prepare details of the debts to be refinanced, including balances, rates, payment amounts and any early repayment costs.");
+  }
+
+  if(!steps.length)steps.push("Review all documents for accuracy and confirm the lender's application requirements before submitting.");
+
+  root.querySelector("#score").textContent=score+"%";
+  root.querySelector("#category").textContent=category;
+  root.querySelector("#summary").textContent=summary;
+  const list=root.querySelector("#steps");
+  list.replaceChildren();
+  steps.forEach(step=>{
+    const li=document.createElement("li");
+    li.textContent=step;
+    list.appendChild(li);
+  });
+}
+
+root.querySelector("#grade").addEventListener("click",assess);
+root.querySelector("#reset").addEventListener("click",()=>{
+  root.querySelectorAll("input,textarea").forEach(el=>{
+    if(el.type==="checkbox")el.checked=false;
+    else el.value="";
+  });
+  root.querySelectorAll("select").forEach(el=>el.selectedIndex=0);
+  root.querySelector("#score").textContent="—";
+  root.querySelector("#category").textContent="Complete the assessment to see your result.";
+  root.querySelector("#summary").textContent="Your result will be based on the information and documents you provide.";
+  const list=root.querySelector("#steps");
+  list.replaceChildren();
+  const li=document.createElement("li");
+  li.textContent="Complete the business profile and document checklist.";
+  list.appendChild(li);
+});
+</script>
