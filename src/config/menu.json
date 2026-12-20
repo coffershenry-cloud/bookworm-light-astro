@@ -2,10 +2,7 @@
 {
   "main": [
     { "name": "Finance", "url": "/categories/finance" },
-    { "name": "Insurance", "url": "/categories/insurance" },
-    { "name": "Software", "url": "/categories/software" },
-    { "name": "About", "url": "/about" },
-    { "name": "Contact", "url": "/contact" }
+    { "name": "Insurance", "url": "/categories/insurance" }
   ],
   "footer": [
     { "name": "About", "url": "/about" },
