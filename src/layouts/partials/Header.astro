@@ -17,7 +17,7 @@ const posts = await getSinglePage("posts");
 const industries = getIndustries(posts);
 ---
 
-<header class="header pt-6">
+<header class="header pt-6 inkglobe-sticky-header">
   <nav class="navbar container inkglobe-navbar">
     <div class="order-0">
       <Logo />
@@ -167,6 +167,15 @@ const industries = getIndustries(posts);
 </script>
 
 <style>
+  .inkglobe-sticky-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    background: #FFFFFF;
+    box-shadow: 0 2px 8px rgb(0 0 0 / 4%);
+  }
+
   .industries-dropdown {
     position: relative;
   }
