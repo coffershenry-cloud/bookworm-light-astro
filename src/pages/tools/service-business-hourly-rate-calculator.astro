@@ -14,22 +14,16 @@ const pageDescription =
   meta_title={pageTitle}
   description={pageDescription}
 >
-  <main class="pricing-tool">
+  <div class="pricing-tool">
     <section class="tool-hero">
       <div class="hero-inner">
-        <div class="eyebrow">
-          <span class="eyebrow-line"></span>
-          INKGLOBE BUSINESS TOOLS
-        </div>
-
+        <div class="eyebrow"><span class="eyebrow-line"></span> INKGLOBE BUSINESS TOOLS</div>
         <h1>Know your rate.<br /><span>Protect your profit.</span></h1>
-
         <p class="hero-description">
           Calculate what your business needs to charge per hour, price
           individual jobs properly and understand how much profit you
           could actually make.
         </p>
-
         <div class="hero-meta">
           <span><i></i> Free calculator</span>
           <span><i></i> No sign-up required</span>
@@ -71,7 +65,7 @@ const pageDescription =
               <label for="ownerPay">Your annual pay</label>
               <div class="input-wrap">
                 <span class="currency-symbol">$</span>
-                <input id="ownerPay" type="number" min="0" step="100" value="75000" />
+                <input id="ownerPay" type="number" min="0" max="100000000" step="100" value="75000" />
               </div>
               <small>How much you want to pay yourself annually.</small>
             </div>
@@ -80,7 +74,7 @@ const pageDescription =
               <label for="overhead">Other annual overhead</label>
               <div class="input-wrap">
                 <span class="currency-symbol">$</span>
-                <input id="overhead" type="number" min="0" step="100" value="30000" />
+                <input id="overhead" type="number" min="0" max="100000000" step="100" value="30000" />
               </div>
               <small>Insurance, rent, vehicles, software, utilities and other operating expenses.</small>
             </div>
@@ -99,15 +93,14 @@ const pageDescription =
               <div class="field">
                 <label for="weeks">Working weeks / year</label>
                 <div class="input-wrap">
-                  <input id="weeks" type="number" min="1" max="52" value="48" />
+                  <input id="weeks" type="number" min="1" max="52" step="1" value="48" />
                   <span class="input-suffix">weeks</span>
                 </div>
               </div>
-
               <div class="field">
                 <label for="hours">Hours / week</label>
                 <div class="input-wrap">
-                  <input id="hours" type="number" min="1" max="168" value="40" />
+                  <input id="hours" type="number" min="1" max="168" step="1" value="40" />
                   <span class="input-suffix">hours</span>
                 </div>
               </div>
@@ -124,8 +117,8 @@ const pageDescription =
                 <span>100% — Fully booked</span>
               </div>
               <small>
-                The percentage of your working hours spent on paid customer
-                work. The rest covers travel, admin, marketing and downtime.
+                The percentage of working hours spent on paid customer work.
+                The rest covers travel, administration, marketing and downtime.
               </small>
             </div>
 
@@ -158,7 +151,7 @@ const pageDescription =
             <div class="field">
               <label for="jobHours">Estimated labour hours</label>
               <div class="input-wrap">
-                <input id="jobHours" type="number" min="0" step="0.5" value="8" />
+                <input id="jobHours" type="number" min="0" max="100000" step="0.5" value="8" />
                 <span class="input-suffix">hours</span>
               </div>
             </div>
@@ -167,7 +160,7 @@ const pageDescription =
               <label for="materials">Materials and supplies</label>
               <div class="input-wrap">
                 <span class="currency-symbol">$</span>
-                <input id="materials" type="number" min="0" step="10" value="250" />
+                <input id="materials" type="number" min="0" max="100000000" step="10" value="250" />
               </div>
             </div>
 
@@ -175,7 +168,7 @@ const pageDescription =
               <label for="subcontractors">Subcontractor costs</label>
               <div class="input-wrap">
                 <span class="currency-symbol">$</span>
-                <input id="subcontractors" type="number" min="0" step="10" value="0" />
+                <input id="subcontractors" type="number" min="0" max="100000000" step="10" value="0" />
               </div>
             </div>
 
@@ -183,7 +176,7 @@ const pageDescription =
               <label for="otherCosts">Other direct job costs</label>
               <div class="input-wrap">
                 <span class="currency-symbol">$</span>
-                <input id="otherCosts" type="number" min="0" step="10" value="50" />
+                <input id="otherCosts" type="number" min="0" max="100000000" step="10" value="50" />
               </div>
               <small>For example, permits, disposal fees or job-specific travel.</small>
             </div>
@@ -235,22 +228,17 @@ const pageDescription =
               <span class="eyebrow result-eyebrow">JOB QUOTE ESTIMATE</span>
               <span class="job-icon">↗</span>
             </div>
-
             <div class="job-quote" id="jobQuote">$0.00</div>
             <span class="result-label">Suggested customer quote</span>
-
             <div class="job-divider"></div>
-
             <div class="job-detail">
               <span>Estimated job cost</span>
               <strong id="jobCost">$0.00</strong>
             </div>
-
             <div class="job-detail">
               <span>Estimated job profit</span>
               <strong id="jobProfit">$0.00</strong>
             </div>
-
             <div class="job-detail">
               <span>Profit margin</span>
               <strong id="jobMargin">25%</strong>
@@ -312,17 +300,22 @@ const pageDescription =
         </div>
       </div>
     </section>
-  </main>
+  </div>
 </Base>
 
 <style>
   .pricing-tool {
-    --ink: #111111;
+    --ink: #111;
     --muted: #737373;
     --line: #e7e7e7;
-    --soft: #f6f6f4;
     color: var(--ink);
     background: #fff;
+  }
+
+  .pricing-tool *,
+  .pricing-tool *::before,
+  .pricing-tool *::after {
+    box-sizing: border-box;
   }
 
   .tool-hero {
@@ -330,8 +323,7 @@ const pageDescription =
     overflow: hidden;
     padding: 88px 24px 82px;
     color: #fff;
-    background-color: #101010;
-    background-image:
+    background:
       radial-gradient(ellipse at 85% 20%, rgba(255,255,255,.10), transparent 38%),
       linear-gradient(135deg, #111 0%, #191919 55%, #080808 100%);
   }
@@ -448,7 +440,7 @@ const pageDescription =
   }
 
   .currency-control {
-    min-width: 130px;
+    min-width: 145px;
   }
 
   .currency-control label,
@@ -784,10 +776,6 @@ const pageDescription =
     overflow-wrap: anywhere;
   }
 
-  .job-detail:last-child strong {
-    color: #fff;
-  }
-
   .result-disclaimer {
     margin: 19px 0 0;
     color: #777;
@@ -952,6 +940,11 @@ const pageDescription =
     .formula-card {
       min-height: auto;
     }
+
+    .results-top {
+      align-items: flex-start;
+      flex-wrap: wrap;
+    }
   }
 </style>
 
@@ -970,26 +963,36 @@ const pageDescription =
     currency: "USD",
   };
 
-  const currencySymbols = {
-    USD: "$",
-    GBP: "£",
-    CAD: "CA$",
-    AUD: "A$",
+  const fieldLimits = {
+    ownerPay: { min: 0, max: 100000000 },
+    overhead: { min: 0, max: 100000000 },
+    weeks: { min: 1, max: 52 },
+    hours: { min: 1, max: 168 },
+    jobHours: { min: 0, max: 100000 },
+    materials: { min: 0, max: 100000000 },
+    subcontractors: { min: 0, max: 100000000 },
+    otherCosts: { min: 0, max: 100000000 },
+  };
+
+  const currencySettings = {
+    USD: { locale: "en-US", symbol: "$" },
+    GBP: { locale: "en-GB", symbol: "£" },
+    CAD: { locale: "en-CA", symbol: "$" },
+    AUD: { locale: "en-AU", symbol: "$" },
   };
 
   function initializeCalculator() {
+    const root = document.querySelector(".pricing-tool");
+    if (!root || root.dataset.calculatorReady === "true") return;
+
+    root.dataset.calculatorReady = "true";
+
     const ids = Object.keys(defaults);
     const elements = {};
 
     ids.forEach((id) => {
-      elements[id] = document.getElementById(id);
+      elements[id] = root.querySelector(`#${id}`);
     });
-
-    if (!elements.ownerPay || elements.ownerPay.dataset.ready === "true") {
-      return;
-    }
-
-    elements.ownerPay.dataset.ready = "true";
 
     const outputIds = [
       "hourlyRate",
@@ -1007,111 +1010,169 @@ const pageDescription =
 
     const outputs = {};
     outputIds.forEach((id) => {
-      outputs[id] = document.getElementById(id);
+      outputs[id] = root.querySelector(`#${id}`);
     });
 
     const formatMoney = (value) => {
       const currency = elements.currency.value;
-      return new Intl.NumberFormat("en-US", {
+      const settings = currencySettings[currency] || currencySettings.USD;
+
+      return new Intl.NumberFormat(settings.locale, {
         style: "currency",
         currency,
-        maximumFractionDigits: 2,
         minimumFractionDigits: 2,
+        maximumFractionDigits: 2,
       }).format(Number.isFinite(value) ? value : 0);
     };
 
-    const getNumber = (id) => {
-      const value = Number(elements[id].value);
-      return Number.isFinite(value) ? Math.max(0, value) : 0;
+    const formatNumber = (value) =>
+      new Intl.NumberFormat("en-US", {
+        maximumFractionDigits: 1,
+      }).format(value);
+
+    const showError = (message) => {
+      outputs.errorMessage.hidden = false;
+      outputs.errorMessage.textContent = message;
+    };
+
+    const clearError = () => {
+      outputs.errorMessage.hidden = true;
+      outputs.errorMessage.textContent = "";
+    };
+
+    const readNumber = (id) => {
+      const raw = elements[id].value.trim();
+
+      if (raw === "") return null;
+
+      const value = Number(raw);
+      if (!Number.isFinite(value)) return null;
+
+      return value;
+    };
+
+    const validateInputs = () => {
+      for (const [id, limits] of Object.entries(fieldLimits)) {
+        const value = readNumber(id);
+
+        if (value === null) {
+          return `Please enter a valid number for "${id === "ownerPay" ? "your annual pay" : id === "overhead" ? "other annual overhead" : id === "weeks" ? "working weeks" : id === "hours" ? "hours per week" : id === "jobHours" ? "estimated labour hours" : id === "materials" ? "materials and supplies" : id === "subcontractors" ? "subcontractor costs" : "other direct job costs"}".`;
+        }
+
+        if (value < limits.min || value > limits.max) {
+          return `${id === "weeks" ? "Working weeks" : id === "hours" ? "Weekly hours" : id === "jobHours" ? "Job labour hours" : "The entered amount"} must be between ${limits.min.toLocaleString("en-US")} and ${limits.max.toLocaleString("en-US")}.`;
+        }
+      }
+
+      return null;
+    };
+
+    const updateCurrencySymbols = () => {
+      const settings =
+        currencySettings[elements.currency.value] || currencySettings.USD;
+
+      root.querySelectorAll(".currency-symbol").forEach((element) => {
+        element.textContent = settings.symbol;
+      });
     };
 
     const calculate = () => {
-      const ownerPay = getNumber("ownerPay");
-      const overhead = getNumber("overhead");
-      const weeks = Math.min(52, getNumber("weeks"));
-      const hours = Math.min(168, getNumber("hours"));
-      const utilization = getNumber("utilization") / 100;
-      const margin = getNumber("margin") / 100;
+      const validationError = validateInputs();
 
-      const jobHours = getNumber("jobHours");
-      const materials = getNumber("materials");
-      const subcontractors = getNumber("subcontractors");
-      const otherCosts = getNumber("otherCosts");
+      if (validationError) {
+        showError(validationError);
+        return;
+      }
+
+      clearError();
+
+      const ownerPay = readNumber("ownerPay");
+      const overhead = readNumber("overhead");
+      const weeks = readNumber("weeks");
+      const hours = readNumber("hours");
+      const utilization = Number(elements.utilization.value) / 100;
+      const margin = Number(elements.margin.value) / 100;
+
+      const jobHours = readNumber("jobHours");
+      const materials = readNumber("materials");
+      const subcontractors = readNumber("subcontractors");
+      const otherCosts = readNumber("otherCosts");
 
       const billableHours = weeks * hours * utilization;
       const annualCost = ownerPay + overhead;
 
-      if (billableHours <= 0) {
-        outputs.errorMessage.hidden = false;
-        outputs.errorMessage.textContent =
-          "Enter working weeks, weekly hours and billable time greater than zero to calculate your rates.";
+      if (!Number.isFinite(billableHours) || billableHours <= 0) {
+        showError(
+          "Your annual billable hours must be greater than zero. Check your working weeks, weekly hours and billable time."
+        );
         return;
       }
 
-      if (margin >= 1) {
-        outputs.errorMessage.hidden = false;
-        outputs.errorMessage.textContent =
-          "Your target profit margin must be below 100%.";
+      if (margin < 0 || margin >= 1) {
+        showError("Your target profit margin must be at least 0% and below 100%.");
         return;
       }
-
-      outputs.errorMessage.hidden = true;
 
       const breakEvenRate = annualCost / billableHours;
       const hourlyRate = breakEvenRate / (1 - margin);
       const revenueTarget = annualCost / (1 - margin);
 
-      const jobLabourCost = breakEvenRate * jobHours;
-      const jobCost = jobLabourCost + materials + subcontractors + otherCosts;
+      // The break-even hourly rate allocates annual owner compensation
+      // and overhead to billable labour. Do not add annual overhead again
+      // to the job's direct costs.
+      const allocatedLabourCost = breakEvenRate * jobHours;
+      const jobCost =
+        allocatedLabourCost + materials + subcontractors + otherCosts;
+
       const jobQuote = jobCost / (1 - margin);
       const jobProfit = jobQuote - jobCost;
+      const actualJobMargin =
+        jobQuote > 0 ? (jobProfit / jobQuote) * 100 : 0;
 
       outputs.hourlyRate.textContent = formatMoney(hourlyRate);
       outputs.breakEvenRate.textContent = formatMoney(breakEvenRate);
-      outputs.billableHours.textContent =
-        new Intl.NumberFormat("en-US", {
-          maximumFractionDigits: 1,
-        }).format(billableHours);
-
+      outputs.billableHours.textContent = formatNumber(billableHours);
       outputs.revenueTarget.textContent = formatMoney(revenueTarget);
+
       outputs.jobQuote.textContent = formatMoney(jobQuote);
       outputs.jobCost.textContent = formatMoney(jobCost);
       outputs.jobProfit.textContent = formatMoney(jobProfit);
-      outputs.jobMargin.textContent = `${(margin * 100).toFixed(0)}%`;
+      outputs.jobMargin.textContent = `${actualJobMargin.toFixed(1)}%`;
 
       outputs.utilizationValue.textContent =
-        `${getNumber("utilization").toFixed(0)}%`;
+        `${Number(elements.utilization.value)}%`;
+
       outputs.marginValue.textContent =
-        `${getNumber("margin").toFixed(0)}%`;
+        `${Number(elements.margin.value)}%`;
     };
 
-    const updateCurrencySymbols = () => {
-      const symbol = currencySymbols[elements.currency.value] || "$";
-      document.querySelectorAll(".currency-symbol").forEach((element) => {
-        element.textContent = symbol;
+    const resetCalculator = () => {
+      ids.forEach((id) => {
+        elements[id].value = defaults[id];
       });
+
+      updateCurrencySymbols();
       calculate();
     };
 
     ids.forEach((id) => {
       if (id === "currency") {
-        elements[id].addEventListener("change", updateCurrencySymbols);
+        elements[id].addEventListener("change", () => {
+          updateCurrencySymbols();
+          calculate();
+        });
       } else {
         elements[id].addEventListener("input", calculate);
+        elements[id].addEventListener("change", calculate);
       }
     });
 
-    document.getElementById("resetButton").addEventListener("click", () => {
-      ids.forEach((id) => {
-        elements[id].value = defaults[id];
-      });
-      updateCurrencySymbols();
-    });
+    root.querySelector("#resetButton").addEventListener("click", resetCalculator);
 
     updateCurrencySymbols();
+    calculate();
   }
 
   document.addEventListener("astro:page-load", initializeCalculator);
   initializeCalculator();
 </script>
-
