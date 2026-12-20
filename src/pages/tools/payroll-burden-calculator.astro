@@ -1,0 +1,134 @@
+
+---
+import Base from "@/layouts/Base.astro";
+
+const title = "Payroll Burden Calculator | InkGlobe";
+const description = "Estimate the fully loaded annual, monthly and hourly cost of employing a worker.";
+---
+
+<Base title={title} description={description}>
+  <main class="tool">
+    <header class="intro">
+      <p class="eyebrow">INKGLOBE BUSINESS CALCULATOR</p>
+      <h1>Payroll Burden &amp; Fully Loaded Employee Cost Calculator</h1>
+      <p>Calculate what an employee actually costs your business beyond their base salary.</p>
+    </header>
+
+    <section class="panel">
+      <h2>Employee compensation</h2>
+      <div class="fields">
+        <label>Annual base salary ($)
+          <input id="salary" type="number" min="0" step="100" value="60000">
+        </label>
+        <label>Annual bonus ($)
+          <input id="bonus" type="number" min="0" step="100" value="3000">
+        </label>
+        <label>Employer payroll tax rate (%)
+          <input id="tax" type="number" min="0" max="100" step="0.1" value="8">
+        </label>
+        <label>Annual health and insurance benefits ($)
+          <input id="benefits" type="number" min="0" step="100" value="6000">
+        </label>
+        <label>Employer retirement contribution (% of salary)
+          <input id="retirement" type="number" min="0" max="100" step="0.1" value="3">
+        </label>
+        <label>Workers' compensation rate (% of salary)
+          <input id="workers" type="number" min="0" max="100" step="0.1" value="1.5">
+        </label>
+        <label>Paid leave days per year
+          <input id="leave" type="number" min="0" max="365" step="1" value="15">
+        </label>
+        <label>Other annual employment costs ($)
+          <input id="other" type="number" min="0" step="100" value="1000">
+        </label>
+      </div>
+      <div class="actions">
+        <button id="calculate" type="button">Calculate employee cost</button>
+        <button id="reset" class="secondary" type="button">Reset</button>
+      </div>
+    </section>
+
+    <section class="panel results" aria-live="polite">
+      <h2>Estimated employment cost</h2>
+      <p class="total" id="annual">$0.00</p>
+      <p class="muted">Total fully loaded annual employer cost</p>
+      <div class="result-grid">
+        <div><span>Monthly cost</span><strong id="monthly">$0.00</strong></div>
+        <div><span>Weekly cost</span><strong id="weekly">$0.00</strong></div>
+        <div><span>Payroll burden</span><strong id="burden">$0.00</strong></div>
+        <div><span>Burden as % of salary</span><strong id="burdenPct">0%</strong></div>
+        <div><span>Estimated productive hours</span><strong id="hours">0</strong></div>
+        <div><span>Cost per productive hour</span><strong id="hourly">$0.00</strong></div>
+      </div>
+      <p class="breakdown" id="breakdown"></p>
+    </section>
+
+    <p class="disclaimer">This calculator provides a budgeting estimate, not a payroll quote. Actual payroll taxes, contribution requirements and workers' compensation costs depend on jurisdiction, employee classification, wage limits and applicable rules. Paid leave reduces estimated productive hours but is not added again as a separate salary expense.</p>
+  </main>
+</Base>
+
+<style>
+.tool{max-width:900px;margin:0 auto;padding:42px 20px 70px;color:var(--text-color,#222);font-family:inherit}
+.intro{margin-bottom:28px}.eyebrow{font-size:12px;font-weight:700;letter-spacing:1.5px;color:var(--primary-color,#477b68)}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.15;margin:10px 0 14px}
+.intro p:last-child,.muted{color:var(--text-muted,#777);line-height:1.6}
+.panel{border:1px solid var(--border-color,#ddd);border-radius:12px;padding:24px;margin:22px 0}
+h2{font-size:21px;margin:0 0 20px}.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+label{display:flex;flex-direction:column;gap:7px;font-size:14px;font-weight:600}
+input{width:100%;padding:12px;border:1px solid #ccc;border-radius:7px;font:inherit;background:transparent;color:inherit}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+button{padding:12px 18px;border:0;border-radius:7px;background:var(--primary-color,#477b68);color:white;font-weight:700;cursor:pointer}
+button.secondary{background:#e9e9e9;color:#222}
+.results{background:var(--card-background,#f7f8f7)}
+.total{font-size:36px;font-weight:800;margin:0}.result-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:24px}
+.result-grid div{padding:15px;background:var(--background-color,#fff);border-radius:8px}
+.result-grid span{display:block;font-size:13px;color:var(--text-muted,#777);margin-bottom:8px}
+.result-grid strong{font-size:20px}.breakdown{line-height:1.7;margin-top:20px}
+.disclaimer{font-size:13px;line-height:1.7;color:var(--text-muted,#777)}
+@media(max-width:600px){.fields,.result-grid{grid-template-columns:1fr}.panel{padding:18px}}
+</style>
+
+<script>
+const root = document.querySelector(".tool");
+const ids = ["salary","bonus","tax","benefits","retirement","workers","leave","other"];
+const number = id => Number(root.querySelector("#"+id).value);
+const money = value => new Intl.NumberFormat("en-US",{style:"currency",currency:"USD"}).format(value);
+
+function calculate(){
+  const salary=number("salary"), bonus=number("bonus"), tax=number("tax");
+  const benefits=number("benefits"), retirement=number("retirement");
+  const workers=number("workers"), leave=number("leave"), other=number("other");
+
+  if(ids.some(id => !Number.isFinite(number(id)) || number(id)<0) ||
+     tax>100 || retirement>100 || workers>100 || leave>365){
+    alert("Enter valid non-negative values. Percentage fields cannot exceed 100, and leave days cannot exceed 365.");
+    return;
+  }
+
+  const cashCompensation=salary+bonus;
+  const payrollTaxes=cashCompensation*tax/100;
+  const retirementCost=salary*retirement/100;
+  const workersCost=salary*workers/100;
+  const annual=cashCompensation+payrollTaxes+benefits+retirementCost+workersCost+other;
+  const burden=annual-salary;
+  const productiveHours=Math.max(0,2080-leave*8);
+
+  root.querySelector("#annual").textContent=money(annual);
+  root.querySelector("#monthly").textContent=money(annual/12);
+  root.querySelector("#weekly").textContent=money(annual/52);
+  root.querySelector("#burden").textContent=money(burden);
+  root.querySelector("#burdenPct").textContent=salary ? (burden/salary*100).toFixed(1)+"%" : "N/A";
+  root.querySelector("#hours").textContent=productiveHours.toLocaleString("en-US");
+  root.querySelector("#hourly").textContent=productiveHours ? money(annual/productiveHours) : "N/A";
+  root.querySelector("#breakdown").textContent=
+    `Base salary: ${money(salary)} · Bonus: ${money(bonus)} · Employer payroll taxes: ${money(payrollTaxes)} · Benefits: ${money(benefits)} · Retirement: ${money(retirementCost)} · Workers' compensation: ${money(workersCost)} · Other costs: ${money(other)}.`;
+}
+
+root.querySelector("#calculate").addEventListener("click",calculate);
+root.querySelector("#reset").addEventListener("click",()=>{
+  const defaults={salary:60000,bonus:3000,tax:8,benefits:6000,retirement:3,workers:1.5,leave:15,other:1000};
+  for(const id of ids) root.querySelector("#"+id).value=defaults[id];
+  calculate();
+});
+calculate();
+</script>
