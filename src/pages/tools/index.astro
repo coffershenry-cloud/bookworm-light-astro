@@ -1,3 +1,4 @@
+
 ---
 import Base from "@/layouts/Base.astro";
 import LatestCategoryArticles from "@/components/LatestCategoryArticles.astro";
@@ -133,7 +134,7 @@ const itemListSchema = {
     <section class="suggested-reading">
       <div class="tools-container">
         <LatestCategoryArticles
-          title="Suggested Reading"
+          title="Recommended Articles"
           description="The latest published articles in Finance, Insurance and Software."
         />
       </div>
@@ -157,9 +158,6 @@ const itemListSchema = {
   }
 
   .tools-hero {
-    position: sticky;
-    top: 74px;
-    z-index: 900;
     isolation: isolate;
     overflow: hidden;
     padding: 27px 0;
@@ -466,12 +464,6 @@ const itemListSchema = {
     .tools-controls {
       align-items: flex-start;
       flex-direction: column;
-    }
-  }
-
-  @media (max-width: 767px) {
-    .tools-hero {
-      top: 74px;
     }
   }
 
