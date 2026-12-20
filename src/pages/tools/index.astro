@@ -1,4 +1,5 @@
 
+
 ---
 import Base from "@/layouts/Base.astro";
 import LatestCategoryArticles from "@/components/LatestCategoryArticles.astro";
@@ -72,7 +73,6 @@ const itemListSchema = {
 
         <div class="tools-controls">
           <label class="search-box">
-            <span class="search-square" aria-hidden="true"></span>
             <input
               id="tool-search"
               type="search"
@@ -89,7 +89,6 @@ const itemListSchema = {
                 data-category={category}
                 aria-pressed={category === "All Tools" ? "true" : "false"}
               >
-                <span class="filter-square" aria-hidden="true"></span>
                 {category}
               </button>
             ))}
@@ -108,9 +107,6 @@ const itemListSchema = {
               data-search={`${tool.name} ${tool.category} ${tool.description}`.toLowerCase()}
             >
               <div class="tool-card-top">
-                <span class="tool-icon" aria-hidden="true">
-                  <span></span><span></span><span></span><span></span>
-                </span>
                 <span class="tool-category">{tool.category}</span>
               </div>
 
@@ -158,6 +154,7 @@ const itemListSchema = {
   }
 
   .tools-hero {
+    position: relative;
     isolation: isolate;
     overflow: hidden;
     padding: 27px 0;
@@ -244,7 +241,7 @@ const itemListSchema = {
   .tools-total {
     flex-shrink: 0;
     padding: 6px 12px;
-    border: 1px solid var(--inkglobe-accent);
+    border: 1px solid #D7DCE2;
     border-radius: 20px;
     background: #FFFFFF;
     color: var(--inkglobe-text);
@@ -264,21 +261,12 @@ const itemListSchema = {
   .search-box {
     display: flex;
     align-items: center;
-    gap: 11px;
     width: min(100%, 340px);
     min-height: 44px;
     padding: 0 13px;
     border: 1px solid #D7DCE2;
     border-radius: 7px;
     background: #FFFFFF;
-  }
-
-  .search-square {
-    width: 10px;
-    height: 10px;
-    flex: 0 0 10px;
-    border: 1.3px solid var(--inkglobe-accent);
-    border-radius: 1px;
   }
 
   .search-box input {
@@ -292,8 +280,8 @@ const itemListSchema = {
   }
 
   .search-box:focus-within {
-    border-color: var(--inkglobe-accent);
-    outline: 2px solid var(--inkglobe-accent);
+    border-color: #98A2B3;
+    outline: 2px solid rgb(152 162 179 / 20%);
     outline-offset: 1px;
   }
 
@@ -306,7 +294,6 @@ const itemListSchema = {
   .category-filter {
     display: inline-flex;
     align-items: center;
-    gap: 8px;
     padding: 8px 12px;
     border: 1px solid #D7DCE2;
     border-radius: 6px;
@@ -318,24 +305,11 @@ const itemListSchema = {
     font-weight: 700;
   }
 
-  .filter-square {
-    width: 10px;
-    height: 10px;
-    flex: 0 0 10px;
-    border: 1.3px solid var(--inkglobe-accent);
-    border-radius: 1px;
-    background: #FFFFFF;
-  }
-
   .category-filter:hover,
   .category-filter.active {
-    border-color: var(--inkglobe-accent);
-    background: #FFFFFF;
+    border-color: #98A2B3;
+    background: #F2F4F7;
     color: var(--inkglobe-text);
-  }
-
-  .category-filter.active .filter-square {
-    background: var(--inkglobe-accent);
   }
 
   .results-count {
@@ -363,36 +337,9 @@ const itemListSchema = {
   .tool-card-top {
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    justify-content: flex-end;
     gap: 12px;
     margin-bottom: 16px;
-  }
-
-  .tool-icon {
-    display: grid;
-    grid-template-columns: repeat(2, 6px);
-    grid-template-rows: repeat(2, 6px);
-    gap: 3px;
-    align-content: center;
-    justify-content: center;
-    width: 36px;
-    height: 36px;
-    border: 1.3px solid var(--inkglobe-accent);
-    border-radius: 6px;
-    background: #FFFFFF;
-  }
-
-  .tool-icon span {
-    width: 6px;
-    height: 6px;
-    border: 1.3px solid var(--inkglobe-accent);
-    background: var(--inkglobe-accent);
-    border-radius: 1px;
-  }
-
-  .tool-icon span:nth-child(2),
-  .tool-icon span:nth-child(3) {
-    background: #FFFFFF;
   }
 
   .tool-category {
@@ -424,13 +371,14 @@ const itemListSchema = {
     font-size: 14px;
     font-weight: 800;
     text-decoration: underline;
-    text-decoration-color: var(--inkglobe-accent);
-    text-decoration-thickness: 2px;
+    text-decoration-color: #98A2B3;
+    text-decoration-thickness: 1px;
     text-underline-offset: 4px;
   }
 
   .tool-link:hover {
     color: var(--inkglobe-text);
+    text-decoration-color: var(--inkglobe-text);
   }
 
   .no-results {
