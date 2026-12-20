@@ -1,5 +1,6 @@
+
 ---
-import Posts from "@/components/Posts.astro";
+import Posts from "@/layouts/components/Posts.astro";
 import { getSinglePage } from "@/lib/contentParser.astro";
 
 interface Props {
@@ -54,8 +55,8 @@ const recommendedPosts = latestByCategory.flatMap((post) =>
 <style>
   .latest-category-section {
     padding: 38px 0 44px;
-    background: #fff;
-    border-top: 1px solid #e2e8d5;
+    background: #FFFFFF;
+    border-top: 1px solid #E2E8D5;
   }
 
   .latest-category-container {
@@ -80,5 +81,32 @@ const recommendedPosts = latestByCategory.flatMap((post) =>
     margin: 0;
     color: #667085;
     font-size: 14px;
+  }
+
+  .latest-category-section :global(.recommended-articles-posts) {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin: 0 !important;
+  }
+
+  .latest-category-section :global(.recommended-articles-posts > div) {
+    width: auto !important;
+    max-width: none !important;
+    padding: 0 !important;
+    min-width: 0;
+  }
+
+  .latest-category-section :global(.recommended-articles-posts img) {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+
+  @media (max-width: 767px) {
+    .latest-category-section :global(.recommended-articles-posts) {
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
   }
 </style>
