@@ -1,1 +1,1117 @@
 
+---
+import Base from "@/layouts/Base.astro";
+
+const pageTitle =
+  "Service Business Hourly Rate & Job Margin Calculator | InkGlobe";
+
+const pageDescription =
+  "Calculate your service business hourly rate, job quote, operating costs and estimated profit with this free calculator.";
+---
+
+<Base
+  title={pageTitle}
+  meta_title={pageTitle}
+  description={pageDescription}
+>
+  <main class="pricing-tool">
+    <section class="tool-hero">
+      <div class="hero-inner">
+        <div class="eyebrow">
+          <span class="eyebrow-line"></span>
+          INKGLOBE BUSINESS TOOLS
+        </div>
+
+        <h1>Know your rate.<br /><span>Protect your profit.</span></h1>
+
+        <p class="hero-description">
+          Calculate what your business needs to charge per hour, price
+          individual jobs properly and understand how much profit you
+          could actually make.
+        </p>
+
+        <div class="hero-meta">
+          <span><i></i> Free calculator</span>
+          <span><i></i> No sign-up required</span>
+          <span><i></i> Instant results</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="calculator-section">
+      <div class="section-heading">
+        <div>
+          <div class="eyebrow dark-eyebrow">YOUR BUSINESS NUMBERS</div>
+          <h2>Build your pricing estimate</h2>
+          <p>Enter your costs and job details below. You can change any figure.</p>
+        </div>
+        <div class="currency-control">
+          <label for="currency">Currency</label>
+          <select id="currency">
+            <option value="USD">USD ($)</option>
+            <option value="GBP">GBP (£)</option>
+            <option value="CAD">CAD ($)</option>
+            <option value="AUD">AUD ($)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="calculator-grid">
+        <div class="input-panel">
+          <div class="input-group">
+            <div class="group-heading">
+              <span class="step-number">01</span>
+              <div>
+                <h3>Annual business costs</h3>
+                <p>What does it cost to run your business each year?</p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="ownerPay">Your annual pay</label>
+              <div class="input-wrap">
+                <span class="currency-symbol">$</span>
+                <input id="ownerPay" type="number" min="0" step="100" value="75000" />
+              </div>
+              <small>How much you want to pay yourself annually.</small>
+            </div>
+
+            <div class="field">
+              <label for="overhead">Other annual overhead</label>
+              <div class="input-wrap">
+                <span class="currency-symbol">$</span>
+                <input id="overhead" type="number" min="0" step="100" value="30000" />
+              </div>
+              <small>Insurance, rent, vehicles, software, utilities and other operating expenses.</small>
+            </div>
+          </div>
+
+          <div class="input-group">
+            <div class="group-heading">
+              <span class="step-number">02</span>
+              <div>
+                <h3>Your working capacity</h3>
+                <p>How much time can you realistically bill customers for?</p>
+              </div>
+            </div>
+
+            <div class="two-fields">
+              <div class="field">
+                <label for="weeks">Working weeks / year</label>
+                <div class="input-wrap">
+                  <input id="weeks" type="number" min="1" max="52" value="48" />
+                  <span class="input-suffix">weeks</span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="hours">Hours / week</label>
+                <div class="input-wrap">
+                  <input id="hours" type="number" min="1" max="168" value="40" />
+                  <span class="input-suffix">hours</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="field">
+              <div class="label-row">
+                <label for="utilization">Billable time</label>
+                <strong id="utilizationValue">60%</strong>
+              </div>
+              <input id="utilization" class="range-input" type="range" min="10" max="100" step="5" value="60" />
+              <div class="range-labels">
+                <span>10% — More downtime</span>
+                <span>100% — Fully booked</span>
+              </div>
+              <small>
+                The percentage of your working hours spent on paid customer
+                work. The rest covers travel, admin, marketing and downtime.
+              </small>
+            </div>
+
+            <div class="field">
+              <div class="label-row">
+                <label for="margin">Target profit margin</label>
+                <strong id="marginValue">25%</strong>
+              </div>
+              <input id="margin" class="range-input" type="range" min="0" max="70" step="1" value="25" />
+              <div class="range-labels">
+                <span>0% — Break-even</span>
+                <span>70% — Higher margin</span>
+              </div>
+              <small>
+                Your desired profit as a percentage of the selling price,
+                not a markup on cost.
+              </small>
+            </div>
+          </div>
+
+          <div class="input-group job-input-group">
+            <div class="group-heading">
+              <span class="step-number">03</span>
+              <div>
+                <h3>Price a specific job</h3>
+                <p>Enter the direct costs for the job you want to quote.</p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="jobHours">Estimated labour hours</label>
+              <div class="input-wrap">
+                <input id="jobHours" type="number" min="0" step="0.5" value="8" />
+                <span class="input-suffix">hours</span>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="materials">Materials and supplies</label>
+              <div class="input-wrap">
+                <span class="currency-symbol">$</span>
+                <input id="materials" type="number" min="0" step="10" value="250" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="subcontractors">Subcontractor costs</label>
+              <div class="input-wrap">
+                <span class="currency-symbol">$</span>
+                <input id="subcontractors" type="number" min="0" step="10" value="0" />
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="otherCosts">Other direct job costs</label>
+              <div class="input-wrap">
+                <span class="currency-symbol">$</span>
+                <input id="otherCosts" type="number" min="0" step="10" value="50" />
+              </div>
+              <small>For example, permits, disposal fees or job-specific travel.</small>
+            </div>
+          </div>
+
+          <button type="button" id="resetButton" class="reset-button">
+            <span>↺</span> Reset calculator
+          </button>
+        </div>
+
+        <aside class="results-panel" aria-live="polite">
+          <div class="results-top">
+            <div class="eyebrow result-eyebrow">YOUR PRICING RESULTS</div>
+            <span class="live-indicator"><i></i> LIVE ESTIMATE</span>
+          </div>
+
+          <div class="primary-result">
+            <span class="result-label">Recommended hourly rate</span>
+            <div class="big-number" id="hourlyRate">$0.00</div>
+            <p>Based on your costs, available billable hours and target margin.</p>
+          </div>
+
+          <div class="result-row">
+            <div>
+              <span class="result-label">Break-even hourly rate</span>
+              <small>The minimum rate to cover annual costs.</small>
+            </div>
+            <strong id="breakEvenRate">$0.00</strong>
+          </div>
+
+          <div class="result-row">
+            <div>
+              <span class="result-label">Annual billable hours</span>
+              <small>Your estimated paid working hours.</small>
+            </div>
+            <strong id="billableHours">0</strong>
+          </div>
+
+          <div class="result-row">
+            <div>
+              <span class="result-label">Annual revenue target</span>
+              <small>Revenue needed for your target margin.</small>
+            </div>
+            <strong id="revenueTarget">$0.00</strong>
+          </div>
+
+          <div class="job-result">
+            <div class="job-result-heading">
+              <span class="eyebrow result-eyebrow">JOB QUOTE ESTIMATE</span>
+              <span class="job-icon">↗</span>
+            </div>
+
+            <div class="job-quote" id="jobQuote">$0.00</div>
+            <span class="result-label">Suggested customer quote</span>
+
+            <div class="job-divider"></div>
+
+            <div class="job-detail">
+              <span>Estimated job cost</span>
+              <strong id="jobCost">$0.00</strong>
+            </div>
+
+            <div class="job-detail">
+              <span>Estimated job profit</span>
+              <strong id="jobProfit">$0.00</strong>
+            </div>
+
+            <div class="job-detail">
+              <span>Profit margin</span>
+              <strong id="jobMargin">25%</strong>
+            </div>
+          </div>
+
+          <div id="errorMessage" class="error-message" role="alert" hidden></div>
+
+          <p class="result-disclaimer">
+            Estimates are based on the figures you provide. They are not
+            guaranteed earnings or a substitute for professional accounting
+            advice. Taxes, financing costs and unexpected expenses may need
+            separate consideration.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="explainer-section">
+      <div class="explainer-inner">
+        <div class="eyebrow dark-eyebrow">UNDERSTANDING YOUR NUMBERS</div>
+        <h2>How does the calculator work?</h2>
+        <p class="explainer-intro">
+          Your hourly rate should account for more than the time you spend
+          completing a job. It also needs to support the cost of running
+          your business.
+        </p>
+
+        <div class="formula-grid">
+          <article class="formula-card">
+            <span>01</span>
+            <h3>Annual billable hours</h3>
+            <p>Working weeks × weekly hours × billable utilisation.</p>
+          </article>
+          <article class="formula-card">
+            <span>02</span>
+            <h3>Break-even rate</h3>
+            <p>Annual owner pay and overhead divided by annual billable hours.</p>
+          </article>
+          <article class="formula-card">
+            <span>03</span>
+            <h3>Target hourly rate</h3>
+            <p>Break-even hourly rate divided by (1 − target profit margin).</p>
+          </article>
+          <article class="formula-card">
+            <span>04</span>
+            <h3>Job quote</h3>
+            <p>Estimated labour cost and direct job costs, adjusted for your target margin.</p>
+          </article>
+        </div>
+
+        <div class="bottom-note">
+          <div class="note-mark">i</div>
+          <p>
+            <strong>Remember:</strong> A busy business is not necessarily a
+            profitable business. Review your overhead, billable time and
+            actual job costs regularly so your prices remain realistic.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+</Base>
+
+<style>
+  .pricing-tool {
+    --ink: #111111;
+    --muted: #737373;
+    --line: #e7e7e7;
+    --soft: #f6f6f4;
+    color: var(--ink);
+    background: #fff;
+  }
+
+  .tool-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 88px 24px 82px;
+    color: #fff;
+    background-color: #101010;
+    background-image:
+      radial-gradient(ellipse at 85% 20%, rgba(255,255,255,.10), transparent 38%),
+      linear-gradient(135deg, #111 0%, #191919 55%, #080808 100%);
+  }
+
+  .tool-hero::after {
+    position: absolute;
+    right: -100px;
+    bottom: -240px;
+    width: 540px;
+    height: 540px;
+    border: 1px solid rgba(255,255,255,.09);
+    border-radius: 50%;
+    content: "";
+    box-shadow: 0 0 0 50px rgba(255,255,255,.025),
+      0 0 0 100px rgba(255,255,255,.02);
+    pointer-events: none;
+  }
+
+  .hero-inner,
+  .calculator-section,
+  .explainer-inner {
+    width: min(1160px, 100%);
+    margin-inline: auto;
+  }
+
+  .eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .17em;
+  }
+
+  .eyebrow-line {
+    width: 25px;
+    height: 2px;
+    background: #fff;
+  }
+
+  .tool-hero h1 {
+    margin: 25px 0 18px;
+    color: #fff;
+    font-size: clamp(42px, 6vw, 72px);
+    font-weight: 800;
+    line-height: 1.02;
+    letter-spacing: -.055em;
+  }
+
+  .tool-hero h1 span {
+    color: #a9a9a9;
+  }
+
+  .hero-description {
+    max-width: 590px;
+    margin: 0;
+    color: #c6c6c6;
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  .hero-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-top: 31px;
+    color: #e0e0e0;
+    font-size: 12px;
+  }
+
+  .hero-meta span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .hero-meta i,
+  .live-indicator i {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: #fff;
+  }
+
+  .calculator-section {
+    padding: 72px 24px 82px;
+  }
+
+  .section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 25px;
+    margin-bottom: 32px;
+  }
+
+  .dark-eyebrow {
+    color: #777;
+  }
+
+  .section-heading h2,
+  .explainer-inner h2 {
+    margin: 12px 0 8px;
+    font-size: clamp(27px, 3vw, 37px);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -.04em;
+  }
+
+  .section-heading p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 14px;
+  }
+
+  .currency-control {
+    min-width: 130px;
+  }
+
+  .currency-control label,
+  .field label {
+    display: block;
+    margin-bottom: 8px;
+    color: #242424;
+    font-size: 12px;
+    font-weight: 700;
+  }
+
+  .currency-control select {
+    width: 100%;
+    min-height: 44px;
+    padding: 0 12px;
+    border: 1px solid #dedede;
+    border-radius: 7px;
+    background: #fff;
+    color: #111;
+    font-size: 13px;
+  }
+
+  .calculator-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.12fr) minmax(320px, .88fr);
+    align-items: start;
+    gap: 27px;
+  }
+
+  .input-panel {
+    padding: 27px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    background: #fff;
+  }
+
+  .input-group + .input-group {
+    margin-top: 34px;
+    padding-top: 31px;
+    border-top: 1px solid var(--line);
+  }
+
+  .group-heading {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    margin-bottom: 24px;
+  }
+
+  .step-number {
+    display: grid;
+    width: 35px;
+    height: 35px;
+    flex: 0 0 35px;
+    place-items: center;
+    border: 1px solid #dedede;
+    border-radius: 7px;
+    color: #444;
+    font-size: 11px;
+    font-weight: 800;
+  }
+
+  .group-heading h3 {
+    margin: 1px 0 5px;
+    font-size: 16px;
+    font-weight: 800;
+  }
+
+  .group-heading p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
+  .field {
+    margin-top: 19px;
+  }
+
+  .field small {
+    display: block;
+    margin-top: 7px;
+    color: #858585;
+    font-size: 11px;
+    line-height: 1.55;
+  }
+
+  .input-wrap {
+    display: flex;
+    align-items: center;
+    min-height: 46px;
+    overflow: hidden;
+    border: 1px solid #dedede;
+    border-radius: 7px;
+    background: #fff;
+    transition: border-color .18s, box-shadow .18s;
+  }
+
+  .input-wrap:focus-within {
+    border-color: #222;
+    box-shadow: 0 0 0 3px rgba(0,0,0,.06);
+  }
+
+  .input-wrap input {
+    width: 100%;
+    min-width: 0;
+    height: 44px;
+    padding: 0 12px;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: #111;
+    font-size: 14px;
+    font-weight: 600;
+    box-shadow: none;
+  }
+
+  .input-wrap input:focus {
+    outline: none;
+    box-shadow: none;
+  }
+
+  .currency-symbol,
+  .input-suffix {
+    padding-inline: 13px;
+    color: #777;
+    font-size: 13px;
+  }
+
+  .currency-symbol {
+    border-right: 1px solid #ededed;
+    background: #fafafa;
+  }
+
+  .input-suffix {
+    white-space: nowrap;
+  }
+
+  .two-fields {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+
+  .label-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+  }
+
+  .label-row strong {
+    font-size: 13px;
+  }
+
+  .range-input {
+    display: block;
+    width: 100%;
+    height: 5px;
+    margin: 13px 0 9px;
+    accent-color: #111;
+    cursor: pointer;
+  }
+
+  .range-labels {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    color: #999;
+    font-size: 10px;
+  }
+
+  .reset-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 30px;
+    padding: 10px 0;
+    border: 0;
+    background: transparent;
+    color: #555;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .reset-button:hover {
+    color: #000;
+  }
+
+  .reset-button span {
+    font-size: 18px;
+  }
+
+  .results-panel {
+    position: sticky;
+    top: 20px;
+    padding: 27px;
+    border-radius: 12px;
+    background: #111;
+    color: #fff;
+  }
+
+  .results-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .result-eyebrow {
+    color: #aaa;
+  }
+
+  .live-indicator {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: #ccc;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: .08em;
+  }
+
+  .live-indicator i {
+    background: #fff;
+  }
+
+  .primary-result {
+    margin-top: 28px;
+    padding: 25px 0 27px;
+    border-bottom: 1px solid #343434;
+  }
+
+  .result-label {
+    display: block;
+    color: #aaa;
+    font-size: 11px;
+    line-height: 1.5;
+  }
+
+  .big-number {
+    margin: 7px 0 8px;
+    color: #fff;
+    font-size: clamp(38px, 4vw, 53px);
+    font-weight: 800;
+    letter-spacing: -.055em;
+    overflow-wrap: anywhere;
+  }
+
+  .primary-result p {
+    max-width: 280px;
+    margin: 0;
+    color: #999;
+    font-size: 11px;
+    line-height: 1.6;
+  }
+
+  .result-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 17px 0;
+    border-bottom: 1px solid #343434;
+  }
+
+  .result-row small {
+    display: block;
+    margin-top: 4px;
+    color: #777;
+    font-size: 10px;
+    line-height: 1.5;
+  }
+
+  .result-row strong {
+    color: #fff;
+    font-size: 15px;
+    text-align: right;
+    overflow-wrap: anywhere;
+  }
+
+  .job-result {
+    margin-top: 23px;
+    padding: 22px;
+    border: 1px solid #454545;
+    border-radius: 9px;
+    background: #1c1c1c;
+  }
+
+  .job-result-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .job-icon {
+    display: grid;
+    width: 28px;
+    height: 28px;
+    place-items: center;
+    border: 1px solid #555;
+    border-radius: 50%;
+    color: #fff;
+  }
+
+  .job-quote {
+    margin: 16px 0 3px;
+    font-size: clamp(31px, 3.5vw, 43px);
+    font-weight: 800;
+    letter-spacing: -.05em;
+    overflow-wrap: anywhere;
+  }
+
+  .job-divider {
+    height: 1px;
+    margin: 19px 0 14px;
+    background: #3c3c3c;
+  }
+
+  .job-detail {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 8px 0;
+    color: #aaa;
+    font-size: 11px;
+  }
+
+  .job-detail strong {
+    color: #fff;
+    text-align: right;
+    overflow-wrap: anywhere;
+  }
+
+  .job-detail:last-child strong {
+    color: #fff;
+  }
+
+  .result-disclaimer {
+    margin: 19px 0 0;
+    color: #777;
+    font-size: 10px;
+    line-height: 1.7;
+  }
+
+  .error-message {
+    margin-top: 16px;
+    padding: 12px;
+    border: 1px solid #8c5555;
+    border-radius: 6px;
+    background: #321d1d;
+    color: #ffdede;
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
+  .explainer-section {
+    padding: 75px 24px 85px;
+    border-top: 1px solid #ededed;
+    background:
+      radial-gradient(ellipse at 90% 10%, #ededed 0, transparent 35%),
+      #f8f8f7;
+  }
+
+  .explainer-inner h2 {
+    margin-top: 13px;
+  }
+
+  .explainer-intro {
+    max-width: 620px;
+    margin: 12px 0 30px;
+    color: #666;
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .formula-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 13px;
+  }
+
+  .formula-card {
+    min-height: 165px;
+    padding: 20px;
+    border: 1px solid #e5e5e5;
+    border-radius: 9px;
+    background: rgba(255,255,255,.82);
+  }
+
+  .formula-card > span {
+    color: #888;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: .12em;
+  }
+
+  .formula-card h3 {
+    margin: 17px 0 8px;
+    font-size: 14px;
+    font-weight: 800;
+  }
+
+  .formula-card p {
+    margin: 0;
+    color: #777;
+    font-size: 11px;
+    line-height: 1.7;
+  }
+
+  .bottom-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    margin-top: 22px;
+    padding: 19px;
+    border: 1px solid #e4e4e4;
+    border-radius: 8px;
+    background: #fff;
+  }
+
+  .note-mark {
+    display: grid;
+    width: 23px;
+    height: 23px;
+    flex: 0 0 23px;
+    place-items: center;
+    border-radius: 50%;
+    background: #111;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 800;
+  }
+
+  .bottom-note p {
+    margin: 0;
+    color: #666;
+    font-size: 12px;
+    line-height: 1.7;
+  }
+
+  .bottom-note strong {
+    color: #111;
+  }
+
+  @media (max-width: 850px) {
+    .calculator-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .results-panel {
+      position: static;
+    }
+
+    .formula-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (max-width: 560px) {
+    .tool-hero {
+      padding: 65px 21px 60px;
+    }
+
+    .hero-meta {
+      gap: 12px 18px;
+    }
+
+    .calculator-section {
+      padding: 48px 16px 58px;
+    }
+
+    .section-heading {
+      align-items: flex-start;
+      flex-direction: column;
+    }
+
+    .currency-control {
+      width: 100%;
+    }
+
+    .input-panel,
+    .results-panel {
+      padding: 20px;
+    }
+
+    .two-fields {
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+
+    .formula-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .explainer-section {
+      padding: 55px 18px 60px;
+    }
+
+    .formula-card {
+      min-height: auto;
+    }
+  }
+</style>
+
+<script>
+  const defaults = {
+    ownerPay: 75000,
+    overhead: 30000,
+    weeks: 48,
+    hours: 40,
+    utilization: 60,
+    margin: 25,
+    jobHours: 8,
+    materials: 250,
+    subcontractors: 0,
+    otherCosts: 50,
+    currency: "USD",
+  };
+
+  const currencySymbols = {
+    USD: "$",
+    GBP: "£",
+    CAD: "CA$",
+    AUD: "A$",
+  };
+
+  function initializeCalculator() {
+    const ids = Object.keys(defaults);
+    const elements = {};
+
+    ids.forEach((id) => {
+      elements[id] = document.getElementById(id);
+    });
+
+    if (!elements.ownerPay || elements.ownerPay.dataset.ready === "true") {
+      return;
+    }
+
+    elements.ownerPay.dataset.ready = "true";
+
+    const outputIds = [
+      "hourlyRate",
+      "breakEvenRate",
+      "billableHours",
+      "revenueTarget",
+      "jobQuote",
+      "jobCost",
+      "jobProfit",
+      "jobMargin",
+      "utilizationValue",
+      "marginValue",
+      "errorMessage",
+    ];
+
+    const outputs = {};
+    outputIds.forEach((id) => {
+      outputs[id] = document.getElementById(id);
+    });
+
+    const formatMoney = (value) => {
+      const currency = elements.currency.value;
+      return new Intl.NumberFormat("en-US", {
+        style: "currency",
+        currency,
+        maximumFractionDigits: 2,
+        minimumFractionDigits: 2,
+      }).format(Number.isFinite(value) ? value : 0);
+    };
+
+    const getNumber = (id) => {
+      const value = Number(elements[id].value);
+      return Number.isFinite(value) ? Math.max(0, value) : 0;
+    };
+
+    const calculate = () => {
+      const ownerPay = getNumber("ownerPay");
+      const overhead = getNumber("overhead");
+      const weeks = Math.min(52, getNumber("weeks"));
+      const hours = Math.min(168, getNumber("hours"));
+      const utilization = getNumber("utilization") / 100;
+      const margin = getNumber("margin") / 100;
+
+      const jobHours = getNumber("jobHours");
+      const materials = getNumber("materials");
+      const subcontractors = getNumber("subcontractors");
+      const otherCosts = getNumber("otherCosts");
+
+      const billableHours = weeks * hours * utilization;
+      const annualCost = ownerPay + overhead;
+
+      if (billableHours <= 0) {
+        outputs.errorMessage.hidden = false;
+        outputs.errorMessage.textContent =
+          "Enter working weeks, weekly hours and billable time greater than zero to calculate your rates.";
+        return;
+      }
+
+      if (margin >= 1) {
+        outputs.errorMessage.hidden = false;
+        outputs.errorMessage.textContent =
+          "Your target profit margin must be below 100%.";
+        return;
+      }
+
+      outputs.errorMessage.hidden = true;
+
+      const breakEvenRate = annualCost / billableHours;
+      const hourlyRate = breakEvenRate / (1 - margin);
+      const revenueTarget = annualCost / (1 - margin);
+
+      const jobLabourCost = breakEvenRate * jobHours;
+      const jobCost = jobLabourCost + materials + subcontractors + otherCosts;
+      const jobQuote = jobCost / (1 - margin);
+      const jobProfit = jobQuote - jobCost;
+
+      outputs.hourlyRate.textContent = formatMoney(hourlyRate);
+      outputs.breakEvenRate.textContent = formatMoney(breakEvenRate);
+      outputs.billableHours.textContent =
+        new Intl.NumberFormat("en-US", {
+          maximumFractionDigits: 1,
+        }).format(billableHours);
+
+      outputs.revenueTarget.textContent = formatMoney(revenueTarget);
+      outputs.jobQuote.textContent = formatMoney(jobQuote);
+      outputs.jobCost.textContent = formatMoney(jobCost);
+      outputs.jobProfit.textContent = formatMoney(jobProfit);
+      outputs.jobMargin.textContent = `${(margin * 100).toFixed(0)}%`;
+
+      outputs.utilizationValue.textContent =
+        `${getNumber("utilization").toFixed(0)}%`;
+      outputs.marginValue.textContent =
+        `${getNumber("margin").toFixed(0)}%`;
+    };
+
+    const updateCurrencySymbols = () => {
+      const symbol = currencySymbols[elements.currency.value] || "$";
+      document.querySelectorAll(".currency-symbol").forEach((element) => {
+        element.textContent = symbol;
+      });
+      calculate();
+    };
+
+    ids.forEach((id) => {
+      if (id === "currency") {
+        elements[id].addEventListener("change", updateCurrencySymbols);
+      } else {
+        elements[id].addEventListener("input", calculate);
+      }
+    });
+
+    document.getElementById("resetButton").addEventListener("click", () => {
+      ids.forEach((id) => {
+        elements[id].value = defaults[id];
+      });
+      updateCurrencySymbols();
+    });
+
+    updateCurrencySymbols();
+  }
+
+  document.addEventListener("astro:page-load", initializeCalculator);
+  initializeCalculator();
+</script>
+
