@@ -1,37 +1,182 @@
-
 ---
 import Base from "@/layouts/Base.astro";
 
-const title = "Small Business Tools & Calculators | InkGlobe";
-const description =
-  "Explore free small business calculators, financial tools, insurance resources and business document generators. Estimate costs, compare options and prepare for better business decisions.";
-
 const tools = [
-  { name: "1099 vs. W-2 True Cost Calculator", slug: "1099-vs-w2-true-cost-calculator", category: "Finance", description: "Compare the costs of hiring an independent contractor and employing a W-2 worker.", icon: "users" },
-  { name: "Booth Rental vs. Commission Calculator", slug: "booth-rental-vs-commission-calculator", category: "Finance", description: "Compare booth rental income arrangements with commission-based business models.", icon: "store" },
-  { name: "Business Invoice Factoring Calculator", slug: "business-invoice-factoring-calculator", category: "Finance", description: "Estimate the proceeds and costs of using invoice factoring to access working capital.", icon: "receipt" },
-  { name: "Business Loan Readiness Grader", slug: "business-loan-readiness-grader", category: "Finance", description: "Review your financial records, business information and preparation before approaching lenders.", icon: "landmark" },
-  { name: "Business Valuation & SBA Affordability Calculator", slug: "business-valuation-sba-affordability-calculator", category: "Finance", description: "Explore business valuation estimates and potential acquisition affordability.", icon: "chart" },
-  { name: "Ecommerce Landed Cost & Tariffs Calculator", slug: "ecommerce-landed-cost-calculator", category: "Finance", description: "Estimate import costs, tariffs, landed costs and product margins.", icon: "package" },
-  { name: "Freelancer Pricing Calculator", slug: "freelancer-pricing-calculator", category: "Finance", description: "Estimate the rates needed to cover expenses, income goals and business overhead.", icon: "calculator" },
-  { name: "Independent Contractor Agreement Builder", slug: "independent-contractor-agreement-builder", category: "Finance", description: "Prepare a starting draft of a contractor agreement and project scope of work.", icon: "file-text" },
-  { name: "Invoice & Quote Generator", slug: "invoice-quote-generator", category: "Finance", description: "Prepare clear business invoices and customer quotations.", icon: "file-invoice" },
-  { name: "LLC vs. S-Corp Tax Savings Calculator", slug: "llc-vs-s-corp-tax-savings-calculator", category: "Finance", description: "Explore estimated tax differences between common business structures.", icon: "calculator" },
-  { name: "MCA Debt Stacking Simulator", slug: "mca-debt-stacking-simulator", category: "Finance", description: "Explore how multiple merchant cash advances can affect business cash flow.", icon: "calculator" },
-  { name: "Merchant Statement Audit Calculator", slug: "merchant-statement-audit-calculator", category: "Finance", description: "Review payment processing charges and estimate the cost of merchant services.", icon: "receipt" },
-  { name: "Payroll Burden & Employee Cost Calculator", slug: "payroll-burden-calculator", category: "Finance", description: "Estimate the full annual and hourly cost of employing a worker.", icon: "wallet" },
-  { name: "Profit First Allocation Calculator", slug: "profit-first-allocation-calculator", category: "Finance", description: "Allocate business revenue across profit, owner pay, taxes and operating expenses.", icon: "pie-chart" },
-  { name: "Quarterly Estimated Tax Calculator", slug: "quarterly-estimated-tax-calculator", category: "Finance", description: "Estimate quarterly tax payments and plan ahead for tax obligations.", icon: "calendar" },
-  { name: "Section 179 & Bonus Depreciation Calculator", slug: "section-179-bonus-depreciation-calculator", category: "Finance", description: "Explore potential equipment deduction and depreciation scenarios.", icon: "calculator" },
-  { name: "Service Business Hourly Rate Calculator", slug: "service-business-hourly-rate-calculator", category: "Finance", description: "Calculate an hourly rate that accounts for business expenses and income goals.", icon: "clock" },
-  { name: "Service Business Job Margin Calculator", slug: "service-business-job-margin-calculator", category: "Finance", description: "Estimate job revenue, direct costs and profit margins for service work.", icon: "chart" },
-  { name: "Small Business Cash Flow Runway Calculator", slug: "small-business-cash-flow-runway-calculator", category: "Finance", description: "Estimate how long available cash can support your business expenses.", icon: "activity" },
-  { name: "Commercial Lease NNN Monthly Rent Calculator", slug: "commercial-lease-nnn-true-monthly-rent-calculator", category: "Finance", description: "Estimate the full monthly cost of commercial rent, including NNN expenses.", icon: "building" },
-  { name: "Certificate of Insurance Request Generator", slug: "coi-request-generator", category: "Insurance", description: "Prepare a structured request for a certificate of insurance and relevant endorsements.", icon: "file-check" },
-  { name: "Contract & Lease Insurance Compliance Checker", slug: "contract-lease-insurance-compliance-checker", category: "Insurance", description: "Review common insurance requirements found in business contracts and commercial leases.", icon: "shield" },
-  { name: "Workers' Compensation Premium Audit Calculator", slug: "workers-compensation-premium-audit-calculator", category: "Insurance", description: "Review payroll classifications and estimate factors that can affect workers' compensation premiums.", icon: "shield-check" },
-  { name: "Payroll Software Migration Timeline Generator", slug: "payroll-software-migration-timeline-generator", category: "Software", description: "Prepare a practical transition timeline for moving to a different payroll platform.", icon: "calendar-clock" },
-  { name: "POS Total Cost of Ownership Builder", slug: "pos-total-cost-of-ownership-builder", category: "Software", description: "Compare the ongoing costs of point-of-sale systems, subscriptions and payment services.", icon: "monitor" },
+  {
+    name: "1099 vs. W-2 True Cost Calculator",
+    slug: "1099-vs-w2-true-cost-calculator",
+    category: "Finance",
+    description: "Compare the real cost of hiring an independent contractor with employing a W-2 worker.",
+    icon: "▦"
+  },
+  {
+    name: "Booth Rental vs. Commission Calculator",
+    slug: "booth-rental-vs-commission-calculator",
+    category: "Finance",
+    description: "Compare booth rental income with commission-based arrangements for beauty professionals.",
+    icon: "%"
+  },
+  {
+    name: "Business Invoice Factoring Calculator",
+    slug: "business-invoice-factoring-calculator",
+    category: "Finance",
+    description: "Estimate the cost of invoice factoring and how much cash your business could receive.",
+    icon: "↗"
+  },
+  {
+    name: "Business Loan Readiness Grader",
+    slug: "business-loan-readiness-grader",
+    category: "Finance",
+    description: "Assess key business and financial factors that lenders may consider before approving a loan.",
+    icon: "✓"
+  },
+  {
+    name: "Business Valuation & SBA Affordability Calculator",
+    slug: "business-valuation-sba-affordability-calculator",
+    category: "Finance",
+    description: "Estimate business value and assess whether a potential acquisition may fit your financing capacity.",
+    icon: "$"
+  },
+  {
+    name: "Ecommerce Landed Cost & Tariffs Calculator",
+    slug: "ecommerce-landed-cost-calculator",
+    category: "Finance",
+    description: "Estimate the full cost of importing products, including shipping, duties and tariffs.",
+    icon: "▤"
+  },
+  {
+    name: "Freelancer Pricing Calculator",
+    slug: "freelancer-pricing-calculator",
+    category: "Finance",
+    description: "Calculate a sustainable freelance rate based on expenses, working hours and income goals.",
+    icon: "$"
+  },
+  {
+    name: "Independent Contractor Agreement Builder",
+    slug: "independent-contractor-agreement-builder",
+    category: "Finance",
+    description: "Prepare a basic independent contractor agreement using the details of your working arrangement.",
+    icon: "▧"
+  },
+  {
+    name: "Invoice & Quote Generator",
+    slug: "invoice-quote-generator",
+    category: "Finance",
+    description: "Create a clear business invoice or quote with services, quantities and payment details.",
+    icon: "▤"
+  },
+  {
+    name: "LLC vs. S-Corp Tax Savings Calculator",
+    slug: "llc-vs-s-corp-tax-savings-calculator",
+    category: "Finance",
+    description: "Compare estimated tax outcomes for an LLC and an S corporation using your business figures.",
+    icon: "%"
+  },
+  {
+    name: "MCA Debt Stacking Simulator",
+    slug: "mca-debt-stacking-simulator",
+    category: "Finance",
+    description: "Model how multiple merchant cash advances can affect business cash flow and repayment obligations.",
+    icon: "▥"
+  },
+  {
+    name: "Merchant Statement Audit Calculator",
+    slug: "merchant-statement-audit-calculator",
+    category: "Finance",
+    description: "Review payment processing charges and estimate the effective cost of accepting card payments.",
+    icon: "▦"
+  },
+  {
+    name: "Payroll Burden & Employee Cost Calculator",
+    slug: "payroll-burden-calculator",
+    category: "Finance",
+    description: "Estimate the full cost of an employee, including wages, payroll taxes and benefits.",
+    icon: "$"
+  },
+  {
+    name: "Profit First Allocation Calculator",
+    slug: "profit-first-allocation-calculator",
+    category: "Finance",
+    description: "Allocate business revenue across profit, owner's pay, taxes and operating expenses.",
+    icon: "%"
+  },
+  {
+    name: "Quarterly Estimated Tax Calculator",
+    slug: "quarterly-estimated-tax-calculator",
+    category: "Finance",
+    description: "Estimate quarterly tax payments based on projected business income and tax obligations.",
+    icon: "$"
+  },
+  {
+    name: "Section 179 & Bonus Depreciation Calculator",
+    slug: "section-179-bonus-depreciation-calculator",
+    category: "Finance",
+    description: "Estimate potential first-year deductions for qualifying business equipment purchases.",
+    icon: "▦"
+  },
+  {
+    name: "Service Business Hourly Rate Calculator",
+    slug: "service-business-hourly-rate-calculator",
+    category: "Finance",
+    description: "Work out an hourly rate that accounts for labour, overhead, expenses and desired profit.",
+    icon: "$"
+  },
+  {
+    name: "Service Business Job Margin Calculator",
+    slug: "service-business-job-margin-calculator",
+    category: "Finance",
+    description: "Calculate the gross margin on a service job using labour, materials and other direct costs.",
+    icon: "%"
+  },
+  {
+    name: "Small Business Cash Flow Runway Calculator",
+    slug: "small-business-cash-flow-runway-calculator",
+    category: "Finance",
+    description: "Estimate how long available business cash can cover expenses at your current spending rate.",
+    icon: "↗"
+  },
+  {
+    name: "Commercial Lease NNN Monthly Rent Calculator",
+    slug: "commercial-lease-nnn-true-monthly-rent-calculator",
+    category: "Finance",
+    description: "Estimate the monthly cost of a commercial triple-net lease, including additional charges.",
+    icon: "▤"
+  },
+  {
+    name: "Certificate of Insurance Request Generator",
+    slug: "coi-request-generator",
+    category: "Insurance",
+    description: "Prepare a certificate of insurance request with the relevant holder and coverage details.",
+    icon: "▧"
+  },
+  {
+    name: "Contract & Lease Insurance Compliance Checker",
+    slug: "contract-lease-insurance-compliance-checker",
+    category: "Insurance",
+    description: "Review common insurance requirements in business contracts and commercial leases.",
+    icon: "✓"
+  },
+  {
+    name: "Workers' Compensation Premium Audit Calculator",
+    slug: "workers-compensation-premium-audit-calculator",
+    category: "Insurance",
+    description: "Estimate workers' compensation premium adjustments using payroll and classification details.",
+    icon: "%"
+  },
+  {
+    name: "Payroll Software Migration Timeline Generator",
+    slug: "payroll-software-migration-timeline-generator",
+    category: "Software",
+    description: "Build a practical timeline for moving payroll data and processes to a new platform.",
+    icon: "↗"
+  },
+  {
+    name: "POS Total Cost of Ownership Builder",
+    slug: "pos-total-cost-of-ownership-builder",
+    category: "Software",
+    description: "Compare the full cost of a point-of-sale system, including hardware, software and processing fees.",
+    icon: "$"
+  }
 ];
 
 const categories = ["All Tools", "Finance", "Insurance", "Software"];
@@ -39,588 +184,512 @@ const categories = ["All Tools", "Finance", "Insurance", "Software"];
 const itemListSchema = {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  name: "InkGlobe Small Business Tools",
-  description,
-  numberOfItems: tools.length,
-  itemListElement: tools.map((tool, index) => ({
+  "name": "Small Business Tools",
+  "itemListElement": tools.map((tool, index) => ({
     "@type": "ListItem",
-    position: index + 1,
-    name: tool.name,
-    url: `https://www.inkglobe.com/tools/${tool.slug}/`,
-  })),
-};
-
-const iconSymbols = {
-  users: "♧",
-  store: "▤",
-  receipt: "▧",
-  landmark: "⌂",
-  chart: "▥",
-  package: "▣",
-  calculator: "▦",
-  "file-text": "▤",
-  "file-invoice": "▧",
-  wallet: "▣",
-  "pie-chart": "◉",
-  calendar: "▦",
-  clock: "◷",
-  activity: "⌁",
-  building: "▥",
-  "file-check": "✓",
-  shield: "⬡",
-  "shield-check": "✓",
-  "calendar-clock": "◷",
-  monitor: "▣",
+    "position": index + 1,
+    "name": tool.name,
+    "url": `https://www.inkglobe.com/tools/${tool.slug}/`
+  }))
 };
 ---
 
-<Base
-  title={title}
-  meta_title={title}
-  description={description}
-  canonical="https://www.inkglobe.com/tools/"
->
-  <script
-    type="application/ld+json"
-    set:html={JSON.stringify(itemListSchema)}
-  />
+<Base title="Small Business Tools | InkGlobe">
+  <Fragment slot="head">
+    <script type="application/ld+json" set:html={JSON.stringify(itemListSchema)} />
+  </Fragment>
 
   <main class="tools-page">
     <section class="tools-hero">
-      <div class="hero-content">
-        <p class="eyebrow">INKGLOBE BUSINESS RESOURCES</p>
+      <div class="tools-container">
+        <p class="hero-eyebrow">INKGLOBE TOOLS</p>
         <h1>Practical Tools for Small Businesses</h1>
         <p class="hero-description">
-          Free business calculators, financial tools and practical generators
-          designed to help small-business owners understand costs, prepare
-          documents and make informed decisions.
+          Use practical calculators, generators and checkers to make more informed business decisions.
         </p>
       </div>
     </section>
 
-    <section class="directory" id="tool-directory">
-      <div class="directory-heading">
-        <div>
-          <p class="eyebrow">THE INK GLOBE TOOLKIT</p>
-          <h2>Find the right tool for your business</h2>
-          <p>Browse by category or search for a specific business need.</p>
-        </div>
-      </div>
-
-      <div class="tool-controls">
-        <label class="search-box">
-          <span class="sr-only">Search business tools</span>
-          <svg viewBox="0 0 24 24" aria-hidden="true">
-            <circle cx="10.8" cy="10.8" r="6.8"></circle>
-            <path d="m16 16 5 5"></path>
-          </svg>
-          <input
-            id="tool-search"
-            type="search"
-            placeholder="Search calculators, generators and tools..."
-            autocomplete="off"
-          />
-        </label>
-
-        <div class="category-filters" aria-label="Filter tools by category">
-          {categories.map((category, index) => (
-            <button
-              type="button"
-              class:list={["filter-button", { active: index === 0 }]}
-              data-category={category}
-              aria-pressed={index === 0 ? "true" : "false"}
-            >
-              {category}
-            </button>
-          ))}
-        </div>
-      </div>
-
-      <p class="result-count" id="result-count" aria-live="polite">
-        Showing {tools.length} tools
-      </p>
-
-      {categories.slice(1).map((category) => (
-        <section class="category-section" data-category-section={category}>
-          <div class="category-heading">
-            <h2>{category}</h2>
-            <span>
-              {tools.filter((tool) => tool.category === category).length} tools
-            </span>
+    <section class="tools-section">
+      <div class="tools-container">
+        <div class="tools-heading">
+          <div>
+            <h2>Explore Our Tools</h2>
+            <p>Find a practical tool for your business needs.</p>
           </div>
+          <span class="tools-total">{tools.length} tools</span>
+        </div>
 
-          <div class="tool-grid">
-            {tools.filter((tool) => tool.category === category).map((tool) => (
-              <article
-                class="tool-card"
-                data-tool-card
-                data-tool-name={tool.name.toLowerCase()}
-                data-tool-description={tool.description.toLowerCase()}
-                data-tool-category={tool.category}
+        <div class="tools-controls">
+          <label class="search-box">
+            <span aria-hidden="true">⌕</span>
+            <input
+              id="tool-search"
+              type="search"
+              placeholder="Search tools..."
+              aria-label="Search tools"
+            />
+          </label>
+
+          <div class="category-filters" aria-label="Filter tools by category">
+            {categories.map((category) => (
+              <button
+                class:list={["category-filter", { active: category === "All Tools" }]}
+                type="button"
+                data-category={category}
+                aria-pressed={category === "All Tools" ? "true" : "false"}
               >
-                <a
-                  href={`/tools/${tool.slug}/`}
-                  class="tool-card-link"
-                  aria-label={`Use ${tool.name}`}
-                >
-                  <span class="tool-icon" aria-hidden="true">
-                    {iconSymbols[tool.icon]}
-                  </span>
-                  <span class="card-category">{tool.category}</span>
-                  <h3>{tool.name}</h3>
-                  <p>{tool.description}</p>
-                  <span class="use-link">
-                    Use this tool <span aria-hidden="true">→</span>
-                  </span>
-                </a>
-              </article>
+                {category}
+              </button>
             ))}
           </div>
-        </section>
-      ))}
+        </div>
 
-      <section class="no-results" id="no-results" hidden>
-        <h2>No matching tools found</h2>
-        <p>Try another search term or select a different category.</p>
-      </section>
+        <p class="results-count" id="results-count" aria-live="polite">
+          Showing {tools.length} tools
+        </p>
+
+        <div class="tools-grid" id="tools-grid">
+          {tools.map((tool) => (
+            <article
+              class="tool-card"
+              data-category={tool.category}
+              data-search={`${tool.name} ${tool.category} ${tool.description}`.toLowerCase()}
+            >
+              <div class="tool-card-top">
+                <span class="tool-icon" aria-hidden="true">{tool.icon}</span>
+                <span class="tool-category">{tool.category}</span>
+              </div>
+
+              <h3>{tool.name}</h3>
+              <p>{tool.description}</p>
+
+              <a href={`/tools/${tool.slug}/`} class="tool-link">
+                Open tool <span aria-hidden="true">→</span>
+              </a>
+            </article>
+          ))}
+        </div>
+
+        <div class="no-results" id="no-results" hidden>
+          <h3>No tools found</h3>
+          <p>Try another search term or select a different category.</p>
+        </div>
+      </div>
     </section>
 
     <section class="tools-bottom">
-      <p class="eyebrow">MADE FOR SMALL BUSINESSES</p>
-      <h2>Make more informed business decisions</h2>
-      <p>
-        Use the InkGlobe toolkit alongside our finance, insurance and software
-        guides to research business costs, understand your options and prepare
-        for your next decision.
-      </p>
-      <a href="/categories/finance/">Explore our business finance guides →</a>
+      <div class="tools-container">
+        <h2>Make more informed business decisions</h2>
+        <p>
+          Explore practical guidance and resources designed to help small businesses manage their finances,
+          insurance and software decisions.
+        </p>
+        <a href="/categories/finance/" class="tools-bottom-link">
+          Explore business finance guides <span aria-hidden="true">→</span>
+        </a>
+      </div>
     </section>
   </main>
 </Base>
 
 <style>
-  .tools-page {
-    color: #202938;
-    padding-bottom: 60px;
+  :global(body) {
+    --inkglobe-green: #245B35;
+    --inkglobe-green-hover: #245B35;
   }
 
-  /* Green hero with subtle grid and decorative accents */
+  .tools-page {
+    color: #172033;
+    background: #FFFFFF;
+  }
+
+  .tools-container {
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 0 28px;
+  }
+
+  /* One solid deep green. No gradients or colour transitions. */
   .tools-hero {
-    position: relative;
-    isolation: isolate;
-    overflow: hidden;
-    padding: 48px 24px 46px;
-    background-color: #EAF8D5;
-    background-image:
-      radial-gradient(circle at 12% 25%, rgb(139 207 53 / 22%) 0 3px, transparent 4px),
-      radial-gradient(circle at 88% 70%, rgb(139 207 53 / 20%) 0 4px, transparent 5px),
-      linear-gradient(rgb(93 174 40 / 10%) 1px, transparent 1px),
-      linear-gradient(90deg, rgb(93 174 40 / 10%) 1px, transparent 1px),
-      linear-gradient(115deg, #F3FBDD 0%, #E2F5C9 55%, #C9ED9E 100%);
-    background-size: auto, auto, 30px 30px, 30px 30px, 100% 100%;
-    border-bottom: 1px solid #C5E5A5;
+    padding: 46px 0;
+    background: #245B35;
     text-align: center;
   }
 
-  .hero-content {
-    max-width: 800px;
-    margin: 0 auto;
-  }
-
-  .eyebrow {
-    color: #278B36;
+  .hero-eyebrow {
+    margin: 0 0 12px;
+    color: #FFFFFF;
     font-size: 12px;
     font-weight: 800;
-    letter-spacing: 1.6px;
-    margin-bottom: 14px;
+    letter-spacing: 2px;
   }
 
   .tools-hero h1 {
-    color: #111111;
-    font-size: clamp(34px, 5vw, 54px);
+    max-width: 800px;
+    margin: 0 auto;
+    color: #FFFFFF;
+    font-size: clamp(29px, 4vw, 42px);
     font-weight: 800;
-    line-height: 1.12;
-    letter-spacing: -1.5px;
-    margin: 0 auto 18px;
+    line-height: 1.2;
+    letter-spacing: -0.8px;
   }
 
   .hero-description {
-    max-width: 690px;
-    margin: 0 auto;
-    color: #465346;
-    font-size: 17px;
-    line-height: 1.8;
-  }
-
-  .directory {
-    max-width: 1180px;
-    padding: 58px 24px;
-    margin: 0 auto;
-  }
-
-  .directory-heading {
-    margin-bottom: 25px;
-  }
-
-  .directory-heading h2,
-  .tools-bottom h2 {
-    color: #202938;
-    font-size: clamp(25px, 3vw, 34px);
-    line-height: 1.2;
-    font-weight: 800;
-    margin-bottom: 10px;
-  }
-
-  .directory-heading p:not(.eyebrow) {
-    color: #687268;
+    max-width: 650px;
+    margin: 14px auto 0;
+    color: #FFFFFF;
+    font-size: 16px;
     line-height: 1.7;
   }
 
-  .tool-controls {
-    display: grid;
-    gap: 18px;
-    margin: 28px 0 18px;
+  .tools-section {
+    padding: 52px 0 64px;
+    background: #FFFFFF;
+  }
+
+  .tools-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 28px;
+  }
+
+  .tools-heading h2 {
+    margin: 0 0 7px;
+    color: #172033;
+    font-size: 28px;
+    font-weight: 800;
+  }
+
+  .tools-heading p {
+    margin: 0;
+    color: #667085;
+    font-size: 15px;
+  }
+
+  .tools-total {
+    flex-shrink: 0;
+    padding: 7px 13px;
+    border: 1px solid #245B35;
+    border-radius: 20px;
+    color: #245B35;
+    font-size: 13px;
+    font-weight: 700;
+  }
+
+  .tools-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 20px;
   }
 
   .search-box {
     display: flex;
     align-items: center;
-    gap: 12px;
-    max-width: 650px;
-    padding: 0 15px;
-    border: 1px solid #D8E7CF;
+    gap: 10px;
+    width: min(100%, 340px);
+    min-height: 46px;
+    padding: 0 14px;
+    border: 1px solid #D7DCE2;
     border-radius: 8px;
     background: #FFFFFF;
-    transition: border-color .2s ease, box-shadow .2s ease;
   }
 
-  .search-box:focus-within {
-    border-color: #78C83D;
-    box-shadow: 0 0 0 3px rgb(139 207 53 / 17%);
-  }
-
-  .search-box svg {
-    width: 20px;
-    height: 20px;
-    fill: none;
-    stroke: #278B36;
-    stroke-width: 1.8;
-    flex: 0 0 auto;
+  .search-box span {
+    color: #245B35;
+    font-size: 23px;
+    line-height: 1;
   }
 
   .search-box input {
     width: 100%;
-    min-height: 49px;
     border: 0;
-    outline: none;
+    outline: 0;
     background: transparent;
-    color: #202938;
+    color: #172033;
     font: inherit;
+    font-size: 14px;
+  }
+
+  .search-box:focus-within {
+    border-color: #245B35;
+    outline: 2px solid #245B35;
+    outline-offset: 1px;
   }
 
   .category-filters {
     display: flex;
     flex-wrap: wrap;
-    gap: 9px;
+    gap: 8px;
   }
 
-  .filter-button {
-    padding: 9px 17px;
-    border: 1px solid #D8E7CF;
-    border-radius: 30px;
+  .category-filter {
+    padding: 9px 15px;
+    border: 1px solid #D7DCE2;
+    border-radius: 7px;
     background: #FFFFFF;
-    color: #263329;
-    font-size: 14px;
-    font-weight: 650;
+    color: #344054;
     cursor: pointer;
-    transition: background .2s ease, border-color .2s ease, color .2s ease;
+    font: inherit;
+    font-size: 13px;
+    font-weight: 700;
+    transition: none;
   }
 
-  .filter-button:hover,
-  .filter-button.active {
-    background: #278B36;
-    border-color: #278B36;
+  .category-filter:hover,
+  .category-filter.active {
+    border-color: #245B35;
+    background: #245B35;
     color: #FFFFFF;
   }
 
-  .result-count {
-    margin: 20px 0 28px;
-    color: #687268;
+  .results-count {
+    margin: 0 0 18px;
+    color: #667085;
     font-size: 13px;
   }
 
-  .category-section {
-    margin-top: 42px;
-  }
-
-  .category-heading {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 15px;
-    margin-bottom: 18px;
-    padding-bottom: 12px;
-    border-bottom: 1px solid #DCEBCF;
-  }
-
-  .category-heading h2 {
-    color: #202938;
-    font-size: 24px;
-    font-weight: 800;
-    margin: 0;
-  }
-
-  .category-heading span {
-    color: #687268;
-    font-size: 13px;
-  }
-
-  .tool-grid {
+  .tools-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 17px;
+    gap: 20px;
   }
 
   .tool-card {
-    min-width: 0;
-    border: 1px solid #DCEBCF;
+    display: flex;
+    flex-direction: column;
+    min-height: 238px;
+    padding: 22px;
+    border: 1px solid #D7DCE2;
     border-radius: 10px;
     background: #FFFFFF;
-    box-shadow: 0 3px 12px rgb(39 91 35 / 4%);
-    transition: border-color .2s ease, box-shadow .2s ease, transform .2s ease;
   }
 
-  .tool-card:hover {
-    border-color: #78C83D;
-    box-shadow: 0 9px 24px rgb(39 91 35 / 11%);
-    transform: translateY(-4px);
-  }
-
-  .tool-card-link {
+  .tool-card-top {
     display: flex;
-    height: 100%;
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 21px;
-    color: #202938;
-    text-decoration: none;
-  }
-
-  .tool-card-link:hover {
-    color: #202938;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 17px;
   }
 
   .tool-icon {
-    display: grid;
-    width: 45px;
-    height: 45px;
-    place-items: center;
-    margin-bottom: 15px;
-    border-radius: 10px;
-    background: #EAF8D5;
-    border: 1px solid #D2EAB9;
-    color: #278B36;
-    font-size: 23px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 43px;
+    height: 43px;
+    border-radius: 8px;
+    background: #245B35;
+    color: #FFFFFF;
+    font-size: 22px;
     font-weight: 800;
-    transition: background .2s ease, color .2s ease;
   }
 
-  .tool-card:hover .tool-icon {
-    background: #8BCF35;
-    color: #102B16;
-  }
-
-  .card-category {
-    margin-bottom: 8px;
-    color: #278B36;
-    font-size: 11px;
+  .tool-category {
+    color: #245B35;
+    font-size: 12px;
     font-weight: 800;
-    letter-spacing: .8px;
-    text-transform: uppercase;
   }
 
   .tool-card h3 {
-    color: #202938;
     margin: 0 0 9px;
+    color: #172033;
     font-size: 17px;
-    font-weight: 750;
+    font-weight: 800;
     line-height: 1.4;
   }
 
   .tool-card p {
-    margin: 0 0 18px;
-    color: #687268;
-    font-size: 13px;
-    line-height: 1.7;
+    margin: 0 0 20px;
+    color: #667085;
+    font-size: 14px;
+    line-height: 1.65;
   }
 
-  .use-link {
+  .tool-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
     margin-top: auto;
-    color: #278B36;
-    font-size: 13px;
+    color: #245B35;
+    font-size: 14px;
     font-weight: 800;
+    text-decoration: none;
+  }
+
+  .tool-link:hover {
+    color: #245B35;
+    text-decoration: underline;
   }
 
   .no-results {
     padding: 40px 20px;
-    text-align: center;
-    border: 1px solid #DCEBCF;
-    border-radius: 9px;
-  }
-
-  .no-results[hidden],
-  .tool-card[hidden],
-  .category-section[hidden] {
-    display: none !important;
-  }
-
-  .no-results h2 {
-    color: #202938;
-  }
-
-  .no-results p {
-    color: #687268;
-  }
-
-  .tools-bottom {
-    max-width: 900px;
-    padding: 45px 25px;
-    margin: 0 auto;
-    background: linear-gradient(120deg, #F0F9E3, #DDF1C9);
-    border: 1px solid #D2EAB9;
+    border: 1px solid #D7DCE2;
     border-radius: 10px;
     text-align: center;
   }
 
+  .no-results h3 {
+    margin: 0 0 8px;
+    color: #172033;
+  }
+
+  .no-results p {
+    margin: 0;
+    color: #667085;
+  }
+
+  .tools-bottom {
+    padding: 48px 0;
+    background: #245B35;
+    text-align: center;
+  }
+
   .tools-bottom h2 {
-    color: #202938;
+    margin: 0 0 12px;
+    color: #FFFFFF;
+    font-size: clamp(23px, 3vw, 30px);
+    font-weight: 800;
   }
 
-  .tools-bottom > p:not(.eyebrow) {
+  .tools-bottom p {
     max-width: 700px;
-    margin: 12px auto 20px;
-    color: #566354;
-    line-height: 1.8;
+    margin: 0 auto 20px;
+    color: #FFFFFF;
+    font-size: 15px;
+    line-height: 1.7;
   }
 
-  .tools-bottom a {
-    color: #278B36;
-    font-weight: 750;
-    text-decoration: none;
-  }
-
-  .tools-bottom a:hover {
-    color: #176B2A;
+  .tools-bottom-link {
+    display: inline-block;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 800;
     text-decoration: underline;
+    text-underline-offset: 4px;
   }
 
-  .sr-only {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    padding: 0;
-    margin: -1px;
-    overflow: hidden;
-    clip: rect(0, 0, 0, 0);
-    white-space: nowrap;
-    border: 0;
-  }
-
-  @media (max-width: 850px) {
-    .tool-grid {
+  @media (max-width: 900px) {
+    .tools-grid {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
+
+    .tools-controls {
+      align-items: flex-start;
+      flex-direction: column;
+    }
   }
 
-  @media (max-width: 560px) {
+  @media (max-width: 600px) {
+    .tools-container {
+      padding: 0 20px;
+    }
+
     .tools-hero {
-      padding: 38px 19px;
+      padding: 34px 0;
     }
 
-    .directory {
-      padding: 42px 18px;
+    .tools-section {
+      padding: 36px 0 44px;
     }
 
-    .tool-grid {
+    .tools-heading {
+      align-items: flex-start;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .tools-heading h2 {
+      font-size: 24px;
+    }
+
+    .search-box {
+      width: 100%;
+    }
+
+    .tools-grid {
       grid-template-columns: 1fr;
+      gap: 14px;
     }
 
-    .tool-card-link {
-      padding: 19px;
+    .tool-card {
+      min-height: 0;
     }
 
     .tools-bottom {
-      margin: 0 18px;
-      padding: 35px 20px;
+      padding: 38px 0;
     }
   }
 </style>
 
 <script>
-  function setupToolsDirectory() {
-    const page = document.querySelector(".tools-page");
-    if (!page || page.dataset.ready === "true") return;
-    page.dataset.ready = "true";
+  const searchInput = document.querySelector<HTMLInputElement>("#tool-search");
+  const filterButtons = Array.from(
+    document.querySelectorAll<HTMLButtonElement>(".category-filter")
+  );
+  const toolCards = Array.from(
+    document.querySelectorAll<HTMLElement>(".tool-card")
+  );
+  const resultsCount = document.querySelector<HTMLElement>("#results-count");
+  const noResults = document.querySelector<HTMLElement>("#no-results");
+  const toolsGrid = document.querySelector<HTMLElement>("#tools-grid");
 
-    const search = page.querySelector("#tool-search");
-    const buttons = [...page.querySelectorAll("[data-category]")];
-    const cards = [...page.querySelectorAll("[data-tool-card]")];
-    const sections = [...page.querySelectorAll("[data-category-section]")];
-    const count = page.querySelector("#result-count");
-    const empty = page.querySelector("#no-results");
+  let activeCategory = "All Tools";
 
-    let selectedCategory = "All Tools";
+  function filterTools() {
+    const searchTerm = searchInput?.value.trim().toLowerCase() ?? "";
+    let visibleCount = 0;
 
-    function filterTools() {
-      const query = search.value.trim().toLowerCase();
-      let visible = 0;
+    toolCards.forEach((card) => {
+      const category = card.dataset.category ?? "";
+      const searchableText = card.dataset.search ?? "";
 
-      cards.forEach((card) => {
-        const categoryMatch =
-          selectedCategory === "All Tools" ||
-          card.dataset.toolCategory === selectedCategory;
+      const matchesCategory =
+        activeCategory === "All Tools" || category === activeCategory;
 
-        const textMatch =
-          !query ||
-          card.dataset.toolName.includes(query) ||
-          card.dataset.toolDescription.includes(query);
+      const matchesSearch = searchableText.includes(searchTerm);
+      const isVisible = matchesCategory && matchesSearch;
 
-        const show = categoryMatch && textMatch;
-        card.hidden = !show;
+      card.hidden = !isVisible;
 
-        if (show) visible += 1;
-      });
-
-      sections.forEach((section) => {
-        const hasVisibleCard = [
-          ...section.querySelectorAll("[data-tool-card]")
-        ].some((card) => !card.hidden);
-
-        section.hidden = !hasVisibleCard;
-      });
-
-      count.textContent = `Showing ${visible} ${visible === 1 ? "tool" : "tools"}`;
-      empty.hidden = visible !== 0;
-    }
-
-    buttons.forEach((button) => {
-      button.addEventListener("click", () => {
-        selectedCategory = button.dataset.category;
-
-        buttons.forEach((item) => {
-          const active = item === button;
-          item.classList.toggle("active", active);
-          item.setAttribute("aria-pressed", String(active));
-        });
-
-        filterTools();
-      });
+      if (isVisible) {
+        visibleCount += 1;
+      }
     });
 
-    search.addEventListener("input", filterTools);
-    filterTools();
+    if (resultsCount) {
+      resultsCount.textContent = `Showing ${visibleCount} ${visibleCount === 1 ? "tool" : "tools"}`;
+    }
+
+    if (noResults) {
+      noResults.hidden = visibleCount !== 0;
+    }
+
+    if (toolsGrid) {
+      toolsGrid.hidden = visibleCount === 0;
+    }
   }
 
-  setupToolsDirectory();
-  document.addEventListener("astro:page-load", setupToolsDirectory);
+  searchInput?.addEventListener("input", filterTools);
+
+  filterButtons.forEach((button) => {
+    button.addEventListener("click", () => {
+      activeCategory = button.dataset.category ?? "All Tools";
+
+      filterButtons.forEach((filterButton) => {
+        const isActive = filterButton === button;
+        filterButton.classList.toggle("active", isActive);
+        filterButton.setAttribute("aria-pressed", String(isActive));
+      });
+
+      filterTools();
+    });
+  });
 </script>
