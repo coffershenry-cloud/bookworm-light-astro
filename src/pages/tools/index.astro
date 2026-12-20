@@ -294,12 +294,8 @@ const itemListSchema = {
 </Base>
 
 <style>
-  :global(body) {
-    --inkglobe-green: #245B35;
-    --inkglobe-green-hover: #245B35;
-  }
-
   .tools-page {
+    --inkglobe-lemon: #C7F36B;
     color: #172033;
     background: #FFFFFF;
   }
@@ -311,16 +307,16 @@ const itemListSchema = {
     padding: 0 28px;
   }
 
-  /* One solid deep green. No gradients or colour transitions. */
+  /* Solid lemon-green banner */
   .tools-hero {
     padding: 46px 0;
-    background: #245B35;
+    background: #C7F36B;
     text-align: center;
   }
 
   .hero-eyebrow {
     margin: 0 0 12px;
-    color: #FFFFFF;
+    color: #172033;
     font-size: 12px;
     font-weight: 800;
     letter-spacing: 2px;
@@ -329,7 +325,7 @@ const itemListSchema = {
   .tools-hero h1 {
     max-width: 800px;
     margin: 0 auto;
-    color: #FFFFFF;
+    color: #111111;
     font-size: clamp(29px, 4vw, 42px);
     font-weight: 800;
     line-height: 1.2;
@@ -339,7 +335,7 @@ const itemListSchema = {
   .hero-description {
     max-width: 650px;
     margin: 14px auto 0;
-    color: #FFFFFF;
+    color: #172033;
     font-size: 16px;
     line-height: 1.7;
   }
@@ -373,9 +369,10 @@ const itemListSchema = {
   .tools-total {
     flex-shrink: 0;
     padding: 7px 13px;
-    border: 1px solid #245B35;
+    border: 1px solid #C7F36B;
     border-radius: 20px;
-    color: #245B35;
+    background: #C7F36B;
+    color: #172033;
     font-size: 13px;
     font-weight: 700;
   }
@@ -402,7 +399,7 @@ const itemListSchema = {
   }
 
   .search-box span {
-    color: #245B35;
+    color: #172033;
     font-size: 23px;
     line-height: 1;
   }
@@ -418,8 +415,8 @@ const itemListSchema = {
   }
 
   .search-box:focus-within {
-    border-color: #245B35;
-    outline: 2px solid #245B35;
+    border-color: #C7F36B;
+    outline: 2px solid #C7F36B;
     outline-offset: 1px;
   }
 
@@ -439,14 +436,13 @@ const itemListSchema = {
     font: inherit;
     font-size: 13px;
     font-weight: 700;
-    transition: none;
   }
 
   .category-filter:hover,
   .category-filter.active {
-    border-color: #245B35;
-    background: #245B35;
-    color: #FFFFFF;
+    border-color: #C7F36B;
+    background: #C7F36B;
+    color: #172033;
   }
 
   .results-count {
@@ -466,7 +462,7 @@ const itemListSchema = {
     flex-direction: column;
     min-height: 238px;
     padding: 22px;
-    border: 1px solid #D7DCE2;
+    border: 1px solid #E2E5E9;
     border-radius: 10px;
     background: #FFFFFF;
   }
@@ -486,14 +482,14 @@ const itemListSchema = {
     width: 43px;
     height: 43px;
     border-radius: 8px;
-    background: #245B35;
-    color: #FFFFFF;
+    background: #C7F36B;
+    color: #172033;
     font-size: 22px;
     font-weight: 800;
   }
 
   .tool-category {
-    color: #245B35;
+    color: #172033;
     font-size: 12px;
     font-weight: 800;
   }
@@ -518,20 +514,22 @@ const itemListSchema = {
     align-items: center;
     gap: 7px;
     margin-top: auto;
-    color: #245B35;
+    color: #172033;
     font-size: 14px;
     font-weight: 800;
-    text-decoration: none;
+    text-decoration: underline;
+    text-decoration-color: #C7F36B;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 4px;
   }
 
   .tool-link:hover {
-    color: #245B35;
-    text-decoration: underline;
+    color: #172033;
   }
 
   .no-results {
     padding: 40px 20px;
-    border: 1px solid #D7DCE2;
+    border: 1px solid #E2E5E9;
     border-radius: 10px;
     text-align: center;
   }
@@ -548,13 +546,14 @@ const itemListSchema = {
 
   .tools-bottom {
     padding: 48px 0;
-    background: #245B35;
+    background: #FFFFFF;
+    border-top: 1px solid #E2E5E9;
     text-align: center;
   }
 
   .tools-bottom h2 {
     margin: 0 0 12px;
-    color: #FFFFFF;
+    color: #172033;
     font-size: clamp(23px, 3vw, 30px);
     font-weight: 800;
   }
@@ -562,18 +561,25 @@ const itemListSchema = {
   .tools-bottom p {
     max-width: 700px;
     margin: 0 auto 20px;
-    color: #FFFFFF;
+    color: #667085;
     font-size: 15px;
     line-height: 1.7;
   }
 
   .tools-bottom-link {
     display: inline-block;
-    color: #FFFFFF;
+    padding: 10px 16px;
+    border: 1px solid #C7F36B;
+    border-radius: 7px;
+    background: #C7F36B;
+    color: #172033;
     font-size: 14px;
     font-weight: 800;
-    text-decoration: underline;
-    text-underline-offset: 4px;
+    text-decoration: none;
+  }
+
+  .tools-bottom-link:hover {
+    color: #172033;
   }
 
   @media (max-width: 900px) {
@@ -631,12 +637,15 @@ const itemListSchema = {
 
 <script>
   const searchInput = document.querySelector<HTMLInputElement>("#tool-search");
+
   const filterButtons = Array.from(
     document.querySelectorAll<HTMLButtonElement>(".category-filter")
   );
+
   const toolCards = Array.from(
     document.querySelectorAll<HTMLElement>(".tool-card")
   );
+
   const resultsCount = document.querySelector<HTMLElement>("#results-count");
   const noResults = document.querySelector<HTMLElement>("#no-results");
   const toolsGrid = document.querySelector<HTMLElement>("#tools-grid");
@@ -665,7 +674,8 @@ const itemListSchema = {
     });
 
     if (resultsCount) {
-      resultsCount.textContent = `Showing ${visibleCount} ${visibleCount === 1 ? "tool" : "tools"}`;
+      resultsCount.textContent =
+        `Showing ${visibleCount} ${visibleCount === 1 ? "tool" : "tools"}`;
     }
 
     if (noResults) {
@@ -685,6 +695,7 @@ const itemListSchema = {
 
       filterButtons.forEach((filterButton) => {
         const isActive = filterButton === button;
+
         filterButton.classList.toggle("active", isActive);
         filterButton.setAttribute("aria-pressed", String(isActive));
       });
