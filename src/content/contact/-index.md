@@ -1,3 +1,4 @@
+
 ---
 title: "Contact"
 meta_title: "Contact InkGlobe"
@@ -15,3 +16,9 @@ inkglobe.ops@gmail.com
 For direct correspondence with Matthew Rudolph:
 
 matthewrudolph.inkglobe@gmail.com
+
+## Partnership & Business Inquiries
+
+For brand partnerships, sponsorship opportunities, and other business-related inquiries, please contact **Derrick directly, who handles Partner Relations at InkGlobe**.
+
+**Email:** [derrickatcj.inc@gmail.com](mailto:derrickatcj.inc@gmail.com)
