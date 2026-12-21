@@ -3,6 +3,7 @@ media:
     label: Images
     input: public/images
     output: /images
+    categories: [image]
     extensions: [jpg, jpeg, png, webp, avif, gif, svg]
     rename: safe
 
@@ -11,58 +12,43 @@ content:
     label: Articles
     type: collection
     path: src/content/posts
-    filename: "{primary}.md"
+    filename:
+      template: "{primary}.md"
+      field: create
     view:
-      fields: [title, date, categories, industries, draft]
+      fields: [title, date, categories, draft]
       primary: title
       sort: [date]
       default:
         sort: date
         order: desc
+
     fields:
       - name: title
         label: Article title
         type: string
         required: true
-
       - name: meta_title
         label: SEO title
         type: string
-
       - name: description
         label: Meta description
         type: text
-
       - name: date
         label: Publication date
         type: date
-
       - name: image
         label: Featured image
         type: image
         options:
           media: images
           path: posts
-
       - name: categories
         label: Categories
         type: select
-        list: true
         options:
-          values:
-            - value: Finance
-              label: Finance
-            - value: Insurance
-              label: Insurance
-            - value: Software
-              label: Software
-
-      - name: industries
-        label: Industries
-        type: string
-        list: true
-        description: "Enter one or more business industries. You can type new industries freely."
-
+          multiple: true
+          values: [Finance, Insurance, Software]
       - name: authors
         label: Authors
         type: reference
@@ -71,16 +57,13 @@ content:
           multiple: true
           value: "{primary}"
           label: "{primary}"
-
       - name: tags
         label: Tags
         type: string
         list: true
-
       - name: draft
         label: Draft
         type: boolean
-
       - name: body
         label: Article HTML
         type: rich-text
@@ -89,7 +72,7 @@ content:
           switcher: true
           media: images
           path: posts
-          rename: safe
+          rename: random
 
   - name: authors
     label: Authors
@@ -104,22 +87,18 @@ content:
         label: Author name
         type: string
         required: true
-
       - name: meta_title
         label: SEO title
         type: string
-
       - name: image
         label: Author image
         type: image
         options:
           media: images
           path: authors
-
       - name: description
         label: Author description
         type: text
-
       - name: social
         label: Social links
         type: object
