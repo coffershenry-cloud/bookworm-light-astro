@@ -1,7 +1,16 @@
 
+
 import redirects from "./blogger-redirects.json";
 
 const CANONICAL_ORIGIN = "https://www.inkglobe.com";
+
+const ARTICLE_SLUG_REDIRECTS = {
+  "/blog/4-best-business-automation-software-for":
+    "/blog/best-business-automation-software-small-businesses-2027/",
+
+  "/blog/4-best-business-automation-software-for/":
+    "/blog/best-business-automation-software-small-businesses-2027/",
+};
 
 export default {
   async fetch(request, env) {
@@ -20,6 +29,20 @@ export default {
           "Cache-Control": "public, max-age=86400",
         },
       });
+    }
+
+    // Permanently redirect the old truncated automation article URL.
+    const correctedArticlePath = ARTICLE_SLUG_REDIRECTS[pathname];
+
+    if (correctedArticlePath) {
+      const target = new URL(
+        correctedArticlePath,
+        CANONICAL_ORIGIN,
+      );
+
+      target.search = url.search;
+
+      return Response.redirect(target.toString(), 301);
     }
 
     // Redirect mapped Blogger URLs to their current article URLs.
@@ -46,7 +69,10 @@ export default {
     }
 
     // Normalize domain, protocol and article trailing slashes.
-    const target = new URL(url.pathname + url.search, CANONICAL_ORIGIN);
+    const target = new URL(
+      url.pathname + url.search,
+      CANONICAL_ORIGIN,
+    );
 
     if (target.pathname === "/blog") {
       target.pathname = "/blog/";
@@ -69,4 +95,3 @@ export default {
     return env.ASSETS.fetch(request);
   },
 };
-
