@@ -1,5 +1,4 @@
 
-
 import redirects from "./blogger-redirects.json";
 
 const CANONICAL_ORIGIN = "https://www.inkglobe.com";
