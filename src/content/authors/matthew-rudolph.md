@@ -2,6 +2,7 @@
 ---
 title: "Matthew Rudolph"
 meta_title: "Matthew Rudolph | Software Editor at InkGlobe"
+image: /images/matthew-rudolph.jpeg
 description: "Matthew Rudolph is InkGlobe's Software Editor, covering business software, digital tools and technology solutions for small businesses."
 role: "Software Editor"
 categories:
