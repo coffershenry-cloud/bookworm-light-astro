@@ -1,4 +1,5 @@
 
+
 name: Assign published article authors
 
 on:
@@ -32,7 +33,7 @@ jobs:
           import yaml
 
           AUTHOR_BY_CATEGORY = {
-              "finance": "Monica Stevens",
+              "finance": "Anthony Davidson",
               "insurance": "Kate M. Osborne",
               "software": "Matthew Rudolph",
           }
@@ -45,7 +46,6 @@ jobs:
           posts_dir = Path("src/content/posts")
 
           for path in sorted(posts_dir.rglob("*")):
-
               if path.suffix.lower() not in {".md", ".mdx"}:
                   continue
 
@@ -58,26 +58,21 @@ jobs:
               )
 
               if not match:
-                  review.append(
-                      (str(path), "Missing frontmatter")
-                  )
+                  review.append((str(path), "Missing frontmatter"))
                   continue
 
               try:
                   data = yaml.safe_load(match.group(1)) or {}
               except yaml.YAMLError as error:
-                  review.append(
-                      (str(path), f"Invalid frontmatter: {error}")
-                  )
+                  review.append((str(path), f"Invalid frontmatter: {error}"))
                   continue
 
-              # Never change draft authors.
+              # Drafts are deliberately not reassigned.
               if data.get("draft") is True:
                   drafts.append(str(path))
                   continue
 
               categories = data.get("categories") or []
-
               if isinstance(categories, str):
                   categories = [categories]
 
@@ -86,16 +81,11 @@ jobs:
                   for category in categories
               }
 
-              # Finance takes priority if an article has
-              # more than one of the three mapped categories.
+              # Finance has precedence when multiple mapped categories exist.
               selected_author = next(
                   (
                       AUTHOR_BY_CATEGORY[category]
-                      for category in (
-                          "finance",
-                          "insurance",
-                          "software"
-                      )
+                      for category in ("finance", "insurance", "software")
                       if category in categories
                   ),
                   None
@@ -103,19 +93,12 @@ jobs:
 
               if not selected_author:
                   review.append(
-                      (
-                          str(path),
-                          f"No recognised category: {sorted(categories)}"
-                      )
+                      (str(path), f"No recognised category: {sorted(categories)}")
                   )
                   continue
 
               frontmatter = match.group(1)
-
-              replacement = (
-                  "authors:\n"
-                  f"  - {selected_author}"
-              )
+              replacement = "authors:\n  - " + selected_author
 
               if re.search(r"(?m)^authors\s*:", frontmatter):
                   frontmatter = re.sub(
@@ -125,11 +108,7 @@ jobs:
                       count=1
                   )
               else:
-                  frontmatter = (
-                      frontmatter.rstrip()
-                      + "\n"
-                      + replacement
-                  )
+                  frontmatter = frontmatter.rstrip() + "\n" + replacement
 
               result = (
                   original[:match.start(1)]
@@ -139,27 +118,20 @@ jobs:
 
               if result != original:
                   path.write_text(result, encoding="utf-8")
-                  updated.append(
-                      (str(path), selected_author)
-                  )
+                  updated.append((str(path), selected_author))
               else:
                   unchanged.append(str(path))
 
           print("\n========== AUTHOR ASSIGNMENT REPORT ==========")
-
-          print(f"\nUpdated published articles: {len(updated)}")
-
+          print(f"Updated published articles: {len(updated)}")
           for path, author in updated:
               print(f"UPDATED | {author} | {path}")
 
-          print(f"\nAlready correctly assigned: {len(unchanged)}")
+          print(f"Already correctly assigned: {len(unchanged)}")
           print(f"Drafts left unchanged: {len(drafts)}")
-
-          print(f"\nRecords requiring review: {len(review)}")
-
+          print(f"Records requiring review: {len(review)}")
           for path, reason in review:
               print(f"REVIEW | {path} | {reason}")
-
           print("\n========== END REPORT ==========")
           PY
 
@@ -168,8 +140,7 @@ jobs:
           set -euo pipefail
 
           git config user.name "github-actions[bot]"
-          git config user.email \
-            "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
           git add src/content/posts
 
@@ -179,6 +150,4 @@ jobs:
           fi
 
           git commit -m "Assign published article authors by category"
-
           git push
-
