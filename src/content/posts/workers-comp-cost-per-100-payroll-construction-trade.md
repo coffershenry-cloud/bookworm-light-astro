@@ -53,7 +53,7 @@ draft: true
 </tbody>
 </table>
 <p>Notice how changing the risk classification affects premium even when payroll is identical. A contractor should not choose a classification based on the most favorable row. The insurer must determine the correct class for the operations under the applicable state rules. NCCI's <a href="https://ncci.com/articles/documents/uw_abc_exp_rating.pdf">experience rating guidance and examples</a> illustrate the mechanics of class rates and the experience rating worksheet, while the relevant state rating authority may follow different rules.</p>
-<img src="/images/posts/120-3-workers-comp-cost-per-100-payroll-construction-trade-3.jpg" alt="Financial paperwork with a calculator" loading="lazy"><h2>Calculate a mixed-trade payroll example</h2>
+<img src="/images/posts/120-3-workers-comp-cost-per-100-payroll-construction-trade-3-landscape.jpg" alt="Financial paperwork with a calculator" loading="lazy"><h2>Calculate a mixed-trade payroll example</h2>
 <p>Assume an eligible remodeling contractor has $80,000 of independently classified clerical payroll, $250,000 of carpentry payroll and $100,000 of electrical payroll. Use hypothetical rates of $0.25, $5 and $3.10 per $100 respectively.</p>
 <table>
 <thead><tr>
