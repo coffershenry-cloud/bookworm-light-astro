@@ -21,7 +21,7 @@ draft: true
 <h2>Progressive Commercial: garage and vehicle exposure</h2>
 <p><a href="https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/">Progressive Commercial's garage insurance</a> describes coverage for businesses that store, work on or move vehicles belonging to customers. Ask for a quote specifically covering each vehicle-use activity, including test drives, pickup and delivery if performed. Mobile mechanics should provide the service van details and state whether they perform roadside or home repairs.</p>
 <p>Confirm the actual underwriting insurer and whether separate policies will be coordinated through the agent. A service van collision can leave you unable to reach customers; its physical damage policy may not insure all portable diagnostic tools or equipment inside.</p>
-<img src="/images/posts/097-3-insurance-097-image-3.jpg" alt="Mechanic posing in a dimly lit repair shop with a truck and tools around." loading="lazy"><h2>Match coverage to common incidents</h2>
+<img src="/images/posts/097-3-insurance-097-image-3-landscape.jpg" alt="Mechanic posing in a dimly lit repair shop with a truck and tools around." loading="lazy"><h2>Match coverage to common incidents</h2>
 <table>
 <thead><tr>
 <th>Incident</th>
