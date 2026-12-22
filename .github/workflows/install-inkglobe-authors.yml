@@ -1,0 +1,51 @@
+
+name: Install InkGlobe author package
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  install:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Extract and install author files
+        run: |
+          set -e
+          mkdir -p /tmp/inkglobe-package
+          unzip -q public/images/inkglobe-author-implementation.zip -d /tmp/inkglobe-package
+          ROOT=/tmp/inkglobe-package/inkglobe-author-implementation
+
+          cp "$ROOT/public/images/"*.jpeg public/images/
+          cp "$ROOT/src/content.config.ts" src/content.config.ts
+          cp "$ROOT/src/layouts/components/Authors.astro" src/layouts/components/Authors.astro
+          cp "$ROOT/src/layouts/partials/AuthorSingle.astro" src/layouts/partials/AuthorSingle.astro
+
+          cp "$ROOT/src/content/authors/anthony-davidson.md" src/content/authors/
+          cp "$ROOT/src/content/authors/kate-m-osborne.md" src/content/authors/
+          cp "$ROOT/src/content/authors/monica-stevens.md" src/content/authors/
+
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path("src/content/authors/matthew-rudolph.md")
+          s = p.read_text()
+          if "role:" not in s:
+              s = s.replace(
+                  "social: {}",
+                  "role: Software Editor\ncategories:\n  - Software\nsocial: {}"
+              )
+          p.write_text(s)
+          PY
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/images src/content.config.ts src/layouts src/content/authors
+          git commit -m "Install InkGlobe author profiles"
+          git push
