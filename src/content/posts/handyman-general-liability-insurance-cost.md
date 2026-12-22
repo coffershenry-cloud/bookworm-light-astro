@@ -56,7 +56,7 @@ draft: true
 <li>
 <strong>History:</strong> prior claims, time in business and insurance continuity may change the carriers willing to write the risk.</li>
 </ul>
-<img src="/images/posts/118-3-handyman-general-liability-insurance-cost-3.jpg" alt="Financial records and calculator on a desk" loading="lazy"><h2>Monthly budgeting for a small contractor</h2>
+<img src="/images/posts/118-3-handyman-general-liability-insurance-cost-3-landscape.jpg" alt="Financial records and calculator on a desk" loading="lazy"><h2>Monthly budgeting for a small contractor</h2>
 <p>Use a real quote before committing to contracts. For a hypothetical solo operator, assume a liability quote of $900 annually at a $1 million occurrence limit and $2 million aggregate. The monthly cash budget is $75 before fees; if the business completes 120 paid jobs a year, the liability premium alone represents $7.50 per job. That does not include tools, vehicle, workers&#8217; compensation or other coverage.</p>
 <p>Imagine a second illustrative quote of $720 annually with a higher deductible. The premium saving is $180. If one covered claim requires $500 more out of pocket, the higher deductible can overwhelm the saving that year. The ideal deductible is one the operator can fund without missing rent, wages or equipment purchases. Do not interpret these numbers as quotes from named carriers.</p>
 <h2>What other policies could add to the total cost?</h2>
