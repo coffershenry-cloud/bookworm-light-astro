@@ -1,0 +1,231 @@
+
+import { getCollection } from "astro:content";
+
+interface Props {
+  toolKey: string;
+}
+
+const { toolKey } = Astro.props as Props;
+
+const TOOL_TOPICS: Record<string, string[]> = {
+  "1099-vs-w2-true-cost-calculator": ["1099 vs W-2", "independent contractor", "employee classification", "payroll taxes", "workers compensation", "employee benefits", "hiring costs"],
+  "booth-rental-vs-commission-calculator": ["booth rental", "salon booth rental", "commission pay", "beauty salon", "salon business", "independent stylist"],
+  "business-invoice-factoring-calculator": ["invoice factoring", "accounts receivable financing", "invoice financing", "cash flow", "small business financing"],
+  "business-loan-readiness-grader": ["business loan", "loan readiness", "small business financing", "business credit", "loan application", "credit score"],
+  "business-valuation-sba-affordability-calculator": ["business valuation", "SBA loan", "business acquisition", "business purchase", "small business loan", "debt service"],
+  "coi-request-generator": ["certificate of insurance", "COI", "proof of insurance", "business insurance", "additional insured"],
+  "commercial-lease-nnn-true-monthly-rent-calculator": ["commercial lease", "triple net lease", "NNN lease", "commercial rent", "lease expenses", "operating expenses"],
+  "contract-lease-insurance-compliance-checker": ["certificate of insurance", "insurance requirements", "commercial lease", "contract insurance", "general liability", "workers compensation"],
+  "ecommerce-landed-cost-calculator": ["landed cost", "ecommerce shipping", "import duties", "customs duties", "product cost", "international shipping", "inventory costs"],
+  "freelancer-pricing-calculator": ["freelancer pricing", "freelance rates", "hourly rate", "project pricing", "freelance business", "profit margin"],
+  "independent-contractor-agreement-builder": ["independent contractor agreement", "contractor agreement", "1099 contractor", "freelance contract", "contract terms", "worker classification"],
+  "invoice-quote-generator": ["business invoices", "invoicing", "quotes", "estimates", "payment terms", "invoice template", "small business payments"],
+  "llc-vs-s-corp-tax-savings-calculator": ["LLC", "S-Corp", "S corporation", "business structure", "self-employment tax", "owner salary", "reasonable compensation"],
+  "mca-debt-stacking-simulator": ["merchant cash advance", "MCA", "business debt", "debt stacking", "small business financing", "business loan repayment"],
+  "merchant-statement-audit-calculator": ["merchant statement", "payment processing fees", "credit card processing", "merchant services", "interchange fees", "transaction fees"],
+  "payroll-burden-calculator": ["payroll burden", "employer payroll taxes", "employee costs", "workers compensation", "employee benefits", "payroll expenses"],
+  "payroll-software-migration-timeline-generator": ["payroll software", "payroll migration", "payroll systems", "payroll processing", "payroll compliance", "HR software"],
+  "plumbing-service-call-calculator": ["plumbing business", "plumber pricing", "service call fee", "plumbing costs", "contractor pricing", "plumbing service"],
+  "pos-total-cost-of-ownership-builder": ["POS system", "point of sale", "POS costs", "payment processing", "merchant fees", "transaction fees", "retail POS", "restaurant POS"],
+  "profit-first-allocation-calculator": ["Profit First", "small business cash flow", "business profit", "cash allocation", "business finances", "operating expenses"],
+  "quarterly-estimated-tax-calculator": ["quarterly estimated taxes", "estimated tax payments", "self-employment tax", "small business taxes", "tax deadlines", "IRS estimated tax"],
+  "section-179-bonus-depreciation-calculator": ["Section 179", "bonus depreciation", "business tax deductions", "equipment tax deduction", "depreciation", "business equipment"],
+  "service-business-hourly-rate-calculator": ["service business pricing", "hourly rate", "billable hours", "contractor rates", "service business costs", "profit margin"],
+  "service-business-job-margin-calculator": ["job costing", "job profit margin", "service business pricing", "contractor costs", "job costs", "profit margin"],
+  "small-business-cash-flow-runway-calculator": ["cash flow", "cash runway", "business runway", "working capital", "small business finances", "cash flow forecasting"],
+  "workers-compensation-premium-audit-calculator": ["workers compensation insurance", "workers comp audit", "workers compensation premium", "payroll audit", "workers comp classification", "business insurance"]
+};
+
+const topics = TOOL_TOPICS[toolKey] ?? toolKey.replace(/-/g, " ").split(" ");
+const posts = await getCollection("posts", ({ data }) => data.draft !== true);
+
+const stopWords = new Set([
+  "a", "an", "and", "are", "as", "at", "be", "best", "by", "for", "from",
+  "how", "in", "is", "it", "of", "on", "or", "small", "the", "their", "to",
+  "tool", "using", "vs", "what", "when", "with", "your", "business"
+]);
+
+const normalize = (value: string) =>
+  value.toLowerCase().replace(/&/g, " and ").replace(/[^a-z0-9]+/g, " ").trim();
+
+const words = (value: string) =>
+  normalize(value).split(/\s+/).filter(
+    (word) => word.length > 2 && !stopWords.has(word)
+  );
+
+const topicPhrases = topics.map(normalize).filter(Boolean);
+const topicWords = [...new Set(topicPhrases.flatMap(words))];
+
+function scorePost(post: (typeof posts)[number]) {
+  const title = normalize(post.data.title ?? "");
+  const description = normalize(post.data.description ?? "");
+  const tags = normalize((post.data.tags ?? []).join(" "));
+  const categories = normalize((post.data.categories ?? []).join(" "));
+  const body = normalize(post.body ?? "");
+  const allText = `${title} ${description} ${tags} ${categories} ${body}`;
+
+  let score = 0;
+
+  for (const phrase of topicPhrases) {
+    if (phrase.length < 4) continue;
+
+    if (title.includes(phrase)) score += 18;
+    else if (description.includes(phrase)) score += 10;
+    else if (tags.includes(phrase)) score += 9;
+    else if (body.includes(phrase)) score += 4;
+  }
+
+  for (const word of topicWords) {
+    if (title.includes(word)) score += 6;
+    if (description.includes(word)) score += 4;
+    if (tags.includes(word)) score += 5;
+    if (categories.includes(word)) score += 2;
+    if (body.includes(word)) score += 1;
+  }
+
+  const matchedWords = topicWords.filter((word) => allText.includes(word)).length;
+
+  if (matchedWords < 2 && score < 10) return 0;
+
+  return score;
+}
+
+const recommendations = posts
+  .map((post) => ({ post, score: scorePost(post) }))
+  .filter(({ score }) => score > 0)
+  .sort((a, b) => {
+    if (b.score !== a.score) return b.score - a.score;
+
+    const dateA = a.post.data.date?.getTime() ?? 0;
+    const dateB = b.post.data.date?.getTime() ?? 0;
+
+    return dateB - dateA;
+  })
+  .slice(0, 2)
+  .map(({ post }) => post);
+---
+
+{recommendations.length > 0 && (
+  <section class="related-articles" aria-labelledby={`related-heading-${toolKey}`}>
+    <div class="related-inner">
+      <p class="related-eyebrow">KEEP READING</p>
+      <h2 id={`related-heading-${toolKey}`}>Related Articles</h2>
+      <p class="related-intro">
+        Explore InkGlobe guides that closely match the subject of this tool.
+      </p>
+
+      <div class="related-grid">
+        {recommendations.map((post) => (
+          <article class="related-card">
+            <h3>
+              <a href={`/blog/${post.id}/`}>{post.data.title}</a>
+            </h3>
+
+            {post.data.description && <p>{post.data.description}</p>}
+
+            <a class="related-link" href={`/blog/${post.id}/`}>
+              Read article <span aria-hidden="true">→</span>
+            </a>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+)}
+
+<style>
+  .related-articles {
+    width: 100%;
+    padding: 42px 28px 48px;
+    border-top: 1px solid #e3e9df;
+    background: #f8faf6;
+    color: #17231b;
+    font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  }
+
+  .related-inner {
+    width: min(1184px, 100%);
+    margin: 0 auto;
+  }
+
+  .related-eyebrow {
+    margin: 0 0 8px;
+    color: #527b43;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: .12em;
+  }
+
+  .related-articles h2 {
+    margin: 0 0 7px;
+    color: #263d2b;
+    font-size: clamp(23px, 2.5vw, 29px);
+    font-weight: 800;
+    letter-spacing: -.03em;
+  }
+
+  .related-intro {
+    margin: 0 0 20px;
+    color: #5f6e63;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .related-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .related-card {
+    padding: 20px;
+    border: 1px solid #e3e9df;
+    border-radius: 9px;
+    background: #fff;
+  }
+
+  .related-card h3 {
+    margin: 0 0 9px;
+    font-size: 17px;
+    line-height: 1.4;
+    font-weight: 800;
+  }
+
+  .related-card h3 a {
+    color: #263d2b;
+    text-decoration: none;
+  }
+
+  .related-card h3 a:hover {
+    color: #527b43;
+    text-decoration: underline;
+  }
+
+  .related-card p {
+    margin: 0 0 13px;
+    color: #5f6e63;
+    font-size: 13px;
+    line-height: 1.65;
+  }
+
+  .related-link {
+    color: #426d37;
+    font-size: 13px;
+    font-weight: 800;
+    text-decoration: none;
+  }
+
+  .related-link:hover {
+    text-decoration: underline;
+  }
+
+  @media (max-width: 600px) {
+    .related-articles {
+      padding: 34px 16px 38px;
+    }
+
+    .related-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
