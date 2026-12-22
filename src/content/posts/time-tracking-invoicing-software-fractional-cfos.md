@@ -8,7 +8,7 @@ categories: ["Software"]
 industries: []
 authors: []
 tags: []
-draft: true
+draft: false
 ---
 
 <p>A fractional CFO might spend Monday closing the month for one business, Tuesday reviewing a lender's covenants for another and Thursday preparing a board package for a third. The billable work is mixed with proposals, research and internal administration. A spreadsheet of hours may produce an invoice, but it rarely shows whether fixed-fee client engagements are still economically viable.</p>

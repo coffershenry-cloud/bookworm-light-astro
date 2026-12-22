@@ -8,7 +8,7 @@ categories: ["Finance"]
 industries: []
 authors: []
 tags: []
-draft: true
+draft: false
 ---
 
 <p>A broken walk-in refrigerator or a failed espresso machine can close a restaurant&#8217;s busiest revenue stream before a conventional loan application is reviewed. Speed matters in those situations, but a loan that reaches the account today can still harm the business next month if daily or weekly repayments exceed available cash.</p>

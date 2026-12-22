@@ -8,7 +8,7 @@ categories: ["Finance"]
 industries: []
 authors: []
 tags: []
-draft: true
+draft: false
 ---
 
 <p>High-risk ecommerce merchants often discover that choosing payment software is only one piece of finding a reliable payment processor. Some businesses experience unusually high chargeback rates or require licensing; others sell goods or services that particular processors prohibit outright. Shopify Payments and Authorize.net play different roles in solving this problem, and neither is permission to process restricted or unlawful transactions.</p>

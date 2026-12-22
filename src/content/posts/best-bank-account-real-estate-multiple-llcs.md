@@ -8,7 +8,7 @@ categories: ["Finance"]
 industries: []
 authors: []
 tags: []
-draft: true
+draft: false
 ---
 
 <p>A real estate investor with four rental properties held in different LLCs needs to separate more than income and expenses by property. Each legal entity should maintain records and operate its own accounts consistently with its ownership, contracts and obligations. A dashboard that displays all of the accounts is convenient; it does not turn the companies into one interchangeable pool of money.</p>

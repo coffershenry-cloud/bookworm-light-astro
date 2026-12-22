@@ -8,7 +8,7 @@ categories: ["Finance"]
 industries: []
 authors: []
 tags: []
-draft: true
+draft: false
 ---
 
 <p>A wholesale business can ship $100,000 in goods in a month without receiving $100,000 in cash. Retail customers may buy on net-30 or net-60 terms, return merchandise, dispute shortages, or pay several invoices in one transfer. If the accounting team manually emails reminders and enters payment references, it becomes harder to know how much cash is genuinely collectible.</p>

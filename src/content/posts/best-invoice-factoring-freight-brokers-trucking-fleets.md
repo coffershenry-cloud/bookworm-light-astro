@@ -8,7 +8,7 @@ categories: ["Finance"]
 industries: []
 authors: []
 tags: []
-draft: true
+draft: false
 ---
 
 <p>Freight businesses pay for fuel, drivers, insurance and dispatch before shippers or brokers settle invoices. A carrier that delivers $8,000 worth of freight cannot use that receivable to buy diesel until it is collected or converted into working capital. Brokerages have a similar gap when a shipper pays later than the agreed carrier settlement date.</p>

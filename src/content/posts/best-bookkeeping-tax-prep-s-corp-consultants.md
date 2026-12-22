@@ -8,7 +8,7 @@ categories: ["Finance"]
 industries: []
 authors: []
 tags: []
-draft: true
+draft: false
 ---
 
 <p>Running a one-person consulting business through an S corporation creates an administrative burden that rarely exists for a sole proprietor. Your business needs usable monthly books, a payroll process for the shareholder-employee, a corporate tax return and accurate records of distributions, reimbursements and business expenses. An inexpensive bookkeeping package can still leave an expensive gap if you must separately coordinate those tasks before tax season.</p>

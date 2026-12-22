@@ -8,7 +8,7 @@ categories: ["Software"]
 industries: []
 authors: []
 tags: []
-draft: true
+draft: false
 ---
 
 <p>When an Amazon FBA seller expands from one warehouse to two or three, inventory is no longer a single stock count. Units may be available at Amazon, in an inbound shipment, reserved for an online order, awaiting inspection at a third-party logistics provider (3PL), or held at a domestic or overseas replenishment warehouse. Treating all those units as immediately sellable can cause avoidable stockouts, overselling and expensive transfers.</p>

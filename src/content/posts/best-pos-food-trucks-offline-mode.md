@@ -8,7 +8,7 @@ categories: ["Software"]
 industries: []
 authors: []
 tags: []
-draft: true
+draft: false
 ---
 
 <p>A lunch rush at a festival is not a good time to discover that your food truck cannot take a card payment without Wi-Fi. A mobile food business regularly operates where cellular coverage is inconsistent, hundreds of people overload the local network or a power interruption disconnects a router. The point-of-sale system (POS) must allow staff to keep taking orders, recording sales and accepting supported payments without confusing the kitchen or losing track of what customers owe.</p>

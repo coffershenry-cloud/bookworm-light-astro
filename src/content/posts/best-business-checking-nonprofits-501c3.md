@@ -8,7 +8,7 @@ categories: ["Finance"]
 industries: []
 authors: []
 tags: []
-draft: true
+draft: false
 ---
 
 <p>Charitable organizations often collect revenue in bursts: a fundraising gala, grant installment, year-end donations or a community event. A nonprofit checking account should therefore accommodate unusual deposit patterns without imposing a fee every time balances fall. Administrative convenience matters too, especially when volunteer officers rotate and several people need different account permissions.</p>

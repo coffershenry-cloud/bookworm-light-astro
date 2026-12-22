@@ -8,7 +8,7 @@ categories: ["Finance"]
 industries: []
 authors: []
 tags: []
-draft: true
+draft: false
 ---
 
 <p>A heavy equipment financing decision belongs in the job-cost model, not just the equipment shopping list. An excavator purchased to handle a signed site-work contract can generate revenue over many years. An expensive machine that sits idle between jobs can leave the contractor paying principal, insurance and maintenance without corresponding billing.</p>

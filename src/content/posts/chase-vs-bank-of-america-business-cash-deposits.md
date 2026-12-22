@@ -8,7 +8,7 @@ categories: ["Finance"]
 industries: []
 authors: []
 tags: []
-draft: true
+draft: false
 ---
 
 <p>For a cafe, repair shop or neighborhood retailer, accepting cash is only half the job. Someone must count it, carry it safely to a nearby branch and reconcile deposits against the daily register totals. The wrong business checking account can turn that routine into recurring processing fees and administrative work. Chase Business Complete Checking and Bank of America Business Advantage Fundamentals are the most directly comparable entry-tier accounts from these two banks.</p>
