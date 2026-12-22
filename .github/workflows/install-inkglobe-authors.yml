@@ -1,8 +1,13 @@
 
+
 name: Install InkGlobe author package
 
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - ".github/workflows/install-inkglobe-authors.yml"
+      - "public/images/inkglobe-author-implementation.zip"
 
 permissions:
   contents: write
@@ -14,18 +19,26 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
-      - name: Extract and install author files
+      - name: Verify and extract author package
         run: |
-          set -e
+          set -euo pipefail
+          test -f public/images/inkglobe-author-implementation.zip
           mkdir -p /tmp/inkglobe-package
           unzip -q public/images/inkglobe-author-implementation.zip -d /tmp/inkglobe-package
           ROOT=/tmp/inkglobe-package/inkglobe-author-implementation
 
-          cp "$ROOT/public/images/"*.jpeg public/images/
+          test -f "$ROOT/src/content.config.ts"
+          test -f "$ROOT/src/layouts/components/Authors.astro"
+          test -f "$ROOT/src/layouts/partials/AuthorSingle.astro"
+          test -f "$ROOT/src/content/authors/anthony-davidson.md"
+          test -f "$ROOT/src/content/authors/kate-m-osborne.md"
+          test -f "$ROOT/src/content/authors/monica-stevens.md"
+
+          mkdir -p public/images src/content/authors src/layouts/components src/layouts/partials
+          cp "$ROOT"/public/images/*.jpeg public/images/
           cp "$ROOT/src/content.config.ts" src/content.config.ts
           cp "$ROOT/src/layouts/components/Authors.astro" src/layouts/components/Authors.astro
           cp "$ROOT/src/layouts/partials/AuthorSingle.astro" src/layouts/partials/AuthorSingle.astro
-
           cp "$ROOT/src/content/authors/anthony-davidson.md" src/content/authors/
           cp "$ROOT/src/content/authors/kate-m-osborne.md" src/content/authors/
           cp "$ROOT/src/content/authors/monica-stevens.md" src/content/authors/
@@ -42,10 +55,15 @@ jobs:
           p.write_text(s)
           PY
 
-      - name: Commit changes
+      - name: Commit installed author files
         run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add public/images src/content.config.ts src/layouts src/content/authors
+          if git diff --cached --quiet; then
+            echo "Author package is already installed; no changes to commit."
+            exit 0
+          fi
           git commit -m "Install InkGlobe author profiles"
           git push
