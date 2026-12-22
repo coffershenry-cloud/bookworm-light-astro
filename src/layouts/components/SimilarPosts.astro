@@ -2,6 +2,10 @@
 ---
 import dateFormat from "@/lib/utils/dateFormat";
 import { humanize, slugify } from "@/lib/utils/textConverter";
+import {
+  getPostSlug,
+  getPostTitle,
+} from "@/lib/postQuality";
 import type { CollectionEntry } from "astro:content";
 import { BiCalendarEdit, BiCategoryAlt } from "react-icons/bi";
 
@@ -52,28 +56,30 @@ const recommendedPosts = posts.slice(0, 3);
   {
     recommendedPosts.map((post) => {
       const imageSource = getImageSource(post);
+      const postTitle = getPostTitle(post);
+      const postUrl = `/blog/${getPostSlug(post)}/`;
 
       return (
         <article class="recommended-card">
           {imageSource ? (
             <a
-              href={`/blog/${post.id}/`}
+              href={postUrl}
               class="recommended-image-link"
-              aria-label={`Read ${post.data.title}`}
+              aria-label={`Read ${postTitle}`}
             >
               <img
                 class="recommended-image"
                 src={imageSource}
-                alt={post.data.title}
+                alt={postTitle}
                 loading="lazy"
                 decoding="async"
               />
             </a>
           ) : (
             <a
-              href={`/blog/${post.id}/`}
+              href={postUrl}
               class="recommended-image-placeholder"
-              aria-label={`Read ${post.data.title}`}
+              aria-label={`Read ${postTitle}`}
             >
               <span>InkGlobe</span>
             </a>
@@ -105,8 +111,8 @@ const recommendedPosts = posts.slice(0, 3);
           </div>
 
           <h3 class="recommended-title">
-            <a href={`/blog/${post.id}/`}>
-              {post.data.title}
+            <a href={postUrl}>
+              {postTitle}
             </a>
           </h3>
         </article>
