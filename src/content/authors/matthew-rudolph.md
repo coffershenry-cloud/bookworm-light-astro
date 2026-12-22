@@ -1,15 +1,7 @@
 
----
-title: Matthew Rudolph
-meta_title: Matthew Rudolph | InkGlobe
-image: /images/matthew-rudolph.jpeg
-description: Matthew Rudolph writes about small business finance, insurance and software, drawing on his experience running and managing small businesses.
-role: Software Editor
-categories:
-  - Software
-social: {}
----
 
-I am Matthew Rudolph, an entrepreneur, business owner, and writer at InkGlobe. I run and manage small businesses, including a printing and custom production business supported by a dedicated delivery team. I also operate online businesses and understand the opportunities and challenges that come with building and managing businesses.
+<p>I am Matthew Rudolph, an entrepreneur, business owner, and Software Editor at InkGlobe. I run and manage small businesses, including a printing and custom production business supported by a dedicated delivery team. I also operate online businesses and understand the practical challenges of managing business operations and choosing the right technology.</p>
 
-Through my work at InkGlobe, I share practical insights on business finance, insurance, and software, drawing on my experience as a business owner and my interest in helping other entrepreneurs make informed decisions. I write about the tools, financial decisions, and business solutions that matter to small businesses.
+<p>At InkGlobe, I focus on software and digital tools that help small businesses work more efficiently. My coverage includes accounting software, customer relationship management (CRM), project management, payroll, automation, inventory management and other business technology solutions.</p>
+
+<p>I am particularly interested in how businesses can evaluate software, compare available solutions and choose tools that suit their operational needs, size and budgets.</p>
