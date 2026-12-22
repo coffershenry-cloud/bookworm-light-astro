@@ -1,4 +1,12 @@
 
+---
+title: "Matthew Rudolph"
+meta_title: "Matthew Rudolph | Software Editor at InkGlobe"
+description: "Matthew Rudolph is InkGlobe's Software Editor, covering business software, digital tools and technology solutions for small businesses."
+role: "Software Editor"
+categories:
+  - Software
+---
 
 <p>I am Matthew Rudolph, an entrepreneur, business owner, and Software Editor at InkGlobe. I run and manage small businesses, including a printing and custom production business supported by a dedicated delivery team. I also operate online businesses and understand the practical challenges of managing business operations and choosing the right technology.</p>
 
