@@ -9,7 +9,7 @@ date: 2026-10-21
 categories:
   - Finance
 authors:
-  - Monica Stevens
+  - Anthony Davidson
 tags:
   - Finance
 draft: false

@@ -4,7 +4,7 @@ date: 2026-11-26
 categories:
   - Finance
 authors:
-  - Monica Stevens
+  - Anthony Davidson
 tags:
   - Finance
 draft: false

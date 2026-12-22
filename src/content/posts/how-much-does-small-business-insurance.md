@@ -5,7 +5,7 @@ categories:
   - Insurance
   - Finance
 authors:
-  - Monica Stevens
+  - Anthony Davidson
 tags:
   - Insurance
   - Finance

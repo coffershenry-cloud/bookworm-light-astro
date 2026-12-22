@@ -9,7 +9,7 @@ categories:
   - Software
   - Finance
 authors:
-  - Monica Stevens
+  - Anthony Davidson
 tags:
   - Software
   - Finance
