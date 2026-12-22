@@ -1,3 +1,4 @@
+
 ---
 import Social from "@/components/Social.astro";
 import { markdownify } from "@/lib/utils/textConverter";
@@ -5,33 +6,87 @@ import { Image } from "astro:assets";
 import { render } from "astro:content";
 
 const { author } = Astro.props;
-const { title, image, social, role, categories = [] } = author.data;
+
+const {
+  title,
+  image,
+  social,
+  role,
+  categories = [],
+  description,
+} = author.data;
+
 const { Content } = await render(author);
 ---
 
 <section class="section">
   <div class="container">
-    <div class="mb-4 text-center md:px-24">
-      {
-        image && (
-          <div class="mb-8">
-            <Image
-              src={image}
-              class="mx-auto rounded-lg"
-              height={180}
-              width={180}
-              alt={title}
-            />
-          </div>
-        )
-      }
-      <h1 set:html={markdownify(title)} class="page-heading h2 mb-3" />
-      {role && <p class="mb-3 text-lg font-semibold text-primary">{role}</p>}
-      {categories.length > 0 && (
-        <p class="mb-6 text-sm text-text">{categories.join(" · ")}</p>
-      )}
-      <Social source={social} className="social-icons-simple" />
-      <div class="content">
+    <div class="mx-auto max-w-5xl">
+      <div class="grid grid-cols-1 items-center gap-8 rounded-lg border border-border p-6 md:grid-cols-[220px_1fr] md:gap-12 md:p-10">
+        <div class="text-center">
+          {
+            image && (
+              <Image
+                src={image}
+                alt={title}
+                width={220}
+                height={220}
+                class="mx-auto aspect-square rounded-full object-cover"
+              />
+            )
+          }
+        </div>
+
+        <div>
+          <p class="mb-2 text-sm font-semibold uppercase tracking-wider text-primary">
+            InkGlobe Editorial Team
+          </p>
+
+          <h1
+            set:html={markdownify(title)}
+            class="page-heading h2 mb-3"
+          />
+
+          {
+            role && (
+              <p class="mb-4 text-lg font-semibold text-primary">
+                {role}
+              </p>
+            )
+          }
+
+          {
+            description && (
+              <p class="mb-5 leading-relaxed text-text">
+                {description}
+              </p>
+            )
+          }
+
+          {
+            categories.length > 0 && (
+              <div class="mb-5">
+                <p class="mb-2 text-sm font-semibold text-dark">
+                  Editorial Coverage
+                </p>
+
+                <div class="flex flex-wrap gap-2">
+                  {categories.map((category: string) => (
+                    <span class="rounded-full bg-light px-4 py-2 text-sm font-medium text-dark">
+                      {category}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            )
+          }
+
+          <Social source={social} className="social-icons-simple" />
+        </div>
+      </div>
+
+      <div class="content mx-auto mt-10 max-w-4xl">
+        <h2>About {title}</h2>
         <Content />
       </div>
     </div>
