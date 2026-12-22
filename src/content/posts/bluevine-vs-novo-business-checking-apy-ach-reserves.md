@@ -9,7 +9,8 @@ date: 2026-11-27
 image: /images/posts/025-1-bluevine-vs-novo-business-checking-apy-ach-reserves-1.jpg
 categories:
   - Finance
-authors: []
+authors:
+  - Anthony Davidson
 tags: []
 draft: false
 ---

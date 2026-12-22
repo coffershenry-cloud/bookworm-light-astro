@@ -9,7 +9,8 @@ date: 2026-11-18
 image: /images/posts/018-1-best-working-capital-loans-retail-inventory-restocking-1.jpg
 categories:
   - Finance
-authors: []
+authors:
+  - Anthony Davidson
 tags: []
 draft: false
 ---

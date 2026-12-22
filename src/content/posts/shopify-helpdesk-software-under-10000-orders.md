@@ -9,7 +9,8 @@ date: 2026-12-21
 image: /images/posts/048-1-shopify-helpdesk-software-under-10000-orders-1.jpg
 categories:
   - Software
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: false
 ---

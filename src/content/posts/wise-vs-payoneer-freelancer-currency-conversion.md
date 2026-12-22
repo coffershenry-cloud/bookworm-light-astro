@@ -11,7 +11,8 @@ date: 2026-11-30
 image: /images/posts/028-1-wise-vs-payoneer-freelancer-currency-conversion-1.jpg
 categories:
   - Finance
-authors: []
+authors:
+  - Anthony Davidson
 tags: []
 draft: false
 ---

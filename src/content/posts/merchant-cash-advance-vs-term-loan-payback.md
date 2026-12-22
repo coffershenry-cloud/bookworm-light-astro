@@ -9,7 +9,8 @@ date: 2026-12-07
 image: /images/posts/035-1-merchant-cash-advance-vs-term-loan-payback-1.jpg
 categories:
   - Finance
-authors: []
+authors:
+  - Anthony Davidson
 tags: []
 draft: false
 ---

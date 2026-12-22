@@ -9,7 +9,8 @@ date: 2026-11-24
 image: /images/posts/023-1-best-ach-payment-processor-property-managers-rent-1.jpg
 categories:
   - Finance
-authors: []
+authors:
+  - Anthony Davidson
 tags: []
 draft: false
 ---

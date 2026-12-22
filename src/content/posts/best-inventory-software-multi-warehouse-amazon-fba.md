@@ -6,7 +6,8 @@ date: 2026-12-15
 image: "/images/posts/043-1-best-inventory-software-multi-warehouse-amazon-fba-1.jpg"
 categories: ["Software"]
 industries: []
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: false
 ---

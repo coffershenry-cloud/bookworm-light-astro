@@ -9,7 +9,8 @@ date: 2026-11-21
 image: /images/posts/020-1-best-escrow-milestone-payments-web-development-agencies-1.jpg
 categories:
   - Finance
-authors: []
+authors:
+  - Anthony Davidson
 tags: []
 draft: false
 ---

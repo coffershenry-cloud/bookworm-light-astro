@@ -9,7 +9,8 @@ date: 2026-12-01
 image: /images/posts/029-1-amex-blue-business-cash-vs-spark-cash-plus-1.jpg
 categories:
   - Finance
-authors: []
+authors:
+  - Anthony Davidson
 tags: []
 draft: false
 ---

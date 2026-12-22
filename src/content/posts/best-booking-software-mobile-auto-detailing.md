@@ -9,7 +9,8 @@ date: 2026-12-13
 image: /images/posts/041-1-best-booking-software-mobile-auto-detailing-1.jpg
 categories:
   - Software
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: false
 ---

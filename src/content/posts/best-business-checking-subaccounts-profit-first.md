@@ -9,7 +9,8 @@ date: 2026-11-23
 image: /images/posts/022-1-best-business-checking-subaccounts-profit-first-1.jpg
 categories:
   - Finance
-authors: []
+authors:
+  - Anthony Davidson
 tags: []
 draft: false
 ---

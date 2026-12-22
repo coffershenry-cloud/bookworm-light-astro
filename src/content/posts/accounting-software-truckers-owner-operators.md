@@ -9,7 +9,8 @@ date: 2026-12-18
 image: /images/posts/046-1-accounting-software-truckers-owner-operators-1.jpg
 categories:
   - Software
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: false
 ---

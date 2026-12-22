@@ -11,7 +11,8 @@ date: 2026-11-28
 image: /images/posts/026-1-ramp-vs-brex-corporate-card-startups-1.jpg
 categories:
   - Finance
-authors: []
+authors:
+  - Anthony Davidson
 tags: []
 draft: false
 ---

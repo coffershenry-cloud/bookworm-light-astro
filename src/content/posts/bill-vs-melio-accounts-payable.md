@@ -9,7 +9,8 @@ date: 2026-12-05
 image: /images/posts/033-1-bill-vs-melio-accounts-payable-1.jpg
 categories:
   - Finance
-authors: []
+authors:
+  - Anthony Davidson
 tags: []
 draft: false
 ---

@@ -6,7 +6,8 @@ date: 2026-11-22
 image: "/images/posts/021-1-best-bookkeeping-tax-prep-s-corp-consultants-1.jpg"
 categories: ["Finance"]
 industries: []
-authors: []
+authors:
+  - Anthony Davidson
 tags: []
 draft: false
 ---

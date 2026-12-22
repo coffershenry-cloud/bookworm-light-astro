@@ -6,7 +6,8 @@ date: 2026-12-23
 image: "/images/posts/050-1-time-tracking-invoicing-software-fractional-cfos-1.jpg"
 categories: ["Software"]
 industries: []
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: false
 ---

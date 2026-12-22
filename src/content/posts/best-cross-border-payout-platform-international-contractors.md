@@ -11,7 +11,8 @@ date: 2026-11-20
 image: /images/posts/019-1-best-cross-border-payout-platform-international-contractors-1.jpg
 categories:
   - Finance
-authors: []
+authors:
+  - Anthony Davidson
 tags: []
 draft: false
 ---

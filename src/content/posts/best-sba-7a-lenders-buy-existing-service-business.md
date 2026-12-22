@@ -9,7 +9,8 @@ date: 2026-11-14
 image: /images/posts/014-1-best-sba-7a-lenders-buy-existing-service-business-1.jpg
 categories:
   - Finance
-authors: []
+authors:
+  - Anthony Davidson
 tags: []
 draft: false
 ---

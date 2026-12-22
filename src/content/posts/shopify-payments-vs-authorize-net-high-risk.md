@@ -6,7 +6,8 @@ date: 2026-12-02
 image: "/images/posts/030-1-shopify-payments-vs-authorize-net-high-risk-1.jpg"
 categories: ["Finance"]
 industries: []
-authors: []
+authors:
+  - Anthony Davidson
 tags: []
 draft: false
 ---

@@ -6,7 +6,8 @@ date: 2026-11-17
 image: "/images/posts/017-1-best-business-checking-nonprofits-501c3-1.jpg"
 categories: ["Finance"]
 industries: []
-authors: []
+authors:
+  - Anthony Davidson
 tags: []
 draft: false
 ---

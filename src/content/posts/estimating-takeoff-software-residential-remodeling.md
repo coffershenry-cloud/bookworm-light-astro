@@ -9,7 +9,8 @@ date: 2026-12-20
 image: /images/posts/047-1-estimating-takeoff-software-residential-remodeling-1.jpg
 categories:
   - Software
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: false
 ---

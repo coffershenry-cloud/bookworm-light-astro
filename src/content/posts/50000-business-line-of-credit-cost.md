@@ -9,7 +9,8 @@ date: 2026-12-06
 image: /images/posts/034-1-50000-business-line-of-credit-cost-1.jpg
 categories:
   - Finance
-authors: []
+authors:
+  - Anthony Davidson
 tags: []
 draft: false
 ---

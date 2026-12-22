@@ -6,7 +6,8 @@ date: 2026-11-13
 image: "/images/posts/013-1-best-bank-account-real-estate-multiple-llcs-1.jpg"
 categories: ["Finance"]
 industries: []
-authors: []
+authors:
+  - Anthony Davidson
 tags: []
 draft: false
 ---

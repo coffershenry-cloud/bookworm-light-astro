@@ -9,7 +9,8 @@ date: 2026-12-04
 image: /images/posts/032-1-gusto-vs-adp-run-payroll-costs-1.jpg
 categories:
   - Finance
-authors: []
+authors:
+  - Anthony Davidson
 tags: []
 draft: false
 ---

@@ -6,7 +6,8 @@ date: 2026-11-10
 image: "/images/posts/010-1-best-equipment-financing-heavy-construction-excavation-1.jpg"
 categories: ["Finance"]
 industries: []
-authors: []
+authors:
+  - Anthony Davidson
 tags: []
 draft: false
 ---

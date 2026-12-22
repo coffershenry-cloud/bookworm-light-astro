@@ -9,7 +9,8 @@ date: 2026-12-12
 image: /images/posts/040-1-best-practice-management-software-solo-immigration-lawyers-1.jpg
 categories:
   - Software
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: false
 ---

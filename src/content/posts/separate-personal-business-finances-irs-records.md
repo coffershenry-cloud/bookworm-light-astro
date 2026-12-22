@@ -9,7 +9,8 @@ date: 2026-12-09
 image: /images/posts/037-1-separate-personal-business-finances-irs-records-1.jpg
 categories:
   - Finance
-authors: []
+authors:
+  - Anthony Davidson
 tags: []
 draft: false
 ---

@@ -9,7 +9,8 @@ date: 2026-12-17
 image: /images/posts/045-1-best-payroll-software-restaurants-tipped-staff-1.jpg
 categories:
   - Software
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: false
 ---

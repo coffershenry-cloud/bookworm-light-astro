@@ -9,7 +9,8 @@ date: 2026-12-16
 image: /images/posts/044-1-best-project-management-small-creative-agencies-1.jpg
 categories:
   - Software
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: false
 ---

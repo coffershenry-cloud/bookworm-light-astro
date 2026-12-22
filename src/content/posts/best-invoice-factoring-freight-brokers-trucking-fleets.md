@@ -6,7 +6,8 @@ date: 2026-11-11
 image: "/images/posts/011-1-best-invoice-factoring-freight-brokers-trucking-fleets-1.jpg"
 categories: ["Finance"]
 industries: []
-authors: []
+authors:
+  - Anthony Davidson
 tags: []
 draft: false
 ---

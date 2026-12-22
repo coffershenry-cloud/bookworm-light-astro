@@ -8,7 +8,8 @@ date: 2026-11-07
 categories:
   - Finance
 industries: []
-authors: []
+authors:
+  - Anthony Davidson
 tags: []
 draft: false
 ---

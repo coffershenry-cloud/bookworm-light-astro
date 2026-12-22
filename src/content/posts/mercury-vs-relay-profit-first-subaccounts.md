@@ -11,7 +11,8 @@ date: 2026-11-25
 image: /images/posts/024-1-mercury-vs-relay-profit-first-subaccounts-1.jpg
 categories:
   - Finance
-authors: []
+authors:
+  - Anthony Davidson
 tags: []
 draft: false
 ---

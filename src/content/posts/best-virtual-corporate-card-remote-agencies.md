@@ -9,7 +9,8 @@ date: 2026-11-12
 image: /images/posts/012-1-best-virtual-corporate-card-remote-agencies-1.jpg
 categories:
   - Finance
-authors: []
+authors:
+  - Anthony Davidson
 tags: []
 draft: false
 ---

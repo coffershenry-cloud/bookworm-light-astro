@@ -9,7 +9,8 @@ date: 2026-11-15
 image: /images/posts/015-1-best-business-credit-card-paid-ads-google-meta-1.jpg
 categories:
   - Finance
-authors: []
+authors:
+  - Anthony Davidson
 tags: []
 draft: false
 ---

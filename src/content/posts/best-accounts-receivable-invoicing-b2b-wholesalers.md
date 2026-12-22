@@ -6,7 +6,8 @@ date: 2026-11-16
 image: "/images/posts/016-1-best-accounts-receivable-invoicing-b2b-wholesalers-1.jpg"
 categories: ["Finance"]
 industries: []
-authors: []
+authors:
+  - Anthony Davidson
 tags: []
 draft: false
 ---

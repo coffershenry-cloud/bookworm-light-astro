@@ -9,7 +9,8 @@ date: 2026-12-03
 image: /images/posts/031-1-fundbox-vs-bluevine-credit-line-apr-fees-1.jpg
 categories:
   - Finance
-authors: []
+authors:
+  - Anthony Davidson
 tags: []
 draft: false
 ---

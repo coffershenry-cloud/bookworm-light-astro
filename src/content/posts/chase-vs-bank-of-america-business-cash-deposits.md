@@ -6,7 +6,8 @@ date: 2026-11-29
 image: "/images/posts/027-1-chase-vs-bank-of-america-business-cash-deposits-1.jpg"
 categories: ["Finance"]
 industries: []
-authors: []
+authors:
+  - Anthony Davidson
 tags: []
 draft: false
 ---

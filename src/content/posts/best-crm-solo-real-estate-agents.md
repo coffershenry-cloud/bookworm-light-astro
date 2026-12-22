@@ -9,7 +9,8 @@ date: 2026-12-10
 image: /images/posts/038-1-best-crm-solo-real-estate-agents-1.jpg
 categories:
   - Software
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: false
 ---

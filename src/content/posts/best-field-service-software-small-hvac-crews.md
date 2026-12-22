@@ -9,7 +9,8 @@ date: 2026-12-11
 image: /images/posts/039-1-best-field-service-software-small-hvac-crews-1.jpg
 categories:
   - Software
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: false
 ---

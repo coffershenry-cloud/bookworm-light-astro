@@ -6,7 +6,8 @@ date: 2026-12-14
 image: "/images/posts/042-1-best-pos-food-trucks-offline-mode-1.jpg"
 categories: ["Software"]
 industries: []
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: false
 ---

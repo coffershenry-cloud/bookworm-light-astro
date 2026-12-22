@@ -9,7 +9,8 @@ date: 2026-12-22
 image: /images/posts/049-1-email-marketing-platform-paid-newsletter-creators-1.jpg
 categories:
   - Software
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: false
 ---

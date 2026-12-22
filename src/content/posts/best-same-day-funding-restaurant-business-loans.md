@@ -6,7 +6,8 @@ date: 2026-11-09
 image: "/images/posts/009-1-best-same-day-funding-restaurant-business-loans-1.jpg"
 categories: ["Finance"]
 industries: []
-authors: []
+authors:
+  - Anthony Davidson
 tags: []
 draft: false
 ---
