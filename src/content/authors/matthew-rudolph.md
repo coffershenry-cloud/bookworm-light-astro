@@ -4,6 +4,9 @@ title: Matthew Rudolph
 meta_title: Matthew Rudolph | InkGlobe
 image: /images/matthew-rudolph.jpeg
 description: Matthew Rudolph writes about small business finance, insurance and software, drawing on his experience running and managing small businesses.
+role: Software Editor
+categories:
+  - Software
 social: {}
 ---
 

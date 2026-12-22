@@ -5,7 +5,7 @@ import { Image } from "astro:assets";
 import { render } from "astro:content";
 
 const { author } = Astro.props;
-const { title, image, social } = author.data;
+const { title, image, social, role, categories = [] } = author.data;
 const { Content } = await render(author);
 ---
 
@@ -18,15 +18,18 @@ const { Content } = await render(author);
             <Image
               src={image}
               class="mx-auto rounded-lg"
-              height={150}
-              width={150}
+              height={180}
+              width={180}
               alt={title}
             />
           </div>
         )
       }
-      <h1 set:html={markdownify(title)} class="page-heading h2 mb-8" />
-
+      <h1 set:html={markdownify(title)} class="page-heading h2 mb-3" />
+      {role && <p class="mb-3 text-lg font-semibold text-primary">{role}</p>}
+      {categories.length > 0 && (
+        <p class="mb-6 text-sm text-text">{categories.join(" · ")}</p>
+      )}
       <Social source={social} className="social-icons-simple" />
       <div class="content">
         <Content />

@@ -42,6 +42,8 @@ const authorsCollection = defineCollection({
     meta_title: z.string().optional(),
     image: z.string().optional(),
     description: z.string().optional(),
+    role: z.string().optional(),
+    categories: z.array(z.string()).optional(),
     social: z
       .object({
         facebook: z.url().optional(),

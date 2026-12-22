@@ -25,7 +25,7 @@ const { authors } = Astro.props;
             />
           </div>
         )}
-        <h3 class="h4 mt-8 mb-3">
+        <h3 class="h4 mt-8 mb-2">
           <a
             href={`/authors/${author.id}`}
             class="block hover:text-primary transition duration-200"
@@ -33,10 +33,15 @@ const { authors } = Astro.props;
             {author.data.title}
           </a>
         </h3>
-        {author.body && (
-          <p class="mb-3" set:text={markdownify(author.body.slice(0, 100))} />
+        {author.data.role && (
+          <p class="mb-2 text-sm font-semibold text-primary">{author.data.role}</p>
         )}
-
+        {author.data.categories && author.data.categories.length > 0 && (
+          <p class="mb-3 text-sm text-text">{author.data.categories.join(" · ")}</p>
+        )}
+        {author.body && (
+          <p class="mb-3" set:text={markdownify(author.body.slice(0, 150))} />
+        )}
         <a
           href={`/authors/${author.id}`}
           class="inline-flex items-center text-primary transition duration-200 hover:opacity-70"
