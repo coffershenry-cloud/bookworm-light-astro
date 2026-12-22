@@ -21,7 +21,7 @@ draft: true
 <h2>Progressive Commercial: dedicated trucking programs</h2>
 <p>Progressive also publishes guidance on <a href="https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/">box truck coverage</a> and <a href="https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/">dump truck coverage</a>. Its commercial approach distinguishes business vehicle risks and trucking operations. Request the specific policy for the insured activity, including the truck's configuration, in-transit goods, and any federal or state filings. Confirm whether separate cargo, trailer interchange, equipment or motor carrier liability coverage is needed.</p>
 <p>For operators who intend to add vehicles, ask what happens to the quoting and policy structure when the company grows. Insurance that is suitable for one local owner-operated truck may need revision when hired drivers or new interstate operations begin.</p>
-<img src="/images/posts/117-2-geico-vs-progressive-box-dump-truck-insurance-2.jpg" alt="Large heavy-duty dump truck at a construction site" loading="lazy"><h2>Compare the coverages that matter to each truck</h2>
+<img src="/images/posts/117-2-geico-vs-progressive-box-dump-truck-insurance-2-landscape.jpg" alt="Large heavy-duty dump truck at a construction site" loading="lazy"><h2>Compare the coverages that matter to each truck</h2>
 <table>
 <thead><tr>
 <th>Coverage question</th>
