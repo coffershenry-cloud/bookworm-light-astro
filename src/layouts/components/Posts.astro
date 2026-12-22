@@ -1,8 +1,13 @@
 
+
 ---
 import { getSinglePage } from "@/lib/contentParser.astro";
 import dateFormat from "@/lib/utils/dateFormat";
 import { humanize, plainify, slugify } from "@/lib/utils/textConverter";
+import {
+  getPostSlug,
+  getPostTitle,
+} from "@/lib/postQuality";
 import { Image } from "astro:assets";
 import type { CollectionEntry } from "astro:content";
 import { BiCalendarEdit, BiCategoryAlt } from "react-icons/bi";
@@ -14,9 +19,11 @@ type Props = {
 };
 
 const authors = await getSinglePage("authors");
+
 const fallbackAuthor = authors.find(
   (author) => slugify(author.data.title) === "matthew-rudolph",
 );
+
 const { className, posts, fluid } = Astro.props;
 
 function getAuthorsForPost(post: CollectionEntry<"posts">) {
@@ -62,7 +69,7 @@ function getPostExcerpt(post: CollectionEntry<"posts">) {
 
     const duplicatesTitle =
       paragraphText.toLocaleLowerCase() ===
-      post.data.title.trim().toLocaleLowerCase();
+      getPostTitle(post).toLocaleLowerCase();
 
     if (looksLikeCategoryLabel || duplicatesTitle) {
       body = body.slice(firstParagraph[0].length);
@@ -85,19 +92,22 @@ function getPostExcerpt(post: CollectionEntry<"posts">) {
       const cardImage = post.data.image;
       const featured = i === 0 && fluid !== false;
       const postAuthors = getAuthorsForPost(post);
+      const postTitle = getPostTitle(post);
+      const postSlug = getPostSlug(post);
+      const postUrl = `/blog/${postSlug}/`;
 
       return (
         <div class={featured ? "col-12" : "col-12 sm:col-6"}>
           {(cardImage || firstImage) && (
             <a
-              href={`/blog/${post.id}`}
+              href={postUrl}
               class={`rounded-lg block overflow-hidden group ${featured ? "h-[230px] sm:h-[280px] lg:h-[320px]" : "aspect-[16/9]"}`}
             >
               {cardImage ? (
                 <Image
                   class="w-full h-full object-cover"
                   src={cardImage}
-                  alt={post.data.title}
+                  alt={postTitle}
                   width={featured ? 925 : 445}
                   height={featured ? 475 : 250}
                 />
@@ -105,7 +115,7 @@ function getPostExcerpt(post: CollectionEntry<"posts">) {
                 <img
                   class="w-full h-full object-cover"
                   src={firstImage}
-                  alt={post.data.title}
+                  alt={postTitle}
                   loading="lazy"
                   width={featured ? 925 : 445}
                   height={featured ? 475 : 250}
@@ -160,10 +170,10 @@ function getPostExcerpt(post: CollectionEntry<"posts">) {
 
           <h3 class="mb-3">
             <a
-              href={`/blog/${post.id}`}
+              href={postUrl}
               class="block hover:text-primary transition duration-300"
             >
-              {post.data.title}
+              {postTitle}
             </a>
           </h3>
 
