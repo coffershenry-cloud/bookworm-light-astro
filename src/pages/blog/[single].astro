@@ -1,35 +1,39 @@
 
 
+
 ---
 import Base from "@/layouts/Base.astro";
 import { getSinglePage } from "@/lib/contentParser.astro";
 import PostSingle from "@/partials/PostSingle.astro";
+import {
+  getPostSeo,
+  getPostSlug,
+} from "@/lib/postQuality";
 
 export async function getStaticPaths() {
   const BLOG_FOLDER = "posts";
   const posts = await getSinglePage(BLOG_FOLDER);
 
-  const paths = posts.map((post) => ({
+  return posts.map((post) => ({
     params: {
-      single: post.id,
+      single: getPostSlug(post),
     },
     props: { post },
   }));
-
-  return paths;
 }
 
 const { post } = Astro.props;
-const { title, meta_title, image, description } = post.data;
+const seo = getPostSeo(post);
 
-const canonical = `https://www.inkglobe.com/blog/${post.id}/`;
+const canonical = `https://www.inkglobe.com/blog/${getPostSlug(post)}/`;
+
 ---
 
 <Base
-  title={title}
-  meta_title={meta_title}
-  description={description}
-  image={image}
+  title={seo.title}
+  meta_title={seo.meta_title}
+  description={seo.description}
+  image={post.data.image}
   canonical={canonical}
 >
   <PostSingle post={post} />
