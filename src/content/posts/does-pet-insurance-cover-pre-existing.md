@@ -9,7 +9,7 @@ date: 2026-08-10
 categories:
   - Insurance
 authors:
-  - Admin
+  - Kate M. Osborne
 tags:
   - Insurance
 draft: false

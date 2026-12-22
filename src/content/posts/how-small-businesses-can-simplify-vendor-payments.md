@@ -8,7 +8,8 @@ description: >-
 date: 2026-11-02
 categories:
   - Finance
-authors: []
+authors:
+  - Monica Stevens
 tags:
   - Finance
 draft: false

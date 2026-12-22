@@ -10,7 +10,7 @@ categories:
   - Software
   - Finance
 authors:
-  - Admin
+  - Monica Stevens
 tags:
   - Software
   - Finance

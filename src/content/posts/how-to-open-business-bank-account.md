@@ -5,7 +5,7 @@ date: 2026-10-08
 categories:
   - Finance
 authors:
-  - Admin
+  - Monica Stevens
 tags:
   - Finance
 draft: false

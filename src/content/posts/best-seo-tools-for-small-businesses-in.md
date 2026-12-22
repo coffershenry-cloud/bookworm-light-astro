@@ -10,7 +10,7 @@ date: 2026-08-05
 categories:
   - Software
 authors:
-  - Admin
+  - Matthew Rudolph
 tags:
   - Software
 draft: false

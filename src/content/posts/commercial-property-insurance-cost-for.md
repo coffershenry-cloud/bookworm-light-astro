@@ -8,7 +8,7 @@ date: 2026-09-17
 categories:
   - Finance
 authors:
-  - Admin
+  - Monica Stevens
 tags:
   - Finance
 draft: false

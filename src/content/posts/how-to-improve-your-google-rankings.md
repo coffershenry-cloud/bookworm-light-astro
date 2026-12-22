@@ -8,7 +8,7 @@ date: 2026-08-20
 categories:
   - Software
 authors:
-  - Admin
+  - Matthew Rudolph
 tags:
   - Software
 draft: false
