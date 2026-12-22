@@ -21,7 +21,7 @@ draft: true
 <h2>biBERK: an alternative E&amp;O quote</h2>
 <p><a href="https://www.biberk.com/small-business-insurance/errors-omissions-insurance">biBERK's E&amp;O insurance</a> focuses on the financial risks businesses face when providing expertise. Request a quote for your exact creative services and compare it with Hiscox at the same limits and retention. Do not generalize from its cost advertisements: profession, annual revenue, claim history, clients and policy scope affect the price.</p>
 <p>A freelancer working on regulated industries, large media campaigns or extensive publishing may also benefit from a specialist media liability broker, especially if general E&amp;O policies do not explicitly address the relevant content claims.</p>
-<img src="/images/posts/090-3-insurance-090-image-3.jpg" alt="A detailed view of a professional printing press setup in a studio, highlighting equipment and posters." loading="lazy"><h2>Common creative-project coverage questions</h2>
+<img src="/images/posts/090-3-insurance-090-image-3-landscape.jpg" alt="A detailed view of a professional printing press setup in a studio, highlighting equipment and posters." loading="lazy"><h2>Common creative-project coverage questions</h2>
 <table>
 <thead><tr>
 <th>Scenario</th>
