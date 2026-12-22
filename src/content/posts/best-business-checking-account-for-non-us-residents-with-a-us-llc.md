@@ -7,7 +7,8 @@ description: >-
 date: 2026-11-01
 categories:
   - Finance
-authors: []
+authors:
+  - Anthony Davidson
 tags: []
 draft: false
 ---
