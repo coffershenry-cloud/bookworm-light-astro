@@ -27,22 +27,35 @@ const {
   tags = [],
 } = post.data;
 
-const matchedAuthors = allAuthors.filter((author) =>
-  requestedAuthors
-    .map((name: string) => slugify(name))
-    .includes(slugify(author.data.title)),
+const authorByCategory: Record<string, string> = {
+  finance: "Monica Stevens",
+  insurance: "Kate M. Osborne",
+  software: "Matthew Rudolph",
+};
+
+// Category is authoritative for published article attribution.
+// Finance takes priority if an article has multiple mapped categories.
+const selectedCategory = ["finance", "insurance", "software"].find(
+  (category) =>
+    categories.some(
+      (item: string) => item.trim().toLowerCase() === category,
+    ),
 );
 
-const fallbackAuthor = allAuthors.find(
-  (author) => slugify(author.data.title) === "matthew-rudolph",
-);
+const selectedAuthorName = selectedCategory
+  ? authorByCategory[selectedCategory]
+  : undefined;
 
-const displayAuthors =
-  matchedAuthors.length > 0
-    ? matchedAuthors
-    : fallbackAuthor
-      ? [fallbackAuthor]
-      : [];
+const displayAuthors = selectedAuthorName
+  ? allAuthors.filter(
+      (author) =>
+        slugify(author.data.title) === slugify(selectedAuthorName),
+    )
+  : allAuthors.filter((author) =>
+      requestedAuthors
+        .map((name: string) => slugify(name))
+        .includes(slugify(author.data.title)),
+    );
 
 const articleUrl = new URL(
   `/blog/${post.id}/`,
@@ -100,7 +113,7 @@ const articleStructuredData = {
             displayAuthors.map((author) => (
               <li>
                 <a
-                  href={`/authors/${slugify(author.id)}`}
+                  href={`/authors/${slugify(author.id)}/`}
                   class="flex items-center font-semibold hover:text-primary"
                 >
                   {author.data.image && (
@@ -109,13 +122,13 @@ const articleStructuredData = {
                       alt={author.data.title}
                       height={50}
                       width={50}
-                      class="mr-2 h-8 w-8 rounded-full"
+                      class="mr-2 h-8 w-8 rounded-full object-cover"
                     />
                   )}
                   <span>{author.data.title}</span>
                 </a>
               </li>
-            ))
+            )
           }
 
           {
