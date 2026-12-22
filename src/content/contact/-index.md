@@ -1,24 +1,22 @@
 
+
 ---
 title: "Contact"
-meta_title: "Contact InkGlobe"
+meta_title: "Contact InkGlobe | General and Partnership Inquiries"
+description: "Contact InkGlobe for general questions, editorial feedback, corrections and business partnerships."
 image: ""
 ---
 
-## General Inquiries and Partnerships
+## General Inquiries
 
-For business inquiries, partnerships, advertising, media opportunities, and collaborations, contact the InkGlobe team:
+For general questions, editorial feedback, corrections, advertising inquiries and media opportunities, contact InkGlobe:
 
-inkglobe.ops@gmail.com
+**Email:** [inkglobe.ops@gmail.com](mailto:inkglobe.ops@gmail.com)
 
-## Matthew Rudolph
+## Brand Partnerships
 
-For direct correspondence with Matthew Rudolph:
-
-matthewrudolph.inkglobe@gmail.com
-
-## Partnership & Business Inquiries
-
-For brand partnerships, sponsorship opportunities, and other business-related inquiries, please contact **Derrick directly, who handles Partner Relations at InkGlobe**.
+For brand partnerships, sponsorship opportunities and commercial collaborations, contact InkGlobe's Partner Relations representative:
 
 **Email:** [derrickatcj.inc@gmail.com](mailto:derrickatcj.inc@gmail.com)
+
+Please include your company name, the purpose of your inquiry and any relevant website or campaign details.
