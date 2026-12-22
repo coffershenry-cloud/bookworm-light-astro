@@ -76,7 +76,7 @@ draft: true
 <h3>Workers' compensation and other drivers</h3>
 <p>If you hire cooks, cashiers or drivers, confirm state workers' compensation requirements and any owner exclusions. The premium is commonly based on covered payroll, duties and location. Workers' compensation is different from customer liability and can be legally required even if your crew operates part time or seasonally. The <a href="https://www.insureon.com/food-business-insurance/food-trucks">Insureon coverage overview</a> outlines common policies for this business type.</p>
 <p>If you use a personally owned car or hire a vehicle to make deliveries, discuss hired and non-owned auto coverage with your broker. It is not a substitute for insuring the owned food truck itself. Provide the names and driving histories of all people who regularly drive it.</p>
-<img src="/images/posts/121-3-food-truck-insurance-cost-per-month-full-coverage-3.jpg" alt="Financial paperwork and cash on business desk" loading="lazy"><h2>Four realistic budget illustrations</h2>
+<img src="/images/posts/121-3-food-truck-insurance-cost-per-month-full-coverage-3-landscape.jpg" alt="Financial paperwork and cash on business desk" loading="lazy"><h2>Four realistic budget illustrations</h2>
 <p>Using the Insureon policy-level benchmarks above demonstrates how different operations affect a monthly budget. These calculations are intentionally simple, exclude all fees and do not represent savings, bundled offers or a bound policy. Additional coverages, limits and vehicle characteristics can significantly alter the real premium.</p>
 <table>
 <thead><tr>
