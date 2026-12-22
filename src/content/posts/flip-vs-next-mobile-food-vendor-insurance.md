@@ -52,7 +52,7 @@ draft: true
 </tr>
 </tbody>
 </table>
-<img src="/images/posts/114-3-flip-vs-next-mobile-food-vendor-insurance-3.jpg" alt="Mobile food vendor cooking in an outdoor kitchen" loading="lazy"><h2>Make a realistic policy-cost comparison</h2>
+<img src="/images/posts/114-3-flip-vs-next-mobile-food-vendor-insurance-3-landscape.jpg" alt="Mobile food vendor cooking in an outdoor kitchen" loading="lazy"><h2>Make a realistic policy-cost comparison</h2>
 <p>Even the published $299 annual versus $25.92 monthly FLIP price illustrates the effect of billing choice: twelve monthly payments at $25.92 total $311.04, if nothing else changes. Compare actual installment, tax and fee details and the annual payment option. Do not compare an annual package from one provider to a liability-only starting price from the other without matching limits, deductibles, endorsements and the covered activities.</p>
 <p>Get quotes using the same annual food sales, menu, cooking method, operating locations, claim history, event count, staffing and vehicle details. Tell the insurer if you use open flames, deep fryers, a generator, catering staff, alcohol, a commissary kitchen or a detached trailer. Check that no crucial exclusions conflict with the operation.</p>
 <h2>Test the proposal against three common mobile food exposures</h2>
