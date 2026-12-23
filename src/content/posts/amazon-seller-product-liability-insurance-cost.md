@@ -51,6 +51,8 @@ draft: true
 </tr>
 </tbody>
 </table>
+<figure style="margin:1rem 0;min-width:0"><a href="/images/posts/phase3-insurance-canopy-amazon.jpg" aria-label="Enlarge Insurance Canopy Amazon screenshot"><img src="/images/posts/phase3-insurance-canopy-amazon.jpg" alt="Insurance Canopy Amazon website screenshot" width="1280" height="720" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;margin:0"></a><figcaption style="font-size:0.875em;margin-top:0.4rem">Source · <a href="https://www.insurancecanopy.com/product-liability-insurance/ecommerce/amazon-sellers">Insurance Canopy Amazon</a></figcaption></figure>
+
 <p>Annual equivalents are simple multiplication, not separate quoted figures. If a seller buys a BOP that already includes suitable liability coverage, adding standalone general liability to it may duplicate protection unnecessarily. An umbrella policy adds qualifying liability capacity but does not necessarily cure an underlying product exclusion.</p>
 <h2>What Amazon requires before a growing seller buys insurance</h2>
 <p>Amazon's <a href="https://sellercentral.amazon.com/help/hub/reference/external/G200386300?mons_sel_locale=en_US">commercial liability insurance requirements</a> for the Amazon.com marketplace state that sellers must obtain and maintain qualifying coverage within 30 days of exceeding $10,000 in gross sales proceeds in any one month or earlier if Amazon requests it. Specific products with enhanced safety listing requirements may need insurance regardless of sales volume. The threshold is not a reason to wait until a claim occurs: a store with lower revenue can still sell a defective or dangerous product.</p>
