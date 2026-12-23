@@ -40,11 +40,15 @@ draft: false
 </tbody>
 </table>
 <p>See <a href="https://www.getharvest.com/pricing">Harvest pricing</a> and <a href="https://toggl.com/pricing">Toggl pricing</a>. Confirm billing cadence, project limits, exports and integrations in the latest plan.</p>
-<h2>Harvest: a practical choice when timesheets become invoices</h2><img src="/images/posts/050-harvest-homepage.jpg" alt="Harvest official website screenshot" loading="lazy">
+<h2>Harvest: a practical choice when timesheets become invoices</h2>
+<figure style="margin:1rem 0;min-width:0"><a href="/images/posts/phase3-harvest.jpg" aria-label="Enlarge Harvest screenshot"><img src="/images/posts/phase3-harvest.jpg" alt="Harvest website screenshot" width="1280" height="720" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;margin:0"></a><figcaption style="font-size:0.875em;margin-top:0.4rem">Source · <a href="https://www.getharvest.com/">Harvest</a></figcaption></figure>
+
 <p>Harvest allows a consultant to record time and expenses and use those records to prepare invoices. Its free tier includes two projects. That may work for a new practice with two distinct client engagements; several financial clients, even with one consultant, can exceed that quickly.</p>
 <p>Set up a client project and organize hours into activities such as reporting, budgeting, cash forecasts, meeting preparation and transaction-related work. Agree on a billing method with each client. An hourly engagement can be billed from approved recorded time. A fixed retainer may instead require a recurring fixed-amount invoice, while time tracking is used to monitor delivery profitability rather than to create additional charges.</p>
 <p>Ask whether invoice numbering, taxes, payment reconciliation and export meet your accounting requirements. The accounting system should remain the authoritative record if the practice relies on a separate general ledger.</p>
-<h2>Toggl: better when time insight is the main priority</h2><img src="/images/posts/050-toggl-homepage.jpg" alt="Toggl Track official website screenshot" loading="lazy">
+<h2>Toggl: better when time insight is the main priority</h2>
+<figure style="margin:1rem 0;min-width:0"><a href="/images/posts/phase3-toggl.jpg" aria-label="Enlarge Toggl screenshot"><img src="/images/posts/phase3-toggl.jpg" alt="Toggl website screenshot" width="1280" height="720" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;margin:0"></a><figcaption style="font-size:0.875em;margin-top:0.4rem">Source · <a href="https://toggl.com/track/">Toggl</a></figcaption></figure>
+
 <p>Toggl's paid plans introduce billing and project metrics on top of its basic tracking features. A CFO moving between companies can use timers, calendars and project labels to reconstruct time without relying on memory. The value is knowing whether each engagement has grown beyond the assumptions used to price it.</p>
 <p>Test whether detailed reports can be exported and attached or transferred to the invoice prepared in your bookkeeping system. If you spend 30 minutes cleaning up each month's report, the software's convenience is reduced. Verify which information can be exposed to a client: a public-facing time report should not reveal other clients or sensitive internal project descriptions.</p>
 <h2>Turn time data into commercial decisions</h2>
