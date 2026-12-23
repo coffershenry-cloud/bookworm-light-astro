@@ -16,7 +16,7 @@ content:
       template: "{primary}.md"
       field: create
     view:
-      fields: [title, date, categories, draft]
+      fields: [title, date, categories, authors, draft]
       primary: title
       sort: [date]
       default:

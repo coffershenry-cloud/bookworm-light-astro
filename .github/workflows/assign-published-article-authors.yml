@@ -1,6 +1,6 @@
 
 
-name: Assign published article authors
+name: Assign article authors
 
 on:
   workflow_dispatch:
@@ -9,6 +9,10 @@ on:
     paths:
       - "src/content/posts/**"
       - ".github/workflows/assign-published-article-authors.yml"
+
+concurrency:
+  group: inkglobe-authors-${{ github.ref }}
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -20,8 +24,10 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}
 
-      - name: Assign authors by published article category
+      - name: Assign authors for drafts and published articles
         run: |
           set -euo pipefail
 
@@ -49,10 +55,10 @@ jobs:
               if path.suffix.lower() not in {".md", ".mdx"}:
                   continue
 
-              original = path.read_text(encoding="utf-8")
+              original = path.read_bytes().decode("utf-8")
 
               match = re.match(
-                  r"\A---\s*\n(.*?)\n---(\s*\n|\Z)",
+                  r"\A\ufeff?---[ \t]*\r?\n(.*?)\r?\n---[ \t]*(?:\r?\n|\Z)",
                   original,
                   re.S
               )
@@ -67,15 +73,19 @@ jobs:
                   review.append((str(path), f"Invalid frontmatter: {error}"))
                   continue
 
-              # Drafts are deliberately not reassigned.
+              if not isinstance(data, dict):
+                  review.append((str(path), "Invalid metadata"))
+                  continue
               if data.get("draft") is True:
                   drafts.append(str(path))
-                  continue
 
               categories = data.get("categories") or []
               if isinstance(categories, str):
                   categories = [categories]
 
+              if not isinstance(categories, list):
+                  review.append((str(path), "Invalid categories"))
+                  continue
               categories = {
                   str(category).strip().lower()
                   for category in categories
@@ -98,17 +108,37 @@ jobs:
                   continue
 
               frontmatter = match.group(1)
-              replacement = "authors:\n  - " + selected_author
+              if data.get("authors") == [selected_author]:
+                  unchanged.append(str(path))
+                  continue
 
-              if re.search(r"(?m)^authors\s*:", frontmatter):
-                  frontmatter = re.sub(
-                      r"(?m)^authors\s*:.*(?:\n[ \t]+.*)*",
-                      replacement,
-                      frontmatter,
-                      count=1
-                  )
+              newline = "\r\n" if "\r\n" in original[:match.start(1)] else "\n"
+              replacement = "authors:" + newline + "  - " + selected_author
+              nodes = yaml.compose(frontmatter, Loader=yaml.SafeLoader)
+              fields = [(k, v) for k, v in nodes.value if k.value == "authors"]
+              if len(fields) == 1:
+                  key, value = fields[0]
+                  start = key.start_mark.index
+                  end = value.end_mark.index
+                  if end < start or key.start_mark.column != 0:
+                      review.append((str(path), "Unusual author field"))
+                      continue
+                  end = len(frontmatter[:end].rstrip())
+                  frontmatter = frontmatter[:start] + replacement + frontmatter[end:]
+              elif not fields:
+                  frontmatter += newline + replacement
               else:
-                  frontmatter = frontmatter.rstrip() + "\n" + replacement
+                  review.append((str(path), "Duplicate authors field"))
+                  continue
+
+              # Refuse any edit that would change another field.
+              expected = dict(data, authors=[selected_author])
+              try:
+                  if yaml.safe_load(frontmatter) != expected:
+                      raise ValueError("Metadata mismatch")
+              except (yaml.YAMLError, ValueError):
+                  review.append((str(path), "Check author formatting"))
+                  continue
 
               result = (
                   original[:match.start(1)]
@@ -117,18 +147,18 @@ jobs:
               )
 
               if result != original:
-                  path.write_text(result, encoding="utf-8")
+                  path.write_bytes(result.encode("utf-8"))
                   updated.append((str(path), selected_author))
               else:
                   unchanged.append(str(path))
 
           print("\n========== AUTHOR ASSIGNMENT REPORT ==========")
-          print(f"Updated published articles: {len(updated)}")
+          print(f"Updated articles: {len(updated)}")
           for path, author in updated:
               print(f"UPDATED | {author} | {path}")
 
           print(f"Already correctly assigned: {len(unchanged)}")
-          print(f"Drafts left unchanged: {len(drafts)}")
+          print(f"Drafts scanned: {len(drafts)}")
           print(f"Records requiring review: {len(review)}")
           for path, reason in review:
               print(f"REVIEW | {path} | {reason}")
@@ -145,9 +175,9 @@ jobs:
           git add src/content/posts
 
           if git diff --cached --quiet; then
-            echo "All published article authors are already correct."
+            echo "All article authors are already correct."
             exit 0
           fi
 
-          git commit -m "Assign published article authors by category"
+          git commit -m "Assign article authors by category"
           git push
