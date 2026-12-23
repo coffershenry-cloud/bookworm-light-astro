@@ -22,7 +22,7 @@ draft: true
 <h2>OOIDA: an owner-operator-focused comparison</h2>
 <p><a href="https://ooidatruckinsurance.com/commercial-trucking-insurance/owner-operator/">OOIDA's commercial trucking coverage program</a> describes primary liability options, including limits commonly requested by brokers, and focuses on independent owner-operators. This can be a useful alternative when you want to review trucking-specific needs with staff familiar with independent operations. Ask whether your commodities, operating area, authority age and equipment qualify.</p>
 <p>Neither provider can promise acceptance of a particular carrier. Insurance availability and eligibility change, and a specialist trucking broker can help seek additional markets when the planned freight includes less common or higher-hazard cargo.</p>
-<img src="/images/posts/091-3-insurance-091-image-3.jpg" alt="Interior view of a modern tractor cab with advanced equipment and controls, featuring detailed dashboard and seats." loading="lazy"><h2>What to place on your quote comparison</h2>
+<img src="/images/posts/phase2-091-02.jpg" alt="Commercial semi-truck pulling a red freight trailer" loading="lazy"><h2>What to place on your quote comparison</h2>
 <table>
 <thead><tr>
 <th>Coverage</th>
