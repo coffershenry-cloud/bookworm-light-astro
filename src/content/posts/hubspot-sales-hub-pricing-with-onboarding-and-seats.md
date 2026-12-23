@@ -15,6 +15,8 @@ draft: true
 <p>HubSpot's advertised per-seat Sales Hub price is only part of the first-year bill. A B2B sales team should identify who actually uses paid sales features, which teammates merely require CRM access and which automation tier is needed. Then add any mandatory onboarding and optional products before comparing HubSpot with another CRM.</p>
 <p>The good news is that new customers under the current seat-based structure do not face the historic multi-seat minimum described in many older articles. HubSpot's <a href="https://legal.hubspot.com/hubspot-product-and-services-catalog">product catalog</a> says new customers after March 5, 2024 have no additional seat minimums. Existing subscriptions may continue under a different contract. Confirm with the sales representative rather than assuming that an old agreement follows the new rules.</p>
 <h2>Published subscription and onboarding figures</h2>
+<figure style="margin:1rem 0;min-width:0"><a href="/images/posts/phase3-hubspot-sales-hub.jpg" aria-label="Enlarge HubSpot Sales Hub screenshot"><img src="/images/posts/phase3-hubspot-sales-hub.jpg" alt="HubSpot Sales Hub website screenshot" width="1280" height="720" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;margin:0"></a><figcaption style="font-size:0.875em;margin-top:0.4rem">Source · <a href="https://www.hubspot.com/products/sales">HubSpot Sales Hub</a></figcaption></figure>
+
 <table>
 <thead><tr>
 <th>Edition</th>
