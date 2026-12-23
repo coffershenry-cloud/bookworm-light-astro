@@ -14,6 +14,8 @@ draft: true
 
 <p>Ten salespeople can use Salesforce for a basic lead and opportunity pipeline or for highly customized sales processes involving quotations, territories and forecasting. The same team size can therefore result in very different costs. Before speaking with sales, define the practical features required for the next twelve months rather than buying an advanced platform simply to avoid a future migration.</p>
 <h2>Published sales editions for ten paid users</h2>
+<figure style="margin:1rem 0;min-width:0"><a href="/images/posts/phase3-salesforce.jpg" aria-label="Enlarge Salesforce screenshot"><img src="/images/posts/phase3-salesforce.jpg" alt="Salesforce website screenshot" width="1280" height="720" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;margin:0"></a><figcaption style="font-size:0.875em;margin-top:0.4rem">Source · <a href="https://www.salesforce.com/sales/">Salesforce</a></figcaption></figure>
+
 <table>
 <thead><tr>
 <th>Edition</th>
