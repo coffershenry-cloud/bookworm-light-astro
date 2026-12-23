@@ -1,4 +1,5 @@
 ---
+industries: []
 title: How to Lower Workers’ Comp Audit Bills When Using 1099 Subcontractors
 meta_title: Lower Workers’ Comp Audit Bills for 1099 Subcontractors
 description: >-
@@ -9,8 +10,8 @@ date: 2026-11-09
 image: /images/posts/125-1-lower-workers-comp-audit-bills-1099-subcontractors-1.jpg
 categories:
   - Insurance
-industries: []
-authors: []
+authors:
+  - Kate M. Osborne
 tags: []
 draft: true
 ---
