@@ -34,6 +34,8 @@ draft: true
 </tr>
 </tbody>
 </table>
+<figure style="margin:1rem 0;min-width:0"><a href="/images/posts/phase3-the-hartford.jpg" aria-label="Enlarge The Hartford screenshot"><img src="/images/posts/phase3-the-hartford.jpg" alt="The Hartford website screenshot" width="1280" height="720" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;margin:0"></a><figcaption style="font-size:0.875em;margin-top:0.4rem">Source · <a href="https://www.thehartford.com">The Hartford</a></figcaption></figure>
+
 <p>The <a href="https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost">biBERK general liability pricing FAQ</a> notes that industry, number of employees, size and location influence the amount paid. <a href="https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost">The Hartford's general liability cost page</a> reports an average of about $68 monthly and $810 annually. The rounded monthly figure and annual figure need not multiply exactly. Neither source tells us what the same specific LLC would pay at both companies.</p>
 <p>A minimum and an average are fundamentally different statistics. It would be misleading to conclude from these advertised figures that biBERK saves an LLC $38 per month. The appropriate test is to get both real quotes for the same business and check whether the policy forms insure the same activities.</p>
 <img src="/images/posts/phase2-115-01.jpg" alt="Street-level storefront of a small local business" loading="lazy"><h2>Coverage needs vary more than the legal structure</h2>
