@@ -46,7 +46,7 @@ draft: true
 </tr>
 </tbody>
 </table>
-<img src="/images/posts/108-2-simply-business-vs-coverwallet-insurance-marketplaces-2.jpg" alt="Financial documents and calculator in a comparison workspace" loading="lazy"><h2>How published starting prices can mislead</h2>
+<img src="/images/posts/phase2-108-01.jpg" alt="Hands comparing a document alongside a laptop" loading="lazy"><h2>How published starting prices can mislead</h2>
 <p>Simply Business publishes examples of monthly starting premiums from its customer population. Its <a href="https://www.simplybusiness.com/">main insurance page</a> states that general liability estimates from $20.75 per month are based on the tenth percentile of relevant policies sold between July and December 2025. It is not a guarantee that a construction contractor or shop with a particular risk can obtain that price, nor does it establish what a CoverWallet-served carrier will quote.</p>
 <p>Two hypothetical general liability proposals can illustrate a common problem. Quote A costs $540 per year and covers the stated operations at a $1 million occurrence limit. Quote B costs $419 per year, but there is an endorsement excluding the installation service responsible for half the contractor's revenue. The second is not a genuine cheaper substitute for the first. Ask the broker to obtain a quote that includes installation and compare its actual annual premium.</p>
 <h2>Ask these questions when shopping through either broker</h2>
@@ -58,7 +58,7 @@ draft: true
 <li>Does my client require a primary and noncontributory endorsement, waiver of subrogation or additional insured? Is it available?</li>
 <li>How do I report a claim, obtain a certificate, change operations or cancel the policy after purchase?</li>
 </ul>
-<img src="/images/posts/108-3-simply-business-vs-coverwallet-insurance-marketplaces-3.jpg" alt="Business owner looking through financial documents" loading="lazy"><h2>Use one consistent application across both platforms</h2>
+<img src="/images/posts/phase2-108-02.jpg" alt="Professional working at a laptop in an office" loading="lazy"><h2>Use one consistent application across both platforms</h2>
 <p>Describe the same entity, locations, annual revenue, payroll, activities, years in business, claims and subcontractor costs to both intermediaries. Make a single coverage worksheet before starting. If the same insurance company appears through both, ask whether the quotes are truly separate and comparable; sending duplicate applications to an insurer may complicate market access. A broker can help coordinate submissions and explain which markets have actually responded.</p>
 <p>Review the proposed policy forms with a licensed insurance professional if your risk is more complex than standard retail or office activities. A certificate of insurance by itself does not change limits or amend exclusions, although it may communicate active coverage to a client.</p>
 <h2>Separate marketplace convenience from the insurance contract</h2>
