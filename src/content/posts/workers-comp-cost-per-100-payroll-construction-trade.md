@@ -10,7 +10,8 @@ date: 2026-11-04
 image: /images/posts/120-1-workers-comp-cost-per-100-payroll-construction-trade-1.jpg
 categories:
   - Insurance
-authors: []
+authors:
+  - Kate M. Osborne
 tags: []
 draft: false
 ---
