@@ -9,7 +9,8 @@ date: 2026-12-14
 image: /images/posts/100-1-insurance-100-image-1.jpg
 categories:
   - Insurance
-authors: []
+authors:
+  - Kate M. Osborne
 tags: []
 draft: false
 ---
