@@ -14,6 +14,8 @@ draft: true
 
 <p>For a coffee shop, transaction fees can rival or exceed the subscription cost of a point-of-sale system because customers frequently make small card purchases. A $0 software subscription is only compelling if the higher percentage and fixed fees do not outweigh the savings. Add counter hardware, optional loyalty, online ordering and the realities of rush-hour service before choosing a Toast package.</p>
 <h2>Toast's published restaurant pricing structure</h2>
+<figure style="margin:1rem 0;min-width:0"><a href="/images/posts/phase3-toast.jpg" aria-label="Enlarge Toast screenshot"><img src="/images/posts/phase3-toast.jpg" alt="Toast website screenshot" width="1280" height="720" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;margin:0"></a><figcaption style="font-size:0.875em;margin-top:0.4rem">Source · <a href="https://pos.toasttab.com/">Toast</a></figcaption></figure>
+
 <table>
 <thead><tr>
 <th>Plan</th>
