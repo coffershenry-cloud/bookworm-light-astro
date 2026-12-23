@@ -44,7 +44,7 @@ draft: true
 </tbody>
 </table>
 <p>Use the <a href="https://squareup.com/us/en/point-of-sale/restaurants/pricing">Square restaurant plan page</a>, <a href="https://squareup.com/us/en/hardware">Square hardware catalog</a>, <a href="https://pos.toasttab.com/pricing">Toast pricing</a>, and <a href="https://pos.toasttab.com/shop/starter-kits/handheld-starter-kit">Toast's published handheld starter kit</a> as a dated reference. Square's Stand needs a compatible tablet, which is not necessarily included. A functional setup also may involve a cash drawer, printers, network equipment, kitchen displays, stands, cabling, installation fees and spare equipment. The Toast handheld starter package is a specific single-location, new-customer configuration on a two-year agreement; it does not represent all eligible Toast configurations.</p>
-<img src="/images/posts/064-2-toast-vs-square-restaurants-hardware-processing-cost-2.jpg" alt="A tablet POS at a coffee shop" loading="lazy"><h2>Square cost model: $50,000 of monthly card volume</h2>
+<img src="/images/posts/phase2-064-01.jpg" alt="A tablet POS at a coffee shop" loading="lazy"><h2>Square cost model: $50,000 of monthly card volume</h2>
 <p>First define the sales amount correctly. Use card volume that will be subject to processing fees, not merely total revenue from the profit and loss statement. Cash sales do not incur card processing fees, while actual billed amounts may include tax and tips. Consider a restaurant with $50,000 in monthly card receipts, all card-present, and an average charge of $25. It completes approximately 2,000 transactions that month.</p>
 <table>
 <thead><tr>
