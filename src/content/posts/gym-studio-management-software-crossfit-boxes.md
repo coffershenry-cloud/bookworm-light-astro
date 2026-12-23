@@ -9,7 +9,8 @@ date: 2026-11-02
 image: /images/posts/060-1-gym-studio-management-software-crossfit-boxes-1.jpg
 categories:
   - Software
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: true
 ---

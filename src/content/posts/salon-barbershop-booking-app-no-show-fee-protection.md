@@ -9,7 +9,8 @@ date: 2026-12-25
 image: /images/posts/052-1-salon-barbershop-booking-app-no-show-fee-protection-1.jpg
 categories:
   - Software
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: true
 ---

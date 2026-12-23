@@ -9,7 +9,8 @@ date: 2026-12-24
 image: /images/posts/051-1-route-optimization-software-lawn-care-landscaping-1.jpg
 categories:
   - Software
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: true
 ---

@@ -6,7 +6,8 @@ date: 2026-11-08
 image: "/images/posts/065-1-gusto-vs-rippling-remote-startups-multistate-payroll-1.jpg"
 categories: ["Software"]
 industries: []
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: true
 ---

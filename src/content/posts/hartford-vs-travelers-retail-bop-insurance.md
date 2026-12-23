@@ -6,7 +6,8 @@ date: 2026-12-20
 image: "/images/posts/106-1-hartford-vs-travelers-retail-bop-insurance-1.jpg"
 categories: ["Insurance"]
 industries: []
-authors: []
+authors:
+  - Kate M. Osborne
 tags: []
 draft: true
 ---

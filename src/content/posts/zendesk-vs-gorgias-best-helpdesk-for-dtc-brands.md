@@ -6,7 +6,8 @@ date: 2026-11-11
 image: "/images/posts/068-1-068-zendesk-vs-gorgias-best-helpdesk-fo-1.jpg"
 categories: ["Software"]
 industries: []
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: true
 ---

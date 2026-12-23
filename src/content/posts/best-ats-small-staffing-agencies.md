@@ -9,7 +9,8 @@ date: 2026-11-03
 image: /images/posts/061-1-best-ats-small-staffing-agencies-1.jpg
 categories:
   - Software
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: true
 ---

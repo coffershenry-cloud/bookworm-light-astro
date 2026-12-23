@@ -6,7 +6,8 @@ date: 2026-11-29
 image: "/images/posts/085-1-085-best-general-liability-inland-marine--1.jpg"
 categories: ["Insurance"]
 industries: []
-authors: []
+authors:
+  - Kate M. Osborne
 tags: []
 draft: true
 ---

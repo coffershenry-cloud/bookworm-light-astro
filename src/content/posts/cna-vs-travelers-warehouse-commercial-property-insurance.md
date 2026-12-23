@@ -6,7 +6,8 @@ date: 2026-12-30
 image: "/images/posts/116-1-cna-vs-travelers-warehouse-commercial-property-insurance-1.jpg"
 categories: ["Insurance"]
 industries: []
-authors: []
+authors:
+  - Kate M. Osborne
 tags: []
 draft: true
 ---

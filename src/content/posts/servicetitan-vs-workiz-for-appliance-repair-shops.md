@@ -6,7 +6,8 @@ date: 2026-11-13
 image: "/images/posts/070-1-070-servicetitan-vs-workiz-for-applianc-1.jpg"
 categories: ["Software"]
 industries: []
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: true
 ---

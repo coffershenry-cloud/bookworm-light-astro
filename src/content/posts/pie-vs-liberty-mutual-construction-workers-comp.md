@@ -6,7 +6,8 @@ date: 2026-12-24
 image: "/images/posts/110-1-pie-vs-liberty-mutual-construction-workers-comp-1.jpg"
 categories: ["Insurance"]
 industries: []
-authors: []
+authors:
+  - Kate M. Osborne
 tags: []
 draft: true
 ---

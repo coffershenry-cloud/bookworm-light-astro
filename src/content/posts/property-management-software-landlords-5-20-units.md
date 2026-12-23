@@ -10,7 +10,8 @@ date: 2026-12-28
 image: /images/posts/055-1-property-management-software-landlords-5-20-units-1.jpg
 categories:
   - Software
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: true
 ---

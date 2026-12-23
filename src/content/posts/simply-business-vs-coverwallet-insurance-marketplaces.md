@@ -6,7 +6,8 @@ date: 2026-12-22
 image: "/images/posts/108-1-simply-business-vs-coverwallet-insurance-marketplaces-1.jpg"
 categories: ["Insurance"]
 industries: []
-authors: []
+authors:
+  - Kate M. Osborne
 tags: []
 draft: true
 ---

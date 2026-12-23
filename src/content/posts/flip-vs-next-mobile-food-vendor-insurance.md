@@ -6,7 +6,8 @@ date: 2026-12-28
 image: "/images/posts/114-1-flip-vs-next-mobile-food-vendor-insurance-1.jpg"
 categories: ["Insurance"]
 industries: []
-authors: []
+authors:
+  - Kate M. Osborne
 tags: []
 draft: true
 ---

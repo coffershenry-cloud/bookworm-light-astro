@@ -6,7 +6,8 @@ date: 2026-11-23
 image: "/images/posts/079-1-079-salesforce-pricing-for-a-10-person--1.jpg"
 categories: ["Software"]
 industries: []
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: true
 ---

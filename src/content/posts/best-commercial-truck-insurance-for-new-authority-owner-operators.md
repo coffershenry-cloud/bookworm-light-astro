@@ -6,7 +6,8 @@ date: 2026-12-05
 image: "/images/posts/091-1-insurance-091-image-1.jpg"
 categories: ["Insurance"]
 industries: []
-authors: []
+authors:
+  - Kate M. Osborne
 tags: []
 draft: true
 ---

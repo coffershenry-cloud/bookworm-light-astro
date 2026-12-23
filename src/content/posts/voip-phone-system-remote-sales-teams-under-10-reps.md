@@ -9,7 +9,8 @@ date: 2026-12-29
 image: /images/posts/056-1-voip-phone-system-remote-sales-teams-under-10-reps-1.jpg
 categories:
   - Software
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: true
 ---

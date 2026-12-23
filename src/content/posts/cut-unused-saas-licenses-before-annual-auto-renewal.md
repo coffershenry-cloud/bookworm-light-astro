@@ -6,7 +6,8 @@ date: 2026-11-21
 image: "/images/posts/077-1-077-cut-unused-saas-licenses-before-ann-1.jpg"
 categories: ["Software"]
 industries: []
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: true
 ---

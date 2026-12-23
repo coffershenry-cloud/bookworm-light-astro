@@ -6,7 +6,8 @@ date: 2026-11-06
 image: "/images/posts/122-1-new-trucking-authority-commercial-auto-insurance-rates-1.jpg"
 categories: ["Insurance"]
 industries: []
-authors: []
+authors:
+  - Kate M. Osborne
 tags: []
 draft: true
 ---

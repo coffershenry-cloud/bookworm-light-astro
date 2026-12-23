@@ -9,7 +9,8 @@ date: 2026-12-30
 image: /images/posts/057-1-client-portal-software-bookkeeping-tax-firms-1.jpg
 categories:
   - Software
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: true
 ---

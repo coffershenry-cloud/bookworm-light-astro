@@ -6,7 +6,8 @@ date: 2026-11-08
 image: "/images/posts/124-1-subcontractor-insurance-exclusions-general-liability-claims-1.jpg"
 categories: ["Insurance"]
 industries: []
-authors: []
+authors:
+  - Kate M. Osborne
 tags: []
 draft: true
 ---

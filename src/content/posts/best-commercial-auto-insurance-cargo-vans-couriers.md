@@ -6,7 +6,8 @@ date: 2026-11-26
 image: "/images/posts/082-1-082-best-commercial-auto-insurance-cargo--1.jpg"
 categories: ["Insurance"]
 industries: []
-authors: []
+authors:
+  - Kate M. Osborne
 tags: []
 draft: true
 ---

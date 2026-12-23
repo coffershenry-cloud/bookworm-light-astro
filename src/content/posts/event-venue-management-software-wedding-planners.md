@@ -9,7 +9,8 @@ date: 2026-11-01
 image: /images/posts/059-1-event-venue-management-software-wedding-planners-1.jpg
 categories:
   - Software
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: true
 ---

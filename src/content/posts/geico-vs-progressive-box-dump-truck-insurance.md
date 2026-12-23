@@ -6,7 +6,8 @@ date: 2026-12-31
 image: "/images/posts/117-1-geico-vs-progressive-box-dump-truck-insurance-1.jpg"
 categories: ["Insurance"]
 industries: []
-authors: []
+authors:
+  - Kate M. Osborne
 tags: []
 draft: true
 ---

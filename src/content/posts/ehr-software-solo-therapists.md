@@ -10,7 +10,8 @@ date: 2026-12-27
 image: /images/posts/054-1-ehr-software-solo-therapists-1.jpg
 categories:
   - Software
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: true
 ---

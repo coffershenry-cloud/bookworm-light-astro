@@ -6,7 +6,8 @@ date: 2026-12-25
 image: "/images/posts/111-1-embroker-vs-vouch-startup-insurance-1.jpg"
 categories: ["Insurance"]
 industries: []
-authors: []
+authors:
+  - Kate M. Osborne
 tags: []
 draft: true
 ---

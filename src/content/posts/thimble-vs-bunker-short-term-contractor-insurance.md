@@ -6,7 +6,8 @@ date: 2026-12-23
 image: "/images/posts/109-1-thimble-vs-bunker-short-term-contractor-insurance-1.jpg"
 categories: ["Insurance"]
 industries: []
-authors: []
+authors:
+  - Kate M. Osborne
 tags: []
 draft: true
 ---

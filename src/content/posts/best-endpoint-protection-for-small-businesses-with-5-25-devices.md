@@ -6,7 +6,8 @@ date: 2026-11-24
 image: "/images/posts/080-1-080-best-endpoint-protection-for-small--1.jpg"
 categories: ["Software"]
 industries: []
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: true
 ---

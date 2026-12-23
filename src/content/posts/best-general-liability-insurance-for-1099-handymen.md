@@ -6,7 +6,8 @@ date: 2026-11-25
 image: "/images/posts/081-1-081-best-general-liability-insurance-fo-1.jpg"
 categories: ["Insurance"]
 industries: []
-authors: []
+authors:
+  - Kate M. Osborne
 tags: []
 draft: true
 ---

@@ -6,7 +6,8 @@ date: 2026-11-14
 image: "/images/posts/071-1-071-servicetitan-cost-for-a-5-truck-hva-1.jpg"
 categories: ["Software"]
 industries: []
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: true
 ---

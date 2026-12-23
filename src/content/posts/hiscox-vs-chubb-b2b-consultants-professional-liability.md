@@ -6,7 +6,8 @@ date: 2026-12-26
 image: "/images/posts/112-1-hiscox-vs-chubb-b2b-consultants-professional-liability-1.jpg"
 categories: ["Insurance"]
 industries: []
-authors: []
+authors:
+  - Kate M. Osborne
 tags: []
 draft: true
 ---

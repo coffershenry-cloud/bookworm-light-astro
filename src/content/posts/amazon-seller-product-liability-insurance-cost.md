@@ -6,7 +6,8 @@ date: 2026-11-07
 image: "/images/posts/123-1-amazon-seller-product-liability-insurance-cost-1.jpg"
 categories: ["Insurance"]
 industries: []
-authors: []
+authors:
+  - Kate M. Osborne
 tags: []
 draft: true
 ---

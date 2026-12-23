@@ -6,7 +6,8 @@ date: 2026-11-20
 image: "/images/posts/076-1-076-the-best-free-software-stack-for-a--1.jpg"
 categories: ["Software"]
 industries: []
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: true
 ---

@@ -6,7 +6,8 @@ date: 2026-12-27
 image: "/images/posts/113-1-state-farm-vs-progressive-small-business-fleet-insurance-1.jpg"
 categories: ["Insurance"]
 industries: []
-authors: []
+authors:
+  - Kate M. Osborne
 tags: []
 draft: true
 ---

@@ -6,7 +6,8 @@ date: 2026-11-02
 image: "/images/posts/118-1-handyman-general-liability-insurance-cost-1.jpg"
 categories: ["Insurance"]
 industries: []
-authors: []
+authors:
+  - Kate M. Osborne
 tags: []
 draft: true
 ---

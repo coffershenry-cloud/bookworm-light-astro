@@ -6,7 +6,8 @@ date: 2026-12-21
 image: "/images/posts/107-1-progressive-vs-biberk-commercial-auto-work-vans-1.jpg"
 categories: ["Insurance"]
 industries: []
-authors: []
+authors:
+  - Kate M. Osborne
 tags: []
 draft: true
 ---

@@ -6,7 +6,8 @@ date: 2026-11-09
 image: "/images/posts/066-1-066-klaviyo-vs-mailchimp-for-15-000-con-1.jpg"
 categories: ["Software"]
 industries: []
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: true
 ---

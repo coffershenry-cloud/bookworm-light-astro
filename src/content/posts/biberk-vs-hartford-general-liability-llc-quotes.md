@@ -6,7 +6,8 @@ date: 2026-12-29
 image: "/images/posts/115-1-biberk-vs-hartford-general-liability-llc-quotes-1.jpg"
 categories: ["Insurance"]
 industries: []
-authors: []
+authors:
+  - Kate M. Osborne
 tags: []
 draft: true
 ---

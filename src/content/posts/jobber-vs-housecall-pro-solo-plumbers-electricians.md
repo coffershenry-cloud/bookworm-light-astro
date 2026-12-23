@@ -10,7 +10,8 @@ date: 2026-11-05
 image: /images/posts/062-1-jobber-vs-housecall-pro-solo-plumbers-electricians-1.jpg
 categories:
   - Software
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: true
 ---

@@ -6,7 +6,8 @@ date: 2026-11-18
 image: "/images/posts/075-1-075-how-to-switch-payroll-providers-mid-1.jpg"
 categories: ["Software"]
 industries: []
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: true
 ---

@@ -6,7 +6,8 @@ date: 2026-11-16
 image: "/images/posts/073-1-073-how-much-does-toast-pos-cost-for-a--1.jpg"
 categories: ["Software"]
 industries: []
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: true
 ---

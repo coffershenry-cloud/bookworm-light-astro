@@ -6,7 +6,8 @@ date: 2026-11-05
 image: "/images/posts/121-1-food-truck-insurance-cost-per-month-full-coverage-1.jpg"
 categories: ["Insurance"]
 industries: []
-authors: []
+authors:
+  - Kate M. Osborne
 tags: []
 draft: true
 ---

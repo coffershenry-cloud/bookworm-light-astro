@@ -6,7 +6,8 @@ date: 2026-11-03
 image: "/images/posts/119-1-commercial-auto-insurance-cost-cargo-van-1.jpg"
 categories: ["Insurance"]
 industries: []
-authors: []
+authors:
+  - Kate M. Osborne
 tags: []
 draft: true
 ---

@@ -6,7 +6,8 @@ date: 2026-11-06
 image: "/images/posts/063-1-hubspot-vs-pipedrive-b2b-cold-outbound-1.jpg"
 categories: ["Software"]
 industries: []
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: true
 ---

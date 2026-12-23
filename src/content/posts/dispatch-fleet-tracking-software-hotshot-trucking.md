@@ -9,7 +9,8 @@ date: 2026-12-31
 image: /images/posts/058-1-dispatch-fleet-tracking-software-hotshot-trucking-1.jpg
 categories:
   - Software
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: true
 ---

@@ -6,7 +6,8 @@ date: 2026-11-28
 image: "/images/posts/084-1-084-best-eo-insurance-independent-it-cons-1.jpg"
 categories: ["Insurance"]
 industries: []
-authors: []
+authors:
+  - Kate M. Osborne
 tags: []
 draft: true
 ---

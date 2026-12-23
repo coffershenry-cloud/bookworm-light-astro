@@ -6,7 +6,8 @@ date: 2026-11-22
 image: "/images/posts/078-1-078-hipaa-compliant-telehealth-video-an-1.jpg"
 categories: ["Software"]
 industries: []
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: true
 ---

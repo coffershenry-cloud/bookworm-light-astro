@@ -6,7 +6,8 @@ date: 2026-11-15
 image: "/images/posts/072-1-072-hubspot-sales-hub-pricing-with-onbo-1.jpg"
 categories: ["Software"]
 industries: []
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: true
 ---

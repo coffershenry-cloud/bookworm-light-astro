@@ -9,7 +9,8 @@ date: 2026-12-26
 image: /images/posts/053-1-construction-project-management-custom-home-builders-1.jpg
 categories:
   - Software
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: true
 ---

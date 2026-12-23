@@ -6,7 +6,8 @@ date: 2026-11-27
 image: "/images/posts/083-1-083-best-workers-compensation-insurance-r-1.jpg"
 categories: ["Insurance"]
 industries: []
-authors: []
+authors:
+  - Kate M. Osborne
 tags: []
 draft: true
 ---

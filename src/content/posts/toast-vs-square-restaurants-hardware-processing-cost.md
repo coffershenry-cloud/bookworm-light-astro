@@ -6,7 +6,8 @@ date: 2026-11-07
 image: "/images/posts/064-1-toast-vs-square-restaurants-hardware-processing-cost-1.jpg"
 categories: ["Software"]
 industries: []
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: true
 ---

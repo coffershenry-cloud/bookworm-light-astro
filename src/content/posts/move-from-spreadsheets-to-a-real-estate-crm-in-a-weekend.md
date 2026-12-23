@@ -6,7 +6,8 @@ date: 2026-11-17
 image: "/images/posts/074-1-074-move-from-spreadsheets-to-a-real-es-1.jpg"
 categories: ["Software"]
 industries: []
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: true
 ---

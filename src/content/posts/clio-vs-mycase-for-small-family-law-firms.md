@@ -6,7 +6,8 @@ date: 2026-11-10
 image: "/images/posts/067-1-067-clio-vs-mycase-for-small-family-law-1.jpg"
 categories: ["Software"]
 industries: []
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: true
 ---

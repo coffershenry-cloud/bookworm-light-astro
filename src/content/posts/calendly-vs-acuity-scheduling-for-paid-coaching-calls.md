@@ -6,7 +6,8 @@ date: 2026-11-12
 image: "/images/posts/069-1-069-calendly-vs-acuity-scheduling-for-p-1.jpg"
 categories: ["Software"]
 industries: []
-authors: []
+authors:
+  - Matthew Rudolph
 tags: []
 draft: true
 ---
