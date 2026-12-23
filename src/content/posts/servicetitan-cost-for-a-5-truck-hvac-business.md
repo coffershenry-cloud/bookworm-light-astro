@@ -16,7 +16,7 @@ draft: true
 <h2>What ServiceTitan publishes, and what it does not</h2>
 <p>ServiceTitan's <a href="https://www.servicetitan.com/pricing-page-2">package page</a> describes per-technician pricing and Starter, Essentials and Works options. Its <a href="https://www.servicetitan.com/pricing?version=published">current platform pricing page</a> presents Core, Demand AI, Field AI and MAX packages with quote requests. Ask the representative which product family, module and billing unit they are proposing. Old price comparisons may describe a different version or contract.</p>
 <p>Scheduling, dispatch, call booking, invoicing and a pricebook are among its central capabilities. Additional features such as sophisticated reporting, advertising automation, detailed equipment tools and payable approvals may depend on package selection. Validate whether five trucks equals five billable technicians; include apprentices, seasonal workers, dispatchers and office staff in the inquiry.</p>
-<img src="/images/posts/071-2-071-servicetitan-cost-for-a-5-truck-hva-2.jpg" alt="Technician repairing an air conditioner unit with tools" loading="lazy"><h2>A first-year budget formula for five trucks</h2>
+<img src="/images/posts/phase2-071-01.jpg" alt="Technician repairing an air conditioner unit with tools" loading="lazy"><h2>A first-year budget formula for five trucks</h2>
 <p>Suppose the company has five field technicians, one dispatcher and an owner who also sells service calls. The following is a sensitivity model, not a quoted price. Replace each input with the vendor's written offer.</p>
 <table>
 <thead><tr>
