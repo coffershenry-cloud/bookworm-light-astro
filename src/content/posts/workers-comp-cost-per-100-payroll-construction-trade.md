@@ -1,16 +1,19 @@
 ---
-title: "Workers’ Compensation Cost per $100 of Payroll by Construction Trade"
-meta_title: "Workers’ Comp Cost per $100 Payroll by Construction Trade"
-description: "Understand workers’ comp rates per $100 of construction payroll, classifications, experience modifiers and how to calculate an estimated premium."
-date: 2026-11-04
-image: "/images/posts/120-1-workers-comp-cost-per-100-payroll-construction-trade-1.jpg"
-categories: ["Insurance"]
 industries: []
+title: Workers’ Compensation Cost per $100 of Payroll by Construction Trade
+meta_title: Workers’ Comp Cost per $100 Payroll by Construction Trade
+description: >-
+  Understand workers’ comp rates per $100 of construction payroll,
+  classifications, experience modifiers and how to calculate an estimated
+  premium.
+date: 2026-11-04
+image: /images/posts/120-1-workers-comp-cost-per-100-payroll-construction-trade-1.jpg
+categories:
+  - Insurance
 authors: []
 tags: []
-draft: true
+draft: false
 ---
-
 <p>When a construction business asks what workers&#8217; compensation costs per $100 of payroll, the answer depends on which people perform which tasks and where they work. A desk-based clerical employee, an electrician, a carpenter and a roofer face distinct workplace risks. Insurers assign applicable classifications under state-specific rules and price the payroll in those classes. There is no single national rate for each construction trade that every insurer must charge.</p>
 <p>Insureon reports a construction workers&#8217; compensation customer benchmark of $175 per month or $2,101 annually, using its insured customer data. That number is useful for context but cannot be translated into a per-$100 payroll rate without knowing the exposure and policy details. A business with a large crew and dangerous operations may pay considerably more.</p>
 <h2>The formula for a payroll-based starting premium</h2>
