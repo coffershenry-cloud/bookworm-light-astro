@@ -47,8 +47,11 @@ draft: true
 </tr>
 </tbody>
 </table>
-<img src="/images/posts/phase2-108-01.jpg" alt="Hands comparing a document alongside a laptop" loading="lazy"><h2>How published starting prices can mislead</h2>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:1rem"><figure style="margin:1rem 0;min-width:0"><a href="/images/posts/phase3-simply-business.jpg" aria-label="Enlarge Simply Business screenshot"><img src="/images/posts/phase3-simply-business.jpg" alt="Simply Business website screenshot" width="1280" height="720" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;margin:0"></a><figcaption style="font-size:0.875em;margin-top:0.4rem">Source · <a href="https://www.simplybusiness.com">Simply Business</a></figcaption></figure><figure style="margin:1rem 0;min-width:0"><a href="/images/posts/phase3-coverwallet-aon.jpg" aria-label="Enlarge CoverWallet Aon screenshot"><img src="/images/posts/phase3-coverwallet-aon.jpg" alt="CoverWallet Aon website screenshot" width="1280" height="720" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;margin:0"></a><figcaption style="font-size:0.875em;margin-top:0.4rem">Source · <a href="https://www.aonaffinity.com/traffic-director-get-started/">CoverWallet Aon</a></figcaption></figure></div>
+<h2>How published starting prices can mislead</h2>
 <p>Simply Business publishes examples of monthly starting premiums from its customer population. Its <a href="https://www.simplybusiness.com/">main insurance page</a> states that general liability estimates from $20.75 per month are based on the tenth percentile of relevant policies sold between July and December 2025. It is not a guarantee that a construction contractor or shop with a particular risk can obtain that price, nor does it establish what a CoverWallet-served carrier will quote.</p>
+<img src="/images/posts/phase2-108-01.jpg" alt="Hands comparing a document alongside a laptop" loading="lazy">
+
 <p>Two hypothetical general liability proposals can illustrate a common problem. Quote A costs $540 per year and covers the stated operations at a $1 million occurrence limit. Quote B costs $419 per year, but there is an endorsement excluding the installation service responsible for half the contractor's revenue. The second is not a genuine cheaper substitute for the first. Ask the broker to obtain a quote that includes installation and compare its actual annual premium.</p>
 <h2>Ask these questions when shopping through either broker</h2>
 <ul>
