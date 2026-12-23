@@ -62,6 +62,8 @@ draft: true
 </tr>
 </tbody>
 </table>
+<figure style="margin:1rem 0;min-width:0"><a href="/images/posts/phase3-flip.jpg" aria-label="Enlarge FLIP screenshot"><img src="/images/posts/phase3-flip.jpg" alt="FLIP website screenshot" width="1280" height="720" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;margin:0"></a><figcaption style="font-size:0.875em;margin-top:0.4rem">Source · <a href="https://www.fliprogram.com">FLIP</a></figcaption></figure>
+
 <p>Annual amounts in this table are simply the monthly benchmark multiplied by 12. They are not reported annual premiums. The amount charged for annual billing can differ because of fees, installment plans or discounts. Do not add both a BOP and standalone general liability when the same coverage is already included.</p>
 <p>The Food Liability Insurance Program (FLIP) advertises a <a href="https://www.fliprogram.com/food-truck-insurance/cost">food truck liability policy</a> starting at $25.92 per month or $299 per year, including general and product liability. That is a starting price, distinct from its <a href="https://www.fliprogram.com/commercial-auto-insurance/cost">published commercial auto average of approximately $292 monthly</a> among its 2025 policyholders. A food vendor cannot use the inexpensive liability policy as evidence that its vehicle insurance is also in place.</p>
 <img src="/images/posts/121-2-food-truck-insurance-cost-per-month-full-coverage-2.jpg" alt="Food truck parked for service with worker near serving window" loading="lazy"><h2>What protection is actually included in a complete food truck insurance program?</h2>
