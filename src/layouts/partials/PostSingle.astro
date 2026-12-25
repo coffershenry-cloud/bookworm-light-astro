@@ -1,8 +1,7 @@
-
-
 ---
 import Share from "@/components/Share.astro";
 import SimilarPosts from "@/components/SimilarPosts.astro";
+import FactCheckBadge from "@/components/FactCheckBadge.astro";
 import { getSinglePage } from "@/lib/contentParser.astro";
 import dateFormat from "@/lib/utils/dateFormat";
 import similerItems from "@/lib/utils/similarItems";
@@ -64,6 +63,26 @@ const displayAuthors = selectedAuthorName
         .includes(slugify(author.data.title)),
     );
 
+// Anthony already fact-checks InkGlobe articles.
+// His name is therefore the default attribution.
+// A different reviewer can be assigned through Pages CMS.
+const assignedFactChecker =
+  post.data.fact_checker?.trim() || "Anthony Davidson";
+
+const factChecker = allAuthors.find(
+  (author) =>
+    slugify(author.data.title) === slugify(assignedFactChecker),
+);
+
+const factCheckerName =
+  factChecker?.data.title || "Anthony Davidson";
+
+const factCheckerRole =
+  factChecker?.data.role || "Senior Editorial Lead";
+
+const factCheckerUrl =
+  `/authors/${slugify(factChecker?.id || "anthony-davidson")}/`;
+
 const articleUrl = new URL(
   `/blog/${postSlug}/`,
   "https://www.inkglobe.com",
@@ -92,6 +111,14 @@ const articleStructuredData = {
         })),
       }
     : {}),
+  reviewedBy: {
+    "@type": "Person",
+    name: factCheckerName,
+    url: new URL(
+      factCheckerUrl,
+      "https://www.inkglobe.com",
+    ).toString(),
+  },
   mainEntityOfPage: articleUrl,
   publisher: {
     "@type": "Organization",
@@ -164,6 +191,12 @@ const articleStructuredData = {
             ))}
           </li>
         </ul>
+
+        <FactCheckBadge
+          reviewerName={factCheckerName}
+          reviewerRole={factCheckerRole}
+          reviewerUrl={factCheckerUrl}
+        />
       </header>
 
       {image && (
