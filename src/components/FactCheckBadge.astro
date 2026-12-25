@@ -1,3 +1,4 @@
+
 ---
 interface Props {
   reviewerName: string;
@@ -34,7 +35,7 @@ const { reviewerName, reviewerRole, reviewerUrl } = Astro.props;
   </svg>
 
   <span class="fact-check-label">
-    Fact-checked by
+    Fact-checked by{' '}
     <a href={reviewerUrl}>{reviewerName}</a>
   </span>
 
@@ -51,10 +52,10 @@ const { reviewerName, reviewerRole, reviewerUrl } = Astro.props;
     gap: 8px;
     max-width: 100%;
     margin: 12px auto 0;
-    padding: 7px 11px;
-    border: 1px solid #16834a;
-    border-radius: 7px;
-    background: #fff;
+    padding: 7px 0;
+    border: none;
+    border-radius: 0;
+    background: transparent;
     color: #172033;
     font-size: 14px;
     line-height: 1.35;
@@ -98,7 +99,7 @@ const { reviewerName, reviewerRole, reviewerUrl } = Astro.props;
   @media (max-width: 480px) {
     .fact-check-badge {
       gap: 7px;
-      padding: 7px 9px;
+      padding: 7px 0;
       font-size: 13px;
     }
 
