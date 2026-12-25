@@ -16,7 +16,7 @@ content:
       template: "{primary}.md"
       field: create
     view:
-      fields: [title, date, categories, authors, draft]
+      fields: [title, date, categories, authors, fact_checker, draft]
       primary: title
       sort: [date]
       default:
@@ -28,27 +28,33 @@ content:
         label: Article title
         type: string
         required: true
+
       - name: meta_title
         label: SEO title
         type: string
+
       - name: description
         label: Meta description
         type: text
+
       - name: date
         label: Publication date
         type: date
+
       - name: image
         label: Featured image
         type: image
         options:
           media: images
           path: posts
+
       - name: categories
         label: Categories
         type: select
         options:
           multiple: true
           values: [Finance, Insurance, Software]
+
       - name: authors
         label: Authors
         type: reference
@@ -57,13 +63,26 @@ content:
           multiple: true
           value: "{primary}"
           label: "{primary}"
+
+      - name: fact_checker
+        label: Fact-checked by
+        type: reference
+        description: Anthony Davidson is the current default. Select another qualified reviewer when responsibility is assigned to someone else.
+        default: Anthony Davidson
+        options:
+          collection: authors
+          value: "{primary}"
+          label: "{primary}"
+
       - name: tags
         label: Tags
         type: string
         list: true
+
       - name: draft
         label: Draft
         type: boolean
+
       - name: body
         label: Article HTML
         type: rich-text
@@ -82,23 +101,40 @@ content:
     view:
       fields: [title, description]
       primary: title
+
     fields:
       - name: title
         label: Author name
         type: string
         required: true
+
       - name: meta_title
         label: SEO title
         type: string
+
       - name: image
         label: Author image
         type: image
         options:
           media: images
           path: authors
+
       - name: description
         label: Author description
         type: text
+
+      - name: role
+        label: Editorial role
+        type: string
+
+      - name: categories
+        label: Editorial specialties
+        type: select
+        description: Categories this person is qualified to fact-check.
+        options:
+          multiple: true
+          values: [Finance, Insurance, Software]
+
       - name: social
         label: Social links
         type: object
