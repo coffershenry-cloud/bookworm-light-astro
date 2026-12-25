@@ -6,11 +6,12 @@ description: >-
   Compare Bluevine, OnDeck and Shopify Capital for inventory finance with
   sell-through, margin, cash-flow and repayment examples.
 date: 2026-11-18
-image: /images/posts/018-1-best-working-capital-loans-retail-inventory-restocking-1.jpg
+image: /images/interior-large-distribution-warehouse-with-shelves-stacked-with-palettes-goods-ready-market.jpg
 categories:
   - Finance
 authors:
   - Anthony Davidson
+fact_checker: Anthony Davidson
 tags: []
 draft: false
 ---
