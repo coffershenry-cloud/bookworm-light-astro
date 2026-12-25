@@ -1,0 +1,115 @@
+---
+interface Props {
+  reviewerName: string;
+  reviewerRole: string;
+  reviewerUrl: string;
+}
+
+const { reviewerName, reviewerRole, reviewerUrl } = Astro.props;
+---
+
+<div
+  class="fact-check-badge"
+  aria-label={`Fact-checked by ${reviewerName}, ${reviewerRole}`}
+>
+  <svg
+    class="fact-check-icon"
+    viewBox="0 0 24 24"
+    width="20"
+    height="20"
+    aria-hidden="true"
+  >
+    <path
+      d="M12 2.2 14.5 4l3.1-.1 1.2 2.8 2.6 1.7-.7 3 1 2.9-2.2 2.2-.5 3-3 .8-2 2.4-3-1-3 .7-1.8-2.5-2.9-1-.1-3-2.1-2.3 1.1-2.9-.6-3 2.6-1.6 1.3-2.8 3.1.2L12 2.2Z"
+      fill="currentColor"
+    />
+    <path
+      d="m7.8 12.1 2.7 2.7 5.8-6"
+      fill="none"
+      stroke="#fff"
+      stroke-width="2"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+    />
+  </svg>
+
+  <span class="fact-check-label">
+    Fact-checked by
+    <a href={reviewerUrl}>{reviewerName}</a>
+  </span>
+
+  <span class="fact-check-divider" aria-hidden="true"></span>
+
+  <span class="fact-check-role">{reviewerRole}</span>
+</div>
+
+<style>
+  .fact-check-badge {
+    display: inline-flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    max-width: 100%;
+    margin: 12px auto 0;
+    padding: 7px 11px;
+    border: 1px solid #16834a;
+    border-radius: 7px;
+    background: #fff;
+    color: #172033;
+    font-size: 14px;
+    line-height: 1.35;
+    text-align: left;
+  }
+
+  .fact-check-icon {
+    flex: 0 0 auto;
+    color: #16834a;
+  }
+
+  .fact-check-label {
+    font-weight: 500;
+  }
+
+  .fact-check-label a {
+    color: #1672ce;
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-color: transparent;
+    text-underline-offset: 2px;
+    transition: text-decoration-color 160ms ease;
+  }
+
+  .fact-check-label a:hover,
+  .fact-check-label a:focus-visible {
+    text-decoration-color: currentColor;
+  }
+
+  .fact-check-divider {
+    width: 1px;
+    height: 18px;
+    background: #cbd5d1;
+  }
+
+  .fact-check-role {
+    color: #586579;
+    font-size: 12px;
+  }
+
+  @media (max-width: 480px) {
+    .fact-check-badge {
+      gap: 7px;
+      padding: 7px 9px;
+      font-size: 13px;
+    }
+
+    .fact-check-divider {
+      display: none;
+    }
+
+    .fact-check-role {
+      flex-basis: calc(100% - 27px);
+      margin-left: 27px;
+      margin-top: -5px;
+    }
+  }
+</style>
