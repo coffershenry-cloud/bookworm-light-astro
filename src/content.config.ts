@@ -72,6 +72,10 @@ const postsCollection = defineCollection({
     authors: z.array(z.string()).default(() => ["Admin"]),
     tags: z.array(z.string()).default(() => ["others"]),
     draft: z.boolean().optional(),
+
+    // Optional individual reviewer assignment.
+    // If omitted, Anthony Davidson is displayed by default.
+    fact_checker: z.string().optional(),
   }),
 });
 
