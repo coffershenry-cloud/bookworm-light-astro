@@ -2,6 +2,7 @@
 ---
 import TwSizeIndicator from "@/components/TwSizeIndicator.astro";
 import RelatedArticles from "@/components/RelatedArticles.astro";
+import ChristmasSeason from "@/components/ChristmasSeason.astro";
 import config from "@/config/config.json";
 import theme from "@/config/theme.json";
 import { plainify } from "@/lib/utils/textConverter";
@@ -172,11 +173,14 @@ const structuredData = {
   <body>
     <TwSizeIndicator />
     <Header />
+    <ChristmasSeason />
+
     <main id="main-content" class="min-h-[60vh]">
       <slot />
 
       {toolKey && <RelatedArticles toolKey={toolKey} />}
     </main>
+
     <Footer />
   </body>
 </html>
