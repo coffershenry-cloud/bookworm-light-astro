@@ -1,3 +1,4 @@
+
 ---
 import Share from "@/components/Share.astro";
 import SimilarPosts from "@/components/SimilarPosts.astro";
@@ -63,11 +64,23 @@ const displayAuthors = selectedAuthorName
         .includes(slugify(author.data.title)),
     );
 
-// Anthony already fact-checks InkGlobe articles.
-// His name is therefore the default attribution.
-// A different reviewer can be assigned through Pages CMS.
-const assignedFactChecker =
-  post.data.fact_checker?.trim() || "Anthony Davidson";
+// Fact-checking assignment:
+// Anthony Davidson's articles are fact-checked by Monica Stevens.
+// All other articles default to Anthony Davidson.
+// An explicit CMS assignment is retained for other articles.
+
+const isAnthonyArticle = displayAuthors.some(
+  (author) =>
+    slugify(author.data.title) === slugify("Anthony Davidson"),
+);
+
+const defaultFactChecker = isAnthonyArticle
+  ? "Monica Stevens"
+  : "Anthony Davidson";
+
+const assignedFactChecker = isAnthonyArticle
+  ? "Monica Stevens"
+  : post.data.fact_checker?.trim() || defaultFactChecker;
 
 const factChecker = allAuthors.find(
   (author) =>
@@ -75,13 +88,14 @@ const factChecker = allAuthors.find(
 );
 
 const factCheckerName =
-  factChecker?.data.title || "Anthony Davidson";
+  factChecker?.data.title || defaultFactChecker;
 
 const factCheckerRole =
-  factChecker?.data.role || "Senior Editorial Lead";
+  factChecker?.data.role ||
+  (isAnthonyArticle ? "Co-Editorial Lead" : "Senior Editorial Lead");
 
 const factCheckerUrl =
-  `/authors/${slugify(factChecker?.id || "anthony-davidson")}/`;
+  `/authors/${slugify(factChecker?.id || (isAnthonyArticle ? "monica-stevens" : "anthony-davidson"))}/`;
 
 const articleUrl = new URL(
   `/blog/${postSlug}/`,
