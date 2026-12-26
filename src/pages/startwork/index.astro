@@ -11,7 +11,6 @@ const discussions = [
     excerpt:
       "I'm considering opening a restaurant near a busy nightclub. The area gets a lot of evening traffic, especially on weekends. Would this be a good location?",
     author: "MarketExplorer",
-    member: "SW-8F29K7",
     time: "2 hours ago",
     replies: 18,
     likes: 24,
@@ -25,7 +24,6 @@ const discussions = [
     excerpt:
       "There are already several cleaning companies operating in my area. I'm interested in starting small and targeting residential customers. Is there still room to compete?",
     author: "NewFounder",
-    member: "SW-4K71P2",
     time: "5 hours ago",
     replies: 12,
     likes: 16,
@@ -39,7 +37,6 @@ const discussions = [
     excerpt:
       "I'm a qualified plumber considering going independent. I'd like to hear from people who have made the transition from employment to running their own plumbing company.",
     author: "PipeDreamer",
-    member: "SW-2M63R8",
     time: "Yesterday",
     replies: 9,
     likes: 11,
@@ -53,7 +50,6 @@ const discussions = [
     excerpt:
       "I'm researching a possible location close to a university campus. What should I consider beyond student foot traffic?",
     author: "CornerShop",
-    member: "SW-7N18B4",
     time: "Yesterday",
     replies: 6,
     likes: 8,
@@ -71,12 +67,15 @@ const industries = [
   "Professional Services",
   "Transportation",
 ];
+
+const industrySlug = (industry: string) =>
+  industry.toLowerCase().replaceAll(" & ", "-").replaceAll(" ", "-");
 ---
 
 <Base
   title="Startwork by InkGlobe"
-  meta_title="Startwork by InkGlobe | Explore Business Ideas"
-  description="Explore business ideas, ask questions and learn from the experiences of other business owners."
+  meta_title="Startwork by InkGlobe | Business Discussions and Ideas"
+  description="Ask business questions, explore ideas and learn from the real-world experiences of business owners and operators."
 >
   <main class="startwork" id="startwork">
     <header class="sw-header">
@@ -104,12 +103,16 @@ const industries = [
           <a class="sw-ask-button" href="/startwork/ask/">
             <span>+</span> Ask a question
           </a>
-          <button class="sw-user-button" id="sw-user-button" type="button" aria-label="Your Startwork profile">
+          <a
+            class="sw-user-button"
+            href="/startwork/profile/"
+            aria-label="Your Startwork profile"
+          >
             <svg viewBox="0 0 24 24" aria-hidden="true">
               <circle cx="12" cy="8" r="3.5"></circle>
               <path d="M5 21c.5-4 3-6 7-6s6.5 2 7 6"></path>
             </svg>
-          </button>
+          </a>
         </div>
       </div>
     </header>
@@ -117,7 +120,7 @@ const industries = [
     <div class="sw-layout">
       <aside class="sw-left">
         <nav class="sw-main-nav" aria-label="Main navigation">
-          <a class="sw-nav-link active" href="/startwork/">
+          <a class="sw-nav-link active" href="/startwork/" aria-current="page">
             <svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"></path></svg>
             Home
           </a>
@@ -160,19 +163,43 @@ const industries = [
             <h1>Explore what it takes to build a business.</h1>
             <p>Ask questions. Compare experiences. Learn from people who've tried it.</p>
           </div>
-          <a href="/startwork/ask/" class="sw-mobile-ask">Ask a question <span>+</span></a>
+          <a href="/startwork/ask/" class="sw-mobile-ask">
+            Ask a question <span>+</span>
+          </a>
         </div>
 
         <div class="sw-feed-heading">
           <h2>Discussions</h2>
-          <a href="/startwork/ask/" class="sw-desktop-ask">Ask a question <span>+</span></a>
+          <a href="/startwork/ask/" class="sw-desktop-ask">
+            Ask a question <span>+</span>
+          </a>
         </div>
 
         <div class="sw-feed-tabs" role="tablist" aria-label="Sort discussions">
-          <button class="sw-tab active" data-sort="for-you" role="tab" aria-selected="true">For you</button>
-          <button class="sw-tab" data-sort="latest" role="tab" aria-selected="false">Latest</button>
-          <button class="sw-tab" data-sort="popular" role="tab" aria-selected="false">Popular</button>
-          <button class="sw-tab" data-sort="unanswered" role="tab" aria-selected="false">Unanswered</button>
+          <button
+            class="sw-tab active"
+            data-sort="for-you"
+            role="tab"
+            aria-selected="true"
+          >For you</button>
+          <button
+            class="sw-tab"
+            data-sort="latest"
+            role="tab"
+            aria-selected="false"
+          >Latest</button>
+          <button
+            class="sw-tab"
+            data-sort="popular"
+            role="tab"
+            aria-selected="false"
+          >Popular</button>
+          <button
+            class="sw-tab"
+            data-sort="unanswered"
+            role="tab"
+            aria-selected="false"
+          >Unanswered</button>
         </div>
 
         <div class="sw-discussion-list" id="sw-discussion-list">
@@ -181,7 +208,9 @@ const industries = [
               class="sw-discussion"
               data-id={discussion.id}
               data-title={discussion.title.toLowerCase()}
+              data-excerpt={discussion.excerpt.toLowerCase()}
               data-category={discussion.category.toLowerCase()}
+              data-location={discussion.location.toLowerCase()}
               data-replies={discussion.replies}
               data-likes={discussion.likes}
             >
@@ -202,24 +231,50 @@ const industries = [
               <p class="sw-post-excerpt">{discussion.excerpt}</p>
 
               <div class="sw-post-author">
-                <span class="sw-avatar">{discussion.author.slice(0, 1)}</span>
+                <span class="sw-avatar" aria-hidden="true">
+                  {discussion.author.slice(0, 1)}
+                </span>
                 <span class="sw-author-name">{discussion.author}</span>
-                <span class="sw-member-id">{discussion.member}</span>
               </div>
 
               <div class="sw-post-actions">
-                <button class="sw-action sw-like" type="button" aria-label="Like discussion">
-                  <svg viewBox="0 0 24 24"><path d="M7 10v11H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2zm0 0 5-8c2 0 3 2 2 4l-1 4h6a2 2 0 0 1 2 2l-2 7a2 2 0 0 1-2 2H7"></path></svg>
+                <button
+                  class="sw-action sw-like"
+                  type="button"
+                  aria-label={`Like discussion: ${discussion.title}`}
+                  aria-pressed="false"
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M7 10v11H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2zm0 0 5-8c2 0 3 2 2 4l-1 4h6a2 2 0 0 1 2 2l-2 7a2 2 0 0 1-2 2H7"></path>
+                  </svg>
                   <span class="sw-like-count">{discussion.likes}</span>
                 </button>
-                <a class="sw-action" href={`/startwork/discussion/${discussion.id}/#responses`}>
-                  <svg viewBox="0 0 24 24"><path d="M4 5h16v12H9l-5 4z"></path></svg>
+
+                <a
+                  class="sw-action"
+                  href={`/startwork/discussion/${discussion.id}/#responses`}
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M4 5h16v12H9l-5 4z"></path>
+                  </svg>
                   <span>{discussion.replies} responses</span>
                 </a>
-                <button class="sw-action sw-share" type="button" data-share={discussion.id}>
-                  <svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.6 6.6-4.2M8.7 13.4l6.6 4.2"></path></svg>
+
+                <button
+                  class="sw-action sw-share"
+                  type="button"
+                  data-share={discussion.id}
+                  aria-label={`Share discussion: ${discussion.title}`}
+                >
+                  <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="18" cy="5" r="3"></circle>
+                    <circle cx="6" cy="12" r="3"></circle>
+                    <circle cx="18" cy="19" r="3"></circle>
+                    <path d="m8.7 10.6 6.6-4.2M8.7 13.4l6.6 4.2"></path>
+                  </svg>
                   <span>Share</span>
                 </button>
+
                 <span class="sw-post-tag">{discussion.tag}</span>
               </div>
             </article>
@@ -237,9 +292,10 @@ const industries = [
             <h2>Explore industries</h2>
             <a href="/startwork/industries/">See all</a>
           </div>
+
           <div class="sw-industry-list">
             {industries.map((industry) => (
-              <a href={`/startwork/industries/${industry.toLowerCase().replaceAll(" & ", "-").replaceAll(" ", "-")}/`}>
+              <a href={`/startwork/industries/${industrySlug(industry)}/`}>
                 {industry}
                 <span>↗</span>
               </a>
@@ -251,27 +307,23 @@ const industries = [
           <div class="sw-right-heading">
             <h2>Popular right now</h2>
           </div>
-          <a href="/startwork/discussion/1/" class="sw-trending-item">
-            <span>01</span>
-            <div>
-              <strong>Restaurant locations</strong>
-              <small>Food & Hospitality</small>
-            </div>
-          </a>
-          <a href="/startwork/discussion/2/" class="sw-trending-item">
-            <span>02</span>
-            <div>
-              <strong>Starting a cleaning business</strong>
-              <small>Home Services</small>
-            </div>
-          </a>
-          <a href="/startwork/discussion/3/" class="sw-trending-item">
-            <span>03</span>
-            <div>
-              <strong>Going independent</strong>
-              <small>Construction</small>
-            </div>
-          </a>
+
+          {discussions
+            .slice()
+            .sort((a, b) => b.likes - a.likes)
+            .slice(0, 3)
+            .map((discussion, index) => (
+              <a
+                href={`/startwork/discussion/${discussion.id}/`}
+                class="sw-trending-item"
+              >
+                <span>{String(index + 1).padStart(2, "0")}</span>
+                <div>
+                  <strong>{discussion.title}</strong>
+                  <small>{discussion.category}</small>
+                </div>
+              </a>
+            ))}
         </section>
 
         <footer class="sw-footer-links">
@@ -291,14 +343,15 @@ const industries = [
     --sw-ink: #152035;
     --sw-muted: #747577;
     --sw-border: #e4e8e2;
-    --sw-soft: #f6f8f5;
     background: #fff;
     color: var(--sw-ink);
     min-height: 80vh;
     font-family: inherit;
   }
 
-  .startwork * { box-sizing: border-box; }
+  .startwork * {
+    box-sizing: border-box;
+  }
 
   .sw-header {
     border-bottom: 1px solid var(--sw-border);
@@ -325,7 +378,10 @@ const industries = [
     letter-spacing: -1.1px;
   }
 
-  .sw-period { color: var(--sw-green); }
+  .sw-period {
+    color: var(--sw-green);
+  }
+
   .sw-brand small {
     display: block;
     margin-top: 6px;
@@ -364,6 +420,7 @@ const industries = [
 
   .sw-search input {
     width: 100%;
+    min-width: 0;
     border: 0;
     outline: 0;
     padding: 0;
@@ -373,7 +430,10 @@ const industries = [
     box-shadow: none;
   }
 
-  .sw-search input:focus { box-shadow: none; }
+  .sw-search input:focus {
+    box-shadow: none;
+  }
+
   .sw-search kbd {
     color: #929992;
     font-size: 10px;
@@ -387,7 +447,8 @@ const industries = [
     margin-left: auto;
   }
 
-  .sw-ask-button, .sw-desktop-ask {
+  .sw-ask-button,
+  .sw-desktop-ask {
     display: inline-flex;
     align-items: center;
     gap: 8px;
@@ -398,7 +459,8 @@ const industries = [
     white-space: nowrap;
   }
 
-  .sw-ask-button span, .sw-desktop-ask span {
+  .sw-ask-button span,
+  .sw-desktop-ask span {
     font-size: 20px;
     line-height: 1;
   }
@@ -412,7 +474,7 @@ const industries = [
     border-radius: 50%;
     background: #fff;
     color: var(--sw-ink);
-    cursor: pointer;
+    text-decoration: none;
   }
 
   .sw-user-button svg {
@@ -439,7 +501,10 @@ const industries = [
     padding-top: 30px;
   }
 
-  .sw-main-nav { display: grid; gap: 5px; }
+  .sw-main-nav {
+    display: grid;
+    gap: 5px;
+  }
 
   .sw-nav-link {
     min-height: 43px;
@@ -454,7 +519,8 @@ const industries = [
     border-radius: 3px;
   }
 
-  .sw-nav-link:hover, .sw-nav-link.active {
+  .sw-nav-link:hover,
+  .sw-nav-link.active {
     background: #f1f7f2;
     color: var(--sw-green);
   }
@@ -486,7 +552,9 @@ const industries = [
     text-decoration: none;
   }
 
-  .sw-sidebar-ask span { font-size: 22px; }
+  .sw-sidebar-ask span {
+    font-size: 22px;
+  }
 
   .sw-left-note {
     margin-top: 55px;
@@ -515,7 +583,10 @@ const industries = [
     text-decoration: none;
   }
 
-  .sw-feed { min-width: 0; padding-bottom: 70px; }
+  .sw-feed {
+    min-width: 0;
+    padding-bottom: 70px;
+  }
 
   .sw-welcome {
     padding: 39px 0 30px;
@@ -559,7 +630,7 @@ const industries = [
     color: var(--sw-ink);
     font-size: 20px;
     font-weight: 800;
-    letter-spacing: -.4px;
+    letter-spacing: -0.4px;
   }
 
   .sw-feed-tabs {
@@ -581,7 +652,9 @@ const industries = [
     cursor: pointer;
   }
 
-  .sw-tab.active { color: var(--sw-green); }
+  .sw-tab.active {
+    color: var(--sw-green);
+  }
 
   .sw-tab.active::after {
     position: absolute;
@@ -598,6 +671,10 @@ const industries = [
     border-bottom: 1px solid var(--sw-border);
   }
 
+  .sw-discussion[hidden] {
+    display: none;
+  }
+
   .sw-post-meta {
     display: flex;
     flex-wrap: wrap;
@@ -612,14 +689,16 @@ const industries = [
     font-weight: 700;
   }
 
-  .sw-meta-dot { color: #b4bbb5; }
+  .sw-meta-dot {
+    color: #b4bbb5;
+  }
 
   .sw-discussion h3 {
     margin: 11px 0 7px;
     font-size: 18px;
     line-height: 1.38;
     font-weight: 750;
-    letter-spacing: -.35px;
+    letter-spacing: -0.35px;
   }
 
   .sw-discussion h3 a {
@@ -627,7 +706,9 @@ const industries = [
     text-decoration: none;
   }
 
-  .sw-discussion h3 a:hover { color: var(--sw-green); }
+  .sw-discussion h3 a:hover {
+    color: var(--sw-green);
+  }
 
   .sw-post-excerpt {
     margin: 0;
@@ -662,11 +743,6 @@ const industries = [
     font-weight: 700;
   }
 
-  .sw-member-id {
-    color: #9ba29c;
-    font-size: 10px;
-  }
-
   .sw-post-actions {
     display: flex;
     flex-wrap: wrap;
@@ -699,7 +775,10 @@ const industries = [
     stroke-linejoin: round;
   }
 
-  .sw-action:hover, .sw-action.liked { color: var(--sw-green); }
+  .sw-action:hover,
+  .sw-action.liked {
+    color: var(--sw-green);
+  }
 
   .sw-post-tag {
     margin-left: auto;
@@ -713,7 +792,9 @@ const industries = [
     padding-top: 42px;
   }
 
-  .sw-right-section { margin-bottom: 35px; }
+  .sw-right-section {
+    margin-bottom: 35px;
+  }
 
   .sw-right-heading {
     display: flex;
@@ -736,7 +817,9 @@ const industries = [
     text-decoration: none;
   }
 
-  .sw-industry-list { display: grid; }
+  .sw-industry-list {
+    display: grid;
+  }
 
   .sw-industry-list a {
     display: flex;
@@ -748,10 +831,17 @@ const industries = [
     text-decoration: none;
   }
 
-  .sw-industry-list a:hover { color: var(--sw-green); }
-  .sw-industry-list a span { color: #a0a8a1; }
+  .sw-industry-list a:hover {
+    color: var(--sw-green);
+  }
 
-  .sw-trending { padding-top: 4px; }
+  .sw-industry-list a span {
+    color: #a0a8a1;
+  }
+
+  .sw-trending {
+    padding-top: 4px;
+  }
 
   .sw-trending-item {
     display: flex;
@@ -768,12 +858,16 @@ const industries = [
     font-weight: 700;
   }
 
-  .sw-trending-item div { display: grid; gap: 4px; }
+  .sw-trending-item div {
+    display: grid;
+    gap: 4px;
+  }
 
   .sw-trending-item strong {
     color: #48534a;
     font-size: 11px;
     font-weight: 700;
+    line-height: 1.5;
   }
 
   .sw-trending-item small {
@@ -781,7 +875,9 @@ const industries = [
     font-size: 10px;
   }
 
-  .sw-trending-item:hover strong { color: var(--sw-green); }
+  .sw-trending-item:hover strong {
+    color: var(--sw-green);
+  }
 
   .sw-footer-links {
     display: flex;
@@ -791,13 +887,16 @@ const industries = [
     border-top: 1px solid var(--sw-border);
   }
 
-  .sw-footer-links a, .sw-footer-links span {
+  .sw-footer-links a,
+  .sw-footer-links span {
     color: #929a93;
     font-size: 10px;
     text-decoration: none;
   }
 
-  .sw-mobile-ask { display: none; }
+  .sw-mobile-ask {
+    display: none;
+  }
 
   .sw-empty {
     padding: 45px 0;
@@ -812,7 +911,9 @@ const industries = [
       column-gap: 30px;
     }
 
-    .sw-right { display: none; }
+    .sw-right {
+      display: none;
+    }
   }
 
   @media (max-width: 700px) {
@@ -827,16 +928,26 @@ const industries = [
       font-size: 22px;
     }
 
-    .sw-brand small { font-size: 8px; }
+    .sw-brand small {
+      font-size: 8px;
+    }
 
     .sw-search {
       height: 37px;
       padding: 0 9px;
     }
 
-    .sw-search input { font-size: 11px; }
-    .sw-search kbd { display: none; }
-    .sw-ask-button { display: none; }
+    .sw-search input {
+      font-size: 11px;
+    }
+
+    .sw-search kbd {
+      display: none;
+    }
+
+    .sw-ask-button {
+      display: none;
+    }
 
     .sw-user-button {
       width: 33px;
@@ -848,16 +959,22 @@ const industries = [
       padding: 0 19px;
     }
 
-    .sw-left { display: none; }
+    .sw-left {
+      display: none;
+    }
 
-    .sw-welcome { padding: 30px 0 23px; }
+    .sw-welcome {
+      padding: 30px 0 23px;
+    }
 
     .sw-welcome h1 {
       font-size: 27px;
       max-width: 430px;
     }
 
-    .sw-welcome p { font-size: 12px; }
+    .sw-welcome p {
+      font-size: 12px;
+    }
 
     .sw-mobile-ask {
       display: inline-flex;
@@ -870,71 +987,143 @@ const industries = [
       text-decoration: none;
     }
 
-    .sw-mobile-ask span { font-size: 20px; }
+    .sw-mobile-ask span {
+      font-size: 20px;
+    }
 
-    .sw-feed-heading { padding-top: 23px; }
-    .sw-feed-heading h2 { font-size: 18px; }
-    .sw-desktop-ask { display: none; }
+    .sw-feed-heading {
+      padding-top: 23px;
+    }
 
-    .sw-feed-tabs { gap: 21px; overflow-x: auto; }
-    .sw-tab { white-space: nowrap; font-size: 11px; }
+    .sw-feed-heading h2 {
+      font-size: 18px;
+    }
 
-    .sw-discussion { padding: 20px 0; }
-    .sw-discussion h3 { font-size: 16px; }
-    .sw-post-excerpt { font-size: 12px; }
-    .sw-post-actions { gap: 17px; }
-    .sw-post-tag { display: none; }
+    .sw-desktop-ask {
+      display: none;
+    }
+
+    .sw-feed-tabs {
+      gap: 21px;
+      overflow-x: auto;
+    }
+
+    .sw-tab {
+      white-space: nowrap;
+      font-size: 11px;
+    }
+
+    .sw-discussion {
+      padding: 20px 0;
+    }
+
+    .sw-discussion h3 {
+      font-size: 16px;
+    }
+
+    .sw-post-excerpt {
+      font-size: 12px;
+    }
+
+    .sw-post-actions {
+      gap: 17px;
+    }
+
+    .sw-post-tag {
+      display: none;
+    }
   }
 
   @media (max-width: 390px) {
-    .sw-header-inner { gap: 8px; }
-    .sw-brand { font-size: 19px; }
-    .sw-search input { font-size: 10px; }
-    .sw-layout { padding: 0 15px; }
-    .sw-post-actions { gap: 13px; }
+    .sw-header-inner {
+      gap: 8px;
+    }
+
+    .sw-brand {
+      font-size: 19px;
+    }
+
+    .sw-search input {
+      font-size: 10px;
+    }
+
+    .sw-layout {
+      padding: 0 15px;
+    }
+
+    .sw-post-actions {
+      gap: 13px;
+    }
   }
 </style>
 
 <script>
-  const list = document.querySelector("#sw-discussion-list");
-  const empty = document.querySelector("#sw-empty");
-  const searchForm = document.querySelector("#sw-search");
-  const searchInput = document.querySelector("#sw-search-input");
-  const tabs = document.querySelectorAll(".sw-tab");
+  const list = document.querySelector<HTMLElement>("#sw-discussion-list");
+  const empty = document.querySelector<HTMLElement>("#sw-empty");
+  const searchForm =
+    document.querySelector<HTMLFormElement>("#sw-search");
+  const searchInput =
+    document.querySelector<HTMLInputElement>("#sw-search-input");
+  const tabs = Array.from(
+    document.querySelectorAll<HTMLButtonElement>(".sw-tab"),
+  );
 
   let activeSort = "for-you";
   let activeQuery = "";
 
-  function updateFeed() {
+  function updateFeed(): void {
     if (!list) return;
 
-    const posts = Array.from(list.querySelectorAll(".sw-discussion"));
+    const posts = Array.from(
+      list.querySelectorAll<HTMLElement>(".sw-discussion"),
+    );
+
+    const matchingPosts = posts.filter((post) => {
+      const searchableText = [
+        post.dataset.title ?? "",
+        post.dataset.excerpt ?? "",
+        post.dataset.category ?? "",
+        post.dataset.location ?? "",
+      ].join(" ");
+
+      return searchableText.includes(activeQuery);
+    });
+
+    let visiblePosts = matchingPosts;
+
+    if (activeSort === "unanswered") {
+      visiblePosts = matchingPosts.filter(
+        (post) => Number(post.dataset.replies ?? 0) === 0,
+      );
+    } else if (activeSort === "popular") {
+      visiblePosts = matchingPosts.slice().sort(
+        (a, b) =>
+          Number(b.dataset.likes ?? 0) -
+          Number(a.dataset.likes ?? 0),
+      );
+    } else if (activeSort === "latest") {
+      visiblePosts = matchingPosts.slice().sort(
+        (a, b) =>
+          Number(b.dataset.id ?? 0) -
+          Number(a.dataset.id ?? 0),
+      );
+    }
 
     posts.forEach((post) => {
-      const matches =
-        post.dataset.title.includes(activeQuery) ||
-        post.dataset.category.includes(activeQuery);
-
-      post.hidden = !matches;
+      post.hidden = !visiblePosts.includes(post);
     });
 
-    const visible = posts.filter((post) => !post.hidden);
-
-    visible.sort((a, b) => {
-      if (activeSort === "popular") {
-        return Number(b.dataset.likes) - Number(a.dataset.likes);
-      }
-
-      if (activeSort === "unanswered") {
-        return Number(a.dataset.replies) - Number(b.dataset.replies);
-      }
-
-      return Number(a.dataset.id) - Number(b.dataset.id);
+    visiblePosts.forEach((post) => {
+      list.appendChild(post);
     });
 
-    visible.forEach((post) => list.appendChild(post));
-
-    if (empty) empty.hidden = visible.length > 0;
+    if (empty) {
+      empty.hidden = visiblePosts.length > 0;
+      empty.textContent =
+        activeSort === "unanswered" && activeQuery.length === 0
+          ? "There are no unanswered discussions yet."
+          : "No discussions match your search.";
+    }
   }
 
   tabs.forEach((tab) => {
@@ -946,53 +1135,69 @@ const industries = [
 
       tab.classList.add("active");
       tab.setAttribute("aria-selected", "true");
-      activeSort = tab.dataset.sort || "for-you";
+
+      activeSort = tab.dataset.sort ?? "for-you";
       updateFeed();
     });
   });
 
-  searchForm?.addEventListener("submit", (event) => {
+  searchForm?.addEventListener("submit", (event: SubmitEvent) => {
     event.preventDefault();
-    activeQuery = (searchInput?.value || "").trim().toLowerCase();
+    activeQuery = (searchInput?.value ?? "").trim().toLowerCase();
     updateFeed();
   });
 
   searchInput?.addEventListener("input", () => {
-    activeQuery = (searchInput.value || "").trim().toLowerCase();
+    activeQuery = (searchInput.value ?? "").trim().toLowerCase();
     updateFeed();
   });
 
-  document.querySelectorAll(".sw-like").forEach((button) => {
-    button.addEventListener("click", () => {
-      const count = button.querySelector(".sw-like-count");
-      const liked = button.classList.toggle("liked");
-      const current = Number(count?.textContent || 0);
+  document
+    .querySelectorAll<HTMLButtonElement>(".sw-like")
+    .forEach((button) => {
+      button.addEventListener("click", () => {
+        const count = button.querySelector<HTMLElement>(".sw-like-count");
+        const liked = button.classList.toggle("liked");
+        const current = Number(count?.textContent ?? 0);
 
-      if (count) count.textContent = String(current + (liked ? 1 : -1));
-    });
-  });
+        button.setAttribute("aria-pressed", String(liked));
 
-  document.querySelectorAll(".sw-share").forEach((button) => {
-    button.addEventListener("click", async () => {
-      const post = button.closest(".sw-discussion");
-      const link = `${window.location.origin}/startwork/discussion/${post?.dataset.id}/`;
-
-      try {
-        await navigator.clipboard.writeText(link);
-        const label = button.querySelector("span");
-        if (label) {
-          label.textContent = "Copied";
-          window.setTimeout(() => {
-            label.textContent = "Share";
-          }, 1600);
+        if (count) {
+          count.textContent = String(
+            Math.max(0, current + (liked ? 1 : -1)),
+          );
         }
-      } catch {
-        window.prompt("Copy this discussion link:", link);
-      }
+      });
     });
-  });
 
-  document.querySelector("#sw-user-button")?.addEventListener("click", () => {
-    window.location.href = "/startwork/profile/";
-  });
+  document
+    .querySelectorAll<HTMLButtonElement>(".sw-share")
+    .forEach((button) => {
+      button.addEventListener("click", async () => {
+        const post = button.closest<HTMLElement>(".sw-discussion");
+        const postId = post?.dataset.id;
+
+        if (!postId) return;
+
+        const link = `${window.location.origin}/startwork/discussion/${postId}/`;
+        const label = button.querySelector<HTMLElement>("span");
+
+        try {
+          if (navigator.clipboard?.writeText) {
+            await navigator.clipboard.writeText(link);
+          } else {
+            throw new Error("Clipboard access is unavailable.");
+          }
+
+          if (label) {
+            label.textContent = "Copied";
+            window.setTimeout(() => {
+              label.textContent = "Share";
+            }, 1600);
+          }
+        } catch {
+          window.prompt("Copy this discussion link:", link);
+        }
+      });
+    });
 </script>
