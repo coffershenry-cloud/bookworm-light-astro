@@ -1,0 +1,998 @@
+
+---
+import Base from "@/layouts/Base.astro";
+
+const discussions = [
+  {
+    id: 1,
+    category: "Food & Hospitality",
+    location: "Los Angeles, California",
+    title: "Is opening a restaurant next to a nightclub a good idea?",
+    excerpt:
+      "I'm considering opening a restaurant near a busy nightclub. The area gets a lot of evening traffic, especially on weekends. Would this be a good location?",
+    author: "MarketExplorer",
+    member: "SW-8F29K7",
+    time: "2 hours ago",
+    replies: 18,
+    likes: 24,
+    tag: "Business idea",
+  },
+  {
+    id: 2,
+    category: "Home Services",
+    location: "United States",
+    title: "Is starting a cleaning business still profitable in a competitive city?",
+    excerpt:
+      "There are already several cleaning companies operating in my area. I'm interested in starting small and targeting residential customers. Is there still room to compete?",
+    author: "NewFounder",
+    member: "SW-4K71P2",
+    time: "5 hours ago",
+    replies: 12,
+    likes: 16,
+    tag: "Starting a business",
+  },
+  {
+    id: 3,
+    category: "Construction",
+    location: "United States",
+    title: "What should someone know before starting a plumbing business?",
+    excerpt:
+      "I'm a qualified plumber considering going independent. I'd like to hear from people who have made the transition from employment to running their own plumbing company.",
+    author: "PipeDreamer",
+    member: "SW-2M63R8",
+    time: "Yesterday",
+    replies: 9,
+    likes: 11,
+    tag: "Industry experience",
+  },
+  {
+    id: 4,
+    category: "Retail",
+    location: "United Kingdom",
+    title: "Would a small grocery store near a university be worth opening?",
+    excerpt:
+      "I'm researching a possible location close to a university campus. What should I consider beyond student foot traffic?",
+    author: "CornerShop",
+    member: "SW-7N18B4",
+    time: "Yesterday",
+    replies: 6,
+    likes: 8,
+    tag: "Location strategy",
+  },
+];
+
+const industries = [
+  "Food & Hospitality",
+  "Construction",
+  "Retail",
+  "Home Services",
+  "Beauty & Personal Care",
+  "E-commerce",
+  "Professional Services",
+  "Transportation",
+];
+---
+
+<Base
+  title="Startwork by InkGlobe"
+  meta_title="Startwork by InkGlobe | Explore Business Ideas"
+  description="Explore business ideas, ask questions and learn from the experiences of other business owners."
+>
+  <main class="startwork" id="startwork">
+    <header class="sw-header">
+      <div class="sw-header-inner">
+        <a class="sw-brand" href="/startwork/" aria-label="Startwork home">
+          <span>Startwork</span><span class="sw-period">.</span>
+          <small>BY INKGLOBE</small>
+        </a>
+
+        <form class="sw-search" role="search" id="sw-search">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="m16 16 4 4"></path>
+          </svg>
+          <input
+            type="search"
+            id="sw-search-input"
+            placeholder="Search business ideas and discussions"
+            aria-label="Search Startwork"
+          />
+          <kbd>Enter</kbd>
+        </form>
+
+        <div class="sw-header-actions">
+          <a class="sw-ask-button" href="/startwork/ask/">
+            <span>+</span> Ask a question
+          </a>
+          <button class="sw-user-button" id="sw-user-button" type="button" aria-label="Your Startwork profile">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="8" r="3.5"></circle>
+              <path d="M5 21c.5-4 3-6 7-6s6.5 2 7 6"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="sw-layout">
+      <aside class="sw-left">
+        <nav class="sw-main-nav" aria-label="Main navigation">
+          <a class="sw-nav-link active" href="/startwork/">
+            <svg viewBox="0 0 24 24"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"></path></svg>
+            Home
+          </a>
+          <a class="sw-nav-link" href="/startwork/explore/">
+            <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m16 16 4 4"></path></svg>
+            Explore
+          </a>
+          <a class="sw-nav-link" href="/startwork/discussions/">
+            <svg viewBox="0 0 24 24"><path d="M4 5h16v12H9l-5 4z"></path><path d="M8 9h8M8 13h5"></path></svg>
+            Discussions
+          </a>
+          <a class="sw-nav-link" href="#industries">
+            <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect></svg>
+            Industries
+          </a>
+          <a class="sw-nav-link" href="/startwork/saved/">
+            <svg viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4-6 4z"></path></svg>
+            Saved
+          </a>
+        </nav>
+
+        <div class="sw-left-divider"></div>
+
+        <a href="/startwork/ask/" class="sw-sidebar-ask">
+          <span>+</span>
+          Ask the community
+        </a>
+
+        <div class="sw-left-note">
+          <span>STARTWORK</span>
+          <p>Explore business ideas and learn from people with real-world experience.</p>
+          <a href="https://www.inkglobe.com/">About InkGlobe ↗</a>
+        </div>
+      </aside>
+
+      <section class="sw-feed" aria-label="Community discussions">
+        <div class="sw-welcome">
+          <div>
+            <div class="sw-eyebrow">STARTWORK BY INKGLOBE</div>
+            <h1>Explore what it takes to build a business.</h1>
+            <p>Ask questions. Compare experiences. Learn from people who've tried it.</p>
+          </div>
+          <a href="/startwork/ask/" class="sw-mobile-ask">Ask a question <span>+</span></a>
+        </div>
+
+        <div class="sw-feed-heading">
+          <h2>Discussions</h2>
+          <a href="/startwork/ask/" class="sw-desktop-ask">Ask a question <span>+</span></a>
+        </div>
+
+        <div class="sw-feed-tabs" role="tablist" aria-label="Sort discussions">
+          <button class="sw-tab active" data-sort="for-you" role="tab" aria-selected="true">For you</button>
+          <button class="sw-tab" data-sort="latest" role="tab" aria-selected="false">Latest</button>
+          <button class="sw-tab" data-sort="popular" role="tab" aria-selected="false">Popular</button>
+          <button class="sw-tab" data-sort="unanswered" role="tab" aria-selected="false">Unanswered</button>
+        </div>
+
+        <div class="sw-discussion-list" id="sw-discussion-list">
+          {discussions.map((discussion) => (
+            <article
+              class="sw-discussion"
+              data-id={discussion.id}
+              data-title={discussion.title.toLowerCase()}
+              data-category={discussion.category.toLowerCase()}
+              data-replies={discussion.replies}
+              data-likes={discussion.likes}
+            >
+              <div class="sw-post-meta">
+                <span>{discussion.category}</span>
+                <span class="sw-meta-dot">·</span>
+                <span>{discussion.location}</span>
+                <span class="sw-meta-dot">·</span>
+                <time>{discussion.time}</time>
+              </div>
+
+              <h3>
+                <a href={`/startwork/discussion/${discussion.id}/`}>
+                  {discussion.title}
+                </a>
+              </h3>
+
+              <p class="sw-post-excerpt">{discussion.excerpt}</p>
+
+              <div class="sw-post-author">
+                <span class="sw-avatar">{discussion.author.slice(0, 1)}</span>
+                <span class="sw-author-name">{discussion.author}</span>
+                <span class="sw-member-id">{discussion.member}</span>
+              </div>
+
+              <div class="sw-post-actions">
+                <button class="sw-action sw-like" type="button" aria-label="Like discussion">
+                  <svg viewBox="0 0 24 24"><path d="M7 10v11H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2zm0 0 5-8c2 0 3 2 2 4l-1 4h6a2 2 0 0 1 2 2l-2 7a2 2 0 0 1-2 2H7"></path></svg>
+                  <span class="sw-like-count">{discussion.likes}</span>
+                </button>
+                <a class="sw-action" href={`/startwork/discussion/${discussion.id}/#responses`}>
+                  <svg viewBox="0 0 24 24"><path d="M4 5h16v12H9l-5 4z"></path></svg>
+                  <span>{discussion.replies} responses</span>
+                </a>
+                <button class="sw-action sw-share" type="button" data-share={discussion.id}>
+                  <svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.6 6.6-4.2M8.7 13.4l6.6 4.2"></path></svg>
+                  <span>Share</span>
+                </button>
+                <span class="sw-post-tag">{discussion.tag}</span>
+              </div>
+            </article>
+          ))}
+        </div>
+
+        <div class="sw-empty" id="sw-empty" hidden>
+          No discussions match your search.
+        </div>
+      </section>
+
+      <aside class="sw-right">
+        <section class="sw-right-section" id="industries">
+          <div class="sw-right-heading">
+            <h2>Explore industries</h2>
+            <a href="/startwork/industries/">See all</a>
+          </div>
+          <div class="sw-industry-list">
+            {industries.map((industry) => (
+              <a href={`/startwork/industries/${industry.toLowerCase().replaceAll(" & ", "-").replaceAll(" ", "-")}/`}>
+                {industry}
+                <span>↗</span>
+              </a>
+            ))}
+          </div>
+        </section>
+
+        <section class="sw-right-section sw-trending">
+          <div class="sw-right-heading">
+            <h2>Popular right now</h2>
+          </div>
+          <a href="/startwork/discussion/1/" class="sw-trending-item">
+            <span>01</span>
+            <div>
+              <strong>Restaurant locations</strong>
+              <small>Food & Hospitality</small>
+            </div>
+          </a>
+          <a href="/startwork/discussion/2/" class="sw-trending-item">
+            <span>02</span>
+            <div>
+              <strong>Starting a cleaning business</strong>
+              <small>Home Services</small>
+            </div>
+          </a>
+          <a href="/startwork/discussion/3/" class="sw-trending-item">
+            <span>03</span>
+            <div>
+              <strong>Going independent</strong>
+              <small>Construction</small>
+            </div>
+          </a>
+        </section>
+
+        <footer class="sw-footer-links">
+          <a href="https://www.inkglobe.com/about/">About InkGlobe</a>
+          <a href="https://www.inkglobe.com/contact/">Contact</a>
+          <span>Startwork by InkGlobe © 2026</span>
+        </footer>
+      </aside>
+    </div>
+  </main>
+</Base>
+
+<style>
+  .startwork {
+    --sw-green: #187443;
+    --sw-green-dark: #125c35;
+    --sw-ink: #152035;
+    --sw-muted: #747577;
+    --sw-border: #e4e8e2;
+    --sw-soft: #f6f8f5;
+    background: #fff;
+    color: var(--sw-ink);
+    min-height: 80vh;
+    font-family: inherit;
+  }
+
+  .startwork * { box-sizing: border-box; }
+
+  .sw-header {
+    border-bottom: 1px solid var(--sw-border);
+    background: #fff;
+  }
+
+  .sw-header-inner {
+    max-width: 1440px;
+    min-height: 70px;
+    padding: 0 32px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 42px;
+  }
+
+  .sw-brand {
+    min-width: 190px;
+    color: var(--sw-ink);
+    text-decoration: none;
+    font-size: 25px;
+    line-height: 1;
+    font-weight: 800;
+    letter-spacing: -1.1px;
+  }
+
+  .sw-period { color: var(--sw-green); }
+  .sw-brand small {
+    display: block;
+    margin-top: 6px;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #858b86;
+  }
+
+  .sw-search {
+    height: 42px;
+    max-width: 570px;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    padding: 0 13px;
+    background: #f5f7f5;
+    border: 1px solid transparent;
+    border-radius: 4px;
+  }
+
+  .sw-search:focus-within {
+    background: #fff;
+    border-color: var(--sw-green);
+  }
+
+  .sw-search svg {
+    width: 19px;
+    height: 19px;
+    fill: none;
+    stroke: #747d76;
+    stroke-width: 1.8;
+    flex-shrink: 0;
+  }
+
+  .sw-search input {
+    width: 100%;
+    border: 0;
+    outline: 0;
+    padding: 0;
+    background: transparent;
+    color: var(--sw-ink);
+    font-size: 13px;
+    box-shadow: none;
+  }
+
+  .sw-search input:focus { box-shadow: none; }
+  .sw-search kbd {
+    color: #929992;
+    font-size: 10px;
+    white-space: nowrap;
+  }
+
+  .sw-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 19px;
+    margin-left: auto;
+  }
+
+  .sw-ask-button, .sw-desktop-ask {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--sw-green);
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .sw-ask-button span, .sw-desktop-ask span {
+    font-size: 20px;
+    line-height: 1;
+  }
+
+  .sw-user-button {
+    display: grid;
+    place-items: center;
+    width: 37px;
+    height: 37px;
+    border: 1px solid var(--sw-border);
+    border-radius: 50%;
+    background: #fff;
+    color: var(--sw-ink);
+    cursor: pointer;
+  }
+
+  .sw-user-button svg {
+    width: 19px;
+    height: 19px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+  }
+
+  .sw-layout {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 32px;
+    display: grid;
+    grid-template-columns: 205px minmax(0, 1fr) 265px;
+    column-gap: 38px;
+    align-items: start;
+  }
+
+  .sw-left {
+    position: sticky;
+    top: 20px;
+    padding-top: 30px;
+  }
+
+  .sw-main-nav { display: grid; gap: 5px; }
+
+  .sw-nav-link {
+    min-height: 43px;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    padding: 0 11px;
+    color: #4f5a52;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 3px;
+  }
+
+  .sw-nav-link:hover, .sw-nav-link.active {
+    background: #f1f7f2;
+    color: var(--sw-green);
+  }
+
+  .sw-nav-link svg {
+    width: 19px;
+    height: 19px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.65;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    flex-shrink: 0;
+  }
+
+  .sw-left-divider {
+    height: 1px;
+    background: var(--sw-border);
+    margin: 23px 0;
+  }
+
+  .sw-sidebar-ask {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--sw-green);
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .sw-sidebar-ask span { font-size: 22px; }
+
+  .sw-left-note {
+    margin-top: 55px;
+    padding-top: 18px;
+    border-top: 1px solid var(--sw-border);
+  }
+
+  .sw-left-note > span {
+    color: #8b938c;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+  }
+
+  .sw-left-note p {
+    margin: 10px 0;
+    color: var(--sw-muted);
+    font-size: 12px;
+    line-height: 1.65;
+  }
+
+  .sw-left-note a {
+    color: var(--sw-green);
+    font-size: 11px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .sw-feed { min-width: 0; padding-bottom: 70px; }
+
+  .sw-welcome {
+    padding: 39px 0 30px;
+    border-bottom: 1px solid var(--sw-border);
+  }
+
+  .sw-eyebrow {
+    margin-bottom: 11px;
+    color: var(--sw-green);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+  }
+
+  .sw-welcome h1 {
+    max-width: 590px;
+    margin: 0;
+    color: var(--sw-ink);
+    font-size: clamp(25px, 2.8vw, 34px);
+    font-weight: 800;
+    letter-spacing: -1.1px;
+    line-height: 1.17;
+  }
+
+  .sw-welcome p {
+    margin: 12px 0 0;
+    color: var(--sw-muted);
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .sw-feed-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 27px;
+  }
+
+  .sw-feed-heading h2 {
+    margin: 0;
+    color: var(--sw-ink);
+    font-size: 20px;
+    font-weight: 800;
+    letter-spacing: -.4px;
+  }
+
+  .sw-feed-tabs {
+    display: flex;
+    gap: 25px;
+    margin-top: 18px;
+    border-bottom: 1px solid var(--sw-border);
+  }
+
+  .sw-tab {
+    position: relative;
+    padding: 0 0 13px;
+    border: 0;
+    background: transparent;
+    color: #7a817b;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  .sw-tab.active { color: var(--sw-green); }
+
+  .sw-tab.active::after {
+    position: absolute;
+    right: 0;
+    bottom: -1px;
+    left: 0;
+    height: 2px;
+    background: var(--sw-green);
+    content: "";
+  }
+
+  .sw-discussion {
+    padding: 23px 0 21px;
+    border-bottom: 1px solid var(--sw-border);
+  }
+
+  .sw-post-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 7px;
+    color: #818982;
+    font-size: 11px;
+  }
+
+  .sw-post-meta > span:first-child {
+    color: var(--sw-green);
+    font-weight: 700;
+  }
+
+  .sw-meta-dot { color: #b4bbb5; }
+
+  .sw-discussion h3 {
+    margin: 11px 0 7px;
+    font-size: 18px;
+    line-height: 1.38;
+    font-weight: 750;
+    letter-spacing: -.35px;
+  }
+
+  .sw-discussion h3 a {
+    color: var(--sw-ink);
+    text-decoration: none;
+  }
+
+  .sw-discussion h3 a:hover { color: var(--sw-green); }
+
+  .sw-post-excerpt {
+    margin: 0;
+    max-width: 720px;
+    color: #626b64;
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .sw-post-author {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 15px;
+  }
+
+  .sw-avatar {
+    display: grid;
+    place-items: center;
+    width: 25px;
+    height: 25px;
+    border-radius: 50%;
+    background: #eaf2eb;
+    color: var(--sw-green);
+    font-size: 11px;
+    font-weight: 800;
+  }
+
+  .sw-author-name {
+    color: #38433b;
+    font-size: 11px;
+    font-weight: 700;
+  }
+
+  .sw-member-id {
+    color: #9ba29c;
+    font-size: 10px;
+  }
+
+  .sw-post-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 22px;
+    margin-top: 17px;
+  }
+
+  .sw-action {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #737c75;
+    font-family: inherit;
+    font-size: 11px;
+    text-decoration: none;
+    cursor: pointer;
+  }
+
+  .sw-action svg {
+    width: 16px;
+    height: 16px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .sw-action:hover, .sw-action.liked { color: var(--sw-green); }
+
+  .sw-post-tag {
+    margin-left: auto;
+    color: #89918a;
+    font-size: 10px;
+  }
+
+  .sw-right {
+    position: sticky;
+    top: 20px;
+    padding-top: 42px;
+  }
+
+  .sw-right-section { margin-bottom: 35px; }
+
+  .sw-right-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 15px;
+  }
+
+  .sw-right-heading h2 {
+    margin: 0;
+    color: var(--sw-ink);
+    font-size: 14px;
+    font-weight: 800;
+  }
+
+  .sw-right-heading a {
+    color: var(--sw-green);
+    font-size: 10px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .sw-industry-list { display: grid; }
+
+  .sw-industry-list a {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 0;
+    border-bottom: 1px solid #edf0ec;
+    color: #58625a;
+    font-size: 12px;
+    text-decoration: none;
+  }
+
+  .sw-industry-list a:hover { color: var(--sw-green); }
+  .sw-industry-list a span { color: #a0a8a1; }
+
+  .sw-trending { padding-top: 4px; }
+
+  .sw-trending-item {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    padding: 12px 0;
+    border-bottom: 1px solid #edf0ec;
+    text-decoration: none;
+  }
+
+  .sw-trending-item > span {
+    color: #a0a8a1;
+    font-size: 11px;
+    font-weight: 700;
+  }
+
+  .sw-trending-item div { display: grid; gap: 4px; }
+
+  .sw-trending-item strong {
+    color: #48534a;
+    font-size: 11px;
+    font-weight: 700;
+  }
+
+  .sw-trending-item small {
+    color: #939b94;
+    font-size: 10px;
+  }
+
+  .sw-trending-item:hover strong { color: var(--sw-green); }
+
+  .sw-footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding-top: 18px;
+    border-top: 1px solid var(--sw-border);
+  }
+
+  .sw-footer-links a, .sw-footer-links span {
+    color: #929a93;
+    font-size: 10px;
+    text-decoration: none;
+  }
+
+  .sw-mobile-ask { display: none; }
+
+  .sw-empty {
+    padding: 45px 0;
+    color: var(--sw-muted);
+    font-size: 13px;
+    text-align: center;
+  }
+
+  @media (max-width: 1100px) {
+    .sw-layout {
+      grid-template-columns: 175px minmax(0, 1fr);
+      column-gap: 30px;
+    }
+
+    .sw-right { display: none; }
+  }
+
+  @media (max-width: 700px) {
+    .sw-header-inner {
+      min-height: 62px;
+      padding: 0 17px;
+      gap: 12px;
+    }
+
+    .sw-brand {
+      min-width: auto;
+      font-size: 22px;
+    }
+
+    .sw-brand small { font-size: 8px; }
+
+    .sw-search {
+      height: 37px;
+      padding: 0 9px;
+    }
+
+    .sw-search input { font-size: 11px; }
+    .sw-search kbd { display: none; }
+    .sw-ask-button { display: none; }
+
+    .sw-user-button {
+      width: 33px;
+      height: 33px;
+    }
+
+    .sw-layout {
+      display: block;
+      padding: 0 19px;
+    }
+
+    .sw-left { display: none; }
+
+    .sw-welcome { padding: 30px 0 23px; }
+
+    .sw-welcome h1 {
+      font-size: 27px;
+      max-width: 430px;
+    }
+
+    .sw-welcome p { font-size: 12px; }
+
+    .sw-mobile-ask {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      margin-top: 16px;
+      color: var(--sw-green);
+      font-size: 12px;
+      font-weight: 800;
+      text-decoration: none;
+    }
+
+    .sw-mobile-ask span { font-size: 20px; }
+
+    .sw-feed-heading { padding-top: 23px; }
+    .sw-feed-heading h2 { font-size: 18px; }
+    .sw-desktop-ask { display: none; }
+
+    .sw-feed-tabs { gap: 21px; overflow-x: auto; }
+    .sw-tab { white-space: nowrap; font-size: 11px; }
+
+    .sw-discussion { padding: 20px 0; }
+    .sw-discussion h3 { font-size: 16px; }
+    .sw-post-excerpt { font-size: 12px; }
+    .sw-post-actions { gap: 17px; }
+    .sw-post-tag { display: none; }
+  }
+
+  @media (max-width: 390px) {
+    .sw-header-inner { gap: 8px; }
+    .sw-brand { font-size: 19px; }
+    .sw-search input { font-size: 10px; }
+    .sw-layout { padding: 0 15px; }
+    .sw-post-actions { gap: 13px; }
+  }
+</style>
+
+<script>
+  const list = document.querySelector("#sw-discussion-list");
+  const empty = document.querySelector("#sw-empty");
+  const searchForm = document.querySelector("#sw-search");
+  const searchInput = document.querySelector("#sw-search-input");
+  const tabs = document.querySelectorAll(".sw-tab");
+
+  let activeSort = "for-you";
+  let activeQuery = "";
+
+  function updateFeed() {
+    if (!list) return;
+
+    const posts = Array.from(list.querySelectorAll(".sw-discussion"));
+
+    posts.forEach((post) => {
+      const matches =
+        post.dataset.title.includes(activeQuery) ||
+        post.dataset.category.includes(activeQuery);
+
+      post.hidden = !matches;
+    });
+
+    const visible = posts.filter((post) => !post.hidden);
+
+    visible.sort((a, b) => {
+      if (activeSort === "popular") {
+        return Number(b.dataset.likes) - Number(a.dataset.likes);
+      }
+
+      if (activeSort === "unanswered") {
+        return Number(a.dataset.replies) - Number(b.dataset.replies);
+      }
+
+      return Number(a.dataset.id) - Number(b.dataset.id);
+    });
+
+    visible.forEach((post) => list.appendChild(post));
+
+    if (empty) empty.hidden = visible.length > 0;
+  }
+
+  tabs.forEach((tab) => {
+    tab.addEventListener("click", () => {
+      tabs.forEach((item) => {
+        item.classList.remove("active");
+        item.setAttribute("aria-selected", "false");
+      });
+
+      tab.classList.add("active");
+      tab.setAttribute("aria-selected", "true");
+      activeSort = tab.dataset.sort || "for-you";
+      updateFeed();
+    });
+  });
+
+  searchForm?.addEventListener("submit", (event) => {
+    event.preventDefault();
+    activeQuery = (searchInput?.value || "").trim().toLowerCase();
+    updateFeed();
+  });
+
+  searchInput?.addEventListener("input", () => {
+    activeQuery = (searchInput.value || "").trim().toLowerCase();
+    updateFeed();
+  });
+
+  document.querySelectorAll(".sw-like").forEach((button) => {
+    button.addEventListener("click", () => {
+      const count = button.querySelector(".sw-like-count");
+      const liked = button.classList.toggle("liked");
+      const current = Number(count?.textContent || 0);
+
+      if (count) count.textContent = String(current + (liked ? 1 : -1));
+    });
+  });
+
+  document.querySelectorAll(".sw-share").forEach((button) => {
+    button.addEventListener("click", async () => {
+      const post = button.closest(".sw-discussion");
+      const link = `${window.location.origin}/startwork/discussion/${post?.dataset.id}/`;
+
+      try {
+        await navigator.clipboard.writeText(link);
+        const label = button.querySelector("span");
+        if (label) {
+          label.textContent = "Copied";
+          window.setTimeout(() => {
+            label.textContent = "Share";
+          }, 1600);
+        }
+      } catch {
+        window.prompt("Copy this discussion link:", link);
+      }
+    });
+  });
+
+  document.querySelector("#sw-user-button")?.addEventListener("click", () => {
+    window.location.href = "/startwork/profile/";
+  });
+</script>
