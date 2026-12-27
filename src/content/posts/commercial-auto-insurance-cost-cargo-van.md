@@ -1,17 +1,20 @@
 ---
-title: "How Much Does Commercial Auto Insurance Cost for a Cargo Van?"
-meta_title: "Commercial Auto Insurance Cost for Cargo Vans"
-description: "Estimate cargo van commercial auto costs using published benchmarks, business-use differences, policy limits, deductibles and annual cost examples."
-date: 2026-11-03
-image: "/images/posts/119-1-commercial-auto-insurance-cost-cargo-van-1.jpg"
-categories: ["Insurance"]
 industries: []
+title: How Much Does Commercial Auto Insurance Cost for a Cargo Van?
+meta_title: Commercial Auto Insurance Cost for Cargo Vans
+description: >-
+  Estimate cargo van commercial auto costs using published benchmarks,
+  business-use differences, policy limits, deductibles and annual cost examples.
+date: 2026-11-03
+image: /images/posts/119-1-commercial-auto-insurance-cost-cargo-van-1.jpg
+categories:
+  - Insurance
 authors:
   - Kate M. Osborne
+fact_checker: Anthony Davidson
 tags: []
-draft: true
+draft: false
 ---
-
 <p>The cost of insuring a cargo van is driven mainly by how you make money with it. A service business carrying its own tools might spend substantially less than an operator delivering other people's goods on a fixed route. A regional freight driver can have still higher exposure because of mileage, liability requirements and cargo contracts. A monthly insurance figure without the vehicle's business use is therefore incomplete.</p>
 <p>As a broad reference, Progressive reports an average monthly commercial auto cost of $260 for contractor autos in 2025. Insureon reports a customer benchmark of $245 monthly across small-business commercial auto policies. These figures include vehicle types and operations beyond cargo vans; they are context rather than dedicated van quotes.</p>
 <h2>Public benchmarks and what they measure</h2>
