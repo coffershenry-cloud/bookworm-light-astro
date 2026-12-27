@@ -1,17 +1,23 @@
 ---
-title: "The Hartford vs. Travelers: Best Business Owner’s Policy (BOP) for Retail Stores"
-meta_title: "The Hartford vs Travelers: Retail Store BOP Insurance"
-description: "Compare Hartford and Travelers retail BOP insurance, property and liability protection, income coverage, endorsements and the questions to ask before buying."
-date: 2026-12-20
-image: "/images/posts/106-1-hartford-vs-travelers-retail-bop-insurance-1.jpg"
-categories: ["Insurance"]
 industries: []
+title: >-
+  The Hartford vs. Travelers: Best Business Owner’s Policy (BOP) for Retail
+  Stores
+meta_title: "The Hartford vs Travelers: Retail Store BOP Insurance"
+description: >-
+  Compare Hartford and Travelers retail BOP insurance, property and liability
+  protection, income coverage, endorsements and the questions to ask before
+  buying.
+date: 2026-12-20
+image: /images/posts/106-1-hartford-vs-travelers-retail-bop-insurance-1.jpg
+categories:
+  - Insurance
 authors:
   - Kate M. Osborne
+fact_checker: Anthony Davidson
 tags: []
-draft: true
+draft: false
 ---
-
 <p>A boutique can look profitable on Friday and lose weeks of sales after a pipe bursts over its inventory on Saturday. The landlord's building policy will not generally pay for the shop's damaged stock, lost margin or an injured customer's claim. A business owner's policy (BOP) is meant to bring those separate exposures together. The Hartford and Travelers both sell BOP insurance, but their proposals should be judged on the parts of the shop's business that would be most expensive to rebuild.</p>
 <p>For a retailer wanting broad packaged coverage and optional protection for specific exposures, The Hartford is worth quoting. Travelers is equally worth a quote when interruption, inventory or supplier dependence is important. Neither can be named the cheapest without quoting the same premises, values and limits.</p>
 <h2>What should a retail BOP actually insure?</h2>
