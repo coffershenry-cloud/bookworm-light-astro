@@ -1,17 +1,22 @@
 ---
-title: "Simply Business vs. CoverWallet: Which Insurance Marketplace Finds Lower Rates?"
-meta_title: "Simply Business vs CoverWallet: Compare Insurance Quotes"
-description: "Learn how Simply Business and CoverWallet connect small businesses with insurers, compare limits and exclusions, and find competitive rates."
-date: 2026-12-22
-image: "/images/posts/108-1-simply-business-vs-coverwallet-insurance-marketplaces-1.jpg"
-categories: ["Insurance"]
 industries: []
+title: >-
+  Simply Business vs. CoverWallet: Which Insurance Marketplace Finds Lower
+  Rates?
+meta_title: "Simply Business vs CoverWallet: Compare Insurance Quotes"
+description: >-
+  Learn how Simply Business and CoverWallet connect small businesses with
+  insurers, compare limits and exclusions, and find competitive rates.
+date: 2026-12-22
+image: /images/posts/108-1-simply-business-vs-coverwallet-insurance-marketplaces-1.jpg
+categories:
+  - Insurance
 authors:
   - Kate M. Osborne
+fact_checker: Anthony Davidson
 tags: []
-draft: true
+draft: false
 ---
-
 <p>Insurance marketplaces can reduce the work involved in sourcing business coverage. But a broker that produces three quotes is not necessarily cheaper than one that returns a single suitable proposal. Insurers price their own underwriting risks. Your main task is therefore to compare the terms of the policies a platform actually returns, not the marketplace name at the top of the form.</p>
 <p>Simply Business provides a clearly described online marketplace for small businesses. CoverWallet has historically operated as an online small-business insurance brokerage, but its current business-insurance entry point is presented under Aon, CoverWallet and NFP branding. That distinction should be checked before relying on old comparison articles or expectations about the number of offers.</p>
 <h2>What the two services actually do</h2>
