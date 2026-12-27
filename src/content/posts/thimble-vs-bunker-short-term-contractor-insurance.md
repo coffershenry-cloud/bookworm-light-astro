@@ -1,17 +1,20 @@
 ---
+industries: []
 title: "Thimble vs. Bunker: Best On-Demand Short-Term Insurance for Gig Contractors"
 meta_title: "Thimble vs Bunker: Short-Term Contractor Insurance"
-description: "Compare Thimble's short-term liability policies with Bunker’s contractor and gig-platform programs, including duration, COIs and coverage gaps."
+description: >-
+  Compare Thimble's short-term liability policies with Bunker’s contractor and
+  gig-platform programs, including duration, COIs and coverage gaps.
 date: 2026-12-23
-image: "/images/posts/109-1-thimble-vs-bunker-short-term-contractor-insurance-1.jpg"
-categories: ["Insurance"]
-industries: []
+image: /images/posts/109-1-thimble-vs-bunker-short-term-contractor-insurance-1.jpg
+categories:
+  - Insurance
 authors:
   - Kate M. Osborne
+fact_checker: Anthony Davidson
 tags: []
-draft: true
+draft: false
 ---
-
 <p>Not every independent contractor needs the same insurance arrangement. A photographer hired for a two-hour commercial shoot may need proof of liability coverage for just one booking, while a dispatch platform connecting hundreds of contractors with customers needs a system to manage the coverage of its entire network. Thimble and Bunker address overlapping but importantly different versions of freelance work.</p>
 <p>For an eligible individual contractor with occasional short engagements, Thimble's duration-specific policies are worth considering first. For a technology platform or enterprise that needs contractor insurance compliance and coverage linked to its engagements, Bunker deserves a separate evaluation. They are not necessarily two versions of the same hourly policy.</p>
 <h2>Why short-term coverage changes the insurance decision</h2>
