@@ -1,17 +1,20 @@
 ---
-title: "Progressive Commercial vs. BiBERK: Cheapest Commercial Auto for Work Vans"
-meta_title: "Progressive vs biBERK Commercial Auto for Work Vans"
-description: "Compare Progressive and biBERK on work van coverage, deductibles, business use and how to find the lowest comparable commercial auto quote."
-date: 2026-12-21
-image: "/images/posts/107-1-progressive-vs-biberk-commercial-auto-work-vans-1.jpg"
-categories: ["Insurance"]
 industries: []
+title: "Progressive Commercial vs. BiBERK: Cheapest Commercial Auto for Work Vans"
+meta_title: Progressive vs biBERK Commercial Auto for Work Vans
+description: >-
+  Compare Progressive and biBERK on work van coverage, deductibles, business use
+  and how to find the lowest comparable commercial auto quote.
+date: 2026-12-21
+image: /images/posts/107-1-progressive-vs-biberk-commercial-auto-work-vans-1.jpg
+categories:
+  - Insurance
 authors:
   - Kate M. Osborne
+fact_checker: Anthony Davidson
 tags: []
-draft: true
+draft: false
 ---
-
 <p>The premium on a new service van often looks like another fixed cost until the business has to replace it. A repair firm that depends on one van can simultaneously face a bodily injury claim, a damaged vehicle, stolen tools and missed jobs. Some of those risks belong on commercial auto coverage, while others require separate coverage. Comparing Progressive Commercial and biBERK starts with understanding the difference, not with clicking a price advertisement.</p>
 <p>Progressive is an obvious first quote for a van-based operation because it publicly describes specific commercial van eligibility and coverage options. biBERK is a reasonable second quote for businesses seeking straightforward direct commercial insurance. The cheapest depends on use, location, driver records, deductible, limits and underwriting; there is no honest national winner for every van.</p>
 <h2>Quote the operation, not merely the VIN</h2>
