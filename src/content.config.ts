@@ -1,9 +1,7 @@
-
 import { glob } from "astro/loaders";
 import { defineCollection } from "astro:content";
 import { z } from "astro/zod";
 
-// About collection
 const aboutCollection = defineCollection({
   loader: glob({ pattern: "**/-*.{md,mdx}", base: "src/content/about" }),
   schema: z.object({
@@ -13,17 +11,14 @@ const aboutCollection = defineCollection({
     draft: z.boolean().optional(),
     what_i_do: z.object({
       title: z.string(),
-      items: z.array(
-        z.object({
-          title: z.string(),
-          description: z.string(),
-        }),
-      ),
+      items: z.array(z.object({
+        title: z.string(),
+        description: z.string(),
+      })),
     }),
   }),
 });
 
-// Contact collection
 const contactCollection = defineCollection({
   loader: glob({ pattern: "**/-*.{md,mdx}", base: "src/content/contact" }),
   schema: z.object({
@@ -35,7 +30,6 @@ const contactCollection = defineCollection({
   }),
 });
 
-// Authors collection
 const authorsCollection = defineCollection({
   loader: glob({ pattern: "**/*.{md,mdx}", base: "src/content/authors" }),
   schema: z.object({
@@ -45,21 +39,18 @@ const authorsCollection = defineCollection({
     description: z.string().optional(),
     role: z.string().optional(),
     categories: z.array(z.string()).optional(),
-    social: z
-      .object({
-        facebook: z.url().optional(),
-        x: z.url().optional(),
-        instagram: z.url().optional(),
-        linkedin: z.url().optional(),
-        github: z.url().optional(),
-        website: z.url().optional(),
-        youtube: z.url().optional(),
-      })
-      .optional(),
+    social: z.object({
+      facebook: z.url().optional(),
+      x: z.url().optional(),
+      instagram: z.url().optional(),
+      linkedin: z.url().optional(),
+      github: z.url().optional(),
+      website: z.url().optional(),
+      youtube: z.url().optional(),
+    }).optional(),
   }),
 });
 
-// Posts collection
 const postsCollection = defineCollection({
   loader: glob({ pattern: "**/*.{md,mdx}", base: "src/content/posts" }),
   schema: z.object({
@@ -69,18 +60,29 @@ const postsCollection = defineCollection({
     date: z.coerce.date().optional(),
     updated_date: z.coerce.date().optional(),
     image: z.string().optional(),
-    categories: z.array(z.string()).default(() => ["others"]),
-    industries: z.array(z.string()).optional(),
-    authors: z.array(z.string()).default(() => ["Admin"]),
-    tags: z.array(z.string()).default(() => ["others"]),
+    categories: z.array(z.string()).default([]),
+    industries: z.array(z.string()).default([]),
+    business_types: z.array(z.string()).default([]),
+    problems: z.array(z.string()).default([]),
+    solutions: z.array(z.string()).default([]),
+    primary_keyword: z.string().optional(),
+    target_keywords: z.array(z.string()).default([]),
+    search_intent: z.enum([
+      "informational",
+      "commercial",
+      "transactional",
+      "navigational",
+    ]).optional(),
+    keyword_difficulty: z.number().min(0).max(100).optional(),
+    keyword_difficulty_source: z.string().optional(),
+    keyword_difficulty_verified_at: z.coerce.date().optional(),
+    authors: z.array(z.string()).default(["Admin"]),
+    tags: z.array(z.string()).default([]),
     draft: z.boolean().optional(),
-
-    // Only set when a named reviewer has completed the article review.
     fact_checker: z.string().optional(),
   }),
 });
 
-// Pages collection
 const pagesCollection = defineCollection({
   loader: glob({ pattern: "**/*.{md,mdx}", base: "src/content/pages" }),
   schema: z.object({
@@ -93,7 +95,6 @@ const pagesCollection = defineCollection({
   }),
 });
 
-// Export collections
 export const collections = {
   posts: postsCollection,
   about: aboutCollection,
