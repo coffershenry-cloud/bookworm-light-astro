@@ -7,12 +7,14 @@ import { sortByDate } from "@/lib/utils/sortFunctions";
 
 export async function getStaticPaths() {
   const posts = await getSinglePage("posts");
+
   return getIndustries(posts).map((industry) => ({
     params: { industry: industry.slug },
   }));
 }
 
 const posts = await getSinglePage("posts");
+
 const industry = getIndustries(posts).find(
   (item) => item.slug === Astro.params.industry,
 );
@@ -21,14 +23,33 @@ if (!industry) {
   throw new Error(`Industry not found: ${Astro.params.industry}`);
 }
 
-const categoryGroups = ["Finance", "Insurance", "Software"].map((name) => ({
-  name,
-  posts: sortByDate(
-    industry.posts.filter((post) =>
-      (post.data.categories ?? []).includes(name),
+const categoryNames = ["Finance", "Insurance", "Software"];
+
+const categoryGroups = [
+  ...categoryNames.map((name) => ({
+    name,
+    posts: sortByDate(
+      industry.posts.filter((post) =>
+        (post.data.categories ?? []).some(
+          (category) => category.toLowerCase() === name.toLowerCase(),
+        ),
+      ),
     ),
-  ),
-}));
+  })),
+  {
+    name: "Other",
+    posts: sortByDate(
+      industry.posts.filter(
+        (post) =>
+          !(post.data.categories ?? []).some((category) =>
+            categoryNames.some(
+              (name) => name.toLowerCase() === category.toLowerCase(),
+            ),
+          ),
+      ),
+    ),
+  },
+];
 ---
 
 <Base
@@ -65,18 +86,22 @@ const categoryGroups = ["Finance", "Insurance", "Software"].map((name) => ({
           <h2 class="mb-4">Business needs covered</h2>
           <ul class="flex flex-wrap gap-2">
             {industry.problems.map((item) => (
-              <li class="rounded-full border border-border px-3 py-2 text-sm">{item}</li>
+              <li class="rounded-full border border-border px-3 py-2 text-sm">
+                {item}
+              </li>
             ))}
           </ul>
         </section>
       )}
 
-      {categoryGroups.map((group) => group.posts.length > 0 && (
-        <section class="mb-16">
-          <h2 class="mb-6">{group.name}</h2>
-          <Posts posts={group.posts} fluid={false} />
-        </section>
-      ))}
+      {categoryGroups.map((group) =>
+        group.posts.length > 0 && (
+          <section class="mb-16">
+            <h2 class="mb-6">{group.name}</h2>
+            <Posts posts={group.posts} fluid={false} />
+          </section>
+        )
+      )}
 
       {industry.posts.length === 0 && (
         <p>Guides for this industry will appear here as they are published.</p>
