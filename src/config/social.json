@@ -1,29 +1,20 @@
+
 {
   "main": [
     {
-      "name": "facebook",
-      "icon": "FaFacebook",
-      "link": "https://www.facebook.com/"
-    },
-    {
-      "name": "X",
-      "icon": "FaXTwitter",
-      "link": "https://x.com/"
-    },
-    {
       "name": "instagram",
       "icon": "FaInstagram",
-      "link": "https://www.instagram.com/"
+      "link": "https://www.instagram.com/inkglobe_com/"
     },
     {
-      "name": "linkedin",
-      "icon": "FaLinkedin",
-      "link": "https://www.linkedin.com/"
+      "name": "quora",
+      "icon": "FaQuora",
+      "link": "https://www.quora.com/"
     },
     {
-      "name": "YouTube",
-      "icon": "FaYoutube",
-      "link": "https://www.youtube.com/"
+      "name": "reddit",
+      "icon": "FaReddit",
+      "link": "https://www.reddit.com/"
     }
   ]
 }
