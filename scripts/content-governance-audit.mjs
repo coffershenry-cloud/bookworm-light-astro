@@ -1,52 +1,46 @@
 
+
 import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
 
 const ROOT = process.cwd();
-const POSTS_DIR = path.join(ROOT, "src", "content", "posts");
-const OUTPUT_DIR = path.join(ROOT, "reports");
+const POSTS_DIR = path.join(ROOT, "src/content/posts");
+const REPORT_DIR = path.join(ROOT, "reports");
 
-const STOP_WORDS = new Set([
-  "a", "an", "and", "are", "as", "at", "be", "best", "by", "can",
-  "for", "from", "how", "in", "is", "it", "of", "on", "or", "small",
-  "the", "their", "to", "what", "when", "where", "which", "with",
-  "your", "business", "businesses", "guide", "ways", "using"
+const VALID_CATEGORIES = new Set([
+  "finance",
+  "insurance",
+  "software",
 ]);
 
-function normalize(value = "") {
-  return String(value)
+const VALID_INTENTS = new Set([
+  "informational",
+  "commercial",
+  "transactional",
+  "navigational",
+]);
+
+function normalize(value) {
+  return String(value ?? "")
+    .toLowerCase()
     .normalize("NFKD")
     .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .replace(/&/g, " and ")
     .replace(/[^a-z0-9]+/g, " ")
     .trim()
     .replace(/\s+/g, " ");
 }
 
-function terms(value = "") {
-  return normalize(value)
-    .split(" ")
-    .filter((word) => word.length > 2 && !STOP_WORDS.has(word));
-}
-
-function unique(values = []) {
-  const seen = new Set();
-
-  return values
-    .filter((value) => typeof value === "string")
-    .map((value) => value.trim())
-    .filter((value) => {
-      const key = normalize(value);
-      if (!key || seen.has(key)) return false;
-      seen.add(key);
-      return true;
-    });
+function asArray(value) {
+  if (Array.isArray(value)) return value;
+  if (typeof value === "string" && value.trim()) return [value];
+  return [];
 }
 
 function walk(directory) {
-  if (!fs.existsSync(directory)) return [];
+  if (!fs.existsSync(directory)) {
+    throw new Error(`Posts directory not found: ${directory}`);
+  }
 
   return fs.readdirSync(directory, { withFileTypes: true })
     .flatMap((entry) => {
@@ -66,306 +60,341 @@ function walk(directory) {
     });
 }
 
-function readPost(filePath) {
-  const raw = fs.readFileSync(filePath, "utf8");
-  const parsed = matter(raw);
-  const data = parsed.data ?? {};
-  const relativePath = path.relative(ROOT, filePath);
-  const filename = path.basename(filePath).replace(/\.mdx?$/i, "");
+const files = walk(POSTS_DIR).sort();
+const articles = [];
+const parsingErrors = [];
 
-  const categories = Array.isArray(data.categories)
-    ? data.categories
-    : data.categories ? [data.categories] : [];
+for (const file of files) {
+  const relativePath = path.relative(ROOT, file).split(path.sep).join("/");
 
-  const industries = Array.isArray(data.industries)
-    ? data.industries
-    : data.industries ? [data.industries] : [];
+  try {
+    const raw = fs.readFileSync(file, "utf8");
+    const parsed = matter(raw);
+    const data = parsed.data ?? {};
 
-  const targetKeywords = Array.isArray(data.target_keywords)
-    ? data.target_keywords
-    : data.target_keywords ? [data.target_keywords] : [];
-
-  return {
-    id: filename,
-    path: relativePath,
-    title: String(data.title ?? filename),
-    description: String(data.description ?? ""),
-    draft: data.draft === true,
-    categories: unique(categories),
-    industries: unique(industries),
-    businessTypes: unique(data.business_types ?? []),
-    problems: unique(data.problems ?? []),
-    solutions: unique(data.solutions ?? []),
-    primaryKeyword: String(data.primary_keyword ?? "").trim(),
-    targetKeywords: unique(targetKeywords),
-    searchIntent: String(data.search_intent ?? ""),
-    keywordDifficulty: data.keyword_difficulty ?? null,
-    keywordDifficultySource: String(
-      data.keyword_difficulty_source ?? ""
-    ),
-    keywordDifficultyVerifiedAt: data.keyword_difficulty_verified_at ?? null,
-    hasDescription: Boolean(data.description),
-    hasDate: Boolean(data.date),
-    wordCount: parsed.content.trim().split(/\s+/).filter(Boolean).length,
-    titleKey: normalize(data.title ?? filename)
-  };
+    articles.push({
+      path: relativePath,
+      title: String(data.title ?? "").trim(),
+      draft: data.draft === true,
+      categories: asArray(data.categories),
+      industries: asArray(data.industries),
+      businessTypes: asArray(data.business_types),
+      problems: asArray(data.problems),
+      solutions: asArray(data.solutions),
+      primaryKeyword: String(data.primary_keyword ?? "").trim(),
+      targetKeywords: asArray(data.target_keywords),
+      searchIntent: String(data.search_intent ?? "").trim(),
+      keywordDifficulty: data.keyword_difficulty,
+      keywordDifficultySource: String(
+        data.keyword_difficulty_source ?? ""
+      ).trim(),
+      keywordDifficultyVerifiedAt: data.keyword_difficulty_verified_at,
+    });
+  } catch (error) {
+    parsingErrors.push({
+      path: relativePath,
+      error: error.message,
+    });
+  }
 }
 
-function buildKeywordOwners(posts) {
-  const owners = new Map();
+const published = articles.filter((article) => !article.draft);
+const drafts = articles.filter((article) => article.draft);
 
-  for (const post of posts) {
-    const keywords = unique([
-      post.primaryKeyword,
-      ...post.targetKeywords
-    ]);
+const findings = {
+  duplicateTitles: [],
+  duplicatePrimaryKeywords: [],
+  sharedTargetKeywords: [],
+  metadataIssues: [],
+  invalidCategories: [],
+  invalidSearchIntents: [],
+  keywordDifficultyIssues: [],
+};
 
-    for (const keyword of keywords) {
-      const key = normalize(keyword);
-      if (!key) continue;
+function collectDuplicates(items, keyFunction) {
+  const groups = new Map();
 
-      if (!owners.has(key)) owners.set(key, []);
+  for (const item of items) {
+    const key = keyFunction(item);
 
-      owners.get(key).push({
-        id: post.id,
-        title: post.title,
-        path: post.path,
-        draft: post.draft,
-        keyword
-      });
-    }
+    if (!key) continue;
+
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(item);
   }
 
-  return [...owners.entries()]
-    .filter(([, matches]) => matches.length > 1)
-    .map(([keyword, matches]) => ({
-      keyword,
-      owners: matches
+  return [...groups.entries()]
+    .filter(([, group]) => group.length > 1)
+    .map(([value, group]) => ({
+      value,
+      articles: group.map((article) => ({
+        title: article.title,
+        path: article.path,
+        status: article.draft ? "Draft" : "Published",
+      })),
     }));
 }
 
-function jaccardSimilarity(a, b) {
-  const left = new Set(terms(a));
-  const right = new Set(terms(b));
+findings.duplicateTitles = collectDuplicates(
+  articles.filter((article) => article.title),
+  (article) => normalize(article.title)
+);
 
-  if (!left.size || !right.size) return 0;
+findings.duplicatePrimaryKeywords = collectDuplicates(
+  articles.filter((article) => article.primaryKeyword),
+  (article) => normalize(article.primaryKeyword)
+);
 
-  const intersection = [...left].filter((word) => right.has(word)).length;
-  const union = new Set([...left, ...right]).size;
+const keywordOwners = new Map();
 
-  return intersection / union;
-}
-
-function buildTopicOverlap(posts) {
-  const overlaps = [];
-
-  for (let i = 0; i < posts.length; i++) {
-    for (let j = i + 1; j < posts.length; j++) {
-      const a = posts[i];
-      const b = posts[j];
-
-      const similarity = jaccardSimilarity(a.title, b.title);
-      const aPrimary = normalize(a.primaryKeyword);
-      const bPrimary = normalize(b.primaryKeyword);
-
-      const samePrimary = aPrimary && aPrimary === bPrimary;
-
-      if (samePrimary || similarity >= 0.55) {
-        overlaps.push({
-          type: samePrimary ? "same-primary-keyword" : "similar-titles",
-          similarity: Number(similarity.toFixed(3)),
-          first: {
-            id: a.id,
-            title: a.title,
-            draft: a.draft,
-            path: a.path
-          },
-          second: {
-            id: b.id,
-            title: b.title,
-            draft: b.draft,
-            path: b.path
-          }
-        });
-      }
-    }
-  }
-
-  return overlaps.sort((a, b) => b.similarity - a.similarity);
-}
-
-function buildMetadataIssues(posts) {
-  const issues = [];
-
-  for (const post of posts) {
-    if (!post.primaryKeyword) {
-      issues.push({
-        id: post.id,
-        title: post.title,
-        draft: post.draft,
-        issue: "Missing primary_keyword"
-      });
-    }
-
-    if (!post.categories.length) {
-      issues.push({
-        id: post.id,
-        title: post.title,
-        draft: post.draft,
-        issue: "Missing publication category"
-      });
-    }
-
-    if (!post.industries.length) {
-      issues.push({
-        id: post.id,
-        title: post.title,
-        draft: post.draft,
-        issue: "No industry assignment"
-      });
-    }
-
-    if (!post.description) {
-      issues.push({
-        id: post.id,
-        title: post.title,
-        draft: post.draft,
-        issue: "Missing meta description"
-      });
-    }
-
-    if (
-      post.keywordDifficulty !== null &&
-      (
-        typeof post.keywordDifficulty !== "number" ||
-        post.keywordDifficulty < 0 ||
-        post.keywordDifficulty > 100 ||
-        !post.keywordDifficultySource ||
-        !post.keywordDifficultyVerifiedAt
-      )
-    ) {
-      issues.push({
-        id: post.id,
-        title: post.title,
-        draft: post.draft,
-        issue: "Keyword difficulty lacks complete verification details"
-      });
-    }
-  }
-
-  return issues;
-}
-
-function markdownReport(report) {
-  const lines = [
-    "# InkGlobe Content Governance Audit",
-    "",
-    `Generated: ${report.generatedAt}`,
-    "",
-    "## Inventory",
-    "",
-    `- Total articles: ${report.summary.total}`,
-    `- Published articles: ${report.summary.published}`,
-    `- Draft articles: ${report.summary.drafts}`,
-    `- Exact keyword conflicts: ${report.summary.keywordConflicts}`,
-    `- Potential topic overlaps: ${report.summary.topicOverlaps}`,
-    `- Metadata issues: ${report.summary.metadataIssues}`,
-    "",
-    "## Exact keyword conflicts",
-    ""
-  ];
-
-  if (!report.keywordConflicts.length) {
-    lines.push("No exact keyword conflicts found.", "");
-  } else {
-    for (const conflict of report.keywordConflicts) {
-      lines.push(`### ${conflict.keyword}`);
-
-      for (const owner of conflict.owners) {
-        lines.push(
-          `- ${owner.title} (${owner.draft ? "Draft" : "Published"}) — ${owner.path}`
-        );
-      }
-
-      lines.push("");
-    }
-  }
-
-  lines.push("## Potential topic overlaps", "");
-
-  if (!report.topicOverlaps.length) {
-    lines.push("No title overlaps met the review threshold.", "");
-  } else {
-    for (const overlap of report.topicOverlaps) {
-      lines.push(
-        `- **${overlap.type} (${overlap.similarity})**: ${overlap.first.title} [${overlap.first.draft ? "Draft" : "Published"}] / ${overlap.second.title} [${overlap.second.draft ? "Draft" : "Published"}]`
-      );
-    }
-
-    lines.push("");
-  }
-
-  lines.push("## Metadata issues", "");
-
-  if (!report.metadataIssues.length) {
-    lines.push("No metadata issues found.", "");
-  } else {
-    for (const issue of report.metadataIssues) {
-      lines.push(
-        `- **${issue.issue}**: ${issue.title} (${issue.draft ? "Draft" : "Published"})`
-      );
-    }
-  }
-
-  lines.push(
-    "",
-    "## Review rules",
-    "",
-    "- Published articles and drafts are both included.",
-    "- Exact keyword conflicts require editorial resolution.",
-    "- Similar-title matches are review flags, not automatic proof of cannibalization.",
-    "- Keyword difficulty is considered verified only when its value, source and verification date are present.",
-    ""
+for (const article of articles) {
+  const keywords = new Set(
+    article.targetKeywords
+      .map(normalize)
+      .filter(Boolean)
   );
 
-  return lines.join("\n");
+  for (const keyword of keywords) {
+    if (!keywordOwners.has(keyword)) keywordOwners.set(keyword, []);
+    keywordOwners.get(keyword).push(article);
+  }
 }
 
-const files = walk(POSTS_DIR);
-const posts = files.map(readPost);
+findings.sharedTargetKeywords = [...keywordOwners.entries()]
+  .filter(([, owners]) => owners.length > 1)
+  .map(([keyword, owners]) => ({
+    keyword,
+    articles: owners.map((article) => ({
+      title: article.title,
+      path: article.path,
+      status: article.draft ? "Draft" : "Published",
+    })),
+  }));
 
-const keywordConflicts = buildKeywordOwners(posts);
-const topicOverlaps = buildTopicOverlap(posts);
-const metadataIssues = buildMetadataIssues(posts);
+for (const article of articles) {
+  const missing = [];
 
-const report = {
-  generatedAt: new Date().toISOString(),
-  summary: {
-    total: posts.length,
-    published: posts.filter((post) => !post.draft).length,
-    drafts: posts.filter((post) => post.draft).length,
-    keywordConflicts: keywordConflicts.length,
-    topicOverlaps: topicOverlaps.length,
-    metadataIssues: metadataIssues.length
-  },
-  keywordConflicts,
-  topicOverlaps,
-  metadataIssues,
-  inventory: posts
+  if (!article.title) missing.push("title");
+  if (!article.categories.length) missing.push("categories");
+  if (!article.primaryKeyword) missing.push("primary_keyword");
+  if (!article.targetKeywords.length) missing.push("target_keywords");
+  if (!article.industries.length) missing.push("industries");
+  if (!article.businessTypes.length) missing.push("business_types");
+  if (!article.problems.length) missing.push("problems");
+  if (!article.solutions.length) missing.push("solutions");
+  if (!article.searchIntent) missing.push("search_intent");
+
+  if (missing.length) {
+    findings.metadataIssues.push({
+      title: article.title || "(Missing title)",
+      path: article.path,
+      status: article.draft ? "Draft" : "Published",
+      missing,
+    });
+  }
+
+  const categories = article.categories.map(normalize);
+  const unrecognised = categories.filter(
+    (category) => !VALID_CATEGORIES.has(category)
+  );
+
+  if (unrecognised.length) {
+    findings.invalidCategories.push({
+      title: article.title,
+      path: article.path,
+      categories: unrecognised,
+    });
+  }
+
+  if (
+    article.searchIntent &&
+    !VALID_INTENTS.has(normalize(article.searchIntent))
+  ) {
+    findings.invalidSearchIntents.push({
+      title: article.title,
+      path: article.path,
+      value: article.searchIntent,
+    });
+  }
+
+  const hasDifficulty =
+    article.keywordDifficulty !== undefined &&
+    article.keywordDifficulty !== null &&
+    article.keywordDifficulty !== "";
+
+  if (hasDifficulty) {
+    const issues = [];
+
+    const score = Number(article.keywordDifficulty);
+
+    if (!Number.isFinite(score) || score < 0 || score > 100) {
+      issues.push("Difficulty must be a number from 0 to 100");
+    }
+
+    if (!article.keywordDifficultySource) {
+      issues.push("Missing keyword_difficulty_source");
+    }
+
+    if (!article.keywordDifficultyVerifiedAt) {
+      issues.push("Missing keyword_difficulty_verified_at");
+    }
+
+    if (issues.length) {
+      findings.keywordDifficultyIssues.push({
+        title: article.title,
+        path: article.path,
+        issues,
+      });
+    }
+  }
+}
+
+function markdownCell(value) {
+  return String(value ?? "")
+    .replace(/\|/g, "\\|")
+    .replace(/\r?\n/g, " ");
+}
+
+function articleList(articlesToShow) {
+  return articlesToShow
+    .map((article) =>
+      `- **${markdownCell(article.title)}** (${article.status}) — \`${article.path}\``
+    )
+    .join("\n");
+}
+
+function duplicateSection(title, groups, keyName) {
+  if (!groups.length) return `## ${title}\n\nNo matches found.\n`;
+
+  return `## ${title}\n\n` + groups.map((group) => {
+    const value = group[keyName] ?? group.value;
+    return `### ${markdownCell(value)}\n\n${articleList(group.articles)}\n`;
+  }).join("\n");
+}
+
+const reportDate = new Date().toISOString();
+
+const summary = {
+  generatedAt: reportDate,
+  totalArticles: articles.length,
+  publishedArticles: published.length,
+  draftArticles: drafts.length,
+  parsingErrors: parsingErrors.length,
+  duplicateTitleGroups: findings.duplicateTitles.length,
+  duplicatePrimaryKeywordGroups:
+    findings.duplicatePrimaryKeywords.length,
+  sharedTargetKeywordGroups: findings.sharedTargetKeywords.length,
+  articlesWithMetadataIssues: findings.metadataIssues.length,
+  invalidCategoryRecords: findings.invalidCategories.length,
+  invalidSearchIntentRecords: findings.invalidSearchIntents.length,
+  keywordDifficultyIssues: findings.keywordDifficultyIssues.length,
 };
 
-fs.mkdirSync(OUTPUT_DIR, { recursive: true });
+const markdown = `# InkGlobe Content Governance Audit
+
+Generated: ${reportDate}
+
+## Inventory
+
+| Measure | Count |
+|---|---:|
+| Total articles scanned | ${summary.totalArticles} |
+| Published articles | ${summary.publishedArticles} |
+| Draft articles | ${summary.draftArticles} |
+| Files with parsing errors | ${summary.parsingErrors} |
+
+Both published articles and drafts are included in all duplicate checks.
+
+## Findings summary
+
+| Check | Finding groups or records |
+|---|---:|
+| Duplicate title groups | ${summary.duplicateTitleGroups} |
+| Duplicate primary keyword groups | ${summary.duplicatePrimaryKeywordGroups} |
+| Shared target keyword groups | ${summary.sharedTargetKeywordGroups} |
+| Articles with missing metadata | ${summary.articlesWithMetadataIssues} |
+| Invalid category records | ${summary.invalidCategoryRecords} |
+| Invalid search intent records | ${summary.invalidSearchIntentRecords} |
+| Keyword difficulty records needing correction | ${summary.keywordDifficultyIssues} |
+
+${duplicateSection("Duplicate titles", findings.duplicateTitles, "value")}
+
+${duplicateSection("Duplicate primary keywords", findings.duplicatePrimaryKeywords, "value")}
+
+${duplicateSection("Shared target keywords", findings.sharedTargetKeywords, "keyword")}
+
+## Missing metadata
+
+${findings.metadataIssues.length
+  ? findings.metadataIssues.map((item) =>
+      `- **${markdownCell(item.title)}** (${item.status}) — \`${item.path}\`: missing ${item.missing.join(", ")}`
+    ).join("\n")
+  : "No missing metadata fields found."}
+
+## Invalid categories
+
+${findings.invalidCategories.length
+  ? findings.invalidCategories.map((item) =>
+      `- **${markdownCell(item.title)}** — \`${item.path}\`: ${item.categories.join(", ")}`
+    ).join("\n")
+  : "No invalid categories found."}
+
+Allowed categories: Finance, Insurance and Software.
+
+## Invalid search intents
+
+${findings.invalidSearchIntents.length
+  ? findings.invalidSearchIntents.map((item) =>
+      `- **${markdownCell(item.title)}** — \`${item.path}\`: ${item.value}`
+    ).join("\n")
+  : "No invalid search intents found."}
+
+## Keyword difficulty checks
+
+${findings.keywordDifficultyIssues.length
+  ? findings.keywordDifficultyIssues.map((item) =>
+      `- **${markdownCell(item.title)}** — \`${item.path}\`: ${item.issues.join("; ")}`
+    ).join("\n")
+  : "No keyword difficulty records requiring correction."}
+
+## Files that could not be parsed
+
+${parsingErrors.length
+  ? parsingErrors.map((item) =>
+      `- \`${item.path}\`: ${markdownCell(item.error)}`
+    ).join("\n")
+  : "All scanned files were parsed successfully."}
+
+## Important limitations
+
+This audit identifies exact duplicate titles, duplicate primary keywords,
+shared target keywords and missing metadata. It does not determine whether
+two differently worded articles satisfy the same Google search intent.
+Potential semantic cannibalisation still requires editorial review.
+
+No article content is changed, deleted, published or automatically reassigned.
+Keyword difficulty is checked for completeness and valid formatting only;
+this audit does not retrieve or verify live Semrush or Google metrics.
+`;
+
+fs.mkdirSync(REPORT_DIR, { recursive: true });
 
 fs.writeFileSync(
-  path.join(OUTPUT_DIR, "content-governance-report.json"),
-  JSON.stringify(report, null, 2)
+  path.join(REPORT_DIR, "content-governance-audit.md"),
+  markdown,
+  "utf8"
 );
 
 fs.writeFileSync(
-  path.join(OUTPUT_DIR, "content-governance-report.md"),
-  markdownReport(report)
+  path.join(REPORT_DIR, "content-governance-audit.json"),
+  JSON.stringify(
+    { summary, findings, parsingErrors },
+    null,
+    2
+  ),
+  "utf8"
 );
 
-console.log("InkGlobe content governance audit complete.");
-console.log(JSON.stringify(report.summary, null, 2));
-console.log("Reports saved in /reports/");
+console.log("INKGLOBE CONTENT GOVERNANCE AUDIT");
+console.log(JSON.stringify(summary, null, 2));
+console.log("Reports written to reports/");
