@@ -1,17 +1,19 @@
 ---
+industries: []
 title: "BiBERK vs. The Hartford: Real General Liability Quotes for LLCs Compared"
 meta_title: "biBERK vs The Hartford: LLC General Liability Costs"
-description: "Compare biBERK and The Hartford liability insurance pricing evidence, limits, exclusions and an accurate like-for-like quote process for LLCs."
+description: >-
+  Compare biBERK and The Hartford liability insurance pricing evidence, limits,
+  exclusions and an accurate like-for-like quote process for LLCs.
 date: 2026-12-29
-image: "/images/posts/115-1-biberk-vs-hartford-general-liability-llc-quotes-1.jpg"
-categories: ["Insurance"]
-industries: []
+image: /images/posts/115-1-biberk-vs-hartford-general-liability-llc-quotes-1.jpg
+categories:
+  - Insurance
 authors:
   - Kate M. Osborne
 tags: []
-draft: true
+draft: false
 ---
-
 <p>An LLC structure can help organize a company's legal liabilities, but it does not pay the cost of defending the business against a lawsuit or replace a damaged customer's property. General liability insurance can respond to covered third-party claims. The question is whether a proposed policy accepts what the LLC actually does and whether the value is better than a comparable proposal.</p>
 <p>biBERK and The Hartford both sell small business insurance. Their public pricing information is useful, but it is not a set of personalized quotes for one LLC. This comparison examines the available public figures and provides a way to obtain genuine, comparable quotes for your own business. No quotes were generated in the name of a fictional company.</p>
 <h2>What the two companies actually publish about price</h2>
