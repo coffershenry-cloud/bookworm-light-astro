@@ -1,12 +1,15 @@
-
 ---
 interface Props {
-  reviewerName: string;
-  reviewerRole: string;
-  reviewerUrl: string;
+  reviewerName?: string;
+  reviewerRole?: string;
+  reviewerUrl?: string;
 }
 
-const { reviewerName, reviewerRole, reviewerUrl } = Astro.props;
+const {
+  reviewerName = "InkGlobe Editorial Team",
+  reviewerRole = "Editorial fact-check",
+  reviewerUrl,
+} = Astro.props;
 ---
 
 <div
@@ -35,12 +38,15 @@ const { reviewerName, reviewerRole, reviewerUrl } = Astro.props;
   </svg>
 
   <span class="fact-check-label">
-    Fact-checked by{' '}
-    <a href={reviewerUrl}>{reviewerName}</a>
+    Fact-checked by
+    {reviewerUrl ? (
+      <a href={reviewerUrl}>{reviewerName}</a>
+    ) : (
+      <strong>{reviewerName}</strong>
+    )}
   </span>
 
   <span class="fact-check-divider" aria-hidden="true"></span>
-
   <span class="fact-check-role">{reviewerRole}</span>
 </div>
 
@@ -54,7 +60,6 @@ const { reviewerName, reviewerRole, reviewerUrl } = Astro.props;
     margin: 12px auto 0;
     padding: 7px 0;
     border: none;
-    border-radius: 0;
     background: transparent;
     color: #172033;
     font-size: 14px;
@@ -71,9 +76,13 @@ const { reviewerName, reviewerRole, reviewerUrl } = Astro.props;
     font-weight: 500;
   }
 
-  .fact-check-label a {
+  .fact-check-label a,
+  .fact-check-label strong {
     color: #1672ce;
     font-weight: 700;
+  }
+
+  .fact-check-label a {
     text-decoration: underline;
     text-decoration-color: transparent;
     text-underline-offset: 2px;
