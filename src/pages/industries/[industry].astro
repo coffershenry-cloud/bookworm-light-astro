@@ -1,4 +1,3 @@
-
 ---
 import Base from "@/layouts/Base.astro";
 import Posts from "@/layouts/components/Posts.astro";
@@ -8,42 +7,25 @@ import { sortByDate } from "@/lib/utils/sortFunctions";
 
 export async function getStaticPaths() {
   const posts = await getSinglePage("posts");
-  const industries = getIndustries(posts);
-
-  return industries.map((industry) => ({
-    params: {
-      industry: industry.slug,
-    },
+  return getIndustries(posts).map((industry) => ({
+    params: { industry: industry.slug },
   }));
 }
 
 const posts = await getSinglePage("posts");
-const industries = getIndustries(posts);
-
-const industrySlug = Astro.params.industry;
-
-const industry = industries.find(
-  (item) => item.slug === industrySlug,
+const industry = getIndustries(posts).find(
+  (item) => item.slug === Astro.params.industry,
 );
 
 if (!industry) {
-  throw new Error(`Industry not found: ${industrySlug}`);
+  throw new Error(`Industry not found: ${Astro.params.industry}`);
 }
 
-const categoryGroups = [
-  { name: "Finance", slug: "finance" },
-  { name: "Insurance", slug: "insurance" },
-  { name: "Software", slug: "software" },
-];
-
-const groupedPosts = categoryGroups.map((category) => ({
-  ...category,
+const categoryGroups = ["Finance", "Insurance", "Software"].map((name) => ({
+  name,
   posts: sortByDate(
     industry.posts.filter((post) =>
-      (post.data.categories ?? []).some(
-        (item) =>
-          item.toLowerCase().replace(/\s+/g, "") === category.slug,
-      ),
+      (post.data.categories ?? []).includes(name),
     ),
   ),
 }));
@@ -52,27 +34,53 @@ const groupedPosts = categoryGroups.map((category) => ({
 <Base
   title={`${industry.name} | InkGlobe`}
   meta_title={`${industry.name} Small Business Guides | InkGlobe`}
-  description={`Explore finance, insurance and software guides for small businesses in the ${industry.name} industry.`}
+  description={`Finance, insurance and software information for small businesses in ${industry.name}.`}
 >
   <section class="section">
     <div class="container">
-      <div class="mb-12">
-        <h1>{industry.name}</h1>
-        <p>
-          Finance, insurance and software guides for small businesses
-          in the {industry.name} industry.
+      <header class="mb-12">
+        <p class="mb-2 text-sm font-semibold uppercase tracking-wide text-primary">
+          Industry guides
         </p>
-      </div>
+        <h1 class="mb-4">{industry.name}</h1>
+        <p>
+          Practical finance, insurance and software information for
+          businesses operating in {industry.name}.
+        </p>
+      </header>
 
-      {groupedPosts.map((group) => (
-        group.posts.length > 0 && (
-          <section class="mb-16">
-            <h2>{group.name}</h2>
-            <Posts posts={group.posts} />
-          </section>
-        )
+      {industry.businessTypes.length > 0 && (
+        <section class="mb-10">
+          <h2 class="mb-4">Business types</h2>
+          <ul class="flex flex-wrap gap-2">
+            {industry.businessTypes.map((item) => (
+              <li class="rounded-full bg-light px-3 py-2 text-sm">{item}</li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {industry.problems.length > 0 && (
+        <section class="mb-10">
+          <h2 class="mb-4">Business needs covered</h2>
+          <ul class="flex flex-wrap gap-2">
+            {industry.problems.map((item) => (
+              <li class="rounded-full border border-border px-3 py-2 text-sm">{item}</li>
+            ))}
+          </ul>
+        </section>
+      )}
+
+      {categoryGroups.map((group) => group.posts.length > 0 && (
+        <section class="mb-16">
+          <h2 class="mb-6">{group.name}</h2>
+          <Posts posts={group.posts} fluid={false} />
+        </section>
       ))}
+
+      {industry.posts.length === 0 && (
+        <p>Guides for this industry will appear here as they are published.</p>
+      )}
     </div>
   </section>
 </Base>
-
