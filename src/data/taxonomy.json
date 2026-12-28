@@ -1,56 +1,144 @@
 {
-  "version": 1,
-  "categories": ["Finance", "Insurance", "Software"],
+  "version": 2,
+  "categories": [
+    "Finance",
+    "Insurance",
+    "Software"
+  ],
   "industries": [
     {
       "name": "Accounting and Bookkeeping",
       "slug": "accounting-and-bookkeeping",
-      "businessTypes": ["Bookkeeping firms", "Accounting firms", "Independent bookkeepers"],
-      "problems": ["Bookkeeping", "Expense tracking", "Tax preparation", "Invoicing"],
-      "solutions": ["Accounting software", "Invoicing software", "Expense management"]
+      "businessTypes": [
+        "Bookkeeping firms",
+        "Accounting firms",
+        "Independent bookkeepers"
+      ],
+      "problems": [
+        "Bookkeeping",
+        "Expense tracking",
+        "Tax preparation",
+        "Invoicing"
+      ],
+      "solutions": [
+        "Accounting software",
+        "Invoicing software",
+        "Expense management"
+      ]
     },
     {
       "name": "Automotive",
       "slug": "automotive",
-      "businessTypes": ["Auto repair shops", "Mobile mechanics", "Vehicle service businesses"],
-      "problems": ["Commercial vehicle protection", "Business vehicle costs", "Customer scheduling"],
-      "solutions": ["Commercial auto insurance", "Scheduling software", "Payment processing"]
+      "businessTypes": [
+        "Auto repair shops",
+        "Mobile mechanics",
+        "Vehicle service businesses"
+      ],
+      "problems": [
+        "Commercial vehicle protection",
+        "Business vehicle costs",
+        "Customer scheduling"
+      ],
+      "solutions": [
+        "Commercial auto insurance",
+        "Scheduling software",
+        "Payment processing"
+      ]
     },
     {
       "name": "Consulting and Professional Services",
       "slug": "consulting-and-professional-services",
-      "businessTypes": ["Independent consultants", "Professional service firms", "Freelancers"],
-      "problems": ["Client contracts", "Professional liability", "Appointment scheduling", "Client management"],
-      "solutions": ["Professional liability insurance", "CRM software", "Scheduling software", "E-signature software"]
+      "businessTypes": [
+        "Independent consultants",
+        "Professional service firms",
+        "Freelancers"
+      ],
+      "problems": [
+        "Client contracts",
+        "Professional liability",
+        "Appointment scheduling",
+        "Client management"
+      ],
+      "solutions": [
+        "Professional liability insurance",
+        "CRM software",
+        "Scheduling software",
+        "E-signature software"
+      ]
     },
     {
       "name": "Ecommerce and Retail",
       "slug": "ecommerce-and-retail",
-      "businessTypes": ["Online stores", "Retail shops", "Direct-to-consumer brands"],
-      "problems": ["Online payments", "Inventory management", "Website operations", "Order management"],
-      "solutions": ["Payment processing", "Inventory software", "Ecommerce platforms"]
+      "businessTypes": [
+        "Online stores",
+        "Retail shops",
+        "Direct-to-consumer brands"
+      ],
+      "problems": [
+        "Online payments",
+        "Inventory management",
+        "Website operations",
+        "Order management"
+      ],
+      "solutions": [
+        "Payment processing",
+        "Inventory software",
+        "Ecommerce platforms"
+      ]
     },
     {
       "name": "Pet Care",
       "slug": "pet-care",
-      "businessTypes": ["Pet groomers", "Pet sitters", "Dog walkers", "Pet boarding businesses"],
-      "problems": ["Business liability", "Appointment scheduling", "Customer payments"],
-      "solutions": ["Pet business insurance", "Scheduling software", "Payment processing"]
+      "businessTypes": [
+        "Pet groomers",
+        "Pet sitters",
+        "Dog walkers",
+        "Pet boarding businesses"
+      ],
+      "problems": [
+        "Business liability",
+        "Appointment scheduling",
+        "Customer payments"
+      ],
+      "solutions": [
+        "Pet business insurance",
+        "Scheduling software",
+        "Payment processing"
+      ]
     },
     {
       "name": "Construction and Contracting",
       "slug": "construction-and-contracting",
-      "businessTypes": ["General contractors", "Plumbers", "Electricians", "Roofers", "HVAC contractors"],
-      "problems": ["General liability", "Workers compensation", "Certificates of insurance", "Project cash flow", "Estimates and invoicing"],
-      "solutions": ["Contractor insurance", "Workers compensation insurance", "Job costing software", "Invoicing software"]
+      "businessTypes": [
+        "General contractors",
+        "Plumbers",
+        "Electricians",
+        "Roofers",
+        "HVAC contractors"
+      ],
+      "problems": [
+        "General liability",
+        "Workers compensation",
+        "Certificates of insurance",
+        "Project cash flow",
+        "Estimates and invoicing"
+      ],
+      "solutions": [
+        "Contractor insurance",
+        "Workers compensation insurance",
+        "Job costing software",
+        "Invoicing software"
+      ]
     }
   ],
   "rules": {
     "publicIndustryMinimumArticles": 1,
     "categoriesAreFixed": true,
     "draftsCountForCoverageAndCannibalisation": true,
-    "publishNewIndustryAutomatically": false,
+    "publishNewIndustryAutomatically": true,
     "publishArticleChangesAutomatically": true,
+    "inferIndustryFromArticleMetadataAndContent": true,
+    "industryDirectoryImage": "latest-published-article-image",
     "keywordMetricsMustBeVerified": true
   }
 }
