@@ -1,3 +1,4 @@
+
 ---
 interface Props {
   reviewerName?: string;
@@ -7,14 +8,13 @@ interface Props {
 
 const {
   reviewerName = "InkGlobe Editorial Team",
-  reviewerRole = "Editorial fact-check",
-  reviewerUrl,
+  reviewerUrl = "/editorial-team/",
 } = Astro.props;
 ---
 
 <div
   class="fact-check-badge"
-  aria-label={`Fact-checked by ${reviewerName}, ${reviewerRole}`}
+  aria-label={`Fact-checked by ${reviewerName}`}
 >
   <svg
     class="fact-check-icon"
@@ -38,32 +38,22 @@ const {
   </svg>
 
   <span class="fact-check-label">
-    Fact-checked by
-    {reviewerUrl ? (
-      <a href={reviewerUrl}>{reviewerName}</a>
-    ) : (
-      <strong>{reviewerName}</strong>
-    )}
+    <span>Fact-checked by</span>{" "}
+    <a href={reviewerUrl}>{reviewerName}</a>
   </span>
-
-  <span class="fact-check-divider" aria-hidden="true"></span>
-  <span class="fact-check-role">{reviewerRole}</span>
 </div>
 
 <style>
   .fact-check-badge {
     display: inline-flex;
     align-items: center;
-    flex-wrap: wrap;
     gap: 8px;
     max-width: 100%;
     margin: 12px auto 0;
     padding: 7px 0;
-    border: none;
-    background: transparent;
     color: #172033;
     font-size: 14px;
-    line-height: 1.35;
+    line-height: 1.5;
     text-align: left;
   }
 
@@ -73,53 +63,28 @@ const {
   }
 
   .fact-check-label {
+    display: inline-flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 4px;
     font-weight: 500;
   }
 
-  .fact-check-label a,
-  .fact-check-label strong {
+  .fact-check-label a {
     color: #1672ce;
     font-weight: 700;
-  }
-
-  .fact-check-label a {
-    text-decoration: underline;
-    text-decoration-color: transparent;
-    text-underline-offset: 2px;
-    transition: text-decoration-color 160ms ease;
+    text-decoration: none;
+    text-underline-offset: 3px;
   }
 
   .fact-check-label a:hover,
   .fact-check-label a:focus-visible {
-    text-decoration-color: currentColor;
-  }
-
-  .fact-check-divider {
-    width: 1px;
-    height: 18px;
-    background: #cbd5d1;
-  }
-
-  .fact-check-role {
-    color: #586579;
-    font-size: 12px;
+    text-decoration: underline;
   }
 
   @media (max-width: 480px) {
     .fact-check-badge {
-      gap: 7px;
-      padding: 7px 0;
       font-size: 13px;
-    }
-
-    .fact-check-divider {
-      display: none;
-    }
-
-    .fact-check-role {
-      flex-basis: calc(100% - 27px);
-      margin-left: 27px;
-      margin-top: -5px;
     }
   }
 </style>
