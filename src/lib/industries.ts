@@ -1,6 +1,6 @@
 
 import type { CollectionEntry } from "astro:content";
-import { industryAssignments } from "@/lib/industryAssignments";
+import { getTaxonomyForPost, industrySlug } from "@/lib/taxonomy";
 
 export type IndustryPost = CollectionEntry<"posts">;
 
@@ -8,18 +8,13 @@ export type Industry = {
   name: string;
   slug: string;
   posts: IndustryPost[];
+  categories: string[];
+  businessTypes: string[];
+  problems: string[];
+  solutions: string[];
 };
 
-export function industrySlug(value: string): string {
-  return value
-    .normalize("NFKD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .trim()
-    .replace(/&/g, " and ")
-    .replace(/[^a-z0-9]+/g, "-")
-    .replace(/^-+|-+$/g, "");
-}
+export { industrySlug };
 
 export function cleanIndustryName(value: string): string {
   return value.replace(/\s+/g, " ").trim();
@@ -31,33 +26,52 @@ export function getIndustries(posts: IndustryPost[]): Industry[] {
   for (const post of posts) {
     if (post.data.draft === true) continue;
 
-    // Use explicit CMS assignments when present.
-    // Otherwise, use the central assignments for existing articles.
-    const names =
-      post.data.industries?.length
-        ? post.data.industries
-        : industryAssignments[post.id] ?? [];
+    const taxonomy = getTaxonomyForPost(post);
 
-    for (const rawName of names) {
-      if (typeof rawName !== "string") continue;
-
+    for (const rawName of taxonomy.industries) {
       const name = cleanIndustryName(rawName);
       const slug = industrySlug(name);
 
       if (!name || !slug) continue;
 
-      const existing = industries.get(slug);
+      let industry = industries.get(slug);
 
-      if (existing) {
-        if (!existing.posts.some((item) => item.id === post.id)) {
-          existing.posts.push(post);
-        }
-      } else {
-        industries.set(slug, {
+      if (!industry) {
+        industry = {
           name,
           slug,
-          posts: [post],
-        });
+          posts: [],
+          categories: [],
+          businessTypes: [],
+          problems: [],
+          solutions: [],
+        };
+        industries.set(slug, industry);
+      }
+
+      if (!industry.posts.some((item) => item.id === post.id)) {
+        industry.posts.push(post);
+      }
+
+      for (const category of taxonomy.categories) {
+        if (!industry.categories.includes(category)) {
+          industry.categories.push(category);
+        }
+      }
+      for (const type of taxonomy.businessTypes) {
+        if (!industry.businessTypes.includes(type)) {
+          industry.businessTypes.push(type);
+        }
+      }
+      for (const problem of taxonomy.problems) {
+        if (!industry.problems.includes(problem)) {
+          industry.problems.push(problem);
+        }
+      }
+      for (const solution of taxonomy.solutions) {
+        if (!industry.solutions.includes(solution)) {
+          industry.solutions.push(solution);
+        }
       }
     }
   }
