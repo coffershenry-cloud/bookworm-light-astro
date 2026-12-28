@@ -1,5 +1,4 @@
 ---
-industries: []
 title: Best Client Portal Software for Bookkeeping & Tax Firms
 meta_title: Best Client Portal Software for Bookkeeping and Tax Firms
 description: >-
@@ -9,10 +8,15 @@ date: 2026-12-30
 image: /images/posts/057-1-client-portal-software-bookkeeping-tax-firms-1.jpg
 categories:
   - Software
+industries: []
+business_types: []
+problems: []
+solutions: []
+target_keywords: []
 authors:
   - Matthew Rudolph
 tags: []
-draft: true
+draft: false
 ---
 <p>A monthly bookkeeping engagement often stalls for a predictable reason: the client forgot to upload a bank statement, an invoice has no receipt, or somebody sent the wrong month's sales report. Tax work brings an additional complication because the files often contain highly sensitive personal and financial details. A client portal is not merely a place to upload PDFs; it should make outstanding requests visible and keep the right documents attached to the right account.</p><p>Financial Cents is our preferred first trial for a smaller bookkeeping practice that wants recurring work, client requests and a relatively low starting subscription. TaxDome is compelling for a tax-oriented practice that needs a more complete client-centered workflow including document collection, e-signatures and firm collaboration.</p><h2>What the two pricing approaches mean in practice</h2><table style="min-width: 75px;"><colgroup><col style="min-width: 25px;"><col style="min-width: 25px;"><col style="min-width: 25px;"></colgroup><tbody><tr><th colspan="1" rowspan="1"><p>Product</p></th><th colspan="1" rowspan="1"><p>Published starting price</p></th><th colspan="1" rowspan="1"><p>Scaling driver</p></th></tr><tr><td colspan="1" rowspan="1"><p>Financial Cents Solo</p></td><td colspan="1" rowspan="1"><p>$19/month equivalent billed annually</p></td><td colspan="1" rowspan="1"><p>Solo practitioner; additional plans needed for teams</p></td></tr><tr><td colspan="1" rowspan="1"><p>Financial Cents Team</p></td><td colspan="1" rowspan="1"><p>$49/user/month annual equivalent, $69 monthly</p></td><td colspan="1" rowspan="1"><p>Number of team users</p></td></tr><tr><td colspan="1" rowspan="1"><p>TaxDome</p></td><td colspan="1" rowspan="1"><p>$1,500/year for first 150 active client accounts</p></td><td colspan="1" rowspan="1"><p>Number of active client accounts, with up to 20 team members under the stated model</p></td></tr></tbody></table><p>Consult <a href="https://help.financial-cents.com/en/articles/6079564-pricing-faq-s">Financial Cents pricing FAQs</a> and <a href="https://help.taxdome.com/article/usage-based-pricing-plans-us-ca">TaxDome's US/Canada client-based pricing</a>. Because each system charges for different things, total license pricing depends heavily on firm structure.</p><h2>Financial Cents: recurring bookkeeping as a predictable process</h2>
 <figure style="margin:1rem 0;min-width:0"><a href="/images/posts/phase3-financial-cents.jpg" aria-label="Enlarge Financial Cents screenshot"><img src="/images/posts/phase3-financial-cents.jpg" alt="Financial Cents website screenshot" width="1280" height="720" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;margin:0"></a><figcaption style="font-size:0.875em;margin-top:0.4rem">Source · <a href="https://financial-cents.com">Financial Cents</a></figcaption></figure>
