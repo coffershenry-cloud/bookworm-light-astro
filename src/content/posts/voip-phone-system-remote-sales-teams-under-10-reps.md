@@ -1,5 +1,4 @@
 ---
-industries: []
 title: Best VoIP Phone System for Remote Sales Teams Under 10 Reps
 meta_title: Best VoIP Phones for Remote Sales Teams Under 10 Reps
 description: >-
@@ -9,10 +8,15 @@ date: 2026-12-29
 image: /images/posts/056-1-voip-phone-system-remote-sales-teams-under-10-reps-1.jpg
 categories:
   - Software
+industries: []
+business_types: []
+problems: []
+solutions: []
+target_keywords: []
 authors:
   - Matthew Rudolph
 tags: []
-draft: true
+draft: false
 ---
 <p>A remote sales team cannot afford to let its customer call history live on the individual phones of eight reps. When a rep is on holiday or leaves the company, active prospects can go unanswered. A business voice-over-IP service is useful when numbers, routing, follow-ups and business records belong to the organization rather than someone's private SIM card.</p><p>Quo, formerly OpenPhone, is our first candidate for small teams wanting a collaborative business calling inbox. Zoom Phone is a natural starting point if the team's communication environment is already based on Zoom. RingCentral RingEX is worth comparing when the business needs a more comprehensive corporate telephone system with integrated meetings and administration.</p><h2>Which business phone service should a small team trial?</h2><table style="min-width: 75px;"><colgroup><col style="min-width: 25px;"><col style="min-width: 25px;"><col style="min-width: 25px;"></colgroup><tbody><tr><th colspan="1" rowspan="1"><p>Platform</p></th><th colspan="1" rowspan="1"><p>Current published price</p></th><th colspan="1" rowspan="1"><p>Main consideration</p></th></tr><tr><td colspan="1" rowspan="1"><p>Quo Starter</p></td><td colspan="1" rowspan="1"><p>From $15/user/month billed annually</p></td><td colspan="1" rowspan="1"><p>Collaborative calling, shared follow-ups and local or toll-free business numbers</p></td></tr><tr><td colspan="1" rowspan="1"><p>Zoom Phone US/CA Unlimited</p></td><td colspan="1" rowspan="1"><p>$15/user/month on the published monthly option</p></td><td colspan="1" rowspan="1"><p>Domestic unlimited calling and centralized administration</p></td></tr><tr><td colspan="1" rowspan="1"><p>RingEX Core</p></td><td colspan="1" rowspan="1"><p>From $20/user/month annually or $30 monthly in published display</p></td><td colspan="1" rowspan="1"><p>Unified calling, meetings, messaging and recording tools</p></td></tr></tbody></table><p>See <a href="https://www.quo.com/pricing">Quo pricing</a>, <a href="https://www.zoom.com/en/products/voip-phone/features/online-fax/">Zoom Phone plan information</a> and <a href="https://www.ringcentral.com/pricing/business-phone">RingCentral pricing</a>. Some rates depend on user count, annual commitments, international destinations, required integrations and optional services.</p><h2>Quo: simplest starting point for a shared number</h2>
 <figure style="margin:1rem 0;min-width:0"><a href="/images/posts/phase3-quo.jpg" aria-label="Enlarge Quo screenshot"><img src="/images/posts/phase3-quo.jpg" alt="Quo website screenshot" width="1280" height="720" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;margin:0"></a><figcaption style="font-size:0.875em;margin-top:0.4rem">Source · <a href="https://www.quo.com">Quo</a></figcaption></figure>
