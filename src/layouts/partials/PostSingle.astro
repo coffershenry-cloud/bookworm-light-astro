@@ -3,14 +3,12 @@
 import Share from "@/components/Share.astro";
 import SimilarPosts from "@/components/SimilarPosts.astro";
 import FactCheckBadge from "@/components/FactCheckBadge.astro";
+import ArticleAuthorCard from "@/components/ArticleAuthorCard.astro";
 import { getSinglePage } from "@/lib/contentParser.astro";
 import dateFormat from "@/lib/utils/dateFormat";
 import similerItems from "@/lib/utils/similarItems";
 import { humanize, markdownify, slugify } from "@/lib/utils/textConverter";
-import {
-  getPostSeo,
-  getPostSlug,
-} from "@/lib/postQuality";
+import { getPostSeo, getPostSlug } from "@/lib/postQuality";
 import { Image } from "astro:assets";
 import { render } from "astro:content";
 import { BiCalendarEdit, BiCategoryAlt } from "react-icons/bi";
@@ -26,6 +24,8 @@ const {
   categories = [],
   image,
   date,
+  updated_date,
+  fact_checker,
   tags = [],
 } = post.data;
 
@@ -36,66 +36,25 @@ const postSlug = getPostSlug(post);
 
 const requestedAuthors = post.data.authors ?? [];
 
-const authorByCategory: Record<string, string> = {
-  finance: "Anthony Davidson",
-  insurance: "Kate M. Osborne",
-  software: "Matthew Rudolph",
-};
-
-const selectedCategory = ["finance", "insurance", "software"].find(
-  (category) =>
-    categories.some(
-      (item: string) => item.trim().toLowerCase() === category,
-    ),
+const displayAuthors = allAuthors.filter((author) =>
+  requestedAuthors
+    .map((name: string) => slugify(name))
+    .includes(slugify(author.data.title)),
 );
 
-const selectedAuthorName = selectedCategory
-  ? authorByCategory[selectedCategory]
+const factChecker = fact_checker
+  ? allAuthors.find(
+      (author) => slugify(author.data.title) === slugify(fact_checker),
+    )
   : undefined;
 
-const displayAuthors = selectedAuthorName
-  ? allAuthors.filter(
-      (author) =>
-        slugify(author.data.title) === slugify(selectedAuthorName),
-    )
-  : allAuthors.filter((author) =>
-      requestedAuthors
-        .map((name: string) => slugify(name))
-        .includes(slugify(author.data.title)),
-    );
+const factCheckerName = factChecker?.data.title;
+const factCheckerRole = factChecker?.data.role;
+const factCheckerUrl = factChecker
+  ? `/authors/${slugify(factChecker.id)}/`
+  : undefined;
 
-// Fact-checking assignment:
-// Anthony Davidson's articles are fact-checked by Monica Stevens.
-// All other articles default to Anthony Davidson.
-// An explicit CMS assignment is retained for other articles.
-
-const isAnthonyArticle = displayAuthors.some(
-  (author) =>
-    slugify(author.data.title) === slugify("Anthony Davidson"),
-);
-
-const defaultFactChecker = isAnthonyArticle
-  ? "Monica Stevens"
-  : "Anthony Davidson";
-
-const assignedFactChecker = isAnthonyArticle
-  ? "Monica Stevens"
-  : post.data.fact_checker?.trim() || defaultFactChecker;
-
-const factChecker = allAuthors.find(
-  (author) =>
-    slugify(author.data.title) === slugify(assignedFactChecker),
-);
-
-const factCheckerName =
-  factChecker?.data.title || defaultFactChecker;
-
-const factCheckerRole =
-  factChecker?.data.role ||
-  (isAnthonyArticle ? "Co-Editorial Lead" : "Senior Editorial Lead");
-
-const factCheckerUrl =
-  `/authors/${slugify(factChecker?.id || (isAnthonyArticle ? "monica-stevens" : "anthony-davidson"))}/`;
+const primaryAuthor = displayAuthors[0];
 
 const articleUrl = new URL(
   `/blog/${postSlug}/`,
@@ -113,6 +72,7 @@ const articleStructuredData = {
       }
     : {}),
   ...(date ? { datePublished: date.toISOString() } : {}),
+  ...(updated_date ? { dateModified: updated_date.toISOString() } : {}),
   ...(displayAuthors.length > 0
     ? {
         author: displayAuthors.map((author) => ({
@@ -125,14 +85,15 @@ const articleStructuredData = {
         })),
       }
     : {}),
-  reviewedBy: {
-    "@type": "Person",
-    name: factCheckerName,
-    url: new URL(
-      factCheckerUrl,
-      "https://www.inkglobe.com",
-    ).toString(),
-  },
+  ...(factChecker && factCheckerUrl
+    ? {
+        reviewedBy: {
+          "@type": "Person",
+          name: factCheckerName,
+          url: new URL(factCheckerUrl, "https://www.inkglobe.com").toString(),
+        },
+      }
+    : {}),
   mainEntityOfPage: articleUrl,
   publisher: {
     "@type": "Organization",
@@ -190,6 +151,15 @@ const articleStructuredData = {
             )
           }
 
+          {updated_date && (
+            <li class="flex items-center">
+              <span class="mr-2">Updated</span>
+              <time datetime={updated_date.toISOString()}>
+                {dateFormat(updated_date)}
+              </time>
+            </li>
+          )}
+
           <li class="flex items-center">
             <BiCategoryAlt className="mr-2 h-5 w-5" />
             {categories.map((category: string, i: number) => (
@@ -206,11 +176,13 @@ const articleStructuredData = {
           </li>
         </ul>
 
-        <FactCheckBadge
-          reviewerName={factCheckerName}
-          reviewerRole={factCheckerRole}
-          reviewerUrl={factCheckerUrl}
-        />
+        {factChecker && factCheckerName && factCheckerUrl && (
+          <FactCheckBadge
+            reviewerName={factCheckerName}
+            reviewerRole={factCheckerRole}
+            reviewerUrl={factCheckerUrl}
+          />
+        )}
       </header>
 
       {image && (
@@ -229,6 +201,8 @@ const articleStructuredData = {
         <div class="content mb-14 text-left">
           <Content />
         </div>
+
+        {primaryAuthor && <ArticleAuthorCard author={primaryAuthor} />}
 
         <div class="flex flex-wrap items-center justify-between border-t border-border pt-6">
           <ul class="mr-4 mb-4 flex flex-wrap gap-3">
