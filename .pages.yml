@@ -1,3 +1,4 @@
+
 media:
   - name: images
     label: Images
@@ -16,13 +17,12 @@ content:
       template: "{primary}.md"
       field: create
     view:
-      fields: [title, date, categories, authors, fact_checker, draft]
+      fields: [title, date, updated_date, categories, authors, fact_checker, draft]
       primary: title
       sort: [date]
       default:
         sort: date
         order: desc
-
     fields:
       - name: title
         label: Article title
@@ -40,6 +40,11 @@ content:
       - name: date
         label: Publication date
         type: date
+
+      - name: updated_date
+        label: Last materially updated
+        type: date
+        description: Set this only when the article receives a substantive factual or editorial update. Leave blank otherwise.
 
       - name: image
         label: Featured image
@@ -67,8 +72,7 @@ content:
       - name: fact_checker
         label: Fact-checked by
         type: reference
-        description: Anthony Davidson is the current default. Select another qualified reviewer when responsibility is assigned to someone else.
-        default: Anthony Davidson
+        description: Select a qualified reviewer only after that person has completed the article review. Leave blank if no review has been completed.
         options:
           collection: authors
           value: "{primary}"
@@ -94,17 +98,16 @@ content:
           rename: random
 
   - name: authors
-    label: Authors
+    label: Authors and Fact-checkers
     type: collection
     path: src/content/authors
     filename: "{primary}.md"
     view:
-      fields: [title, description]
+      fields: [title, role, categories, description]
       primary: title
-
     fields:
       - name: title
-        label: Author name
+        label: Full name
         type: string
         required: true
 
@@ -113,14 +116,14 @@ content:
         type: string
 
       - name: image
-        label: Author image
+        label: Profile image
         type: image
         options:
           media: images
           path: authors
 
       - name: description
-        label: Author description
+        label: Profile description
         type: text
 
       - name: role
@@ -130,7 +133,7 @@ content:
       - name: categories
         label: Editorial specialties
         type: select
-        description: Categories this person is qualified to fact-check.
+        description: Categories this person is qualified to review. Use these specialties when assigning future articles.
         options:
           multiple: true
           values: [Finance, Insurance, Software]
