@@ -1,6 +1,5 @@
 ---
 import Base from "@/layouts/Base.astro";
-import { Image } from "astro:assets";
 import { getSinglePage } from "@/lib/contentParser.astro";
 import { getIndustries, getIndustryImage } from "@/lib/industries";
 
@@ -11,7 +10,7 @@ const industries = getIndustries(posts);
 <Base
   title="Industries | InkGlobe"
   meta_title="Small Business Industries | InkGlobe"
-  description="Practical finance, insurance and software guides for different small business industries."
+  description="Finance, insurance and software guides for small businesses across different industries."
 >
   <section class="industry-directory">
     <div class="industry-container">
@@ -19,8 +18,8 @@ const industries = getIndustries(posts);
         <span class="industry-eyebrow">INKGLOBE INDUSTRY DIRECTORY</span>
         <h1>Built around your industry.</h1>
         <p>
-          Practical finance, insurance and software guides for the
-          businesses that keep the economy moving.
+          Practical finance, insurance and software guides for
+          businesses across different industries.
         </p>
         <div class="hero-accent">
           <span></span>
@@ -34,77 +33,63 @@ const industries = getIndustries(posts);
           <span class="section-kicker">FIND YOUR INDUSTRY</span>
           <h2>Business guides by industry</h2>
         </div>
-        <span class="industry-total">
+        <p class="industry-total">
           {industries.length} {industries.length === 1 ? "industry" : "industries"}
-        </span>
-      </div>
-
-      {industries.length > 0 ? (
-        <div class="industry-grid">
-          {industries.map((industry, index) => {
-            const image = getIndustryImage(industry);
-            const latest = industry.latestPost;
-
-            return (
-              <a
-                class="industry-card"
-                href={`/industries/${industry.slug}/`}
-              >
-                <div class="card-image">
-                  {image ? (
-                    <img
-                      src={image}
-                      alt={`${industry.name} business guide`}
-                      loading="lazy"
-                    />
-                  ) : (
-                    <div class="card-image-fallback"></div>
-                  )}
-                  <span class="card-number">
-                    {String(index + 1).padStart(2, "0")}
-                  </span>
-                  <span class="card-arrow" aria-hidden="true">↗</span>
-                </div>
-
-                <div class="card-content">
-                  <h3>{industry.name}</h3>
-
-                  <p class="latest-article">
-                    Latest guide: {latest.data.title}
-                  </p>
-
-                  <div class="card-bottom">
-                    <span class="article-count">
-                      {industry.posts.length}
-                      {industry.posts.length === 1 ? " guide" : " guides"}
-                    </span>
-                    <span class="card-link">
-                      View industry guides <span>→</span>
-                    </span>
-                  </div>
-                </div>
-              </a>
-            );
-          })}
-        </div>
-      ) : (
-        <div class="empty-state">
-          <h2>Industry guides are on the way.</h2>
-          <p>
-            Industries will appear here automatically as matching
-            articles are published.
-          </p>
-        </div>
-      )}
-
-      <div class="directory-note">
-        <span class="note-mark">i</span>
-        <p>
-          Every industry brings different business challenges.
-          InkGlobe brings relevant finance, insurance and software
-          information together in one place.
         </p>
       </div>
+
+      <div class="industry-grid">
+        {industries.map((industry, index) => {
+          const image = getIndustryImage(industry);
+          const latest = industry.latestPost;
+
+          return (
+            <a
+              class="industry-card"
+              href={`/industries/${industry.slug}/`}
+            >
+              <div class="card-image">
+                {image ? (
+                  <img
+                    src={image}
+                    alt={`${industry.name} article`}
+                    loading="lazy"
+                  />
+                ) : (
+                  <div class="card-image-fallback"></div>
+                )}
+                <span class="card-number">
+                  {String(index + 1).padStart(2, "0")}
+                </span>
+              </div>
+
+              <div class="card-content">
+                <h3>{industry.name}</h3>
+
+                <p class="latest-article">
+                  Latest guide: {latest.data.title}
+                </p>
+
+                <div class="card-bottom">
+                  <span class="article-count">
+                    {industry.posts.length}
+                    {industry.posts.length === 1 ? " guide" : " guides"}
+                  </span>
+                  <span class="card-link">
+                    View industry guides <span aria-hidden="true">→</span>
+                  </span>
+                </div>
+              </div>
+            </a>
+          );
+        })}
+      </div>
+
+      <footer class="industry-footer">
+        <span class="footer-brand">InkGlobe</span>
+        <span class="footer-divider"></span>
+        <span class="footer-tagline">Made for Small Businesses</span>
+      </footer>
     </div>
   </section>
 </Base>
@@ -118,7 +103,7 @@ const industries = getIndustries(posts);
     background:
       radial-gradient(ellipse at 8% 0%, rgba(218, 235, 218, 0.42), transparent 35%),
       #fbfcfa;
-    padding: 0 0 88px;
+    padding: 0 0 55px;
   }
 
   .industry-container {
@@ -227,13 +212,11 @@ const industries = getIndustries(posts);
 
   .industry-total {
     flex-shrink: 0;
-    padding: 8px 13px;
-    border: 1px solid var(--line);
-    border-radius: 30px;
-    background: white;
+    margin: 0;
+    padding: 0;
     color: var(--muted);
-    font-size: 12px;
-    font-weight: 650;
+    font-size: 13px;
+    font-weight: 600;
   }
 
   .industry-grid {
@@ -301,26 +284,6 @@ const industries = getIndustries(posts);
     letter-spacing: .1em;
   }
 
-  .card-arrow {
-    position: absolute;
-    right: 14px;
-    bottom: 14px;
-    display: grid;
-    width: 34px;
-    height: 34px;
-    place-items: center;
-    border-radius: 50%;
-    background: white;
-    color: var(--green);
-    font-size: 18px;
-    transition: background 180ms ease, color 180ms ease;
-  }
-
-  .industry-card:hover .card-arrow {
-    background: var(--green);
-    color: white;
-  }
-
   .card-content {
     display: flex;
     flex: 1;
@@ -382,55 +345,35 @@ const industries = getIndustries(posts);
     transform: translateX(4px);
   }
 
-  .directory-note {
+  .industry-footer {
     display: flex;
-    align-items: flex-start;
-    gap: 13px;
-    max-width: 760px;
-    margin: 44px auto 0;
-    padding: 18px 20px;
-    border: 1px solid #e5ece3;
-    border-radius: 10px;
-    background: #f4f8f2;
-  }
-
-  .note-mark {
-    display: grid;
-    width: 22px;
-    height: 22px;
-    flex-shrink: 0;
-    place-items: center;
-    border-radius: 50%;
-    background: #dcebdc;
-    color: var(--green);
-    font-size: 13px;
-    font-weight: 750;
-  }
-
-  .directory-note p {
-    margin: 0;
-    color: #58695e;
-    font-size: 13px;
-    line-height: 1.7;
-  }
-
-  .empty-state {
-    padding: 55px 24px;
-    border: 1px dashed #d8e2d8;
-    border-radius: 14px;
-    background: white;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 58px;
+    padding-top: 25px;
+    border-top: 1px solid var(--line);
+    color: var(--muted);
     text-align: center;
   }
 
-  .empty-state h2 {
-    margin-bottom: 8px;
+  .footer-brand {
     color: var(--ink);
-    font-size: 23px;
+    font-size: 17px;
+    font-weight: 800;
+    letter-spacing: -0.03em;
   }
 
-  .empty-state p {
-    margin: 0;
-    color: var(--muted);
+  .footer-divider {
+    width: 1px;
+    height: 19px;
+    background: #cbd3cb;
+  }
+
+  .footer-tagline {
+    font-size: 13px;
+    font-weight: 500;
   }
 
   @media (max-width: 1050px) {
@@ -475,19 +418,17 @@ const industries = getIndustries(posts);
     }
 
     .industry-directory {
-      padding-bottom: 55px;
+      padding-bottom: 40px;
     }
 
-    .directory-note {
-      margin-top: 30px;
-      padding: 15px;
+    .industry-footer {
+      margin-top: 40px;
     }
   }
 
   @media (prefers-reduced-motion: reduce) {
     .industry-card,
     .card-image img,
-    .card-arrow,
     .card-link span {
       transition: none;
     }
