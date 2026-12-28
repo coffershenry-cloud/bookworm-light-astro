@@ -2,19 +2,29 @@
 {
   "main": [
     {
-      "name": "instagram",
+      "name": "Instagram",
       "icon": "FaInstagram",
-      "link": "https://www.instagram.com/inkglobe_com/"
+      "link": "https://www.instagram.com/inkglobe_ig/"
     },
     {
-      "name": "quora",
-      "icon": "FaQuora",
-      "link": "https://www.quora.com/"
+      "name": "TikTok",
+      "icon": "FaTiktok",
+      "link": "https://www.tiktok.com/@inkglobe.com"
     },
     {
-      "name": "reddit",
+      "name": "X",
+      "icon": "FaXTwitter",
+      "link": "https://x.com/InkGlobe_com"
+    },
+    {
+      "name": "Reddit",
       "icon": "FaReddit",
-      "link": "https://www.reddit.com/"
+      "link": "https://www.reddit.com/user/InkGlobe/"
+    },
+    {
+      "name": "Quora",
+      "icon": "FaQuora",
+      "link": "https://www.quora.com/profile/Inkglobe-For-Small-Businesses?ch=10&oid=3261559986&share=c3e31813&srid=5NBQwB&target_type=user"
     }
   ]
 }
