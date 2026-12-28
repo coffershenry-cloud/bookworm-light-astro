@@ -1,17 +1,19 @@
 ---
-title: "Geico Commercial vs. Progressive Commercial for Box Trucks & Dump Trucks"
-meta_title: "GEICO vs Progressive: Box Truck and Dump Truck Insurance"
-description: "Compare GEICO and Progressive truck insurance for box-truck deliveries and dump-truck hauling, liability filings, cargo and equipment protection."
-date: 2026-12-31
-image: "/images/posts/117-1-geico-vs-progressive-box-dump-truck-insurance-1.jpg"
-categories: ["Insurance"]
 industries: []
+title: Geico Commercial vs. Progressive Commercial for Box Trucks & Dump Trucks
+meta_title: "GEICO vs Progressive: Box Truck and Dump Truck Insurance"
+description: >-
+  Compare GEICO and Progressive truck insurance for box-truck deliveries and
+  dump-truck hauling, liability filings, cargo and equipment protection.
+date: 2026-12-31
+image: /images/posts/117-1-geico-vs-progressive-box-dump-truck-insurance-1.jpg
+categories:
+  - Insurance
 authors:
   - Kate M. Osborne
 tags: []
-draft: true
+draft: false
 ---
-
 <p>Although a box truck and a dump truck both belong on a commercial insurance application, they do not carry the same kind of exposure. A box truck may deliver customer goods to stores or homes. A dump truck hauls heavy material at construction sites and on roads, sometimes operating in uneven conditions. GEICO Commercial and Progressive Commercial publish truck-specific insurance guidance, making both worth quoting. The comparison needs to start with the work and truck configuration.</p>
 <h2>Describe the truck and its hauling activity accurately</h2>
 <p>Identify whether the company transports its own goods or hauls other parties' property for compensation. Provide the truck's gross vehicle weight rating, body type, payload, radius, ownership, financing, operating authority, states travelled, and hired or owner drivers. A vehicle delivering furniture locally has a different profile from one carrying construction aggregate to a jobsite. Where applicable, identify loading/unloading activity, trailer use, towing and the materials carried.</p>
