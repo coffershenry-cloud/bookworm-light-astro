@@ -1,17 +1,23 @@
 ---
 title: "Hiscox vs. Chubb: Best Professional Liability Coverage for B2B Consultants"
 meta_title: "Hiscox vs Chubb: Professional Liability for Consultants"
-description: "Compare Hiscox and Chubb E&O for B2B consulting, scope of services, claims timing, limits, contract requirements and exclusions."
+description: >-
+  Compare Hiscox and Chubb E&O for B2B consulting, scope of services, claims
+  timing, limits, contract requirements and exclusions.
 date: 2026-12-26
-image: "/images/posts/112-1-hiscox-vs-chubb-b2b-consultants-professional-liability-1.jpg"
-categories: ["Insurance"]
+image: /images/posts/112-1-hiscox-vs-chubb-b2b-consultants-professional-liability-1.jpg
+categories:
+  - Insurance
 industries: []
+business_types: []
+problems: []
+solutions: []
+target_keywords: []
 authors:
   - Kate M. Osborne
 tags: []
-draft: true
+draft: false
 ---
-
 <p>For B2B consultants, the liability claim that matters often has no broken window or injured customer. A client may contend that a flawed forecast, operational recommendation, delayed project or misstatement caused financial loss. General liability is not designed to answer every such allegation. Professional liability, often called errors and omissions (E&amp;O), protects against specified claims arising from professional services, subject to the policy's definition and exclusions.</p>
 <p>Hiscox offers insurance tailored to small business consultants, and Chubb publishes miscellaneous professional liability (MPL) coverage for service providers, including consultants. A one-person advisory practice should obtain both suitable proposals if eligible, but the scope of the consulting engagement and the claim triggers are more important than the carrier's name.</p>
 <h2>What your E&amp;O policy needs to recognize as professional services</h2>
