@@ -1,3 +1,4 @@
+
 import { glob } from "astro/loaders";
 import { defineCollection } from "astro:content";
 import { z } from "astro/zod";
@@ -66,6 +67,7 @@ const postsCollection = defineCollection({
     meta_title: z.string().optional(),
     description: z.string().optional(),
     date: z.coerce.date().optional(),
+    updated_date: z.coerce.date().optional(),
     image: z.string().optional(),
     categories: z.array(z.string()).default(() => ["others"]),
     industries: z.array(z.string()).optional(),
@@ -73,8 +75,7 @@ const postsCollection = defineCollection({
     tags: z.array(z.string()).default(() => ["others"]),
     draft: z.boolean().optional(),
 
-    // Optional individual reviewer assignment.
-    // If omitted, Anthony Davidson is displayed by default.
+    // Only set when a named reviewer has completed the article review.
     fact_checker: z.string().optional(),
   }),
 });
