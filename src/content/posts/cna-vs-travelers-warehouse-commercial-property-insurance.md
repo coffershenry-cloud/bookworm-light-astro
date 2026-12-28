@@ -1,17 +1,19 @@
 ---
+industries: []
 title: "CNA vs. Travelers: Best Commercial Property Coverage for Warehouses"
 meta_title: "CNA vs Travelers: Warehouse Commercial Property Insurance"
-description: "Compare CNA and Travelers warehouse property protection for inventory, equipment, business interruption and customers’ stored property."
+description: >-
+  Compare CNA and Travelers warehouse property protection for inventory,
+  equipment, business interruption and customers’ stored property.
 date: 2026-12-30
-image: "/images/posts/116-1-cna-vs-travelers-warehouse-commercial-property-insurance-1.jpg"
-categories: ["Insurance"]
-industries: []
+image: /images/posts/116-1-cna-vs-travelers-warehouse-commercial-property-insurance-1.jpg
+categories:
+  - Insurance
 authors:
   - Kate M. Osborne
 tags: []
-draft: true
+draft: false
 ---
-
 <p>A warehouse's financial exposure is not represented by the price of its building alone. A fire can destroy inventory and racking, compromise customer goods, damage refrigeration or conveyor equipment and suspend distribution. Even a business renting its warehouse can face significant property and income losses. CNA and Travelers are credible candidates to compare for commercial property insurance, but the operating model determines the policy design.</p>
 <p>CNA's commercial property offering emphasizes tailored protection for property and income loss, while Travelers identifies warehouses among the occupancies considered for its customized property coverage. The most practical approach for a small or growing warehouse is to establish which exposures need to be insured, then ask both brokers to quote the same specification.</p>
 <h2>Make a warehouse property exposure map</h2>
