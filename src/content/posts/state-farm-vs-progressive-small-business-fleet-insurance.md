@@ -1,17 +1,19 @@
 ---
-title: "State Farm vs. Progressive for Small Business Commercial Vehicle Fleets"
-meta_title: "State Farm vs Progressive: Small Business Fleet Insurance"
-description: "Compare State Farm and Progressive commercial auto for small fleets, vehicle count, coverage, drivers, equipment and renewal costs."
-date: 2026-12-27
-image: "/images/posts/113-1-state-farm-vs-progressive-small-business-fleet-insurance-1.jpg"
-categories: ["Insurance"]
 industries: []
+title: State Farm vs. Progressive for Small Business Commercial Vehicle Fleets
+meta_title: "State Farm vs Progressive: Small Business Fleet Insurance"
+description: >-
+  Compare State Farm and Progressive commercial auto for small fleets, vehicle
+  count, coverage, drivers, equipment and renewal costs.
+date: 2026-12-27
+image: /images/posts/113-1-state-farm-vs-progressive-small-business-fleet-insurance-1.jpg
+categories:
+  - Insurance
 authors:
   - Kate M. Osborne
 tags: []
-draft: true
+draft: false
 ---
-
 <p>Five vehicles create more than five insurance bills. A small fleet adds scheduling, new driver onboarding, accidents, vehicle replacements and potentially different categories of use. The insurance design should allow a business to keep working through a breakdown in its fleet, while satisfying state law, customer contracts and vehicle financing requirements.</p>
 <p>State Farm and Progressive both offer commercial auto protection. State Farm is worth speaking with for locally serviced business-owned vehicles and coordination with other small business lines. Progressive provides clear public guidance about small fleet size and specialized commercial auto categories. The right choice depends on the composition of the fleet and how efficiently the policy can be managed, not simply on the initial annual premium.</p>
 <h2>Start with the number and kind of vehicles</h2>
