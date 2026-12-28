@@ -1,15 +1,44 @@
 
+
 {
   "main": [
-    { "name": "Finance", "url": "/categories/finance" },
-    { "name": "Insurance", "url": "/categories/insurance" },
-    { "name": "Software", "url": "/categories/software" }
+    {
+      "name": "Finance",
+      "url": "/categories/finance"
+    },
+    {
+      "name": "Insurance",
+      "url": "/categories/insurance"
+    },
+    {
+      "name": "Software",
+      "url": "/categories/software"
+    }
   ],
   "footer": [
-    { "name": "About", "url": "/about" },
-    { "name": "Contact", "url": "/contact" },
-    { "name": "Privacy Policy", "url": "/privacy-policy" },
-    { "name": "Affiliate Disclosure", "url": "/affiliate-disclosure" },
-    { "name": "Editorial Policy", "url": "/editorial-policy" }
+    {
+      "name": "About",
+      "url": "/about"
+    },
+    {
+      "name": "Editorial Team",
+      "url": "/editorial-team/"
+    },
+    {
+      "name": "Editorial Policy",
+      "url": "/editorial-policy"
+    },
+    {
+      "name": "Contact",
+      "url": "/contact"
+    },
+    {
+      "name": "Privacy Policy",
+      "url": "/privacy-policy"
+    },
+    {
+      "name": "Affiliate Disclosure",
+      "url": "/affiliate-disclosure"
+    }
   ]
 }
