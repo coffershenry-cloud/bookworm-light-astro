@@ -1,4 +1,3 @@
-
 ---
 import Share from "@/components/Share.astro";
 import SimilarPosts from "@/components/SimilarPosts.astro";
@@ -48,8 +47,12 @@ const factChecker = fact_checker
     )
   : undefined;
 
-const factCheckerName = factChecker?.data.title;
-const factCheckerRole = factChecker?.data.role;
+const factCheckerName =
+  factChecker?.data.title ?? "InkGlobe Editorial Team";
+
+const factCheckerRole =
+  factChecker?.data.role ?? "Editorial fact-check";
+
 const factCheckerUrl = factChecker
   ? `/authors/${slugify(factChecker.id)}/`
   : undefined;
@@ -85,15 +88,17 @@ const articleStructuredData = {
         })),
       }
     : {}),
-  ...(factChecker && factCheckerUrl
-    ? {
-        reviewedBy: {
+  reviewedBy:
+    factChecker && factCheckerUrl
+      ? {
           "@type": "Person",
           name: factCheckerName,
           url: new URL(factCheckerUrl, "https://www.inkglobe.com").toString(),
+        }
+      : {
+          "@type": "Organization",
+          name: "InkGlobe Editorial Team",
         },
-      }
-    : {}),
   mainEntityOfPage: articleUrl,
   publisher: {
     "@type": "Organization",
@@ -176,13 +181,11 @@ const articleStructuredData = {
           </li>
         </ul>
 
-        {factChecker && factCheckerName && factCheckerUrl && (
-          <FactCheckBadge
-            reviewerName={factCheckerName}
-            reviewerRole={factCheckerRole}
-            reviewerUrl={factCheckerUrl}
-          />
-        )}
+        <FactCheckBadge
+          reviewerName={factCheckerName}
+          reviewerRole={factCheckerRole}
+          reviewerUrl={factCheckerUrl}
+        />
       </header>
 
       {image && (
