@@ -1,6 +1,7 @@
 
 ---
 import Logo from "@/components/Logo.astro";
+import MainGoalsNav from "@/layouts/partials/MainGoalsNav.astro";
 import { getSinglePage } from "@/lib/contentParser.astro";
 import { getIndustries } from "@/lib/industries";
 
@@ -26,6 +27,8 @@ const industries = getIndustries(posts);
       <li><a href="/categories/finance/">Finance</a></li>
       <li><a href="/categories/insurance/">Insurance</a></li>
       <li><a href="/categories/software/">Software</a></li>
+
+      <MainGoalsNav />
 
       <li class="industries-nav-item">
         <details class="industries-dropdown">
