@@ -1,17 +1,23 @@
 ---
 title: "Pie Insurance vs. Liberty Mutual: Best Workers’ Comp Rates for Construction"
 meta_title: "Pie vs Liberty Mutual: Construction Workers’ Comp"
-description: "Compare Pie and Liberty Mutual workers’ compensation for contractors, class codes, rates, audits, employer liability and return-to-work services."
+description: >-
+  Compare Pie and Liberty Mutual workers’ compensation for contractors, class
+  codes, rates, audits, employer liability and return-to-work services.
 date: 2026-12-24
-image: "/images/posts/110-1-pie-vs-liberty-mutual-construction-workers-comp-1.jpg"
-categories: ["Insurance"]
+image: /images/posts/110-1-pie-vs-liberty-mutual-construction-workers-comp-1.jpg
+categories:
+  - Insurance
 industries: []
+business_types: []
+problems: []
+solutions: []
+target_keywords: []
 authors:
   - Kate M. Osborne
 tags: []
-draft: true
+draft: false
 ---
-
 <p>A construction company's workers&#8217; compensation premium is closely connected to what people actually do on the job. Ten carpenters, a roofer, an office bookkeeper and a supervisor may not share the same risk classification. A low rate offered on one class does not establish the cheapest carrier across the payroll. Pie Insurance and Liberty Mutual are useful candidates for different types of construction businesses, and the right answer depends on the proposed class codes, operations and service needs.</p>
 <p>Pie is an option to investigate for small contractors within its underwriting appetite. Liberty Mutual's publicly described construction practice may be a better starting point for complex operations needing safety, claims and broader commercial insurance expertise. Neither publicly provides a universal comparable rate by construction trade.</p>
 <h2>What workers&#8217; compensation protects in construction</h2>
