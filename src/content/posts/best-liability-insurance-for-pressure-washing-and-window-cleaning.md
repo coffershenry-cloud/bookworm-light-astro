@@ -1,17 +1,23 @@
 ---
-title: "Best General Liability Insurance for Pressure Washing & Window Cleaning Pros"
-meta_title: "Best Liability Insurance for Pressure Washing & Window Cleaning"
-description: "Compare pressure washing and window cleaning liability policies, including height limits, overspray, chemical runoff and customer property exclusions."
+title: Best General Liability Insurance for Pressure Washing & Window Cleaning Pros
+meta_title: Best Liability Insurance for Pressure Washing & Window Cleaning
+description: >-
+  Compare pressure washing and window cleaning liability policies, including
+  height limits, overspray, chemical runoff and customer property exclusions.
 date: 2026-12-09
-image: "/images/posts/095-1-insurance-095-image-1.jpg"
-categories: ["Insurance"]
+image: /images/posts/095-1-insurance-095-image-1.jpg
+categories:
+  - Insurance
 industries: []
+business_types: []
+problems: []
+solutions: []
+target_keywords: []
 authors:
   - Kate M. Osborne
 tags: []
-draft: true
+draft: false
 ---
-
 <p>Pressure washing and window cleaning businesses work directly on property their customers care about. A washer can strip paint, etch concrete, damage siding or force moisture into a building. Window cleaners can be responsible for damage around glass, ladders or equipment. General liability insurance may address certain accidents, but the central exposure of exterior cleaning is often the very surface being worked on. That makes policy exclusions unusually important.</p>
 <h2>Identify what could happen at your actual jobs</h2>
 <p>List whether you wash driveways, residential siding, decks, roofs, storefront glass or multistory buildings. State the maximum working height, equipment used and types of cleaning chemicals. A policy suitable for single-story ground-level washing might exclude roof work, scaffold operations or specialized restoration. Do not describe every job as basic cleaning if some involve higher hazards.</p>
