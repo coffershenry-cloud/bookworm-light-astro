@@ -1,5 +1,6 @@
+
 import type { CollectionEntry } from "astro:content";
-import { normalizeTerm, getTaxonomyForPost, uniqueTerms } from "@/lib/taxonomy";
+import { normalizeTerm, getTaxonomyForPost } from "@/lib/taxonomy";
 
 type Post = CollectionEntry<"posts">;
 
@@ -67,51 +68,86 @@ export const MAIN_GOALS = [
 ] as const;
 
 function containsPhrase(text: string, phrase: string): boolean {
-  const normalizedText = ` ${normalizeTerm(text)} `;
-  const normalizedPhrase = ` ${normalizeTerm(phrase)} `;
-  return normalizedText.includes(normalizedPhrase);
+  return text.includes(` ${phrase} `);
 }
 
 function scorePost(post: Post, terms: readonly string[]): number {
   const taxonomy = getTaxonomyForPost(post);
-  const title = normalizeTerm(post.data.title ?? "");
-  const description = normalizeTerm(post.data.description ?? "");
-  const metadata = normalizeTerm([
+
+  const title = ` ${normalizeTerm(post.data.title ?? "")} `;
+  const description = ` ${normalizeTerm(post.data.description ?? "")} `;
+  const metadata = ` ${normalizeTerm([
     ...taxonomy.problems,
     ...taxonomy.solutions,
     ...taxonomy.businessTypes,
     ...taxonomy.keywords,
     taxonomy.primaryKeyword,
     ...(post.data.tags ?? []),
-  ].join(" "));
-  const categories = normalizeTerm(taxonomy.categories.join(" "));
-  const body = normalizeTerm(post.body ?? "");
+  ].join(" "))} `;
+  const categories = ` ${normalizeTerm(taxonomy.categories.join(" "))} `;
+  const body = ` ${normalizeTerm(post.body ?? "")} `;
 
   let score = 0;
 
-  for (const term of terms) {
-    const phrase = normalizeTerm(term);
-    if (!phrase) continue;
+  for (const rawTerm of terms) {
+    const term = normalizeTerm(rawTerm);
+    if (!term) continue;
 
-    if (containsPhrase(title, phrase)) score += 7;
-    if (containsPhrase(description, phrase)) score += 4;
-    if (containsPhrase(metadata, phrase)) score += 5;
-    if (containsPhrase(categories, phrase)) score += 1;
-    if (containsPhrase(body, phrase)) score += 1;
+    if (containsPhrase(title, term)) score += 7;
+    if (containsPhrase(description, term)) score += 4;
+    if (containsPhrase(metadata, term)) score += 5;
+    if (containsPhrase(categories, term)) score += 1;
+    if (containsPhrase(body, term)) score += 1;
   }
 
   return score;
 }
 
-export function getGoalCoverage(posts: Post[]) {
+const goalCoverageCache = new WeakMap<Post[], ReturnType<typeof buildGoalCoverage>>();
+
+function buildGoalCoverage(posts: Post[]) {
   const publishedPosts = posts.filter((post) => post.data.draft !== true);
 
+  // Normalize each article once, then score it against the goal list.
+  const preparedPosts = publishedPosts.map((post) => {
+    const taxonomy = getTaxonomyForPost(post);
+
+    const searchable = {
+      post,
+      title: ` ${normalizeTerm(post.data.title ?? "")} `,
+      description: ` ${normalizeTerm(post.data.description ?? "")} `,
+      metadata: ` ${normalizeTerm([
+        ...taxonomy.problems,
+        ...taxonomy.solutions,
+        ...taxonomy.businessTypes,
+        ...taxonomy.keywords,
+        taxonomy.primaryKeyword,
+        ...(post.data.tags ?? []),
+      ].join(" "))} `,
+      categories: ` ${normalizeTerm(taxonomy.categories.join(" "))} `,
+      body: ` ${normalizeTerm(post.body ?? "")} `,
+    };
+
+    return searchable;
+  });
+
   return MAIN_GOALS.map((goal) => {
-    const matches = publishedPosts
-      .map((post) => ({
-        post,
-        score: scorePost(post, goal.terms),
-      }))
+    const normalizedTerms = goal.terms.map(normalizeTerm).filter(Boolean);
+
+    const matches = preparedPosts
+      .map((item) => {
+        let score = 0;
+
+        for (const term of normalizedTerms) {
+          if (containsPhrase(item.title, term)) score += 7;
+          if (containsPhrase(item.description, term)) score += 4;
+          if (containsPhrase(item.metadata, term)) score += 5;
+          if (containsPhrase(item.categories, term)) score += 1;
+          if (containsPhrase(item.body, term)) score += 1;
+        }
+
+        return { post: item.post, score };
+      })
       .filter((item) => item.score >= 4)
       .sort((a, b) => {
         if (b.score !== a.score) return b.score - a.score;
@@ -120,11 +156,17 @@ export function getGoalCoverage(posts: Post[]) {
       })
       .map((item) => item.post);
 
-    return {
-      ...goal,
-      posts: matches,
-    };
+    return { ...goal, posts: matches };
   }).filter((goal) => goal.posts.length > 0);
+}
+
+export function getGoalCoverage(posts: Post[]) {
+  const cached = goalCoverageCache.get(posts);
+  if (cached) return cached;
+
+  const result = buildGoalCoverage(posts);
+  goalCoverageCache.set(posts, result);
+  return result;
 }
 
 export function getGoalBySlug(posts: Post[], slug: string) {
