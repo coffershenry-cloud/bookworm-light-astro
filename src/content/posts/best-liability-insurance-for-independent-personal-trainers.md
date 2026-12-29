@@ -1,17 +1,23 @@
 ---
-title: "Best Malpractice & Liability Insurance for Independent Personal Trainers"
-meta_title: "Best Liability Insurance for Independent Personal Trainers"
-description: "Compare personal trainer insurance options for professional and general liability, independent sessions, gyms, virtual coaching and client waivers."
+title: Best Malpractice & Liability Insurance for Independent Personal Trainers
+meta_title: Best Liability Insurance for Independent Personal Trainers
+description: >-
+  Compare personal trainer insurance options for professional and general
+  liability, independent sessions, gyms, virtual coaching and client waivers.
 date: 2026-12-07
-image: "/images/posts/093-1-insurance-093-image-1.jpg"
-categories: ["Insurance"]
+image: /images/posts/093-1-insurance-093-image-1.jpg
+categories:
+  - Insurance
 industries: []
+business_types: []
+problems: []
+solutions: []
+target_keywords: []
 authors:
   - Kate M. Osborne
 tags: []
-draft: true
+draft: false
 ---
-
 <p>A client can be injured even when a personal trainer follows an apparently sensible program. A dropped weight, alleged negligent instruction or unsafe exercise progression could result in legal claims. Working at another gym does not necessarily make an independent trainer an insured under that gym's policy. Personal trainers therefore need to evaluate professional liability and general liability specifically for their services.</p>
 <h2>Professional liability versus general liability</h2>
 <p>Professional liability may respond to covered claims that a trainer's advice, programming or supervision caused harm. General liability may respond to claims such as accidental damage to a client's floor or a third-party trip and fall. For trainer coverage, it is particularly important to know whether participant injury is included rather than assuming a generic liability policy covers exercise sessions.</p>
