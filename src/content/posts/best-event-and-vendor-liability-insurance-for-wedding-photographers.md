@@ -1,17 +1,23 @@
 ---
-title: "Best Event & Vendor Liability Insurance for Wedding Photographers"
-meta_title: "Best Event & Vendor Liability Insurance for Wedding Photographers"
-description: "Compare wedding photographer liability insurance, venue certificates, short-term policies, equipment protection and missed-deliverable risks."
+title: Best Event & Vendor Liability Insurance for Wedding Photographers
+meta_title: Best Event & Vendor Liability Insurance for Wedding Photographers
+description: >-
+  Compare wedding photographer liability insurance, venue certificates,
+  short-term policies, equipment protection and missed-deliverable risks.
 date: 2026-12-08
-image: "/images/posts/094-1-insurance-094-image-1.jpg"
-categories: ["Insurance"]
+image: /images/posts/094-1-insurance-094-image-1.jpg
+categories:
+  - Insurance
 industries: []
+business_types: []
+problems: []
+solutions: []
+target_keywords: []
 authors:
   - Kate M. Osborne
 tags: []
-draft: true
+draft: false
 ---
-
 <p>A wedding photographer may arrive with thousands of dollars of camera equipment and a unique obligation to photograph a day that cannot be repeated. Venue managers may require evidence of liability insurance before allowing the photographer to work. However, the policy that satisfies a venue is not necessarily the policy that protects cameras, late delivery or an allegation of lost wedding images.</p>
 <h2>Start with the wedding venue's requirements</h2>
 <p>Ask for the venue's insurance instructions when the booking is signed. Many venues require general liability at stated limits and want to be listed as an additional insured. A certificate of insurance (COI) provides evidence; the actual additional insured endorsement creates applicable rights under the insurance contract. Confirm that every listed entity and date matches the contract.</p>
