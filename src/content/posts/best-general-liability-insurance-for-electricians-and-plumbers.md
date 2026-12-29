@@ -1,17 +1,24 @@
 ---
-title: "Best General Liability Insurance for Electrical & Plumbing Contractors"
-meta_title: "Best General Liability Insurance for Electricians & Plumbers"
-description: "Compare trade-specific liability insurance for electrical and plumbing contractors, including completed operations, water damage, limits and quote costs."
+title: Best General Liability Insurance for Electrical & Plumbing Contractors
+meta_title: Best General Liability Insurance for Electricians & Plumbers
+description: >-
+  Compare trade-specific liability insurance for electrical and plumbing
+  contractors, including completed operations, water damage, limits and quote
+  costs.
 date: 2026-12-18
-image: "/images/posts/104-1-insurance-104-image-1.jpg"
-categories: ["Insurance"]
+image: /images/posts/104-1-insurance-104-image-1.jpg
+categories:
+  - Insurance
 industries: []
+business_types: []
+problems: []
+solutions: []
+target_keywords: []
 authors:
   - Kate M. Osborne
 tags: []
-draft: true
+draft: false
 ---
-
 <p>A plumber who replaces a supply line can leave a home with every fixture working and still receive a call days later about a leaking connection. An electrician who installs a panel could face allegations that a later fire originated at the new installation. The risk extends beyond the time the contractor is physically present. General liability insurance can address covered third-party bodily injury and property damage, but completed operations, contract language and exclusions determine whether that protection remains useful after a project ends.</p>
 <p>ERGO NEXT Insurance (formerly NEXT) is a candidate for small plumbing and electrical businesses that want to obtain quotes directly online. Thimble is worth investigating for eligible contractors seeking flexibility, including some project-based insurance, although short-term coverage needs careful scrutiny for completed work. A specialist independent contractor-insurance broker can help when higher-risk operations or licensing requirements fall outside online programs.</p>
 <h2>Compare providers and trade-specific public prices</h2>
