@@ -1,5 +1,4 @@
 ---
-industries: []
 title: Best Property Management Software for Landlords With 5–20 Units
 meta_title: Best Property Management Software for Landlords with 5–20 Units
 description: >-
@@ -10,10 +9,15 @@ date: 2026-12-28
 image: /images/posts/055-1-property-management-software-landlords-5-20-units-1.jpg
 categories:
   - Software
+industries: []
+business_types: []
+problems: []
+solutions: []
+target_keywords: []
 authors:
   - Matthew Rudolph
 tags: []
-draft: true
+draft: false
 ---
 <p>A landlord who owns six properties can keep track of rent payments using a spreadsheet. With 18 units, however, a missed maintenance message, a lease renewal forgotten for one apartment or a payment accidentally allocated to the wrong tenant can become a persistent operational problem. Software should reduce repetitive work without turning a small rental business into an enterprise project.</p><p>TurboTenant is a leading starting point for a self-managing landlord who needs listing, screening and rent collection. TenantCloud is an interesting alternative if the owner wants a more complete lease-management process with accounting features. Stessa is worth prioritizing when the primary goal is managing rental finances and reporting across properties.</p><h2>Compare subscription costs at your actual unit count</h2><table style="min-width: 75px;"><colgroup><col style="min-width: 25px;"><col style="min-width: 25px;"><col style="min-width: 25px;"></colgroup><tbody><tr><th colspan="1" rowspan="1"><p>Platform</p></th><th colspan="1" rowspan="1"><p>Published starting plans</p></th><th colspan="1" rowspan="1"><p>Best fit</p></th></tr><tr><td colspan="1" rowspan="1"><p>TurboTenant</p></td><td colspan="1" rowspan="1"><p>Free; Essentials from $149/year</p></td><td colspan="1" rowspan="1"><p>Rental marketing, applications and lease administration</p></td></tr><tr><td colspan="1" rowspan="1"><p>TenantCloud</p></td><td colspan="1" rowspan="1"><p>Free; Essentials from $12.42/month; Pro from $16.58/month</p></td><td colspan="1" rowspan="1"><p>Integrated self-management; confirm pricing and features with portfolio size</p></td></tr><tr><td colspan="1" rowspan="1"><p>Stessa</p></td><td colspan="1" rowspan="1"><p>Free to start; Manage $15/month monthly or $12 when billed annually; Pro $35 or $28 respectively</p></td><td colspan="1" rowspan="1"><p>Finance-first portfolio tracking and reporting</p></td></tr></tbody></table><p>Sources are the <a href="https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant">TurboTenant fee guide</a>, <a href="https://www.tenantcloud.com/pricing">TenantCloud pricing</a> and <a href="https://www.stessa.com/pricing/">Stessa paid-plan information</a>. Tenant charges, processor fees, screening, supplemental services and optional upgrades need separate consideration.</p><h2>TurboTenant: useful for a landlord handling the full rental lifecycle</h2>
 <figure style="margin:1rem 0;min-width:0"><a href="/images/posts/phase3-turbotenant.jpg" aria-label="Enlarge TurboTenant screenshot"><img src="/images/posts/phase3-turbotenant.jpg" alt="TurboTenant website screenshot" width="1280" height="720" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;margin:0"></a><figcaption style="font-size:0.875em;margin-top:0.4rem">Source · <a href="https://www.turbotenant.com">TurboTenant</a></figcaption></figure>
