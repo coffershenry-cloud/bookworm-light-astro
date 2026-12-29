@@ -1,3 +1,4 @@
+
 ---
 import {
   getCollection,
@@ -13,18 +14,35 @@ type PageData = {
   draft?: boolean;
 };
 
+const collectionCache = new Map<
+  CollectionKey,
+  Promise<CollectionEntry<any>[]>
+>();
+
 export const getSinglePage = async <C extends CollectionKey>(
   collectionName: C
 ): Promise<CollectionEntry<C>[]> => {
-  const allPages = await getCollection(collectionName);
+  let cached = collectionCache.get(collectionName);
 
-  const removeIndex = allPages.filter((data) => data.id.match(/^(?!-)/));
+  if (!cached) {
+    cached = getCollection(collectionName).then((allPages) => {
+      const removeIndex = allPages.filter((data) =>
+        data.id.match(/^(?!-)/)
+      );
 
-  const removeDrafts = removeIndex.filter((data) => {
-    const pageData = data.data as PageData;
-    return pageData.draft !== true;
-  });
+      return removeIndex.filter((data) => {
+        const pageData = data.data as PageData;
+        return pageData.draft !== true;
+      });
+    });
 
-  return removeDrafts;
+    collectionCache.set(collectionName, cached);
+
+    cached.catch(() => {
+      collectionCache.delete(collectionName);
+    });
+  }
+
+  return (await cached) as CollectionEntry<C>[];
 };
 ---
