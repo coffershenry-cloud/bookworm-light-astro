@@ -1,17 +1,23 @@
 ---
-title: "Flip (Food Liability Insurance Program) vs. NEXT for Mobile Food Vendors"
-meta_title: "FLIP vs NEXT Insurance for Mobile Food Vendors"
-description: "Compare FLIP and ERGO NEXT food vendor liability, event certificates, product risks, food trucks and coverage add-ons with published price context."
+title: Flip (Food Liability Insurance Program) vs. NEXT for Mobile Food Vendors
+meta_title: FLIP vs NEXT Insurance for Mobile Food Vendors
+description: >-
+  Compare FLIP and ERGO NEXT food vendor liability, event certificates, product
+  risks, food trucks and coverage add-ons with published price context.
 date: 2026-12-28
-image: "/images/posts/114-1-flip-vs-next-mobile-food-vendor-insurance-1.jpg"
-categories: ["Insurance"]
+image: /images/posts/114-1-flip-vs-next-mobile-food-vendor-insurance-1.jpg
+categories:
+  - Insurance
 industries: []
+business_types: []
+problems: []
+solutions: []
+target_keywords: []
 authors:
   - Kate M. Osborne
 tags: []
-draft: true
+draft: false
 ---
-
 <p>An event organizer might ask a food vendor for a certificate of liability insurance a week before a market. The vendor may find two low-cost options, but the policies need to do more than satisfy the organizer's registration box. A customer might allege food poisoning, trip near the table or suffer an allergic reaction. A trailer can also be damaged or a worker hurt during preparation. Those are different exposures.</p>
 <p>Food Liability Insurance Program (FLIP) focuses on food and beverage businesses; ERGO NEXT, formerly commonly known as NEXT Insurance, provides business coverage with options tailored to professions including mobile food operations. Both deserve a quote, depending on how the vendor operates. A liability-focused market stall is not the same risk as a truck carrying employees and cooking equipment to several locations.</p>
 <h2>Separate food-related claims from ordinary event risks</h2>
