@@ -14,14 +14,22 @@ type PageData = {
   draft?: boolean;
 };
 
-const collectionCache = new Map<
+type CollectionCache = Map<
   CollectionKey,
   Promise<CollectionEntry<any>[]>
->();
+>;
 
-export const getSinglePage = async <C extends CollectionKey>(
+export async function getSinglePage<C extends CollectionKey>(
   collectionName: C
-): Promise<CollectionEntry<C>[]> => {
+): Promise<CollectionEntry<C>[]> {
+  const cacheOwner = getSinglePage as typeof getSinglePage & {
+    __collectionCache?: CollectionCache;
+  };
+
+  const collectionCache =
+    cacheOwner.__collectionCache ??
+    (cacheOwner.__collectionCache = new Map());
+
   let cached = collectionCache.get(collectionName);
 
   if (!cached) {
@@ -44,5 +52,5 @@ export const getSinglePage = async <C extends CollectionKey>(
   }
 
   return (await cached) as CollectionEntry<C>[];
-};
+}
 ---
