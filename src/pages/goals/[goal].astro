@@ -1,0 +1,49 @@
+---
+import Base from "@/layouts/Base.astro";
+import Posts from "@/layouts/components/Posts.astro";
+import { getSinglePage } from "@/lib/contentParser.astro";
+import { getGoalCoverage } from "@/lib/goals";
+
+export async function getStaticPaths() {
+  const posts = await getSinglePage("posts");
+
+  return getGoalCoverage(posts).map((goal) => ({
+    params: { goal: goal.slug },
+  }));
+}
+
+const posts = await getSinglePage("posts");
+const goal = getGoalCoverage(posts).find(
+  (item) => item.slug === Astro.params.goal,
+);
+
+if (!goal) {
+  throw new Error(`Main goal not found: ${Astro.params.goal}`);
+}
+---
+
+<Base
+  title={`${goal.name} | InkGlobe`}
+  meta_title={`${goal.name} | Small Business Guides | InkGlobe`}
+  description={goal.description}
+>
+  <section class="section">
+    <div class="container">
+      <header class="mb-12">
+        <p class="mb-2 text-sm font-semibold uppercase tracking-wide text-primary">
+          Main goals
+        </p>
+        <h1 class="mb-4">{goal.name}</h1>
+        <p class="max-w-3xl text-text">{goal.description}</p>
+      </header>
+
+      <div class="mb-8">
+        <p class="text-sm text-text">
+          {goal.posts.length} {goal.posts.length === 1 ? "guide" : "guides"} to help you reach this goal.
+        </p>
+      </div>
+
+      <Posts posts={goal.posts} fluid={false} />
+    </div>
+  </section>
+</Base>
