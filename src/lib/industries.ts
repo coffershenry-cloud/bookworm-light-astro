@@ -1,4 +1,5 @@
 
+
 import type { CollectionEntry } from "astro:content";
 import {
   getTaxonomyForPost,
@@ -173,19 +174,11 @@ function inferIndustries(post: IndustryPost): {
   };
 }
 
-function getLatestPost(posts: IndustryPost[]): IndustryPost {
-  return [...posts].sort(
-    (a, b) =>
-      (b.data.date?.getTime() ?? 0) -
-      (a.data.date?.getTime() ?? 0),
-  )[0];
-}
-
 export function cleanIndustryName(value: string): string {
   return value.replace(/\s+/g, " ").trim();
 }
 
-export function getIndustries(posts: IndustryPost[]): Industry[] {
+function buildIndustries(posts: IndustryPost[]): Industry[] {
   const industries = new Map<string, Industry>();
 
   for (const post of posts) {
@@ -263,6 +256,17 @@ export function getIndustries(posts: IndustryPost[]): Industry[] {
       ),
     }))
     .sort((a, b) => a.name.localeCompare(b.name));
+}
+
+const industryCache = new WeakMap<IndustryPost[], Industry[]>();
+
+export function getIndustries(posts: IndustryPost[]): Industry[] {
+  const cached = industryCache.get(posts);
+  if (cached) return cached;
+
+  const result = buildIndustries(posts);
+  industryCache.set(posts, result);
+  return result;
 }
 
 export function getIndustryImage(industry: Industry): string | undefined {
