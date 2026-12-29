@@ -1,17 +1,23 @@
 ---
 title: "NEXT Insurance vs. Hiscox: Real Quote Comparison for Solo Contractors"
 meta_title: "NEXT vs. Hiscox: Solo Contractor Insurance Price Comparison"
-description: "Compare ERGO NEXT and Hiscox published liability pricing, quote inputs, limits, exclusions and a practical apples-to-apples solo contractor checklist."
+description: >-
+  Compare ERGO NEXT and Hiscox published liability pricing, quote inputs,
+  limits, exclusions and a practical apples-to-apples solo contractor checklist.
 date: 2026-12-19
-image: "/images/posts/105-1-insurance-105-image-1.jpg"
-categories: ["Insurance"]
+image: /images/posts/105-1-insurance-105-image-1.jpg
+categories:
+  - Insurance
 industries: []
+business_types: []
+problems: []
+solutions: []
+target_keywords: []
 authors:
   - Kate M. Osborne
 tags: []
-draft: true
+draft: false
 ---
-
 <p>ERGO NEXT and Hiscox both provide routes to obtaining business liability insurance for eligible solo contractors, but online starting prices are a poor substitute for real proposals. NEXT's general liability page currently advertises a starting monthly cost of $19 for some businesses, while Hiscox's general liability page lists pricing beginning at $30. Those prices are not matched quotes for a handyman or a general contractor. The only honest comparison is between the published benchmarks, product features and the process needed to request equivalent quotes for the same trade.</p>
 <p>This guide uses actual public provider pricing and contractor program information. No personal quote application was submitted or quote result invented. A solo contractor should compare the annual premium, covered operations and policy terms generated for their own business.</p>
 <h2>ERGO NEXT vs. Hiscox at a glance</h2>
