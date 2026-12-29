@@ -6,64 +6,220 @@ type Post = CollectionEntry<"posts">;
 
 export const MAIN_GOALS = [
   {
-    name: "Find customers",
+    name: "Get more customers",
     slug: "find-customers",
-    description: "Practical ways to reach potential customers and win new business.",
-    terms: ["find customers", "get customers", "new customers", "first customers", "customer acquisition", "attract customers", "reach customers", "customer growth", "client acquisition", "get clients", "find clients"],
+    description:
+      "Practical advice and tools to attract customers, improve marketing, win sales and build lasting customer relationships.",
+    terms: [
+      "get more customers",
+      "find customers",
+      "attract customers",
+      "customer acquisition",
+      "acquire customers",
+      "new customers",
+      "customer growth",
+      "get more clients",
+      "find clients",
+      "get more leads",
+      "lead generation",
+      "generate leads",
+      "sales leads",
+      "convert leads",
+      "sales conversion",
+      "increase sales",
+      "grow sales",
+      "increase revenue",
+      "sell more",
+      "marketing strategy",
+      "small business marketing",
+      "digital marketing",
+      "social media marketing",
+      "email marketing",
+      "content marketing",
+      "online advertising",
+      "google ads",
+      "facebook ads",
+      "local marketing",
+      "local seo",
+      "search engine optimization",
+      "search engine visibility",
+      "website traffic",
+      "get more website visitors",
+      "customer retention",
+      "retain customers",
+      "customer loyalty",
+      "customer relationship management",
+      "crm software",
+      "email outreach",
+      "cold email",
+      "sales follow up",
+      "customer follow up",
+    ],
   },
   {
-    name: "Increase my sales",
-    slug: "increase-sales",
-    description: "Improve sales, conversions, pricing and revenue.",
-    terms: ["increase sales", "get more sales", "boost sales", "grow sales", "sales growth", "close more deals", "sales conversion", "increase revenue", "sell more", "improve sales"],
-  },
-  {
-    name: "Accept payments",
+    name: "Payments",
     slug: "accept-payments",
-    description: "Choose ways to collect payments online, in person and from clients.",
-    terms: ["accept payments", "take payments", "receive payments", "online payments", "payment processing", "payment processor", "payment gateway", "merchant account", "card payments", "credit card processing", "invoicing payments", "collect payments"],
+    description:
+      "Find practical ways to accept payments, send invoices and collect money from customers.",
+    terms: [
+      "accept payments",
+      "take payments",
+      "receive payments",
+      "collect payments",
+      "payment processing",
+      "payment processor",
+      "payment gateway",
+      "online payments",
+      "card payments",
+      "credit card processing",
+      "merchant account",
+      "point of sale",
+      "pos system",
+      "mobile payments",
+      "invoicing",
+      "send invoices",
+      "invoice software",
+      "get invoices paid",
+      "overdue invoices",
+      "late payments",
+      "recurring payments",
+      "subscription payments",
+      "payment links",
+      "payment solutions",
+    ],
   },
   {
-    name: "Choose the right software",
-    slug: "choose-business-software",
-    description: "Compare software and tools that help run a small business.",
-    terms: ["business software", "choose software", "software for small business", "best software", "business tools", "crm software", "accounting software", "scheduling software", "project management software", "invoicing software", "payroll software"],
-  },
-  {
-    name: "Generate more leads",
-    slug: "generate-leads",
-    description: "Bring in enquiries and turn potential buyers into qualified leads.",
-    terms: ["generate leads", "get more leads", "lead generation", "business leads", "qualified leads", "capture leads", "lead capture", "lead management", "sales leads"],
-  },
-  {
-    name: "Improve my marketing",
-    slug: "improve-marketing",
-    description: "Improve advertising, online visibility, content and marketing performance.",
-    terms: ["business marketing", "small business marketing", "digital marketing", "marketing strategy", "online advertising", "business advertising", "run ads", "google ads", "social media marketing", "seo", "marketing campaigns"],
-  },
-  {
-    name: "Build a business website",
-    slug: "build-business-website",
-    description: "Create, improve and manage a website for your business.",
-    terms: ["business website", "build a website", "create a website", "website builder", "small business website", "ecommerce website", "online store", "website design", "business web design"],
-  },
-  {
-    name: "Manage my business finances",
+    name: "Manage finances",
     slug: "manage-business-finances",
-    description: "Handle business banking, bookkeeping, expenses, cash flow and taxes.",
-    terms: ["business finances", "manage finances", "business banking", "business bank account", "cash flow", "bookkeeping", "accounting", "expense tracking", "business expenses", "tax preparation", "financial management", "business loans"],
+    description:
+      "Manage business money, understand cash flow, control expenses and make sound financial decisions.",
+    terms: [
+      "business finances",
+      "manage business finances",
+      "business finance",
+      "cash flow",
+      "cash flow management",
+      "bookkeeping",
+      "accounting",
+      "accounting software",
+      "business accounting",
+      "expense tracking",
+      "business expenses",
+      "manage expenses",
+      "financial management",
+      "business banking",
+      "business bank account",
+      "business loans",
+      "small business loans",
+      "business funding",
+      "working capital",
+      "tax preparation",
+      "business taxes",
+      "payroll taxes",
+      "financial planning",
+      "profit margins",
+      "business budgeting",
+    ],
+  },
+  {
+    name: "Run my business",
+    slug: "manage-grow-business",
+    description:
+      "Make everyday business work easier with better systems, people, processes and tools.",
+    terms: [
+      "run a business",
+      "running a business",
+      "manage a business",
+      "business operations",
+      "business management",
+      "daily operations",
+      "business processes",
+      "operations management",
+      "business productivity",
+      "project management",
+      "project management software",
+      "inventory management",
+      "inventory software",
+      "employee management",
+      "manage employees",
+      "hire employees",
+      "human resources",
+      "hr software",
+      "payroll software",
+      "employee scheduling",
+      "scheduling software",
+      "business automation",
+      "automate business processes",
+      "workflow automation",
+      "business tools",
+      "business software",
+      "small business software",
+      "manage business records",
+      "customer service",
+      "customer support",
+    ],
+  },
+  {
+    name: "Business growth",
+    slug: "business-growth",
+    description:
+      "Build on an established business, reach new markets and increase its capacity and long-term potential.",
+    terms: [
+      "business growth",
+      "grow my business",
+      "grow a business",
+      "scale a business",
+      "scaling a business",
+      "scale my business",
+      "business expansion",
+      "expand my business",
+      "expand a business",
+      "business expansion strategy",
+      "enter new markets",
+      "new markets",
+      "market expansion",
+      "open new locations",
+      "business partnerships",
+      "strategic partnerships",
+      "growth strategy",
+      "growth funding",
+      "expansion funding",
+      "franchising",
+      "franchise a business",
+      "increase business capacity",
+      "business development",
+      "expand product offerings",
+    ],
   },
   {
     name: "Protect my business",
     slug: "protect-business",
-    description: "Understand business insurance, liability and ways to manage risk.",
-    terms: ["business insurance", "protect my business", "business protection", "general liability", "professional liability", "workers compensation", "commercial auto insurance", "cyber insurance", "business risks", "insurance coverage"],
-  },
-  {
-    name: "Manage and grow my business",
-    slug: "manage-grow-business",
-    description: "Improve daily operations, hire and manage people, and build a stronger business.",
-    terms: ["manage a business", "run a business", "grow my business", "business operations", "business management", "hire employees", "manage employees", "business growth", "business planning", "scale a business", "small business operations"],
+    description:
+      "Understand business insurance and manage the risks that could affect your business.",
+    terms: [
+      "protect my business",
+      "protect a business",
+      "business protection",
+      "business insurance",
+      "small business insurance",
+      "general liability",
+      "general liability insurance",
+      "professional liability",
+      "professional liability insurance",
+      "workers compensation",
+      "commercial auto insurance",
+      "cyber insurance",
+      "business risks",
+      "risk management",
+      "insurance coverage",
+      "business liability",
+      "data protection",
+      "cybersecurity",
+      "business security",
+      "business continuity",
+      "disaster recovery",
+      "fraud prevention",
+    ],
   },
 ] as const;
 
@@ -71,68 +227,44 @@ function containsPhrase(text: string, phrase: string): boolean {
   return text.includes(` ${phrase} `);
 }
 
-function scorePost(post: Post, terms: readonly string[]): number {
-  const taxonomy = getTaxonomyForPost(post);
-
-  const title = ` ${normalizeTerm(post.data.title ?? "")} `;
-  const description = ` ${normalizeTerm(post.data.description ?? "")} `;
-  const metadata = ` ${normalizeTerm([
-    ...taxonomy.problems,
-    ...taxonomy.solutions,
-    ...taxonomy.businessTypes,
-    ...taxonomy.keywords,
-    taxonomy.primaryKeyword,
-    ...(post.data.tags ?? []),
-  ].join(" "))} `;
-  const categories = ` ${normalizeTerm(taxonomy.categories.join(" "))} `;
-  const body = ` ${normalizeTerm(post.body ?? "")} `;
-
-  let score = 0;
-
-  for (const rawTerm of terms) {
-    const term = normalizeTerm(rawTerm);
-    if (!term) continue;
-
-    if (containsPhrase(title, term)) score += 7;
-    if (containsPhrase(description, term)) score += 4;
-    if (containsPhrase(metadata, term)) score += 5;
-    if (containsPhrase(categories, term)) score += 1;
-    if (containsPhrase(body, term)) score += 1;
-  }
-
-  return score;
-}
-
-const goalCoverageCache = new WeakMap<Post[], ReturnType<typeof buildGoalCoverage>>();
+const goalCoverageCache = new WeakMap<
+  Post[],
+  ReturnType<typeof buildGoalCoverage>
+>();
 
 function buildGoalCoverage(posts: Post[]) {
-  const publishedPosts = posts.filter((post) => post.data.draft !== true);
+  const publishedPosts = posts.filter(
+    (post) => post.data.draft !== true,
+  );
 
-  // Normalize each article once, then score it against the goal list.
   const preparedPosts = publishedPosts.map((post) => {
     const taxonomy = getTaxonomyForPost(post);
 
-    const searchable = {
+    return {
       post,
       title: ` ${normalizeTerm(post.data.title ?? "")} `,
       description: ` ${normalizeTerm(post.data.description ?? "")} `,
-      metadata: ` ${normalizeTerm([
-        ...taxonomy.problems,
-        ...taxonomy.solutions,
-        ...taxonomy.businessTypes,
-        ...taxonomy.keywords,
-        taxonomy.primaryKeyword,
-        ...(post.data.tags ?? []),
-      ].join(" "))} `,
-      categories: ` ${normalizeTerm(taxonomy.categories.join(" "))} `,
+      metadata: ` ${normalizeTerm(
+        [
+          ...taxonomy.problems,
+          ...taxonomy.solutions,
+          ...taxonomy.businessTypes,
+          ...taxonomy.keywords,
+          taxonomy.primaryKeyword,
+          ...(post.data.tags ?? []),
+        ].join(" "),
+      )} `,
+      categories: ` ${normalizeTerm(
+        taxonomy.categories.join(" "),
+      )} `,
       body: ` ${normalizeTerm(post.body ?? "")} `,
     };
-
-    return searchable;
   });
 
   return MAIN_GOALS.map((goal) => {
-    const normalizedTerms = goal.terms.map(normalizeTerm).filter(Boolean);
+    const normalizedTerms = goal.terms
+      .map(normalizeTerm)
+      .filter(Boolean);
 
     const matches = preparedPosts
       .map((item) => {
@@ -151,28 +283,40 @@ function buildGoalCoverage(posts: Post[]) {
       .filter((item) => item.score >= 4)
       .sort((a, b) => {
         if (b.score !== a.score) return b.score - a.score;
-        return (b.post.data.date?.getTime() ?? 0) -
-          (a.post.data.date?.getTime() ?? 0);
+
+        return (
+          (b.post.data.date?.getTime() ?? 0) -
+          (a.post.data.date?.getTime() ?? 0)
+        );
       })
       .map((item) => item.post);
 
-    return { ...goal, posts: matches };
+    return {
+      ...goal,
+      posts: matches,
+    };
   }).filter((goal) => goal.posts.length > 0);
 }
 
 export function getGoalCoverage(posts: Post[]) {
   const cached = goalCoverageCache.get(posts);
+
   if (cached) return cached;
 
   const result = buildGoalCoverage(posts);
   goalCoverageCache.set(posts, result);
+
   return result;
 }
 
 export function getGoalBySlug(posts: Post[], slug: string) {
-  return getGoalCoverage(posts).find((goal) => goal.slug === slug);
+  return getGoalCoverage(posts).find(
+    (goal) => goal.slug === slug,
+  );
 }
 
 export function getPostGoalSlugs(post: Post): string[] {
-  return getGoalCoverage([post]).map((goal) => goal.slug);
+  return getGoalCoverage([post]).map(
+    (goal) => goal.slug,
+  );
 }
