@@ -1,17 +1,23 @@
 ---
-title: "Best Errors & Omissions (E&O) Insurance for Solo Real Estate Brokers"
-meta_title: "Best E&O Insurance for Solo Real Estate Brokers"
-description: "Compare E&O insurance for independent real estate brokers, state requirements, prior acts, defense costs and specialized policy protections."
+title: Best Errors & Omissions (E&O) Insurance for Solo Real Estate Brokers
+meta_title: Best E&O Insurance for Solo Real Estate Brokers
+description: >-
+  Compare E&O insurance for independent real estate brokers, state requirements,
+  prior acts, defense costs and specialized policy protections.
 date: 2026-12-10
-image: "/images/posts/096-1-insurance-096-image-1.jpg"
-categories: ["Insurance"]
+image: /images/posts/096-1-insurance-096-image-1.jpg
+categories:
+  - Insurance
 industries: []
+business_types: []
+problems: []
+solutions: []
+target_keywords: []
 authors:
   - Kate M. Osborne
 tags: []
-draft: true
+draft: false
 ---
-
 <p>A solo real estate broker can risk substantial liability in a single transaction. A buyer might allege that important property information was not disclosed, a listing description was misleading or paperwork was handled incorrectly. Even defending an unfounded claim can cost time and money. Professional liability coverage, usually called errors and omissions (E&amp;O), is designed around these business risks when the claim and services fall within the policy.</p>
 <h2>Understand state requirements before buying</h2>
 <p>Real estate licensing is state-specific. Certain jurisdictions mandate E&amp;O insurance meeting established requirements. <a href="https://www.risceo.com/states/">Rice Insurance Services Center (RISC)</a> identifies multiple state programs, including Colorado, Iowa, Kentucky and Tennessee. A program listing is a useful starting point, but the licensing authority for your state determines your actual obligation. Check minimum limits, required endorsements, deadlines and whether individual and firm-level licensees must each carry coverage.</p>
