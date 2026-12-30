@@ -3,135 +3,109 @@
 import Base from "@/layouts/Base.astro";
 ---
 
-<Base title="Partner with us | InkGlobe" description="Partner with InkGlobe to connect your brand with small businesses through relevant partnerships and collaborations.">
-  <main class="partner-page">
-    <section class="partner-hero">
-      <div class="hero-copy">
-        <span class="eyebrow">PARTNERSHIPS</span>
-        <h1>Good partnerships move businesses forward.</h1>
-        <p>
-          InkGlobe welcomes conversations with companies whose products,
-          services and expertise help small businesses operate, compete
-          and grow.
-        </p>
-        <a class="primary-link" href="#partnership-form">Start a conversation <span>→</span></a>
-      </div>
-
-      <div class="hero-art" aria-hidden="true">
-        <div class="art-panel">
-          <span class="art-label">INKGLOBE</span>
-          <div class="art-line"></div>
-          <div class="art-circle"></div>
-          <div class="art-bottom">
-            <span>Ideas</span>
-            <span>Business</span>
-            <span>Growth</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="partner-intro">
-      <div>
-        <span class="eyebrow">WORK WITH US</span>
-        <h2>Let's create something valuable together.</h2>
-      </div>
+<Base
+  title="Partnership | InkGlobe"
+  meta_title="Partnership | InkGlobe"
+  description="Contact InkGlobe to submit a partnership proposal."
+>
+  <main class="partnership-page">
+    <section class="partnership-hero">
+      <span class="eyebrow">INKGLOBE</span>
+      <h1>Partnership</h1>
       <p>
-        We work with brands that serve the small business market. Whether
-        you are interested in brand visibility, sponsored content or a
-        broader commercial collaboration, we are open to discussing
-        opportunities that make sense for both sides.
+        We welcome partnership proposals from companies interested in
+        working with InkGlobe. Tell us about your company and what you
+        have in mind.
       </p>
-    </section>
-
-    <section class="opportunities">
-      <article>
-        <span class="number">01</span>
-        <h3>Brand partnerships</h3>
-        <p>Build a relationship with a publication focused on the needs and decisions of small businesses.</p>
-      </article>
-      <article>
-        <span class="number">02</span>
-        <h3>Sponsored content</h3>
-        <p>Present relevant products, services and expertise to an audience interested in business solutions.</p>
-      </article>
-      <article>
-        <span class="number">03</span>
-        <h3>Campaign collaborations</h3>
-        <p>Work together on campaigns that connect your brand with meaningful business conversations.</p>
-      </article>
-      <article>
-        <span class="number">04</span>
-        <h3>Strategic collaborations</h3>
-        <p>Discuss longer-term commercial relationships built around shared objectives.</p>
-      </article>
-    </section>
-
-    <section class="partner-fit">
-      <span class="eyebrow">AREAS OF INTEREST</span>
-      <h2>Relevant to the businesses we serve.</h2>
-      <p>
-        We welcome partnership enquiries from companies in finance,
-        insurance, software, payments, business services and other areas
-        that support small business owners.
-      </p>
+      <a href="#partnership-form" class="primary-link">
+        Submit a proposal <span aria-hidden="true">→</span>
+      </a>
     </section>
 
     <section class="form-section" id="partnership-form">
       <div class="form-heading">
-        <span class="eyebrow">GET IN TOUCH</span>
         <h2>Tell us about your proposal.</h2>
         <p>
-          Share a little about your company and the partnership you have
-          in mind. Our team will review your enquiry and get back to you.
+          Please provide the full details of your proposal from the outset.
+          Include the proposed arrangement, scope, expected deliverables,
+          duration, budget or proposed amount, and any other relevant terms.
+          The more clearly you outline your proposal, the easier it will be
+          for us to review it and respond.
         </p>
       </div>
 
       <form id="partnership-form-element">
-        <input type="text" name="website" class="honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <input
+          type="hidden"
+          name="partnershipType"
+          value="Partnership"
+        >
+
+        <input
+          type="text"
+          name="website"
+          class="honeypot"
+          tabindex="-1"
+          autocomplete="off"
+          aria-hidden="true"
+        >
 
         <div class="form-grid">
           <label>
             Your name
-            <input type="text" name="name" placeholder="Your full name" required>
+            <input
+              type="text"
+              name="name"
+              placeholder="Your full name"
+              required
+            >
           </label>
 
           <label>
             Company
-            <input type="text" name="company" placeholder="Company name" required>
+            <input
+              type="text"
+              name="company"
+              placeholder="Company name"
+              required
+            >
           </label>
 
           <label>
             Business email
-            <input type="email" name="email" placeholder="you@company.com" required>
+            <input
+              type="email"
+              name="email"
+              placeholder="you@company.com"
+              required
+            >
           </label>
 
           <label>
             Company website
-            <input type="url" name="companyWebsite" placeholder="https://www.company.com">
+            <input
+              type="url"
+              name="companyWebsite"
+              placeholder="https://www.company.com"
+            >
           </label>
 
           <label class="full-width">
-            Partnership interest
-            <select name="partnershipType" required>
-              <option value="" disabled selected>Select a partnership type</option>
-              <option>Brand partnership</option>
-              <option>Sponsored content</option>
-              <option>Campaign collaboration</option>
-              <option>Strategic collaboration</option>
-              <option>Other</option>
-            </select>
-          </label>
-
-          <label class="full-width">
-            Tell us about your proposal
-            <textarea name="message" rows="6" placeholder="Describe your company and the opportunity you would like to discuss..." required></textarea>
+            Your partnership proposal
+            <textarea
+              name="message"
+              rows="9"
+              placeholder="Please outline your proposal, including the proposed amount or budget, scope, duration, deliverables, expectations and any other relevant details."
+              required
+            ></textarea>
           </label>
         </div>
 
         <div class="form-footer">
           <p id="partnership-status" role="status" aria-live="polite"></p>
-          <button type="submit" id="partnership-submit">Send partnership enquiry <span>→</span></button>
+          <button type="submit" id="partnership-submit">
+            Send proposal <span aria-hidden="true">→</span>
+          </button>
         </div>
       </form>
     </section>
@@ -139,68 +113,58 @@ import Base from "@/layouts/Base.astro";
 </Base>
 
 <style>
-  .partner-page {
+  .partnership-page {
     --ink: #17231d;
     --green: #176b45;
-    --soft-green: #eaf3ed;
-    --muted: #69756d;
-    color: var(--ink);
-    max-width: 1180px;
+    --muted: #68756d;
+    max-width: 1080px;
     margin: 0 auto;
-    padding: 64px 28px 100px;
+    padding: 76px 28px 110px;
+    color: var(--ink);
   }
 
-  .partner-hero {
-    display: grid;
-    grid-template-columns: 1.1fr .9fr;
-    gap: 64px;
-    align-items: center;
-    padding: 40px 0 90px;
+  .partnership-hero {
+    max-width: 760px;
+    margin: 0 auto 66px;
+    text-align: center;
   }
 
   .eyebrow {
     display: inline-block;
+    margin-bottom: 18px;
     color: var(--green);
     font-size: 11px;
     font-weight: 750;
-    letter-spacing: 2px;
-    margin-bottom: 20px;
+    letter-spacing: 2.5px;
   }
 
-  .hero-copy h1 {
-    max-width: 650px;
-    font-size: clamp(42px, 5.5vw, 68px);
-    line-height: 1.06;
-    letter-spacing: -2.8px;
+  .partnership-hero h1 {
+    margin: 0 0 20px;
+    font-size: clamp(42px, 6vw, 64px);
+    line-height: 1.08;
+    letter-spacing: -2.5px;
     font-weight: 750;
-    margin: 0 0 24px;
   }
 
-  .hero-copy > p,
-  .partner-intro > p,
-  .partner-fit > p,
-  .form-heading > p {
+  .partnership-hero > p {
+    max-width: 620px;
+    margin: 0 auto 28px;
     color: var(--muted);
     font-size: 16px;
     line-height: 1.85;
-  }
-
-  .hero-copy > p {
-    max-width: 540px;
-    margin-bottom: 32px;
   }
 
   .primary-link {
     display: inline-flex;
     align-items: center;
     gap: 20px;
-    padding: 15px 21px;
+    padding: 15px 22px;
+    border-radius: 3px;
     background: var(--green);
-    color: white !important;
-    text-decoration: none;
+    color: #fff !important;
     font-size: 14px;
     font-weight: 650;
-    border-radius: 3px;
+    text-decoration: none;
     transition: background .2s ease;
   }
 
@@ -209,146 +173,29 @@ import Base from "@/layouts/Base.astro";
     background: #105536;
   }
 
-  .hero-art {
-    min-height: 380px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    background: var(--soft-green);
-    padding: 36px;
-  }
-
-  .art-panel {
-    width: 100%;
-    min-height: 290px;
-    background: #176b45;
-    color: white;
-    padding: 30px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    position: relative;
-    overflow: hidden;
-  }
-
-  .art-label {
-    font-size: 12px;
-    letter-spacing: 3px;
-    font-weight: 750;
-    z-index: 1;
-  }
-
-  .art-line {
-    position: absolute;
-    width: 230px;
-    height: 230px;
-    border: 1px solid rgba(255,255,255,.3);
-    border-radius: 50%;
-    right: -50px;
-    top: 40px;
-  }
-
-  .art-circle {
-    position: absolute;
-    width: 145px;
-    height: 145px;
-    border: 1px solid rgba(255,255,255,.55);
-    border-radius: 50%;
-    right: 28px;
-    top: 82px;
-  }
-
-  .art-bottom {
-    display: flex;
-    justify-content: space-between;
-    gap: 10px;
-    font-size: 12px;
-    letter-spacing: .5px;
-    z-index: 1;
-  }
-
-  .partner-intro {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 70px;
-    align-items: start;
-    padding: 64px 0;
-    border-top: 1px solid #e5eae6;
-  }
-
-  .partner-intro h2,
-  .partner-fit h2,
-  .form-heading h2 {
-    font-size: clamp(29px, 3.5vw, 42px);
-    letter-spacing: -1.4px;
-    line-height: 1.2;
-    margin: 0;
-  }
-
-  .partner-intro > p {
-    margin: 28px 0 0;
-  }
-
-  .opportunities {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    border-top: 1px solid #e5eae6;
-    border-bottom: 1px solid #e5eae6;
-  }
-
-  .opportunities article {
-    padding: 34px 24px 38px 0;
-  }
-
-  .opportunities article + article {
-    border-left: 1px solid #e5eae6;
-    padding-left: 24px;
-  }
-
-  .number {
-    display: block;
-    color: var(--green);
-    font-size: 12px;
-    font-weight: 750;
-    margin-bottom: 34px;
-  }
-
-  .opportunities h3 {
-    font-size: 18px;
-    margin: 0 0 13px;
-    letter-spacing: -.3px;
-  }
-
-  .opportunities p {
-    color: var(--muted);
-    font-size: 14px;
-    line-height: 1.8;
-    margin: 0;
-  }
-
-  .partner-fit {
-    max-width: 750px;
-    padding: 90px 0;
-  }
-
-  .partner-fit > p {
-    max-width: 650px;
-    margin-top: 18px;
-  }
-
   .form-section {
-    background: #f4f7f4;
-    padding: 56px;
-    border: 1px solid #e6ece7;
+    padding: 54px;
+    background: #f5f8f5;
+    border: 1px solid #e5ebe6;
   }
 
   .form-heading {
-    max-width: 620px;
-    margin-bottom: 36px;
+    max-width: 720px;
+    margin-bottom: 38px;
   }
 
-  .form-heading > p {
-    margin-top: 14px;
+  .form-heading h2 {
+    margin: 0 0 15px;
+    font-size: clamp(27px, 3.5vw, 38px);
+    line-height: 1.2;
+    letter-spacing: -1.2px;
+  }
+
+  .form-heading p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.85;
   }
 
   .form-grid {
@@ -361,9 +208,9 @@ import Base from "@/layouts/Base.astro";
     display: flex;
     flex-direction: column;
     gap: 10px;
+    color: var(--ink);
     font-size: 13px;
     font-weight: 650;
-    color: var(--ink);
   }
 
   .form-grid .full-width {
@@ -371,15 +218,14 @@ import Base from "@/layouts/Base.astro";
   }
 
   .form-grid input,
-  .form-grid select,
   .form-grid textarea {
-    width: 100%;
     box-sizing: border-box;
-    border: 1px solid #d9e1da;
-    background: white;
-    color: var(--ink);
-    border-radius: 2px;
+    width: 100%;
     padding: 15px 16px;
+    border: 1px solid #d9e1da;
+    border-radius: 2px;
+    background: #fff;
+    color: var(--ink);
     font: inherit;
     font-size: 14px;
     outline: none;
@@ -387,15 +233,15 @@ import Base from "@/layouts/Base.astro";
   }
 
   .form-grid input:focus,
-  .form-grid select:focus,
   .form-grid textarea:focus {
     border-color: var(--green);
-    box-shadow: 0 0 0 3px rgba(23,107,69,.09);
+    box-shadow: 0 0 0 3px rgba(23, 107, 69, .09);
   }
 
   .form-grid textarea {
+    min-height: 220px;
     resize: vertical;
-    min-height: 150px;
+    line-height: 1.7;
   }
 
   .form-grid input::placeholder,
@@ -412,11 +258,11 @@ import Base from "@/layouts/Base.astro";
   }
 
   .form-footer button {
+    padding: 16px 24px;
     border: 0;
+    border-radius: 3px;
     background: var(--green);
     color: white;
-    padding: 16px 22px;
-    border-radius: 3px;
     font-size: 14px;
     font-weight: 650;
     cursor: pointer;
@@ -425,6 +271,11 @@ import Base from "@/layouts/Base.astro";
 
   .form-footer button span {
     margin-left: 18px;
+  }
+
+  .form-footer button:disabled {
+    opacity: .65;
+    cursor: wait;
   }
 
   #partnership-status {
@@ -441,94 +292,21 @@ import Base from "@/layouts/Base.astro";
     opacity: 0 !important;
   }
 
-  @media (max-width: 850px) {
-    .partner-hero {
-      grid-template-columns: 1fr;
-      gap: 38px;
+  @media (max-width: 650px) {
+    .partnership-page {
+      padding: 48px 20px 75px;
     }
 
-    .hero-art {
-      min-height: 300px;
+    .partnership-hero {
+      margin-bottom: 45px;
     }
 
-    .partner-intro {
-      grid-template-columns: 1fr;
-      gap: 10px;
-    }
-
-    .partner-intro > p {
-      margin-top: 10px;
-    }
-
-    .opportunities {
-      grid-template-columns: 1fr 1fr;
-    }
-
-    .opportunities article:nth-child(3) {
-      border-left: 0;
-      padding-left: 0;
-      border-top: 1px solid #e5eae6;
-    }
-
-    .opportunities article:nth-child(4) {
-      border-top: 1px solid #e5eae6;
-    }
-  }
-
-  @media (max-width: 560px) {
-    .partner-page {
-      padding: 38px 20px 70px;
-    }
-
-    .partner-hero {
-      padding-top: 20px;
-      padding-bottom: 60px;
-    }
-
-    .hero-copy h1 {
-      letter-spacing: -1.8px;
-    }
-
-    .hero-art {
-      padding: 20px;
-      min-height: 260px;
-    }
-
-    .art-panel {
-      min-height: 220px;
-      padding: 22px;
-    }
-
-    .partner-intro {
-      padding: 48px 0;
-    }
-
-    .opportunities {
-      grid-template-columns: 1fr;
-    }
-
-    .opportunities article,
-    .opportunities article + article,
-    .opportunities article:nth-child(3) {
-      padding: 26px 0;
-      border-left: 0;
-      border-top: 1px solid #e5eae6;
-    }
-
-    .opportunities article:first-child {
-      border-top: 0;
-    }
-
-    .number {
-      margin-bottom: 18px;
-    }
-
-    .partner-fit {
-      padding: 65px 0;
+    .partnership-hero h1 {
+      letter-spacing: -1.7px;
     }
 
     .form-section {
-      padding: 28px 20px;
+      padding: 30px 20px;
     }
 
     .form-grid {
@@ -552,16 +330,22 @@ import Base from "@/layouts/Base.astro";
 </style>
 
 <script>
-  const form = document.querySelector<HTMLFormElement>("#partnership-form-element");
-  const status = document.querySelector<HTMLElement>("#partnership-status");
-  const submit = document.querySelector<HTMLButtonElement>("#partnership-submit");
+  const form = document.querySelector<HTMLFormElement>(
+    "#partnership-form-element"
+  );
+  const status = document.querySelector<HTMLElement>(
+    "#partnership-status"
+  );
+  const submit = document.querySelector<HTMLButtonElement>(
+    "#partnership-submit"
+  );
 
   form?.addEventListener("submit", async (event) => {
     event.preventDefault();
 
     if (!form || !status || !submit) return;
 
-    status.textContent = "Sending your enquiry...";
+    status.textContent = "Sending your proposal...";
     submit.disabled = true;
 
     const formData = new FormData(form);
@@ -579,10 +363,13 @@ import Base from "@/layouts/Base.astro";
       const result = await response.json();
 
       if (!response.ok) {
-        throw new Error(result.message || "Your enquiry could not be sent.");
+        throw new Error(
+          result.message || "Your proposal could not be sent."
+        );
       }
 
-      status.textContent = "Thank you. Your partnership enquiry has been sent.";
+      status.textContent =
+        "Thank you. Your partnership proposal has been sent.";
       form.reset();
     } catch (error) {
       status.textContent = error instanceof Error
