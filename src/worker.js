@@ -1,5 +1,3 @@
-
-
 import redirects from "./blogger-redirects.json";
 
 const CANONICAL_ORIGIN = "https://www.inkglobe.com";
@@ -11,7 +9,6 @@ const SENDER = "InkGlobe Website <website@inkglobe.com>";
 const ARTICLE_SLUG_REDIRECTS = {
   "/blog/4-best-business-automation-software-for":
     "/blog/best-business-automation-software-small-businesses-2027/",
-
   "/blog/4-best-business-automation-software-for/":
     "/blog/best-business-automation-software-small-businesses-2027/",
 };
@@ -89,11 +86,17 @@ async function handleForm(request, env, type) {
     origin !== "https://www.inkglobe.com" &&
     origin !== "https://inkglobe.com"
   ) {
-    return jsonResponse({ success: false, message: "Request not allowed." }, 403);
+    return jsonResponse(
+      { success: false, message: "Request not allowed." },
+      403,
+    );
   }
 
   if (request.method !== "POST") {
-    return jsonResponse({ success: false, message: "Method not allowed." }, 405);
+    return jsonResponse(
+      { success: false, message: "Method not allowed." },
+      405,
+    );
   }
 
   let data;
@@ -101,10 +104,12 @@ async function handleForm(request, env, type) {
   try {
     data = await request.json();
   } catch {
-    return jsonResponse({ success: false, message: "Invalid form submission." }, 400);
+    return jsonResponse(
+      { success: false, message: "Invalid form submission." },
+      400,
+    );
   }
 
-  // Quietly accept bot submissions without sending email.
   if (clean(data.website, 300)) {
     return jsonResponse({ success: true });
   }
@@ -113,11 +118,20 @@ async function handleForm(request, env, type) {
   const message = clean(data.message, 6000);
 
   if (!validEmail(email)) {
-    return jsonResponse({ success: false, message: "Please enter a valid email address." }, 400);
+    return jsonResponse(
+      { success: false, message: "Please enter a valid email address." },
+      400,
+    );
   }
 
   if (message.length < (type === "contact" ? 10 : 20)) {
-    return jsonResponse({ success: false, message: "Please provide a little more detail in your message." }, 400);
+    return jsonResponse(
+      {
+        success: false,
+        message: "Please provide a little more detail in your message.",
+      },
+      400,
+    );
   }
 
   let to;
@@ -129,12 +143,16 @@ async function handleForm(request, env, type) {
     const enquirySubject = clean(data.subject, 180);
 
     if (!enquirySubject) {
-      return jsonResponse({ success: false, message: "Please enter a subject." }, 400);
+      return jsonResponse(
+        { success: false, message: "Please enter a subject." },
+        400,
+      );
     }
 
     to = CONTACT_INBOX;
     subject = `Website enquiry: ${enquirySubject}`;
     replyTo = email;
+
     body = [
       "GENERAL CONTACT ENQUIRY",
       "",
@@ -151,19 +169,32 @@ async function handleForm(request, env, type) {
     const partnershipType = clean(data.partnershipType, 120);
 
     if (!name || !company || !partnershipType) {
-      return jsonResponse({ success: false, message: "Please complete all required fields." }, 400);
+      return jsonResponse(
+        {
+          success: false,
+          message: "Please complete all required fields.",
+        },
+        400,
+      );
     }
 
     if (
       companyWebsite &&
       !/^https?:\/\/[^\s]+$/i.test(companyWebsite)
     ) {
-      return jsonResponse({ success: false, message: "Please enter a valid company website URL." }, 400);
+      return jsonResponse(
+        {
+          success: false,
+          message: "Please enter a valid company website URL.",
+        },
+        400,
+      );
     }
 
     to = PARTNERSHIP_INBOX;
     subject = `Partnership enquiry: ${company}`;
     replyTo = email;
+
     body = [
       "NEW INKGLOBE PARTNERSHIP ENQUIRY",
       "",
@@ -193,7 +224,8 @@ async function handleForm(request, env, type) {
     return jsonResponse(
       {
         success: false,
-        message: "We couldn't send your message right now. Please try again shortly.",
+        message:
+          "We couldn't send your message right now. Please try again shortly.",
       },
       503,
     );
@@ -205,7 +237,10 @@ export default {
     const url = new URL(request.url);
     const pathname = url.pathname;
 
-    if (pathname === "/api/contact" || pathname === "/api/partnership") {
+    if (
+      pathname === "/api/contact" ||
+      pathname === "/api/partnership"
+    ) {
       return handleForm(
         request,
         env,
@@ -213,7 +248,6 @@ export default {
       );
     }
 
-    // Retire obsolete Blogger feeds and comment feeds.
     if (
       pathname.startsWith("/feeds/") ||
       pathname.startsWith("/feeds")
@@ -227,7 +261,6 @@ export default {
       });
     }
 
-    // Permanently redirect the old truncated automation article URL.
     const correctedArticlePath = ARTICLE_SLUG_REDIRECTS[pathname];
 
     if (correctedArticlePath) {
@@ -236,7 +269,6 @@ export default {
       return Response.redirect(target.toString(), 301);
     }
 
-    // Redirect mapped Blogger URLs to their current article URLs.
     const destination = redirects[pathname];
 
     if (destination) {
@@ -258,7 +290,6 @@ export default {
       return Response.redirect(target.toString(), 301);
     }
 
-    // Normalize domain, protocol and article trailing slashes.
     const target = new URL(
       url.pathname + url.search,
       CANONICAL_ORIGIN,
