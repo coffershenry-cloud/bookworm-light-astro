@@ -1,4 +1,5 @@
 
+
 ---
 import Base from "@/layouts/Base.astro";
 ---
@@ -6,109 +7,154 @@ import Base from "@/layouts/Base.astro";
 <Base
   title="Contact InkGlobe"
   meta_title="Contact InkGlobe | General Enquiries and Editorial Feedback"
-  description="Get in touch with InkGlobe for general enquiries, editorial feedback, corrections and questions."
+  description="Contact InkGlobe for general enquiries, editorial feedback, corrections and partnership discussions."
 >
   <main class="contact-page">
     <section class="contact-hero">
       <div class="contact-wrap">
         <span class="eyebrow">GET IN TOUCH</span>
-        <h1>We'd like to hear from you.</h1>
+        <h1>Contact InkGlobe</h1>
         <p>
-          Have a question, a comment about our content, or something you'd
-          like us to look into? Send us a message and our team will be in touch.
+          Questions, feedback or an enquiry for our team? Choose the
+          appropriate contact route below or send us a message using the form.
         </p>
       </div>
     </section>
 
     <section class="contact-main">
-      <div class="contact-wrap contact-grid">
+      <div class="contact-wrap">
         <div class="contact-intro">
-          <span class="section-label">CONTACT INKGLOBE</span>
-          <h2>How can we help?</h2>
+          <span class="section-label">CONTACT INFORMATION</span>
+          <h2>Reach the right team.</h2>
           <p>
-            Use the form to reach our team about general enquiries, editorial
-            matters, corrections or feedback.
+            We welcome general enquiries, editorial feedback, corrections
+            and business correspondence.
           </p>
-
-          <div class="contact-note">
-            <div class="note-mark">i</div>
-            <div>
-              <h3>For a useful response</h3>
-              <p>
-                Include the relevant article link or details about your
-                enquiry so we can direct your message to the right place.
-              </p>
-            </div>
-          </div>
-
-          <div class="contact-topics">
-            <span>GENERAL ENQUIRIES</span>
-            <span>EDITORIAL FEEDBACK</span>
-            <span>ARTICLE CORRECTIONS</span>
-            <span>OTHER QUESTIONS</span>
-          </div>
         </div>
 
-        <div class="contact-form-panel">
-          <div class="form-heading">
-            <span class="section-label">SEND A MESSAGE</span>
-            <h2>Contact our team</h2>
-            <p>Complete the details below and send us your message.</p>
+        <div class="contact-options">
+          <article class="contact-option">
+            <span class="option-number">01</span>
+            <h3>General enquiries</h3>
+            <p>
+              For general questions, website enquiries, editorial feedback,
+              corrections and other matters concerning InkGlobe.
+            </p>
+            <a href="mailto:inkglobe.ops@gmail.com">
+              inkglobe.ops@gmail.com
+            </a>
+          </article>
+
+          <article class="contact-option">
+            <span class="option-number">02</span>
+            <h3>Partnership correspondence</h3>
+            <p>
+              For direct correspondence with Derrick K. Dan,
+              Head of Partnerships at InkGlobe.
+            </p>
+            <a href="mailto:derrickatcj.inc@gmail.com">
+              derrickatcj.inc@gmail.com
+            </a>
+            <p class="option-extra">
+              Companies submitting a proposal can use our dedicated
+              Partnership page.
+            </p>
+            <a class="text-link" href="/partner-with-us/">
+              Visit the Partnership page <span aria-hidden="true">→</span>
+            </a>
+          </article>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-form-intro">
+            <span class="section-label">SEND US A MESSAGE</span>
+            <h2>How can we help?</h2>
+            <p>
+              Use this form for general enquiries, editorial matters,
+              article corrections or feedback. Include the relevant
+              article link or details so our team can understand your request.
+            </p>
+
+            <div class="contact-note">
+              <span class="note-mark" aria-hidden="true">i</span>
+              <div>
+                <h3>Editorial feedback and corrections</h3>
+                <p>
+                  If your message concerns a particular article, include
+                  its URL and identify the information you would like us
+                  to review.
+                </p>
+              </div>
+            </div>
           </div>
 
-          <form data-inkglobe-form data-endpoint="/api/contact">
-            <label for="contact-email">Your email address</label>
-            <input
-              id="contact-email"
-              name="email"
-              type="email"
-              placeholder="you@example.com"
-              autocomplete="email"
-              required
-            />
-
-            <label for="contact-subject">Subject</label>
-            <input
-              id="contact-subject"
-              name="subject"
-              type="text"
-              placeholder="What is your message about?"
-              maxlength="180"
-              required
-            />
-
-            <label for="contact-message">Your message</label>
-            <textarea
-              id="contact-message"
-              name="message"
-              rows="7"
-              placeholder="Write your message here..."
-              minlength="10"
-              maxlength="6000"
-              required
-            ></textarea>
-
-            <div class="form-trap" aria-hidden="true">
-              <label for="contact-company-website">Website</label>
-              <input
-                id="contact-company-website"
-                name="website"
-                type="text"
-                tabindex="-1"
-                autocomplete="off"
-              />
+          <div class="contact-form-panel">
+            <div class="form-heading">
+              <span class="section-label">CONTACT FORM</span>
+              <h2>Send a message</h2>
+              <p>Complete the details below and send us your enquiry.</p>
             </div>
 
-            <button type="submit" data-submit-button>
-              <span>Send message</span>
-              <span aria-hidden="true">→</span>
-            </button>
+            <form data-inkglobe-form data-endpoint="/api/contact">
+              <label for="contact-email">Your email address</label>
+              <input
+                id="contact-email"
+                name="email"
+                type="email"
+                placeholder="you@example.com"
+                autocomplete="email"
+                required
+              />
 
-            <p class="form-status" data-form-status role="status" aria-live="polite"></p>
-            <p class="form-privacy">
-              Your email address will be used to respond to your enquiry.
-            </p>
-          </form>
+              <label for="contact-subject">Subject</label>
+              <input
+                id="contact-subject"
+                name="subject"
+                type="text"
+                placeholder="What is your message about?"
+                maxlength="180"
+                required
+              />
+
+              <label for="contact-message">Your message</label>
+              <textarea
+                id="contact-message"
+                name="message"
+                rows="7"
+                placeholder="Write your message here..."
+                minlength="10"
+                maxlength="6000"
+                required
+              ></textarea>
+
+              <div class="form-trap" aria-hidden="true">
+                <label for="contact-company-website">Website</label>
+                <input
+                  id="contact-company-website"
+                  name="website"
+                  type="text"
+                  tabindex="-1"
+                  autocomplete="off"
+                />
+              </div>
+
+              <button type="submit" data-submit-button>
+                <span>Send message</span>
+                <span aria-hidden="true">→</span>
+              </button>
+
+              <p
+                class="form-status"
+                data-form-status
+                role="status"
+                aria-live="polite"
+              ></p>
+
+              <p class="form-privacy">
+                Your email address will be used to respond to your enquiry.
+              </p>
+            </form>
+          </div>
         </div>
       </div>
     </section>
@@ -147,11 +193,14 @@ import Base from "@/layouts/Base.astro";
           const result = await response.json();
 
           if (!response.ok || !result.success) {
-            throw new Error(result.message || "Your message could not be sent. Please try again.");
+            throw new Error(
+              result.message || "Your message could not be sent. Please try again."
+            );
           }
 
           form.reset();
-          status.textContent = "Thank you. Your message has been sent successfully.";
+          status.textContent =
+            "Thank you. Your message has been sent successfully.";
         } catch (error) {
           status.textContent =
             error instanceof Error
@@ -217,18 +266,16 @@ import Base from "@/layouts/Base.astro";
   }
 
   .contact-main {
-    padding: 76px 0 90px;
+    padding: 70px 0 90px;
   }
 
-  .contact-grid {
-    display: grid;
-    grid-template-columns: minmax(0, 0.82fr) minmax(420px, 1.18fr);
-    gap: clamp(42px, 8vw, 110px);
-    align-items: start;
+  .contact-intro {
+    max-width: 680px;
+    margin-bottom: 30px;
   }
 
   .contact-intro h2,
-  .form-heading h2 {
+  .contact-form-intro h2 {
     margin: 13px 0 12px;
     color: #172334;
     font-size: clamp(27px, 3vw, 35px);
@@ -237,11 +284,87 @@ import Base from "@/layouts/Base.astro";
   }
 
   .contact-intro > p,
-  .form-heading p {
+  .contact-form-intro > p {
     margin: 0;
     color: #667181;
     font-size: 15px;
     line-height: 1.8;
+  }
+
+  .contact-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    margin-bottom: 76px;
+  }
+
+  .contact-option {
+    min-width: 0;
+    padding: 30px;
+    border: 1px solid #e5eae1;
+    background: #fbfcf9;
+  }
+
+  .option-number {
+    display: block;
+    margin-bottom: 23px;
+    color: #83a943;
+    font-size: 12px;
+    font-weight: 750;
+    letter-spacing: 1px;
+  }
+
+  .contact-option h3 {
+    margin: 0 0 10px;
+    color: #203b2b;
+    font-size: 21px;
+    font-weight: 700;
+  }
+
+  .contact-option p {
+    margin: 0 0 17px;
+    color: #667181;
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .contact-option > a:not(.text-link) {
+    display: inline-block;
+    color: #477b36;
+    font-size: 15px;
+    font-weight: 700;
+    text-decoration: none;
+    overflow-wrap: anywhere;
+  }
+
+  .contact-option > a:not(.text-link):hover,
+  .text-link:hover {
+    color: #28572e;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  .contact-option .option-extra {
+    margin-top: 22px;
+    margin-bottom: 10px;
+    font-size: 13px;
+  }
+
+  .text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #477b36;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .contact-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.82fr) minmax(420px, 1.18fr);
+    gap: clamp(42px, 8vw, 110px);
+    align-items: start;
   }
 
   .contact-note {
@@ -279,23 +402,6 @@ import Base from "@/layouts/Base.astro";
     line-height: 1.7;
   }
 
-  .contact-topics {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 9px;
-    margin-top: 30px;
-  }
-
-  .contact-topics span {
-    padding: 8px 11px;
-    border: 1px solid #e3e8dd;
-    border-radius: 3px;
-    color: #536146;
-    font-size: 10px;
-    font-weight: 700;
-    letter-spacing: 0.55px;
-  }
-
   .contact-form-panel {
     padding: clamp(25px, 4vw, 42px);
     border: 1px solid #e6eae2;
@@ -308,12 +414,17 @@ import Base from "@/layouts/Base.astro";
   }
 
   .form-heading h2 {
-    margin-top: 9px;
+    margin: 9px 0 12px;
+    color: #172334;
     font-size: 27px;
+    font-weight: 700;
   }
 
   .form-heading p {
+    margin: 0;
+    color: #667181;
     font-size: 14px;
+    line-height: 1.8;
   }
 
   .contact-form-panel form {
@@ -416,6 +527,11 @@ import Base from "@/layouts/Base.astro";
       padding: 52px 0 65px;
     }
 
+    .contact-options {
+      grid-template-columns: 1fr;
+      margin-bottom: 55px;
+    }
+
     .contact-grid {
       grid-template-columns: 1fr;
       gap: 38px;
@@ -429,6 +545,10 @@ import Base from "@/layouts/Base.astro";
 
     .contact-hero h1 {
       letter-spacing: -1.2px;
+    }
+
+    .contact-option {
+      padding: 24px;
     }
 
     .contact-form-panel {
