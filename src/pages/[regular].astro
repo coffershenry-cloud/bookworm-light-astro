@@ -1,3 +1,4 @@
+
 ---
 import Base from "@/layouts/Base.astro";
 import { getSinglePage } from "@/lib/contentParser.astro";
@@ -13,6 +14,7 @@ export async function getStaticPaths() {
     },
     props: { page },
   }));
+
   return paths;
 }
 
@@ -27,12 +29,128 @@ const { Content } = await render(page);
   description={description}
   image={image}
 >
-  <section class="section">
-    <div class="container">
-      <h1 set:html={markdownify(title)} class="h2 page-heading" />
-      <div class="content">
+  <section class="section information-page">
+    <div class="container information-container">
+      <header class="information-header">
+        <h1 set:html={markdownify(title)} class="information-title" />
+        <div class="information-title-line"></div>
+      </header>
+
+      <article class="content information-content">
         <Content />
-      </div>
+      </article>
     </div>
   </section>
 </Base>
+
+<style>
+  .information-page {
+    padding-top: 76px;
+    padding-bottom: 100px;
+  }
+
+  .information-container {
+    max-width: 900px;
+    margin-right: auto;
+    margin-left: auto;
+  }
+
+  .information-header {
+    margin: 0 auto 48px;
+    text-align: center;
+  }
+
+  .information-title {
+    margin: 0;
+    color: #172b20;
+    font-size: clamp(34px, 5vw, 48px);
+    font-weight: 750;
+    line-height: 1.15;
+    letter-spacing: -1.7px;
+  }
+
+  .information-title-line {
+    width: 54px;
+    height: 3px;
+    margin: 22px auto 0;
+    background: #83a943;
+  }
+
+  .information-content {
+    color: #465349;
+    font-size: 16px;
+    line-height: 1.9;
+  }
+
+  .information-content :global(h1) {
+    display: none;
+  }
+
+  .information-content :global(h2) {
+    margin-top: 38px;
+    margin-bottom: 13px;
+    color: #203b2b;
+    font-size: 23px;
+    font-weight: 700;
+    line-height: 1.35;
+    letter-spacing: -0.45px;
+  }
+
+  .information-content :global(h3) {
+    margin-top: 27px;
+    margin-bottom: 10px;
+    color: #294532;
+    font-size: 18px;
+    font-weight: 700;
+  }
+
+  .information-content :global(p) {
+    margin-bottom: 19px;
+  }
+
+  .information-content :global(ul),
+  .information-content :global(ol) {
+    margin: 15px 0 24px;
+    padding-left: 25px;
+  }
+
+  .information-content :global(li) {
+    margin-bottom: 9px;
+    padding-left: 4px;
+  }
+
+  .information-content :global(a) {
+    color: #477b36;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .information-content :global(a:hover) {
+    color: #28572e;
+  }
+
+  @media (max-width: 768px) {
+    .information-page {
+      padding-top: 54px;
+      padding-bottom: 70px;
+    }
+
+    .information-header {
+      margin-bottom: 35px;
+    }
+
+    .information-title {
+      letter-spacing: -1px;
+    }
+
+    .information-content {
+      font-size: 15px;
+      line-height: 1.85;
+    }
+
+    .information-content :global(h2) {
+      margin-top: 31px;
+      font-size: 21px;
+    }
+  }
+</style>
