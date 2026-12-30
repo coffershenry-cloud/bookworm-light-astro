@@ -1,5 +1,4 @@
 
-
 {
   "main": [
     {
@@ -31,6 +30,10 @@
     {
       "name": "Contact",
       "url": "/contact"
+    },
+    {
+      "name": "Partner with us",
+      "url": "/partner-with-us/"
     },
     {
       "name": "Privacy Policy",
