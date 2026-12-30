@@ -1,4 +1,5 @@
 
+
 ---
 import TwSizeIndicator from "@/components/TwSizeIndicator.astro";
 import RelatedArticles from "@/components/RelatedArticles.astro";
@@ -44,25 +45,30 @@ const shouldNoindex =
 const toolMatch = Astro.url.pathname.match(/^\/tools\/([^/]+)\/?$/);
 const toolKey = toolMatch?.[1];
 
+const siteUrl = new URL("/", config.site.base_url).toString();
+
 const structuredData = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Organization",
-      "@id": `${config.site.base_url}/#organization`,
+      "@id": `${siteUrl}#organization`,
       "name": "InkGlobe",
-      "url": config.site.base_url,
+      "url": siteUrl,
       "description": config.metadata.meta_description,
     },
     {
       "@type": "WebSite",
-      "@id": `${config.site.base_url}/#website`,
+      "@id": `${siteUrl}#website`,
       "name": "InkGlobe",
-      "alternateName": "InkGlobe.com",
-      "url": config.site.base_url,
+      "alternateName": [
+        "InkGlobe | Made for Small Businesses",
+        "inkglobe.com",
+      ],
+      "url": siteUrl,
       "description": config.metadata.meta_description,
       "publisher": {
-        "@id": `${config.site.base_url}/#organization`,
+        "@id": `${siteUrl}#organization`,
       },
       "inLanguage": "en",
     },
