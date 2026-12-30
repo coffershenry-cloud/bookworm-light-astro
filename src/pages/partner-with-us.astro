@@ -1,4 +1,5 @@
 
+
 ---
 import Base from "@/layouts/Base.astro";
 ---
@@ -333,9 +334,11 @@ import Base from "@/layouts/Base.astro";
   const form = document.querySelector<HTMLFormElement>(
     "#partnership-form-element"
   );
+
   const status = document.querySelector<HTMLElement>(
     "#partnership-status"
   );
+
   const submit = document.querySelector<HTMLButtonElement>(
     "#partnership-submit"
   );
@@ -370,6 +373,7 @@ import Base from "@/layouts/Base.astro";
 
       status.textContent =
         "Thank you. Your partnership proposal has been sent.";
+
       form.reset();
     } catch (error) {
       status.textContent = error instanceof Error
