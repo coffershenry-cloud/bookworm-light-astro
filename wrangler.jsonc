@@ -1,3 +1,4 @@
+
 {
   "name": "inkglobe",
   "compatibility_date": "2026-03-01",
@@ -7,5 +8,10 @@
     "binding": "ASSETS",
     "run_worker_first": true
   },
-  "main": "src/worker.js"
+  "main": "src/worker.js",
+  "secrets": {
+    "required": [
+      "RESEND_API_KEY"
+    ]
+  }
 }
