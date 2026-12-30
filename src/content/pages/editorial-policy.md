@@ -1,11 +1,10 @@
+
 ---
 title: "Editorial Policy"
 meta_title: "Editorial Policy | InkGlobe"
 description: "Read about InkGlobe's editorial standards, research process, reviews and corrections."
 draft: false
 ---
-
-# Editorial Policy
 
 InkGlobe publishes educational and research-based content covering finance, insurance and software. Our editorial goal is to help readers understand products, services, costs, requirements and decisions that may affect individuals and businesses.
 
