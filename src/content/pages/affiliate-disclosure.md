@@ -1,11 +1,10 @@
+
 ---
 title: "Affiliate Disclosure"
 meta_title: "Affiliate Disclosure | InkGlobe"
 description: "Learn how InkGlobe uses affiliate links and may earn commissions or referral fees."
 draft: false
 ---
-
-# Affiliate Disclosure
 
 InkGlobe is committed to providing useful, independent and transparent information to its readers. This page explains how affiliate links and other forms of commercial relationships may support this website.
 
