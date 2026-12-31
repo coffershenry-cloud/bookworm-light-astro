@@ -6,7 +6,7 @@
     "slug": "how-to-get-small-business-loan-in-2026",
     "source_file": "src/content/posts/how-to-get-small-business-loan-in-2026.md"
   },
-  "generated_at": "2026-12-31T06:25:30.338Z",
+  "generated_at": "2026-12-31T09:28:03.444Z",
   "status": "pending_editorial_review",
   "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
   "totals": {
@@ -124,7 +124,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.sba.gov/",
-            "checked_at": "2026-12-31T06:25:29.975Z"
+            "checked_at": "2026-12-31T09:28:03.060Z"
           }
         }
       ],
@@ -416,7 +416,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
-            "checked_at": "2026-12-31T06:25:30.338Z"
+            "checked_at": "2026-12-31T09:28:03.444Z"
           }
         }
       ],
@@ -433,7 +433,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
-            "checked_at": "2026-12-31T06:25:30.338Z"
+            "checked_at": "2026-12-31T09:28:03.444Z"
           }
         }
       ],
@@ -666,14 +666,14 @@
       "status": 200,
       "accessible": true,
       "final_url": "https://www.sba.gov/",
-      "checked_at": "2026-12-31T06:25:29.975Z"
+      "checked_at": "2026-12-31T09:28:03.060Z"
     },
     {
       "url": "https://www.bluevine.com/business-loans/line-of-credit",
       "status": 200,
       "accessible": true,
       "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
-      "checked_at": "2026-12-31T06:25:30.338Z"
+      "checked_at": "2026-12-31T09:28:03.444Z"
     }
   ]
 }

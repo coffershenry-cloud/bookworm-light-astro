@@ -1,0 +1,1240 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best Inland Marine Insurance for Video Production & Drone Operators",
+    "slug": "best-inland-marine-insurance-for-video-production-and-drones",
+    "source_file": "src/content/posts/best-inland-marine-insurance-for-video-production-and-drones.md"
+  },
+  "generated_at": "2026-12-31T09:27:08.525Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 24,
+    "claims_with_source_links": 24,
+    "claims_needing_sources": 0,
+    "source_links_tested": 7,
+    "accessible_source_links": 6,
+    "inaccessible_source_links": 1
+  },
+  "candidates": [
+    {
+      "claim": "What inland marine coverage actually protects Inland marine insurance for production equipment generally focuses on specified property losses on the move or at a shoot.",
+      "evidence_links": [
+        {
+          "url": "https://www.fullframeinsurance.com/camera-equipment-insurance",
+          "label": "Full Frame",
+          "availability": {
+            "url": "https://www.fullframeinsurance.com/camera-equipment-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fullframeinsurance.com/camera-equipment-insurance",
+            "checked_at": "2026-12-31T09:27:07.144Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Full Frame's camera equipment page describes four equipment tiers on qualifying annual policies, up to $15,000 for an individual item and $75,000 in aggregate.",
+      "evidence_links": [
+        {
+          "url": "https://www.fullframeinsurance.com/camera-equipment-insurance",
+          "label": "Full Frame's camera equipment page",
+          "availability": {
+            "url": "https://www.fullframeinsurance.com/camera-equipment-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fullframeinsurance.com/camera-equipment-insurance",
+            "checked_at": "2026-12-31T09:27:07.144Z"
+          }
+        },
+        {
+          "url": "https://www.fullframeinsurance.com/drone-equipment-insurance",
+          "label": "drone equipment page",
+          "availability": {
+            "url": "https://www.fullframeinsurance.com/drone-equipment-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fullframeinsurance.com/drone-equipment-insurance",
+            "checked_at": "2026-12-31T09:27:07.245Z"
+          }
+        },
+        {
+          "url": "https://www.fullframeinsurance.com/drone-liability-insurance.html",
+          "label": "drone and equipment pricing disclosure",
+          "availability": {
+            "url": "https://www.fullframeinsurance.com/drone-liability-insurance.html",
+            "status": 404,
+            "accessible": false,
+            "final_url": "https://www.fullframeinsurance.com/drone-liability-insurance.html",
+            "checked_at": "2026-12-31T09:27:07.231Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/products/",
+          "label": "Athos",
+          "availability": {
+            "url": "https://www.athosinsurance.com/products/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/products/",
+            "checked_at": "2026-12-31T09:27:07.068Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its products include possible protection for cameras, lenses, gimbals, tripods and other eligible gear.",
+      "evidence_links": [
+        {
+          "url": "https://www.fullframeinsurance.com/camera-equipment-insurance",
+          "label": "Full Frame's camera equipment page",
+          "availability": {
+            "url": "https://www.fullframeinsurance.com/camera-equipment-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fullframeinsurance.com/camera-equipment-insurance",
+            "checked_at": "2026-12-31T09:27:07.144Z"
+          }
+        },
+        {
+          "url": "https://www.fullframeinsurance.com/drone-equipment-insurance",
+          "label": "drone equipment page",
+          "availability": {
+            "url": "https://www.fullframeinsurance.com/drone-equipment-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fullframeinsurance.com/drone-equipment-insurance",
+            "checked_at": "2026-12-31T09:27:07.245Z"
+          }
+        },
+        {
+          "url": "https://www.fullframeinsurance.com/drone-liability-insurance.html",
+          "label": "drone and equipment pricing disclosure",
+          "availability": {
+            "url": "https://www.fullframeinsurance.com/drone-liability-insurance.html",
+            "status": 404,
+            "accessible": false,
+            "final_url": "https://www.fullframeinsurance.com/drone-liability-insurance.html",
+            "checked_at": "2026-12-31T09:27:07.231Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/products/",
+          "label": "Athos",
+          "availability": {
+            "url": "https://www.athosinsurance.com/products/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/products/",
+            "checked_at": "2026-12-31T09:27:07.068Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The separate drone equipment page describes an option covering qualifying drone-related equipment and accessories, with the advertised highest limit also $15,000 per item and $75,000 total.",
+      "evidence_links": [
+        {
+          "url": "https://www.fullframeinsurance.com/camera-equipment-insurance",
+          "label": "Full Frame's camera equipment page",
+          "availability": {
+            "url": "https://www.fullframeinsurance.com/camera-equipment-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fullframeinsurance.com/camera-equipment-insurance",
+            "checked_at": "2026-12-31T09:27:07.144Z"
+          }
+        },
+        {
+          "url": "https://www.fullframeinsurance.com/drone-equipment-insurance",
+          "label": "drone equipment page",
+          "availability": {
+            "url": "https://www.fullframeinsurance.com/drone-equipment-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fullframeinsurance.com/drone-equipment-insurance",
+            "checked_at": "2026-12-31T09:27:07.245Z"
+          }
+        },
+        {
+          "url": "https://www.fullframeinsurance.com/drone-liability-insurance.html",
+          "label": "drone and equipment pricing disclosure",
+          "availability": {
+            "url": "https://www.fullframeinsurance.com/drone-liability-insurance.html",
+            "status": 404,
+            "accessible": false,
+            "final_url": "https://www.fullframeinsurance.com/drone-liability-insurance.html",
+            "checked_at": "2026-12-31T09:27:07.231Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/products/",
+          "label": "Athos",
+          "availability": {
+            "url": "https://www.athosinsurance.com/products/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/products/",
+            "checked_at": "2026-12-31T09:27:07.068Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The drone and equipment pricing disclosure reports equipment options of $237 annually with $5,000 per-item and $30,000 aggregate limits; $450 annually with $10,000 per-item and $60,000 aggregate limits; and $568 annually with $15,000 per-item and $75,000 aggregate limits, listing a $250 deductible.",
+      "evidence_links": [
+        {
+          "url": "https://www.fullframeinsurance.com/camera-equipment-insurance",
+          "label": "Full Frame's camera equipment page",
+          "availability": {
+            "url": "https://www.fullframeinsurance.com/camera-equipment-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fullframeinsurance.com/camera-equipment-insurance",
+            "checked_at": "2026-12-31T09:27:07.144Z"
+          }
+        },
+        {
+          "url": "https://www.fullframeinsurance.com/drone-equipment-insurance",
+          "label": "drone equipment page",
+          "availability": {
+            "url": "https://www.fullframeinsurance.com/drone-equipment-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fullframeinsurance.com/drone-equipment-insurance",
+            "checked_at": "2026-12-31T09:27:07.245Z"
+          }
+        },
+        {
+          "url": "https://www.fullframeinsurance.com/drone-liability-insurance.html",
+          "label": "drone and equipment pricing disclosure",
+          "availability": {
+            "url": "https://www.fullframeinsurance.com/drone-liability-insurance.html",
+            "status": 404,
+            "accessible": false,
+            "final_url": "https://www.fullframeinsurance.com/drone-liability-insurance.html",
+            "checked_at": "2026-12-31T09:27:07.231Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/products/",
+          "label": "Athos",
+          "availability": {
+            "url": "https://www.athosinsurance.com/products/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/products/",
+            "checked_at": "2026-12-31T09:27:07.068Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Drone equipment is a separately described add-on, with an advertised minimum of $25.83 monthly.",
+      "evidence_links": [
+        {
+          "url": "https://www.fullframeinsurance.com/camera-equipment-insurance",
+          "label": "Full Frame's camera equipment page",
+          "availability": {
+            "url": "https://www.fullframeinsurance.com/camera-equipment-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fullframeinsurance.com/camera-equipment-insurance",
+            "checked_at": "2026-12-31T09:27:07.144Z"
+          }
+        },
+        {
+          "url": "https://www.fullframeinsurance.com/drone-equipment-insurance",
+          "label": "drone equipment page",
+          "availability": {
+            "url": "https://www.fullframeinsurance.com/drone-equipment-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fullframeinsurance.com/drone-equipment-insurance",
+            "checked_at": "2026-12-31T09:27:07.245Z"
+          }
+        },
+        {
+          "url": "https://www.fullframeinsurance.com/drone-liability-insurance.html",
+          "label": "drone and equipment pricing disclosure",
+          "availability": {
+            "url": "https://www.fullframeinsurance.com/drone-liability-insurance.html",
+            "status": 404,
+            "accessible": false,
+            "final_url": "https://www.fullframeinsurance.com/drone-liability-insurance.html",
+            "checked_at": "2026-12-31T09:27:07.231Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/products/",
+          "label": "Athos",
+          "availability": {
+            "url": "https://www.athosinsurance.com/products/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/products/",
+            "checked_at": "2026-12-31T09:27:07.068Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The disclosure also states that ordinary equipment left unattended in a vehicle or trailer is excluded.",
+      "evidence_links": [
+        {
+          "url": "https://www.fullframeinsurance.com/camera-equipment-insurance",
+          "label": "Full Frame's camera equipment page",
+          "availability": {
+            "url": "https://www.fullframeinsurance.com/camera-equipment-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fullframeinsurance.com/camera-equipment-insurance",
+            "checked_at": "2026-12-31T09:27:07.144Z"
+          }
+        },
+        {
+          "url": "https://www.fullframeinsurance.com/drone-equipment-insurance",
+          "label": "drone equipment page",
+          "availability": {
+            "url": "https://www.fullframeinsurance.com/drone-equipment-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fullframeinsurance.com/drone-equipment-insurance",
+            "checked_at": "2026-12-31T09:27:07.245Z"
+          }
+        },
+        {
+          "url": "https://www.fullframeinsurance.com/drone-liability-insurance.html",
+          "label": "drone and equipment pricing disclosure",
+          "availability": {
+            "url": "https://www.fullframeinsurance.com/drone-liability-insurance.html",
+            "status": 404,
+            "accessible": false,
+            "final_url": "https://www.fullframeinsurance.com/drone-liability-insurance.html",
+            "checked_at": "2026-12-31T09:27:07.231Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/products/",
+          "label": "Athos",
+          "availability": {
+            "url": "https://www.athosinsurance.com/products/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/products/",
+            "checked_at": "2026-12-31T09:27:07.068Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Athos's commercial production products include annual owned or rented production equipment insurance, short-term rented equipment programs, and separately identified drone aviation coverage.",
+      "evidence_links": [
+        {
+          "url": "https://www.athosinsurance.com/products/",
+          "label": "Athos's commercial production products",
+          "availability": {
+            "url": "https://www.athosinsurance.com/products/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/products/",
+            "checked_at": "2026-12-31T09:27:07.068Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+          "label": "equipment application",
+          "availability": {
+            "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/buy-equipment-insurance",
+            "checked_at": "2026-12-31T09:27:08.525Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+          "label": "gear and production coverage descriptions",
+          "availability": {
+            "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+            "checked_at": "2026-12-31T09:27:07.358Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone operator guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T09:27:07.191Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The provider's equipment application asks applicants to use current replacement-cost valuation, including sales tax, even when equipment was acquired used or at a discount.",
+      "evidence_links": [
+        {
+          "url": "https://www.athosinsurance.com/products/",
+          "label": "Athos's commercial production products",
+          "availability": {
+            "url": "https://www.athosinsurance.com/products/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/products/",
+            "checked_at": "2026-12-31T09:27:07.068Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+          "label": "equipment application",
+          "availability": {
+            "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/buy-equipment-insurance",
+            "checked_at": "2026-12-31T09:27:08.525Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+          "label": "gear and production coverage descriptions",
+          "availability": {
+            "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+            "checked_at": "2026-12-31T09:27:07.358Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone operator guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T09:27:07.191Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The same company offers liability to rent equipment and broader production liability programs.",
+      "evidence_links": [
+        {
+          "url": "https://www.athosinsurance.com/products/",
+          "label": "Athos's commercial production products",
+          "availability": {
+            "url": "https://www.athosinsurance.com/products/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/products/",
+            "checked_at": "2026-12-31T09:27:07.068Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+          "label": "equipment application",
+          "availability": {
+            "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/buy-equipment-insurance",
+            "checked_at": "2026-12-31T09:27:08.525Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+          "label": "gear and production coverage descriptions",
+          "availability": {
+            "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+            "checked_at": "2026-12-31T09:27:07.358Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone operator guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T09:27:07.191Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its gear and production coverage descriptions show that the programs serve different contractual requirements.",
+      "evidence_links": [
+        {
+          "url": "https://www.athosinsurance.com/products/",
+          "label": "Athos's commercial production products",
+          "availability": {
+            "url": "https://www.athosinsurance.com/products/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/products/",
+            "checked_at": "2026-12-31T09:27:07.068Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+          "label": "equipment application",
+          "availability": {
+            "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/buy-equipment-insurance",
+            "checked_at": "2026-12-31T09:27:08.525Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+          "label": "gear and production coverage descriptions",
+          "availability": {
+            "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+            "checked_at": "2026-12-31T09:27:07.358Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone operator guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T09:27:07.191Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Request an itemized quote for the exact property schedule, required rental company interests, territory, transportation, deductible and any flight exposure.",
+      "evidence_links": [
+        {
+          "url": "https://www.athosinsurance.com/products/",
+          "label": "Athos's commercial production products",
+          "availability": {
+            "url": "https://www.athosinsurance.com/products/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/products/",
+            "checked_at": "2026-12-31T09:27:07.068Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+          "label": "equipment application",
+          "availability": {
+            "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/buy-equipment-insurance",
+            "checked_at": "2026-12-31T09:27:08.525Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+          "label": "gear and production coverage descriptions",
+          "availability": {
+            "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+            "checked_at": "2026-12-31T09:27:07.358Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone operator guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T09:27:07.191Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "An occasional project may need a short-term policy; an active rental production business may need a year-round arrangement.",
+      "evidence_links": [
+        {
+          "url": "https://www.athosinsurance.com/products/",
+          "label": "Athos's commercial production products",
+          "availability": {
+            "url": "https://www.athosinsurance.com/products/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/products/",
+            "checked_at": "2026-12-31T09:27:07.068Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+          "label": "equipment application",
+          "availability": {
+            "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/buy-equipment-insurance",
+            "checked_at": "2026-12-31T09:27:08.525Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+          "label": "gear and production coverage descriptions",
+          "availability": {
+            "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+            "checked_at": "2026-12-31T09:27:07.358Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone operator guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T09:27:07.191Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "It owns the following equipment at estimated current replacement cost: Equipment Illustrative value Primary camera body $7,200 Backup camera body $3,000 Three separately priced lenses $6,000 Lighting kit and stands $4,200 Audio and wireless gear $2,800 Drone and flight accessories $4,100 Cases, storage and other equipment $2,700 Total replacement value $30,000 Assume the crew also rents a $12,000 cinema lens for one job.",
+      "evidence_links": [
+        {
+          "url": "https://www.athosinsurance.com/products/",
+          "label": "Athos's commercial production products",
+          "availability": {
+            "url": "https://www.athosinsurance.com/products/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/products/",
+            "checked_at": "2026-12-31T09:27:07.068Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+          "label": "equipment application",
+          "availability": {
+            "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/buy-equipment-insurance",
+            "checked_at": "2026-12-31T09:27:08.525Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+          "label": "gear and production coverage descriptions",
+          "availability": {
+            "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+            "checked_at": "2026-12-31T09:27:07.358Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone operator guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T09:27:07.191Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A $30,000 total limit does not cover a possible combined $42,000 exposure, and a $5,000 per-item limit cannot provide the full value of its $7,200 camera or $12,000 rental even if both are otherwise eligible.",
+      "evidence_links": [
+        {
+          "url": "https://www.athosinsurance.com/products/",
+          "label": "Athos's commercial production products",
+          "availability": {
+            "url": "https://www.athosinsurance.com/products/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/products/",
+            "checked_at": "2026-12-31T09:27:07.068Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+          "label": "equipment application",
+          "availability": {
+            "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/buy-equipment-insurance",
+            "checked_at": "2026-12-31T09:27:08.525Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+          "label": "gear and production coverage descriptions",
+          "availability": {
+            "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+            "checked_at": "2026-12-31T09:27:07.358Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone operator guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T09:27:07.191Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A $250 deductible can also affect each covered loss.",
+      "evidence_links": [
+        {
+          "url": "https://www.athosinsurance.com/products/",
+          "label": "Athos's commercial production products",
+          "availability": {
+            "url": "https://www.athosinsurance.com/products/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/products/",
+            "checked_at": "2026-12-31T09:27:07.068Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+          "label": "equipment application",
+          "availability": {
+            "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/buy-equipment-insurance",
+            "checked_at": "2026-12-31T09:27:08.525Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+          "label": "gear and production coverage descriptions",
+          "availability": {
+            "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+            "checked_at": "2026-12-31T09:27:07.358Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone operator guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T09:27:07.191Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A deductible example shows why policy wording matters: if covered damage to a $7,200 camera is valued at a $2,000 repair cost and a $250 deductible applies, the hypothetical payable amount is $1,750, before any other limits, exclusions or adjustments.",
+      "evidence_links": [
+        {
+          "url": "https://www.athosinsurance.com/products/",
+          "label": "Athos's commercial production products",
+          "availability": {
+            "url": "https://www.athosinsurance.com/products/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/products/",
+            "checked_at": "2026-12-31T09:27:07.068Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+          "label": "equipment application",
+          "availability": {
+            "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/buy-equipment-insurance",
+            "checked_at": "2026-12-31T09:27:08.525Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+          "label": "gear and production coverage descriptions",
+          "availability": {
+            "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+            "checked_at": "2026-12-31T09:27:07.358Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone operator guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T09:27:07.191Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A policy paying actual cash value rather than replacement cost could respond differently on a total loss.",
+      "evidence_links": [
+        {
+          "url": "https://www.athosinsurance.com/products/",
+          "label": "Athos's commercial production products",
+          "availability": {
+            "url": "https://www.athosinsurance.com/products/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/products/",
+            "checked_at": "2026-12-31T09:27:07.068Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+          "label": "equipment application",
+          "availability": {
+            "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/buy-equipment-insurance",
+            "checked_at": "2026-12-31T09:27:08.525Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+          "label": "gear and production coverage descriptions",
+          "availability": {
+            "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+            "checked_at": "2026-12-31T09:27:07.358Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone operator guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T09:27:07.191Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The specialized risk of drone work A drone policy can distinguish hull or equipment coverage from aviation liability.",
+      "evidence_links": [
+        {
+          "url": "https://www.athosinsurance.com/products/",
+          "label": "Athos's commercial production products",
+          "availability": {
+            "url": "https://www.athosinsurance.com/products/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/products/",
+            "checked_at": "2026-12-31T09:27:07.068Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+          "label": "equipment application",
+          "availability": {
+            "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/buy-equipment-insurance",
+            "checked_at": "2026-12-31T09:27:08.525Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+          "label": "gear and production coverage descriptions",
+          "availability": {
+            "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+            "checked_at": "2026-12-31T09:27:07.358Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone operator guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T09:27:07.191Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Confirm any required third-party liability certificate or permissions with the filming client.",
+      "evidence_links": [
+        {
+          "url": "https://www.athosinsurance.com/products/",
+          "label": "Athos's commercial production products",
+          "availability": {
+            "url": "https://www.athosinsurance.com/products/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/products/",
+            "checked_at": "2026-12-31T09:27:07.068Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+          "label": "equipment application",
+          "availability": {
+            "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/buy-equipment-insurance",
+            "checked_at": "2026-12-31T09:27:08.525Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+          "label": "gear and production coverage descriptions",
+          "availability": {
+            "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+            "checked_at": "2026-12-31T09:27:07.358Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone operator guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T09:27:07.191Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The FAA's commercial drone operator guidance explains federal operational requirements, including Part 107 for applicable small unmanned aircraft systems.",
+      "evidence_links": [
+        {
+          "url": "https://www.athosinsurance.com/products/",
+          "label": "Athos's commercial production products",
+          "availability": {
+            "url": "https://www.athosinsurance.com/products/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/products/",
+            "checked_at": "2026-12-31T09:27:07.068Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+          "label": "equipment application",
+          "availability": {
+            "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/buy-equipment-insurance",
+            "checked_at": "2026-12-31T09:27:08.525Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+          "label": "gear and production coverage descriptions",
+          "availability": {
+            "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+            "checked_at": "2026-12-31T09:27:07.358Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone operator guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T09:27:07.191Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Verify any authorizations required for the planned location and flight before the job.",
+      "evidence_links": [
+        {
+          "url": "https://www.athosinsurance.com/products/",
+          "label": "Athos's commercial production products",
+          "availability": {
+            "url": "https://www.athosinsurance.com/products/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/products/",
+            "checked_at": "2026-12-31T09:27:07.068Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+          "label": "equipment application",
+          "availability": {
+            "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/buy-equipment-insurance",
+            "checked_at": "2026-12-31T09:27:08.525Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+          "label": "gear and production coverage descriptions",
+          "availability": {
+            "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+            "checked_at": "2026-12-31T09:27:07.358Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone operator guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T09:27:07.191Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Footage loss: the cost to recreate destroyed files, rehire talent or redo a shoot is not the same as replacing damaged camera hardware.",
+      "evidence_links": [
+        {
+          "url": "https://www.athosinsurance.com/products/",
+          "label": "Athos's commercial production products",
+          "availability": {
+            "url": "https://www.athosinsurance.com/products/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/products/",
+            "checked_at": "2026-12-31T09:27:07.068Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+          "label": "equipment application",
+          "availability": {
+            "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/buy-equipment-insurance",
+            "checked_at": "2026-12-31T09:27:08.525Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+          "label": "gear and production coverage descriptions",
+          "availability": {
+            "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+            "checked_at": "2026-12-31T09:27:07.358Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone operator guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T09:27:07.191Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Territory and shipping: check coverage during air freight, international travel or transit by others.",
+      "evidence_links": [
+        {
+          "url": "https://www.athosinsurance.com/products/",
+          "label": "Athos's commercial production products",
+          "availability": {
+            "url": "https://www.athosinsurance.com/products/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/products/",
+            "checked_at": "2026-12-31T09:27:07.068Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+          "label": "equipment application",
+          "availability": {
+            "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/buy-equipment-insurance",
+            "checked_at": "2026-12-31T09:27:08.525Z"
+          }
+        },
+        {
+          "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+          "label": "gear and production coverage descriptions",
+          "availability": {
+            "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+            "checked_at": "2026-12-31T09:27:07.358Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone operator guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T09:27:07.191Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.fullframeinsurance.com/camera-equipment-insurance",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.fullframeinsurance.com/camera-equipment-insurance",
+      "checked_at": "2026-12-31T09:27:07.144Z"
+    },
+    {
+      "url": "https://www.fullframeinsurance.com/drone-equipment-insurance",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.fullframeinsurance.com/drone-equipment-insurance",
+      "checked_at": "2026-12-31T09:27:07.245Z"
+    },
+    {
+      "url": "https://www.fullframeinsurance.com/drone-liability-insurance.html",
+      "status": 404,
+      "accessible": false,
+      "final_url": "https://www.fullframeinsurance.com/drone-liability-insurance.html",
+      "checked_at": "2026-12-31T09:27:07.231Z"
+    },
+    {
+      "url": "https://www.athosinsurance.com/products/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.athosinsurance.com/products/",
+      "checked_at": "2026-12-31T09:27:07.068Z"
+    },
+    {
+      "url": "https://www.athosinsurance.com/buy-equipment-insurance",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.athosinsurance.com/buy-equipment-insurance",
+      "checked_at": "2026-12-31T09:27:08.525Z"
+    },
+    {
+      "url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.athosinsurance.com/gear-coverage?Event=1",
+      "checked_at": "2026-12-31T09:27:07.358Z"
+    },
+    {
+      "url": "https://www.faa.gov/uas/commercial_operators",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.faa.gov/uas/commercial_operators",
+      "checked_at": "2026-12-31T09:27:07.191Z"
+    }
+  ]
+}

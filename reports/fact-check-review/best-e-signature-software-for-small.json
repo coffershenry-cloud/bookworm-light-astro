@@ -6,7 +6,7 @@
     "slug": "best-e-signature-software-for-small",
     "source_file": "src/content/posts/best-e-signature-software-for-small.md"
   },
-  "generated_at": "2026-12-31T06:24:30.118Z",
+  "generated_at": "2026-12-31T09:26:56.153Z",
   "status": "pending_editorial_review",
   "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
   "totals": {
@@ -144,7 +144,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://sign.dropbox.com/products/dropbox-sign/pricing",
-            "checked_at": "2026-12-31T06:24:30.118Z"
+            "checked_at": "2026-12-31T09:26:56.153Z"
           }
         }
       ],
@@ -231,7 +231,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.zoho.com/sign/pricing.html",
-            "checked_at": "2026-12-31T06:24:30.034Z"
+            "checked_at": "2026-12-31T09:26:56.053Z"
           }
         }
       ],
@@ -404,14 +404,14 @@
       "status": 200,
       "accessible": true,
       "final_url": "https://sign.dropbox.com/products/dropbox-sign/pricing",
-      "checked_at": "2026-12-31T06:24:30.118Z"
+      "checked_at": "2026-12-31T09:26:56.153Z"
     },
     {
       "url": "https://www.zoho.com/sign/pricing.html",
       "status": 200,
       "accessible": true,
       "final_url": "https://www.zoho.com/sign/pricing.html",
-      "checked_at": "2026-12-31T06:24:30.034Z"
+      "checked_at": "2026-12-31T09:26:56.053Z"
     }
   ]
 }

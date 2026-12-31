@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-31T06:25:46.788Z",
+  "generated_at": "2026-12-31T09:28:23.176Z",
   "system": "InkGlobe Independent Evidence Review",
   "total_articles": 198,
-  "reports_prepared": 156,
-  "drafts_skipped": 42,
+  "reports_prepared": 157,
+  "drafts_skipped": 41,
   "errors": 0,
   "results": [
     {
@@ -635,8 +635,15 @@
       "inaccessible_source_links": 0
     },
     {
-      "status": "draft_skipped",
-      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/best-inland-marine-insurance-for-video-production-and-drones.md"
+      "status": "prepared",
+      "file": "src/content/posts/best-inland-marine-insurance-for-video-production-and-drones.md",
+      "report": "reports/fact-check-review/best-inland-marine-insurance-for-video-production-and-drones.json",
+      "candidate_claims": 24,
+      "claims_with_source_links": 24,
+      "claims_needing_sources": 0,
+      "source_links_tested": 7,
+      "accessible_source_links": 6,
+      "inaccessible_source_links": 1
     },
     {
       "status": "prepared",
@@ -826,8 +833,8 @@
       "claims_with_source_links": 18,
       "claims_needing_sources": 0,
       "source_links_tested": 8,
-      "accessible_source_links": 5,
-      "inaccessible_source_links": 3
+      "accessible_source_links": 6,
+      "inaccessible_source_links": 2
     },
     {
       "status": "draft_skipped",
@@ -1279,8 +1286,8 @@
       "claims_with_source_links": 92,
       "claims_needing_sources": 0,
       "source_links_tested": 10,
-      "accessible_source_links": 9,
-      "inaccessible_source_links": 1
+      "accessible_source_links": 10,
+      "inaccessible_source_links": 0
     },
     {
       "status": "prepared",

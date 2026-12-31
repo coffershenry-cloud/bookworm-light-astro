@@ -6,7 +6,7 @@
     "slug": "how-to-automate-repetitive-tasks-in",
     "source_file": "src/content/posts/how-to-automate-repetitive-tasks-in.md"
   },
-  "generated_at": "2026-12-31T06:25:28.793Z",
+  "generated_at": "2026-12-31T09:28:01.843Z",
   "status": "pending_editorial_review",
   "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
   "totals": {
@@ -124,7 +124,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://zapier.com/",
-            "checked_at": "2026-12-31T06:25:28.575Z"
+            "checked_at": "2026-12-31T09:27:56.694Z"
           }
         }
       ],
@@ -156,7 +156,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.make.com/",
-            "checked_at": "2026-12-31T06:25:28.488Z"
+            "checked_at": "2026-12-31T09:27:56.627Z"
           }
         }
       ],
@@ -223,7 +223,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.microsoft.com/en-us/power-platform/products/power-automate",
-            "checked_at": "2026-12-31T06:25:28.793Z"
+            "checked_at": "2026-12-31T09:28:01.843Z"
           }
         }
       ],
@@ -405,7 +405,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.inkglobe.com/blog/best-business-automation-software-small-businesses-2027/",
-            "checked_at": "2026-12-31T06:25:28.595Z"
+            "checked_at": "2026-12-31T09:27:56.774Z"
           }
         },
         {
@@ -416,7 +416,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.inkglobe.com/blog/best-crm-software-for-small-businesses/",
-            "checked_at": "2026-12-31T06:25:28.541Z"
+            "checked_at": "2026-12-31T09:27:56.695Z"
           }
         },
         {
@@ -427,7 +427,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.inkglobe.com/blog/best-email-marketing-software-for-small/",
-            "checked_at": "2026-12-31T06:25:28.593Z"
+            "checked_at": "2026-12-31T09:27:56.765Z"
           }
         },
         {
@@ -438,7 +438,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.inkglobe.com/blog/best-project-management-software-for/",
-            "checked_at": "2026-12-31T06:25:28.624Z"
+            "checked_at": "2026-12-31T09:27:56.814Z"
           }
         }
       ],
@@ -461,49 +461,49 @@
       "status": 200,
       "accessible": true,
       "final_url": "https://zapier.com/",
-      "checked_at": "2026-12-31T06:25:28.575Z"
+      "checked_at": "2026-12-31T09:27:56.694Z"
     },
     {
       "url": "https://www.make.com/",
       "status": 200,
       "accessible": true,
       "final_url": "https://www.make.com/",
-      "checked_at": "2026-12-31T06:25:28.488Z"
+      "checked_at": "2026-12-31T09:27:56.627Z"
     },
     {
       "url": "https://www.microsoft.com/en-us/power-platform/products/power-automate",
       "status": 200,
       "accessible": true,
       "final_url": "https://www.microsoft.com/en-us/power-platform/products/power-automate",
-      "checked_at": "2026-12-31T06:25:28.793Z"
+      "checked_at": "2026-12-31T09:28:01.843Z"
     },
     {
       "url": "https://www.inkglobe.com/2026/11/4-best-business-automation-software-for.html",
       "status": 200,
       "accessible": true,
       "final_url": "https://www.inkglobe.com/blog/best-business-automation-software-small-businesses-2027/",
-      "checked_at": "2026-12-31T06:25:28.595Z"
+      "checked_at": "2026-12-31T09:27:56.774Z"
     },
     {
       "url": "https://www.inkglobe.com/2026/11/best-crm-software-for-small-businesses.html",
       "status": 200,
       "accessible": true,
       "final_url": "https://www.inkglobe.com/blog/best-crm-software-for-small-businesses/",
-      "checked_at": "2026-12-31T06:25:28.541Z"
+      "checked_at": "2026-12-31T09:27:56.695Z"
     },
     {
       "url": "https://www.inkglobe.com/2026/11/best-email-marketing-software-for-small.html",
       "status": 200,
       "accessible": true,
       "final_url": "https://www.inkglobe.com/blog/best-email-marketing-software-for-small/",
-      "checked_at": "2026-12-31T06:25:28.593Z"
+      "checked_at": "2026-12-31T09:27:56.765Z"
     },
     {
       "url": "https://www.inkglobe.com/2026/11/best-project-management-software-for.html",
       "status": 200,
       "accessible": true,
       "final_url": "https://www.inkglobe.com/blog/best-project-management-software-for/",
-      "checked_at": "2026-12-31T06:25:28.624Z"
+      "checked_at": "2026-12-31T09:27:56.814Z"
     }
   ]
 }

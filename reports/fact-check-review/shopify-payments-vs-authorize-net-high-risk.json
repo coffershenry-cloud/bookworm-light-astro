@@ -6,7 +6,7 @@
     "slug": "shopify-payments-vs-authorize-net-high-risk",
     "source_file": "src/content/posts/shopify-payments-vs-authorize-net-high-risk.md"
   },
-  "generated_at": "2026-12-31T06:25:40.732Z",
+  "generated_at": "2026-12-31T09:28:16.329Z",
   "status": "pending_editorial_review",
   "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
   "totals": {
@@ -29,7 +29,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.shopify.com/payments",
-            "checked_at": "2026-12-31T06:25:37.112Z"
+            "checked_at": "2026-12-31T09:28:13.756Z"
           }
         },
         {
@@ -40,7 +40,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/",
-            "checked_at": "2026-12-31T06:25:37.476Z"
+            "checked_at": "2026-12-31T09:28:13.843Z"
           }
         }
       ],
@@ -57,7 +57,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.shopify.com/payments",
-            "checked_at": "2026-12-31T06:25:37.112Z"
+            "checked_at": "2026-12-31T09:28:13.756Z"
           }
         },
         {
@@ -68,7 +68,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/",
-            "checked_at": "2026-12-31T06:25:37.476Z"
+            "checked_at": "2026-12-31T09:28:13.843Z"
           }
         }
       ],
@@ -85,7 +85,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
-            "checked_at": "2026-12-31T06:25:37.338Z"
+            "checked_at": "2026-12-31T09:28:13.871Z"
           }
         },
         {
@@ -96,7 +96,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
-            "checked_at": "2026-12-31T06:25:37.295Z"
+            "checked_at": "2026-12-31T09:28:14.026Z"
           }
         },
         {
@@ -107,7 +107,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
-            "checked_at": "2026-12-31T06:25:37.238Z"
+            "checked_at": "2026-12-31T09:28:13.837Z"
           }
         },
         {
@@ -118,7 +118,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
-            "checked_at": "2026-12-31T06:25:40.732Z"
+            "checked_at": "2026-12-31T09:28:16.329Z"
           }
         }
       ],
@@ -135,7 +135,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
-            "checked_at": "2026-12-31T06:25:37.338Z"
+            "checked_at": "2026-12-31T09:28:13.871Z"
           }
         },
         {
@@ -146,7 +146,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
-            "checked_at": "2026-12-31T06:25:37.295Z"
+            "checked_at": "2026-12-31T09:28:14.026Z"
           }
         },
         {
@@ -157,7 +157,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
-            "checked_at": "2026-12-31T06:25:37.238Z"
+            "checked_at": "2026-12-31T09:28:13.837Z"
           }
         },
         {
@@ -168,7 +168,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
-            "checked_at": "2026-12-31T06:25:40.732Z"
+            "checked_at": "2026-12-31T09:28:16.329Z"
           }
         }
       ],
@@ -185,7 +185,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
-            "checked_at": "2026-12-31T06:25:37.338Z"
+            "checked_at": "2026-12-31T09:28:13.871Z"
           }
         },
         {
@@ -196,7 +196,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
-            "checked_at": "2026-12-31T06:25:37.295Z"
+            "checked_at": "2026-12-31T09:28:14.026Z"
           }
         },
         {
@@ -207,7 +207,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
-            "checked_at": "2026-12-31T06:25:37.238Z"
+            "checked_at": "2026-12-31T09:28:13.837Z"
           }
         },
         {
@@ -218,7 +218,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
-            "checked_at": "2026-12-31T06:25:40.732Z"
+            "checked_at": "2026-12-31T09:28:16.329Z"
           }
         }
       ],
@@ -235,7 +235,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
-            "checked_at": "2026-12-31T06:25:37.338Z"
+            "checked_at": "2026-12-31T09:28:13.871Z"
           }
         },
         {
@@ -246,7 +246,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
-            "checked_at": "2026-12-31T06:25:37.295Z"
+            "checked_at": "2026-12-31T09:28:14.026Z"
           }
         },
         {
@@ -257,7 +257,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
-            "checked_at": "2026-12-31T06:25:37.238Z"
+            "checked_at": "2026-12-31T09:28:13.837Z"
           }
         },
         {
@@ -268,7 +268,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
-            "checked_at": "2026-12-31T06:25:40.732Z"
+            "checked_at": "2026-12-31T09:28:16.329Z"
           }
         }
       ],
@@ -285,7 +285,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
-            "checked_at": "2026-12-31T06:25:37.338Z"
+            "checked_at": "2026-12-31T09:28:13.871Z"
           }
         },
         {
@@ -296,7 +296,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
-            "checked_at": "2026-12-31T06:25:37.295Z"
+            "checked_at": "2026-12-31T09:28:14.026Z"
           }
         },
         {
@@ -307,7 +307,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
-            "checked_at": "2026-12-31T06:25:37.238Z"
+            "checked_at": "2026-12-31T09:28:13.837Z"
           }
         },
         {
@@ -318,7 +318,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
-            "checked_at": "2026-12-31T06:25:40.732Z"
+            "checked_at": "2026-12-31T09:28:16.329Z"
           }
         }
       ],
@@ -335,7 +335,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
-            "checked_at": "2026-12-31T06:25:37.338Z"
+            "checked_at": "2026-12-31T09:28:13.871Z"
           }
         },
         {
@@ -346,7 +346,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
-            "checked_at": "2026-12-31T06:25:37.295Z"
+            "checked_at": "2026-12-31T09:28:14.026Z"
           }
         },
         {
@@ -357,7 +357,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
-            "checked_at": "2026-12-31T06:25:37.238Z"
+            "checked_at": "2026-12-31T09:28:13.837Z"
           }
         },
         {
@@ -368,7 +368,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
-            "checked_at": "2026-12-31T06:25:40.732Z"
+            "checked_at": "2026-12-31T09:28:16.329Z"
           }
         }
       ],
@@ -385,7 +385,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
-            "checked_at": "2026-12-31T06:25:37.338Z"
+            "checked_at": "2026-12-31T09:28:13.871Z"
           }
         },
         {
@@ -396,7 +396,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
-            "checked_at": "2026-12-31T06:25:37.295Z"
+            "checked_at": "2026-12-31T09:28:14.026Z"
           }
         },
         {
@@ -407,7 +407,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
-            "checked_at": "2026-12-31T06:25:37.238Z"
+            "checked_at": "2026-12-31T09:28:13.837Z"
           }
         },
         {
@@ -418,7 +418,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
-            "checked_at": "2026-12-31T06:25:40.732Z"
+            "checked_at": "2026-12-31T09:28:16.329Z"
           }
         }
       ],
@@ -435,7 +435,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
-            "checked_at": "2026-12-31T06:25:37.338Z"
+            "checked_at": "2026-12-31T09:28:13.871Z"
           }
         },
         {
@@ -446,7 +446,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
-            "checked_at": "2026-12-31T06:25:37.295Z"
+            "checked_at": "2026-12-31T09:28:14.026Z"
           }
         },
         {
@@ -457,7 +457,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
-            "checked_at": "2026-12-31T06:25:37.238Z"
+            "checked_at": "2026-12-31T09:28:13.837Z"
           }
         },
         {
@@ -468,7 +468,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
-            "checked_at": "2026-12-31T06:25:40.732Z"
+            "checked_at": "2026-12-31T09:28:16.329Z"
           }
         }
       ],
@@ -485,7 +485,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
-            "checked_at": "2026-12-31T06:25:37.338Z"
+            "checked_at": "2026-12-31T09:28:13.871Z"
           }
         },
         {
@@ -496,7 +496,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
-            "checked_at": "2026-12-31T06:25:37.295Z"
+            "checked_at": "2026-12-31T09:28:14.026Z"
           }
         },
         {
@@ -507,7 +507,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
-            "checked_at": "2026-12-31T06:25:37.238Z"
+            "checked_at": "2026-12-31T09:28:13.837Z"
           }
         },
         {
@@ -518,7 +518,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
-            "checked_at": "2026-12-31T06:25:40.732Z"
+            "checked_at": "2026-12-31T09:28:16.329Z"
           }
         }
       ],
@@ -535,7 +535,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
-            "checked_at": "2026-12-31T06:25:37.338Z"
+            "checked_at": "2026-12-31T09:28:13.871Z"
           }
         },
         {
@@ -546,7 +546,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
-            "checked_at": "2026-12-31T06:25:37.295Z"
+            "checked_at": "2026-12-31T09:28:14.026Z"
           }
         },
         {
@@ -557,7 +557,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
-            "checked_at": "2026-12-31T06:25:37.238Z"
+            "checked_at": "2026-12-31T09:28:13.837Z"
           }
         },
         {
@@ -568,7 +568,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
-            "checked_at": "2026-12-31T06:25:40.732Z"
+            "checked_at": "2026-12-31T09:28:16.329Z"
           }
         }
       ],
@@ -585,7 +585,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
-            "checked_at": "2026-12-31T06:25:37.338Z"
+            "checked_at": "2026-12-31T09:28:13.871Z"
           }
         },
         {
@@ -596,7 +596,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
-            "checked_at": "2026-12-31T06:25:37.295Z"
+            "checked_at": "2026-12-31T09:28:14.026Z"
           }
         },
         {
@@ -607,7 +607,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
-            "checked_at": "2026-12-31T06:25:37.238Z"
+            "checked_at": "2026-12-31T09:28:13.837Z"
           }
         },
         {
@@ -618,7 +618,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
-            "checked_at": "2026-12-31T06:25:40.732Z"
+            "checked_at": "2026-12-31T09:28:16.329Z"
           }
         }
       ],
@@ -635,7 +635,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
-            "checked_at": "2026-12-31T06:25:37.338Z"
+            "checked_at": "2026-12-31T09:28:13.871Z"
           }
         },
         {
@@ -646,7 +646,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
-            "checked_at": "2026-12-31T06:25:37.295Z"
+            "checked_at": "2026-12-31T09:28:14.026Z"
           }
         },
         {
@@ -657,7 +657,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
-            "checked_at": "2026-12-31T06:25:37.238Z"
+            "checked_at": "2026-12-31T09:28:13.837Z"
           }
         },
         {
@@ -668,7 +668,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
-            "checked_at": "2026-12-31T06:25:40.732Z"
+            "checked_at": "2026-12-31T09:28:16.329Z"
           }
         }
       ],
@@ -685,7 +685,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
-            "checked_at": "2026-12-31T06:25:37.338Z"
+            "checked_at": "2026-12-31T09:28:13.871Z"
           }
         },
         {
@@ -696,7 +696,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
-            "checked_at": "2026-12-31T06:25:37.295Z"
+            "checked_at": "2026-12-31T09:28:14.026Z"
           }
         },
         {
@@ -707,7 +707,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
-            "checked_at": "2026-12-31T06:25:37.238Z"
+            "checked_at": "2026-12-31T09:28:13.837Z"
           }
         },
         {
@@ -718,7 +718,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
-            "checked_at": "2026-12-31T06:25:40.732Z"
+            "checked_at": "2026-12-31T09:28:16.329Z"
           }
         }
       ],
@@ -735,7 +735,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
-            "checked_at": "2026-12-31T06:25:37.338Z"
+            "checked_at": "2026-12-31T09:28:13.871Z"
           }
         },
         {
@@ -746,7 +746,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
-            "checked_at": "2026-12-31T06:25:37.295Z"
+            "checked_at": "2026-12-31T09:28:14.026Z"
           }
         },
         {
@@ -757,7 +757,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
-            "checked_at": "2026-12-31T06:25:37.238Z"
+            "checked_at": "2026-12-31T09:28:13.837Z"
           }
         },
         {
@@ -768,7 +768,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
-            "checked_at": "2026-12-31T06:25:40.732Z"
+            "checked_at": "2026-12-31T09:28:16.329Z"
           }
         }
       ],
@@ -785,7 +785,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
-            "checked_at": "2026-12-31T06:25:37.338Z"
+            "checked_at": "2026-12-31T09:28:13.871Z"
           }
         },
         {
@@ -796,7 +796,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
-            "checked_at": "2026-12-31T06:25:37.295Z"
+            "checked_at": "2026-12-31T09:28:14.026Z"
           }
         },
         {
@@ -807,7 +807,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
-            "checked_at": "2026-12-31T06:25:37.238Z"
+            "checked_at": "2026-12-31T09:28:13.837Z"
           }
         },
         {
@@ -818,7 +818,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
-            "checked_at": "2026-12-31T06:25:40.732Z"
+            "checked_at": "2026-12-31T09:28:16.329Z"
           }
         }
       ],
@@ -835,7 +835,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
-            "checked_at": "2026-12-31T06:25:37.338Z"
+            "checked_at": "2026-12-31T09:28:13.871Z"
           }
         },
         {
@@ -846,7 +846,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
-            "checked_at": "2026-12-31T06:25:37.295Z"
+            "checked_at": "2026-12-31T09:28:14.026Z"
           }
         },
         {
@@ -857,7 +857,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
-            "checked_at": "2026-12-31T06:25:37.238Z"
+            "checked_at": "2026-12-31T09:28:13.837Z"
           }
         },
         {
@@ -868,7 +868,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
-            "checked_at": "2026-12-31T06:25:40.732Z"
+            "checked_at": "2026-12-31T09:28:16.329Z"
           }
         }
       ],
@@ -885,7 +885,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
-            "checked_at": "2026-12-31T06:25:37.338Z"
+            "checked_at": "2026-12-31T09:28:13.871Z"
           }
         },
         {
@@ -896,7 +896,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
-            "checked_at": "2026-12-31T06:25:37.295Z"
+            "checked_at": "2026-12-31T09:28:14.026Z"
           }
         },
         {
@@ -907,7 +907,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
-            "checked_at": "2026-12-31T06:25:37.238Z"
+            "checked_at": "2026-12-31T09:28:13.837Z"
           }
         },
         {
@@ -918,7 +918,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
-            "checked_at": "2026-12-31T06:25:40.732Z"
+            "checked_at": "2026-12-31T09:28:16.329Z"
           }
         }
       ],
@@ -935,7 +935,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
-            "checked_at": "2026-12-31T06:25:37.338Z"
+            "checked_at": "2026-12-31T09:28:13.871Z"
           }
         },
         {
@@ -946,7 +946,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
-            "checked_at": "2026-12-31T06:25:37.295Z"
+            "checked_at": "2026-12-31T09:28:14.026Z"
           }
         },
         {
@@ -957,7 +957,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
-            "checked_at": "2026-12-31T06:25:37.238Z"
+            "checked_at": "2026-12-31T09:28:13.837Z"
           }
         },
         {
@@ -968,7 +968,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
-            "checked_at": "2026-12-31T06:25:40.732Z"
+            "checked_at": "2026-12-31T09:28:16.329Z"
           }
         }
       ],
@@ -985,7 +985,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
-            "checked_at": "2026-12-31T06:25:37.338Z"
+            "checked_at": "2026-12-31T09:28:13.871Z"
           }
         },
         {
@@ -996,7 +996,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
-            "checked_at": "2026-12-31T06:25:37.295Z"
+            "checked_at": "2026-12-31T09:28:14.026Z"
           }
         },
         {
@@ -1007,7 +1007,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
-            "checked_at": "2026-12-31T06:25:37.238Z"
+            "checked_at": "2026-12-31T09:28:13.837Z"
           }
         },
         {
@@ -1018,7 +1018,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
-            "checked_at": "2026-12-31T06:25:40.732Z"
+            "checked_at": "2026-12-31T09:28:16.329Z"
           }
         }
       ],
@@ -1035,7 +1035,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
-            "checked_at": "2026-12-31T06:25:37.338Z"
+            "checked_at": "2026-12-31T09:28:13.871Z"
           }
         },
         {
@@ -1046,7 +1046,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
-            "checked_at": "2026-12-31T06:25:37.295Z"
+            "checked_at": "2026-12-31T09:28:14.026Z"
           }
         },
         {
@@ -1057,7 +1057,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
-            "checked_at": "2026-12-31T06:25:37.238Z"
+            "checked_at": "2026-12-31T09:28:13.837Z"
           }
         },
         {
@@ -1068,7 +1068,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
-            "checked_at": "2026-12-31T06:25:40.732Z"
+            "checked_at": "2026-12-31T09:28:16.329Z"
           }
         }
       ],
@@ -1085,7 +1085,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
-            "checked_at": "2026-12-31T06:25:37.338Z"
+            "checked_at": "2026-12-31T09:28:13.871Z"
           }
         },
         {
@@ -1096,7 +1096,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
-            "checked_at": "2026-12-31T06:25:37.295Z"
+            "checked_at": "2026-12-31T09:28:14.026Z"
           }
         },
         {
@@ -1107,7 +1107,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
-            "checked_at": "2026-12-31T06:25:37.238Z"
+            "checked_at": "2026-12-31T09:28:13.837Z"
           }
         },
         {
@@ -1118,7 +1118,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
-            "checked_at": "2026-12-31T06:25:40.732Z"
+            "checked_at": "2026-12-31T09:28:16.329Z"
           }
         }
       ],
@@ -1135,7 +1135,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
-            "checked_at": "2026-12-31T06:25:37.338Z"
+            "checked_at": "2026-12-31T09:28:13.871Z"
           }
         },
         {
@@ -1146,7 +1146,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
-            "checked_at": "2026-12-31T06:25:37.295Z"
+            "checked_at": "2026-12-31T09:28:14.026Z"
           }
         },
         {
@@ -1157,7 +1157,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
-            "checked_at": "2026-12-31T06:25:37.238Z"
+            "checked_at": "2026-12-31T09:28:13.837Z"
           }
         },
         {
@@ -1168,7 +1168,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
-            "checked_at": "2026-12-31T06:25:40.732Z"
+            "checked_at": "2026-12-31T09:28:16.329Z"
           }
         }
       ],
@@ -1185,7 +1185,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
-            "checked_at": "2026-12-31T06:25:37.338Z"
+            "checked_at": "2026-12-31T09:28:13.871Z"
           }
         },
         {
@@ -1196,7 +1196,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
-            "checked_at": "2026-12-31T06:25:37.295Z"
+            "checked_at": "2026-12-31T09:28:14.026Z"
           }
         },
         {
@@ -1207,7 +1207,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
-            "checked_at": "2026-12-31T06:25:37.238Z"
+            "checked_at": "2026-12-31T09:28:13.837Z"
           }
         },
         {
@@ -1218,7 +1218,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
-            "checked_at": "2026-12-31T06:25:40.732Z"
+            "checked_at": "2026-12-31T09:28:16.329Z"
           }
         }
       ],
@@ -1235,7 +1235,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
-            "checked_at": "2026-12-31T06:25:37.338Z"
+            "checked_at": "2026-12-31T09:28:13.871Z"
           }
         },
         {
@@ -1246,7 +1246,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
-            "checked_at": "2026-12-31T06:25:37.295Z"
+            "checked_at": "2026-12-31T09:28:14.026Z"
           }
         },
         {
@@ -1257,7 +1257,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
-            "checked_at": "2026-12-31T06:25:37.238Z"
+            "checked_at": "2026-12-31T09:28:13.837Z"
           }
         },
         {
@@ -1268,7 +1268,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
-            "checked_at": "2026-12-31T06:25:40.732Z"
+            "checked_at": "2026-12-31T09:28:16.329Z"
           }
         }
       ],
@@ -1281,42 +1281,42 @@
       "status": 200,
       "accessible": true,
       "final_url": "https://www.shopify.com/payments",
-      "checked_at": "2026-12-31T06:25:37.112Z"
+      "checked_at": "2026-12-31T09:28:13.756Z"
     },
     {
       "url": "https://www.authorize.net/",
       "status": 200,
       "accessible": true,
       "final_url": "https://www.authorize.net/",
-      "checked_at": "2026-12-31T06:25:37.476Z"
+      "checked_at": "2026-12-31T09:28:13.843Z"
     },
     {
       "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
       "status": 200,
       "accessible": true,
       "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
-      "checked_at": "2026-12-31T06:25:37.338Z"
+      "checked_at": "2026-12-31T09:28:13.871Z"
     },
     {
       "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
       "status": 200,
       "accessible": true,
       "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
-      "checked_at": "2026-12-31T06:25:37.295Z"
+      "checked_at": "2026-12-31T09:28:14.026Z"
     },
     {
       "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
       "status": 200,
       "accessible": true,
       "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
-      "checked_at": "2026-12-31T06:25:37.238Z"
+      "checked_at": "2026-12-31T09:28:13.837Z"
     },
     {
       "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
       "status": 200,
       "accessible": true,
       "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
-      "checked_at": "2026-12-31T06:25:40.732Z"
+      "checked_at": "2026-12-31T09:28:16.329Z"
     }
   ]
 }

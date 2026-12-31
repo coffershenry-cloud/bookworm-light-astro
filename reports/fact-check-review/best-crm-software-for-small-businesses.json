@@ -6,7 +6,7 @@
     "slug": "best-crm-software-for-small-businesses",
     "source_file": "src/content/posts/best-crm-software-for-small-businesses.md"
   },
-  "generated_at": "2026-12-31T06:24:28.894Z",
+  "generated_at": "2026-12-31T09:26:54.565Z",
   "status": "pending_editorial_review",
   "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
   "totals": {
@@ -189,7 +189,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.hubspot.com/pricing/sales",
-            "checked_at": "2026-12-31T06:24:27.897Z"
+            "checked_at": "2026-12-31T09:26:53.771Z"
           }
         }
       ],
@@ -236,7 +236,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.zoho.com/en-us/crm/zohocrm-pricing.html",
-            "checked_at": "2026-12-31T06:24:27.689Z"
+            "checked_at": "2026-12-31T09:26:53.657Z"
           }
         }
       ],
@@ -288,7 +288,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.salesforce.com/crm/pricing/",
-            "checked_at": "2026-12-31T06:24:28.894Z"
+            "checked_at": "2026-12-31T09:26:54.413Z"
           }
         }
       ],
@@ -335,7 +335,7 @@
             "status": 403,
             "accessible": false,
             "final_url": "https://www.pipedrive.com/en/pricing",
-            "checked_at": "2026-12-31T06:24:27.816Z"
+            "checked_at": "2026-12-31T09:26:53.875Z"
           }
         }
       ],
@@ -382,7 +382,7 @@
             "status": 206,
             "accessible": true,
             "final_url": "https://www.freshworks.com/crm/pricing/",
-            "checked_at": "2026-12-31T06:24:27.882Z"
+            "checked_at": "2026-12-31T09:26:54.565Z"
           }
         }
       ],
@@ -554,7 +554,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.hubspot.com/pricing/sales",
-            "checked_at": "2026-12-31T06:24:27.897Z"
+            "checked_at": "2026-12-31T09:26:53.771Z"
           }
         },
         {
@@ -565,7 +565,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.zoho.com/en-us/crm/zohocrm-pricing.html",
-            "checked_at": "2026-12-31T06:24:27.689Z"
+            "checked_at": "2026-12-31T09:26:53.657Z"
           }
         },
         {
@@ -576,7 +576,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.salesforce.com/crm/pricing/",
-            "checked_at": "2026-12-31T06:24:28.894Z"
+            "checked_at": "2026-12-31T09:26:54.413Z"
           }
         },
         {
@@ -587,7 +587,7 @@
             "status": 403,
             "accessible": false,
             "final_url": "https://www.pipedrive.com/en/pricing",
-            "checked_at": "2026-12-31T06:24:27.816Z"
+            "checked_at": "2026-12-31T09:26:53.875Z"
           }
         },
         {
@@ -598,7 +598,7 @@
             "status": 206,
             "accessible": true,
             "final_url": "https://www.freshworks.com/crm/pricing/",
-            "checked_at": "2026-12-31T06:24:27.882Z"
+            "checked_at": "2026-12-31T09:26:54.565Z"
           }
         }
       ],
@@ -626,35 +626,35 @@
       "status": 200,
       "accessible": true,
       "final_url": "https://www.hubspot.com/pricing/sales",
-      "checked_at": "2026-12-31T06:24:27.897Z"
+      "checked_at": "2026-12-31T09:26:53.771Z"
     },
     {
       "url": "https://www.zoho.com/en-us/crm/zohocrm-pricing.html",
       "status": 200,
       "accessible": true,
       "final_url": "https://www.zoho.com/en-us/crm/zohocrm-pricing.html",
-      "checked_at": "2026-12-31T06:24:27.689Z"
+      "checked_at": "2026-12-31T09:26:53.657Z"
     },
     {
       "url": "https://www.salesforce.com/crm/pricing/",
       "status": 200,
       "accessible": true,
       "final_url": "https://www.salesforce.com/crm/pricing/",
-      "checked_at": "2026-12-31T06:24:28.894Z"
+      "checked_at": "2026-12-31T09:26:54.413Z"
     },
     {
       "url": "https://www.pipedrive.com/en/pricing",
       "status": 403,
       "accessible": false,
       "final_url": "https://www.pipedrive.com/en/pricing",
-      "checked_at": "2026-12-31T06:24:27.816Z"
+      "checked_at": "2026-12-31T09:26:53.875Z"
     },
     {
       "url": "https://www.freshworks.com/crm/pricing/",
       "status": 206,
       "accessible": true,
       "final_url": "https://www.freshworks.com/crm/pricing/",
-      "checked_at": "2026-12-31T06:24:27.882Z"
+      "checked_at": "2026-12-31T09:26:54.565Z"
     }
   ]
 }

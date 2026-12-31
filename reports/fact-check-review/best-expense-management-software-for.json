@@ -6,7 +6,7 @@
     "slug": "best-expense-management-software-for",
     "source_file": "src/content/posts/best-expense-management-software-for.md"
   },
-  "generated_at": "2026-12-31T06:24:33.542Z",
+  "generated_at": "2026-12-31T09:27:00.483Z",
   "status": "pending_editorial_review",
   "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
   "totals": {
@@ -229,7 +229,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.zoho.com/us/expense/pricing/",
-            "checked_at": "2026-12-31T06:24:33.532Z"
+            "checked_at": "2026-12-31T09:27:00.483Z"
           }
         }
       ],
@@ -361,7 +361,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.bill.com/product/pricing",
-            "checked_at": "2026-12-31T06:24:33.542Z"
+            "checked_at": "2026-12-31T09:27:00.420Z"
           }
         }
       ],
@@ -664,14 +664,14 @@
       "status": 200,
       "accessible": true,
       "final_url": "https://www.zoho.com/us/expense/pricing/",
-      "checked_at": "2026-12-31T06:24:33.532Z"
+      "checked_at": "2026-12-31T09:27:00.483Z"
     },
     {
       "url": "https://www.bill.com/product/pricing",
       "status": 200,
       "accessible": true,
       "final_url": "https://www.bill.com/product/pricing",
-      "checked_at": "2026-12-31T06:24:33.542Z"
+      "checked_at": "2026-12-31T09:27:00.420Z"
     }
   ]
 }

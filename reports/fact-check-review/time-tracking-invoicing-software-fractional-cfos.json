@@ -6,7 +6,7 @@
     "slug": "time-tracking-invoicing-software-fractional-cfos",
     "source_file": "src/content/posts/time-tracking-invoicing-software-fractional-cfos.md"
   },
-  "generated_at": "2026-12-31T06:25:43.003Z",
+  "generated_at": "2026-12-31T09:28:19.265Z",
   "status": "pending_editorial_review",
   "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
   "totals": {
@@ -29,7 +29,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.getharvest.com/pricing",
-            "checked_at": "2026-12-31T06:25:42.409Z"
+            "checked_at": "2026-12-31T09:28:18.848Z"
           }
         },
         {
@@ -40,7 +40,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://toggl.com/pricing",
-            "checked_at": "2026-12-31T06:25:42.495Z"
+            "checked_at": "2026-12-31T09:28:18.878Z"
           }
         },
         {
@@ -51,7 +51,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.getharvest.com/",
-            "checked_at": "2026-12-31T06:25:42.418Z"
+            "checked_at": "2026-12-31T09:28:18.846Z"
           }
         }
       ],
@@ -68,7 +68,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.getharvest.com/pricing",
-            "checked_at": "2026-12-31T06:25:42.409Z"
+            "checked_at": "2026-12-31T09:28:18.848Z"
           }
         },
         {
@@ -79,7 +79,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://toggl.com/pricing",
-            "checked_at": "2026-12-31T06:25:42.495Z"
+            "checked_at": "2026-12-31T09:28:18.878Z"
           }
         },
         {
@@ -90,7 +90,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.getharvest.com/",
-            "checked_at": "2026-12-31T06:25:42.418Z"
+            "checked_at": "2026-12-31T09:28:18.846Z"
           }
         }
       ],
@@ -107,7 +107,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.getharvest.com/pricing",
-            "checked_at": "2026-12-31T06:25:42.409Z"
+            "checked_at": "2026-12-31T09:28:18.848Z"
           }
         },
         {
@@ -118,7 +118,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://toggl.com/pricing",
-            "checked_at": "2026-12-31T06:25:42.495Z"
+            "checked_at": "2026-12-31T09:28:18.878Z"
           }
         },
         {
@@ -129,7 +129,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.getharvest.com/",
-            "checked_at": "2026-12-31T06:25:42.418Z"
+            "checked_at": "2026-12-31T09:28:18.846Z"
           }
         }
       ],
@@ -146,7 +146,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.getharvest.com/pricing",
-            "checked_at": "2026-12-31T06:25:42.409Z"
+            "checked_at": "2026-12-31T09:28:18.848Z"
           }
         },
         {
@@ -157,7 +157,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://toggl.com/pricing",
-            "checked_at": "2026-12-31T06:25:42.495Z"
+            "checked_at": "2026-12-31T09:28:18.878Z"
           }
         },
         {
@@ -168,7 +168,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://www.getharvest.com/",
-            "checked_at": "2026-12-31T06:25:42.418Z"
+            "checked_at": "2026-12-31T09:28:18.846Z"
           }
         }
       ],
@@ -185,7 +185,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://toggl.com/",
-            "checked_at": "2026-12-31T06:25:43.003Z"
+            "checked_at": "2026-12-31T09:28:19.265Z"
           }
         }
       ],
@@ -258,28 +258,28 @@
       "status": 200,
       "accessible": true,
       "final_url": "https://www.getharvest.com/pricing",
-      "checked_at": "2026-12-31T06:25:42.409Z"
+      "checked_at": "2026-12-31T09:28:18.848Z"
     },
     {
       "url": "https://toggl.com/pricing",
       "status": 200,
       "accessible": true,
       "final_url": "https://toggl.com/pricing",
-      "checked_at": "2026-12-31T06:25:42.495Z"
+      "checked_at": "2026-12-31T09:28:18.878Z"
     },
     {
       "url": "https://www.getharvest.com/",
       "status": 200,
       "accessible": true,
       "final_url": "https://www.getharvest.com/",
-      "checked_at": "2026-12-31T06:25:42.418Z"
+      "checked_at": "2026-12-31T09:28:18.846Z"
     },
     {
       "url": "https://toggl.com/track/",
       "status": 200,
       "accessible": true,
       "final_url": "https://toggl.com/",
-      "checked_at": "2026-12-31T06:25:43.003Z"
+      "checked_at": "2026-12-31T09:28:19.265Z"
     }
   ]
 }

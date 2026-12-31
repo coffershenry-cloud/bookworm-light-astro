@@ -6,7 +6,7 @@
     "slug": "how-accurate-are-ai-content-detectors",
     "source_file": "src/content/posts/how-accurate-are-ai-content-detectors.md"
   },
-  "generated_at": "2026-12-31T06:25:25.963Z",
+  "generated_at": "2026-12-31T09:27:54.269Z",
   "status": "pending_editorial_review",
   "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
   "totals": {
@@ -89,7 +89,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0191491X26001082",
-            "checked_at": "2026-12-31T06:25:25.405Z"
+            "checked_at": "2026-12-31T09:27:53.906Z"
           }
         }
       ],
@@ -120,8 +120,8 @@
             "url": "https://link.springer.com/article/10.1007/s40979-026-00213-1",
             "status": 200,
             "accessible": true,
-            "final_url": "https://idp.springer.com/transit?redirect_uri=https%3A%2F%2Flink.springer.com%2Farticle%2F10.1007%2Fs40979-026-00213-1&code=cbcc3219-f2c2-4bba-9c09-ad13dcad42e6",
-            "checked_at": "2026-12-31T06:25:25.524Z"
+            "final_url": "https://idp.springer.com/transit?redirect_uri=https%3A%2F%2Flink.springer.com%2Farticle%2F10.1007%2Fs40979-026-00213-1&code=34737287-17ea-4634-b5b8-bf5dc42d6300",
+            "checked_at": "2026-12-31T09:27:53.990Z"
           }
         }
       ],
@@ -158,7 +158,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S1877050926033612",
-            "checked_at": "2026-12-31T06:25:25.404Z"
+            "checked_at": "2026-12-31T09:27:53.895Z"
           }
         }
       ],
@@ -185,7 +185,7 @@
             "status": 200,
             "accessible": true,
             "final_url": "https://deepmind.google/blog/watermarking-ai-generated-text-and-video-with-synthid/",
-            "checked_at": "2026-12-31T06:25:25.050Z"
+            "checked_at": "2026-12-31T09:27:53.655Z"
           }
         }
       ],
@@ -252,7 +252,7 @@
             "status": 401,
             "accessible": false,
             "final_url": "https://www.semrush.com/knowledge-base/en/articles/18179845-content",
-            "checked_at": "2026-12-31T06:25:25.963Z"
+            "checked_at": "2026-12-31T09:27:54.269Z"
           }
         }
       ],
@@ -323,8 +323,8 @@
             "url": "https://semrush.sjv.io/c/6154593/995972/13053",
             "status": 200,
             "accessible": true,
-            "final_url": "https://www.semrush.com/?irclickid=SA1UTA0juxyeU7Iz1-ReM0pLUkrTc21ggyrqS00&utm_source=affiliate&utm_Medium=impact&utm_campaign=6154593&utm_terms=&utm_content=&irgwc=1&afsrc=1&utm_medium=impact&utm_term=&ir_partnerid=6154593&ir_adid=995972&ir_campaignid=13053",
-            "checked_at": "2026-12-31T06:25:25.803Z"
+            "final_url": "https://www.semrush.com/?irclickid=ym-SY70j4xyeRepR1Q1LGyGZUkrTcNxv321Swk0&utm_source=affiliate&utm_Medium=impact&utm_campaign=6154593&utm_terms=&utm_content=&irgwc=1&afsrc=1&utm_medium=impact&utm_term=&ir_partnerid=6154593&ir_adid=995972&ir_campaignid=13053",
+            "checked_at": "2026-12-31T09:27:54.043Z"
           }
         }
       ],
@@ -342,42 +342,42 @@
       "status": 200,
       "accessible": true,
       "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0191491X26001082",
-      "checked_at": "2026-12-31T06:25:25.405Z"
+      "checked_at": "2026-12-31T09:27:53.906Z"
     },
     {
       "url": "https://link.springer.com/article/10.1007/s40979-026-00213-1",
       "status": 200,
       "accessible": true,
-      "final_url": "https://idp.springer.com/transit?redirect_uri=https%3A%2F%2Flink.springer.com%2Farticle%2F10.1007%2Fs40979-026-00213-1&code=cbcc3219-f2c2-4bba-9c09-ad13dcad42e6",
-      "checked_at": "2026-12-31T06:25:25.524Z"
+      "final_url": "https://idp.springer.com/transit?redirect_uri=https%3A%2F%2Flink.springer.com%2Farticle%2F10.1007%2Fs40979-026-00213-1&code=34737287-17ea-4634-b5b8-bf5dc42d6300",
+      "checked_at": "2026-12-31T09:27:53.990Z"
     },
     {
       "url": "https://doi.org/10.1016/j.procs.2026.09.208",
       "status": 200,
       "accessible": true,
       "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S1877050926033612",
-      "checked_at": "2026-12-31T06:25:25.404Z"
+      "checked_at": "2026-12-31T09:27:53.895Z"
     },
     {
       "url": "https://deepmind.google/blog/watermarking-ai-generated-text-and-video-with-synthid/",
       "status": 200,
       "accessible": true,
       "final_url": "https://deepmind.google/blog/watermarking-ai-generated-text-and-video-with-synthid/",
-      "checked_at": "2026-12-31T06:25:25.050Z"
+      "checked_at": "2026-12-31T09:27:53.655Z"
     },
     {
       "url": "http://semrush.sjv.io/QY9LmA",
       "status": 401,
       "accessible": false,
       "final_url": "https://www.semrush.com/knowledge-base/en/articles/18179845-content",
-      "checked_at": "2026-12-31T06:25:25.963Z"
+      "checked_at": "2026-12-31T09:27:54.269Z"
     },
     {
       "url": "https://semrush.sjv.io/c/6154593/995972/13053",
       "status": 200,
       "accessible": true,
-      "final_url": "https://www.semrush.com/?irclickid=SA1UTA0juxyeU7Iz1-ReM0pLUkrTc21ggyrqS00&utm_source=affiliate&utm_Medium=impact&utm_campaign=6154593&utm_terms=&utm_content=&irgwc=1&afsrc=1&utm_medium=impact&utm_term=&ir_partnerid=6154593&ir_adid=995972&ir_campaignid=13053",
-      "checked_at": "2026-12-31T06:25:25.803Z"
+      "final_url": "https://www.semrush.com/?irclickid=ym-SY70j4xyeRepR1Q1LGyGZUkrTcNxv321Swk0&utm_source=affiliate&utm_Medium=impact&utm_campaign=6154593&utm_terms=&utm_content=&irgwc=1&afsrc=1&utm_medium=impact&utm_term=&ir_partnerid=6154593&ir_adid=995972&ir_campaignid=13053",
+      "checked_at": "2026-12-31T09:27:54.043Z"
     }
   ]
 }
