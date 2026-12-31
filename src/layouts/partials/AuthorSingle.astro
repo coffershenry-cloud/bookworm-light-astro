@@ -14,6 +14,7 @@ const {
   role,
   categories = [],
   description,
+  forums = [],
 } = author.data;
 
 const { Content } = await render(author);
@@ -75,6 +76,29 @@ const { Content } = await render(author);
                     <span class="rounded-full bg-light px-4 py-2 text-sm font-medium text-dark">
                       {category}
                     </span>
+                  ))}
+                </div>
+              </div>
+            )
+          }
+
+          {
+            forums.length > 0 && (
+              <div class="mb-5">
+                <p class="mb-2 text-sm font-semibold text-dark">
+                  Forum links
+                </p>
+
+                <div class="flex flex-wrap gap-3">
+                  {forums.map((forum: { label: string; url: string }) => (
+                    <a
+                      href={forum.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="text-sm font-medium text-primary underline underline-offset-4 hover:opacity-75"
+                    >
+                      {forum.label}
+                    </a>
                   ))}
                 </div>
               </div>
