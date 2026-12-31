@@ -52,9 +52,7 @@ const factChecker = fact_checker
 const factCheckerName =
   factChecker?.data.title ?? "InkGlobe Editorial Team";
 
-const factCheckerUrl = factChecker
-  ? `/authors/${slugify(factChecker.id)}/`
-  : "/editorial-team/";
+const factCheckerUrl = "/editorial-team/";
 
 const primaryAuthor = displayAuthors[0];
 
@@ -63,8 +61,6 @@ const articleUrl = new URL(
   "https://www.inkglobe.com",
 ).toString();
 
-const reportChecks = fact_check?.checks ?? [];
-const hasFactCheckReport = reportChecks.length > 0;
 const factCheckUrl = `/fact-check/${postSlug}/`;
 
 const articleStructuredData = {
@@ -92,7 +88,7 @@ const articleStructuredData = {
       }
     : {}),
   reviewedBy: {
-    "@type": factChecker ? "Person" : "Organization",
+    "@type": "Organization",
     name: factCheckerName,
     url: new URL(factCheckerUrl, "https://www.inkglobe.com").toString(),
   },
@@ -167,7 +163,7 @@ const articleStructuredData = {
             {categories.map((category: string, i: number) => (
               <span>
                 <a
-                  href={`/categories/${slugify(category)}}
+                  href={`/categories/${slugify(category)}`}
                   class="font-medium hover:text-primary"
                 >
                   {humanize(category)}
@@ -179,7 +175,7 @@ const articleStructuredData = {
         </ul>
 
         <FactCheckBadge
-          reportUrl={hasFactCheckReport ? factCheckUrl : "/editorial-policy/"}
+          reportUrl={factCheckUrl}
           editorialTeamUrl={factCheckerUrl}
         />
       </header>
@@ -208,7 +204,7 @@ const articleStructuredData = {
             {tags.map((tag: string) => (
               <li>
                 <a
-                  href={`/tags/${slugify(tag)}}
+                  href={`/tags/${slugify(tag)}`}
                   class="block rounded-lg bg-light px-4 py-2 text-sm font-semibold text-dark transition duration-300 hover:text-primary"
                 >
                   #{humanize(tag)}
