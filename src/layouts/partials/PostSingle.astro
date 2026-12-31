@@ -1,4 +1,5 @@
 
+
 ---
 import Share from "@/components/Share.astro";
 import SimilarPosts from "@/components/SimilarPosts.astro";
@@ -25,7 +26,6 @@ const {
   image,
   date,
   updated_date,
-  fact_checker,
   tags = [],
   fact_check,
 } = post.data;
@@ -43,18 +43,11 @@ const displayAuthors = allAuthors.filter((author) =>
     .includes(slugify(author.data.title)),
 );
 
-const factChecker = fact_checker
-  ? allAuthors.find(
-      (author) => slugify(author.data.title) === slugify(fact_checker),
-    )
-  : undefined;
-
-const factCheckerName =
-  factChecker?.data.title ?? "InkGlobe Editorial Team";
-
-const factCheckerUrl = "/editorial-team/";
-
 const primaryAuthor = displayAuthors[0];
+
+const hasFactCheckReport =
+  Array.isArray(fact_check?.checks) &&
+  fact_check.checks.length > 0;
 
 const articleUrl = new URL(
   `/blog/${postSlug}/`,
@@ -87,11 +80,15 @@ const articleStructuredData = {
         })),
       }
     : {}),
-  reviewedBy: {
-    "@type": "Organization",
-    name: factCheckerName,
-    url: new URL(factCheckerUrl, "https://www.inkglobe.com").toString(),
-  },
+  ...(hasFactCheckReport
+    ? {
+        reviewedBy: {
+          "@type": "Organization",
+          name: "InkGlobe Editorial Team",
+          url: "https://www.inkglobe.com/editorial-team/",
+        },
+      }
+    : {}),
   mainEntityOfPage: articleUrl,
   publisher: {
     "@type": "Organization",
@@ -135,8 +132,8 @@ const articleStructuredData = {
                   <span>{author.data.title}</span>
                 </a>
               </li>
-            ))
-          }
+            )
+          )}
 
           {
             date && (
@@ -174,10 +171,12 @@ const articleStructuredData = {
           </li>
         </ul>
 
-        <FactCheckBadge
-          reportUrl={factCheckUrl}
-          editorialTeamUrl={factCheckerUrl}
-        />
+        {hasFactCheckReport && (
+          <FactCheckBadge
+            reportUrl={factCheckUrl}
+            editorialTeamUrl="/editorial-team/"
+          />
+        )}
       </header>
 
       {image && (
