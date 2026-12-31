@@ -39,6 +39,10 @@ const authorsCollection = defineCollection({
     description: z.string().optional(),
     role: z.string().optional(),
     categories: z.array(z.string()).optional(),
+    forums: z.array(z.object({
+      label: z.string(),
+      url: z.url(),
+    })).optional(),
     social: z.object({
       facebook: z.url().optional(),
       x: z.url().optional(),
