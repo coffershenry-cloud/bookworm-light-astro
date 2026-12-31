@@ -2,6 +2,22 @@ import { glob } from "astro/loaders";
 import { defineCollection } from "astro:content";
 import { z } from "astro/zod";
 
+const factCheckReferenceSchema = z.object({
+  label: z.string(),
+  url: z.string().url(),
+  context: z.string().optional(),
+});
+
+const factCheckItemSchema = z.object({
+  title: z.string(),
+  detail: z.string(),
+  references: z.array(factCheckReferenceSchema).default([]),
+});
+
+const factCheckSchema = z.object({
+  checks: z.array(factCheckItemSchema).default([]),
+});
+
 const aboutCollection = defineCollection({
   loader: glob({ pattern: "**/-*.{md,mdx}", base: "src/content/about" }),
   schema: z.object({
@@ -84,6 +100,7 @@ const postsCollection = defineCollection({
     tags: z.array(z.string()).default([]),
     draft: z.boolean().optional(),
     fact_checker: z.string().optional(),
+    fact_check: factCheckSchema.optional(),
   }),
 });
 
