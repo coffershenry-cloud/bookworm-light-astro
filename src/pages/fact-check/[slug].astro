@@ -1,0 +1,488 @@
+---
+import Base from "@/layouts/Base.astro";
+import { getSinglePage } from "@/lib/contentParser.astro";
+import { getPostSeo, getPostSlug } from "@/lib/postQuality";
+
+export async function getStaticPaths() {
+  const posts = await getSinglePage("posts");
+
+  return posts
+    .filter(
+      (post) =>
+        post.data.fact_check?.checks &&
+        post.data.fact_check.checks.length > 0,
+    )
+    .map((post) => ({
+      params: {
+        slug: getPostSlug(post),
+      },
+      props: { post },
+    }));
+}
+
+const { post } = Astro.props;
+const seo = getPostSeo(post);
+const checks = post.data.fact_check?.checks ?? [];
+const articleUrl = `https://www.inkglobe.com/blog/${getPostSlug(post)}/`;
+const canonical = `https://www.inkglobe.com/fact-check/${getPostSlug(post)}/`;
+---
+
+<Base
+  title={`Fact-check report: ${seo.title}`}
+  meta_title={`Fact-check Report | ${seo.title} | InkGlobe`}
+  description={`See the article-specific factual checks and supporting references for ${seo.title}, reviewed through InkGlobe's editorial process.`}
+  canonical={canonical}
+>
+  <main class="fact-report">
+    <div class="fact-report-container">
+      <nav class="fact-report-breadcrumb" aria-label="Breadcrumb">
+        <a href="/">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="/editorial-team/">Editorial Team</a>
+        <span aria-hidden="true">/</span>
+        <span>Fact-check report</span>
+      </nav>
+
+      <header class="fact-report-header">
+        <p class="fact-report-eyebrow">INKGLOBE EDITORIAL VERIFICATION</p>
+        <h1>Fact-check report</h1>
+        <p class="fact-report-intro">
+          This report outlines the key factual points checked in the
+          following article during InkGlobe's editorial review.
+        </p>
+
+        <div class="fact-report-article">
+          <span class="article-label">Article reviewed</span>
+          <a href={articleUrl}>{seo.title}</a>
+        </div>
+      </header>
+
+      <section class="fact-report-content" aria-labelledby="checks-heading">
+        <div class="fact-report-section-heading">
+          <div>
+            <p class="fact-report-eyebrow">EDITORIAL REVIEW</p>
+            <h2 id="checks-heading">What we checked</h2>
+          </div>
+          <span class="check-count">
+            {checks.length} {checks.length === 1 ? "check" : "checks"}
+          </span>
+        </div>
+
+        <div class="fact-check-list">
+          {checks.map((check, index) => (
+            <article class="fact-check-item">
+              <div class="check-mark" aria-hidden="true">
+                <svg viewBox="0 0 20 20" width="20" height="20">
+                  <path
+                    d="m4.5 10.2 3.5 3.5 7.5-7.5"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+              </div>
+
+              <div class="check-copy">
+                <h3>{check.title}</h3>
+                <p>{check.detail}</p>
+
+                {check.references.length > 0 && (
+                  <div class="check-references">
+                    <p class="references-heading">Supporting references</p>
+                    <ul>
+                      {check.references.map((reference) => (
+                        <li>
+                          <a
+                            href={reference.url}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                          >
+                            {reference.label}
+                            <span aria-hidden="true">↗</span>
+                          </a>
+                          {reference.context && (
+                            <p>{reference.context}</p>
+                          )}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section class="editorial-lead">
+        <div class="editorial-lead-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="23" height="23">
+            <path
+              d="M12 3 4.5 6v5.5c0 4.5 3.1 7.7 7.5 9.5 4.4-1.8 7.5-5 7.5-9.5V6L12 3Z"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linejoin="round"
+            />
+            <path
+              d="m8.5 12 2.3 2.3 4.8-4.8"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </div>
+
+        <div>
+          <p class="lead-label">EDITORIAL OVERSIGHT</p>
+          <h2>Editorial Lead: Anthony Davidson</h2>
+          <p>
+            InkGlobe's editorial leadership oversees the publication's
+            fact-checking standards across Finance, Insurance and Software.
+          </p>
+          <a href="/editorial-team/">Meet the Editorial Team</a>
+        </div>
+      </section>
+
+      <footer class="fact-report-footer">
+        <a href={articleUrl} class="return-link">
+          <span aria-hidden="true">←</span>
+          Return to the article
+        </a>
+        <a href="/editorial-policy/">Read our Editorial Policy</a>
+      </footer>
+    </div>
+  </main>
+</Base>
+
+<style>
+  .fact-report {
+    padding: 35px 20px 90px;
+    background: #fff;
+  }
+
+  .fact-report-container {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .fact-report-breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 45px;
+    color: #8993a1;
+    font-size: 12px;
+  }
+
+  .fact-report-breadcrumb a {
+    color: #647184;
+    text-decoration: none;
+  }
+
+  .fact-report-breadcrumb a:hover {
+    color: #1672ce;
+  }
+
+  .fact-report-header {
+    padding-bottom: 38px;
+    border-bottom: 1px solid #e8ece8;
+  }
+
+  .fact-report-eyebrow {
+    margin: 0 0 12px;
+    color: #668b36;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.13em;
+  }
+
+  .fact-report-header h1 {
+    margin: 0;
+    color: #172033;
+    font-size: clamp(35px, 5vw, 49px);
+    font-weight: 800;
+    letter-spacing: -0.045em;
+    line-height: 1.12;
+  }
+
+  .fact-report-intro {
+    max-width: 680px;
+    margin: 17px 0 0;
+    color: #5d6878;
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  .fact-report-article {
+    display: grid;
+    gap: 7px;
+    margin-top: 28px;
+    padding-left: 15px;
+    border-left: 3px solid #16834a;
+  }
+
+  .article-label {
+    color: #7b8492;
+    font-size: 11px;
+    font-weight: 750;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .fact-report-article a {
+    color: #1769aa;
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.5;
+    text-decoration: none;
+  }
+
+  .fact-report-article a:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  .fact-report-content {
+    padding: 42px 0 36px;
+  }
+
+  .fact-report-section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 27px;
+  }
+
+  .fact-report-section-heading h2 {
+    margin: 0;
+    color: #172033;
+    font-size: clamp(25px, 3vw, 32px);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+  }
+
+  .check-count {
+    flex: 0 0 auto;
+    margin-bottom: 4px;
+    color: #6d7888;
+    font-size: 12px;
+    font-weight: 650;
+  }
+
+  .fact-check-list {
+    border-top: 1px solid #e8ece8;
+  }
+
+  .fact-check-item {
+    display: grid;
+    grid-template-columns: 27px minmax(0, 1fr);
+    gap: 15px;
+    padding: 24px 0;
+    border-bottom: 1px solid #e8ece8;
+  }
+
+  .check-mark {
+    display: grid;
+    width: 25px;
+    height: 25px;
+    place-items: center;
+    margin-top: 1px;
+    border-radius: 50%;
+    background: #eaf3ff;
+    color: #1672ce;
+  }
+
+  .check-copy h3 {
+    margin: 0 0 8px;
+    color: #172033;
+    font-size: 17px;
+    font-weight: 750;
+    line-height: 1.45;
+  }
+
+  .check-copy > p {
+    margin: 0;
+    color: #566273;
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .check-references {
+    margin-top: 18px;
+  }
+
+  .references-heading {
+    margin: 0 0 9px;
+    color: #7b8492;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+  }
+
+  .check-references ul {
+    display: grid;
+    gap: 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .check-references li {
+    display: grid;
+    gap: 3px;
+  }
+
+  .check-references a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    width: fit-content;
+    color: #1769aa;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .check-references a:hover {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+
+  .check-references li > p {
+    margin: 0;
+    color: #778191;
+    font-size: 12px;
+    line-height: 1.6;
+  }
+
+  .editorial-lead {
+    display: grid;
+    grid-template-columns: 42px minmax(0, 1fr);
+    gap: 16px;
+    margin-top: 12px;
+    padding: 25px 0;
+    border-top: 1px solid #e8ece8;
+    border-bottom: 1px solid #e8ece8;
+  }
+
+  .editorial-lead-mark {
+    display: grid;
+    width: 42px;
+    height: 42px;
+    place-items: center;
+    border-radius: 50%;
+    background: #eff4e9;
+    color: #668b36;
+  }
+
+  .lead-label {
+    margin: 0 0 6px;
+    color: #668b36;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.11em;
+  }
+
+  .editorial-lead h2 {
+    margin: 0;
+    color: #172033;
+    font-size: 17px;
+    font-weight: 750;
+  }
+
+  .editorial-lead > div > p:not(.lead-label) {
+    max-width: 680px;
+    margin: 8px 0 10px;
+    color: #647083;
+    font-size: 13px;
+    line-height: 1.7;
+  }
+
+  .editorial-lead a,
+  .fact-report-footer a {
+    color: #1769aa;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .editorial-lead a:hover,
+  .fact-report-footer a:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  .fact-report-footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 15px;
+    padding-top: 24px;
+  }
+
+  .return-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  @media (max-width: 600px) {
+    .fact-report {
+      padding: 25px 18px 65px;
+    }
+
+    .fact-report-breadcrumb {
+      margin-bottom: 34px;
+    }
+
+    .fact-report-header {
+      padding-bottom: 30px;
+    }
+
+    .fact-report-intro {
+      font-size: 14px;
+    }
+
+    .fact-report-content {
+      padding-top: 34px;
+    }
+
+    .fact-check-item {
+      grid-template-columns: 24px minmax(0, 1fr);
+      gap: 11px;
+      padding: 21px 0;
+    }
+
+    .check-mark {
+      width: 23px;
+      height: 23px;
+    }
+
+    .check-copy h3 {
+      font-size: 16px;
+    }
+
+    .check-copy > p {
+      font-size: 13px;
+    }
+
+    .editorial-lead {
+      grid-template-columns: 35px minmax(0, 1fr);
+      gap: 12px;
+    }
+
+    .editorial-lead-mark {
+      width: 35px;
+      height: 35px;
+    }
+  }
+</style>
