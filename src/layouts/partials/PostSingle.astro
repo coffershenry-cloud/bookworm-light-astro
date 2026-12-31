@@ -27,7 +27,6 @@ const {
   date,
   updated_date,
   tags = [],
-  fact_check,
 } = post.data;
 
 const seo = getPostSeo(post);
@@ -44,10 +43,6 @@ const displayAuthors = allAuthors.filter((author) =>
 );
 
 const primaryAuthor = displayAuthors[0];
-
-const hasFactCheckReport =
-  Array.isArray(fact_check?.checks) &&
-  fact_check.checks.length > 0;
 
 const articleUrl = new URL(
   `/blog/${postSlug}/`,
@@ -80,15 +75,11 @@ const articleStructuredData = {
         })),
       }
     : {}),
-  ...(hasFactCheckReport
-    ? {
-        reviewedBy: {
-          "@type": "Organization",
-          name: "InkGlobe Editorial Team",
-          url: "https://www.inkglobe.com/editorial-team/",
-        },
-      }
-    : {}),
+  reviewedBy: {
+    "@type": "Organization",
+    name: "InkGlobe Editorial Team",
+    url: "https://www.inkglobe.com/editorial-team/",
+  },
   mainEntityOfPage: articleUrl,
   publisher: {
     "@type": "Organization",
@@ -132,8 +123,8 @@ const articleStructuredData = {
                   <span>{author.data.title}</span>
                 </a>
               </li>
-            )
-          )}
+            ))
+          }
 
           {
             date && (
@@ -171,12 +162,10 @@ const articleStructuredData = {
           </li>
         </ul>
 
-        {hasFactCheckReport && (
-          <FactCheckBadge
-            reportUrl={factCheckUrl}
-            editorialTeamUrl="/editorial-team/"
-          />
-        )}
+        <FactCheckBadge
+          reportUrl={factCheckUrl}
+          editorialTeamUrl="/editorial-team/"
+        />
       </header>
 
       {image && (
