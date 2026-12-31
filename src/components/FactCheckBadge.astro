@@ -1,20 +1,18 @@
-
 ---
 interface Props {
-  reviewerName?: string;
-  reviewerRole?: string;
-  reviewerUrl?: string;
+  reportUrl: string;
+  editorialTeamUrl?: string;
 }
 
 const {
-  reviewerName = "InkGlobe Editorial Team",
-  reviewerUrl = "/editorial-team/",
+  reportUrl,
+  editorialTeamUrl = "/editorial-team/",
 } = Astro.props;
 ---
 
 <div
   class="fact-check-badge"
-  aria-label={`Fact-checked by ${reviewerName}`}
+  aria-label="Fact-checked by the InkGlobe Editorial Team"
 >
   <svg
     class="fact-check-icon"
@@ -38,8 +36,15 @@ const {
   </svg>
 
   <span class="fact-check-label">
-    <span>Fact-checked by</span>{" "}
-    <a href={reviewerUrl}>{reviewerName}</a>
+    <a class="fact-check-report-link" href={reportUrl}>
+      Fact-checked
+    </a>
+
+    <span class="fact-check-divider" aria-hidden="true">|</span>
+
+    <a class="fact-check-team-link" href={editorialTeamUrl}>
+      Editorial Team
+    </a>
   </span>
 </div>
 
@@ -47,6 +52,7 @@ const {
   .fact-check-badge {
     display: inline-flex;
     align-items: center;
+    justify-content: center;
     gap: 8px;
     max-width: 100%;
     margin: 12px auto 0;
@@ -66,8 +72,8 @@ const {
     display: inline-flex;
     flex-wrap: wrap;
     align-items: baseline;
-    gap: 4px;
-    font-weight: 500;
+    gap: 7px;
+    font-weight: 600;
   }
 
   .fact-check-label a {
@@ -82,9 +88,18 @@ const {
     text-decoration: underline;
   }
 
+  .fact-check-divider {
+    color: #8993a1;
+    font-weight: 400;
+  }
+
   @media (max-width: 480px) {
     .fact-check-badge {
       font-size: 13px;
+    }
+
+    .fact-check-label {
+      gap: 6px;
     }
   }
 </style>
