@@ -3,17 +3,18 @@
 title: Anthony Davidson
 meta_title: Anthony Davidson | InkGlobe
 image: /images/anthony-davidson.jpeg
-description: Anthony Davidson is InkGlobe's Senior Editorial Lead and Finance Editor, overseeing editorial quality across the publication and leading its Finance coverage.
+description: Anthony Davidson is InkGlobe's Senior Editorial Lead and Finance Editor. His background combines freelance writing, business experience and retail.
 role: Senior Editorial Lead & Finance Editor
 categories:
   - Finance
   - Insurance
   - Software
+forums:
+  - label: Forum link
+    url: https://www.reddit.com/r/smallbusinessUS/s/oBgAaBTsNQ
 social: {}
 ---
 
-I've spent much of my working life around writing, editing and digital publishing. I've worked with online news and publishing platforms, taken on freelance writing projects and developed a strong interest in how good content informs people and helps businesses.
+I've worked as a freelance writer for much of my life, alongside my experience as a business person in the retail trade. My time in business has given me a practical understanding of the decisions involved in serving customers, managing costs and keeping an operation running.
 
-I'm also a businessman, with experience in the paint retail trade. Being involved in business gives me a perspective that goes beyond writing about commercial issues. I understand that behind every business decision there are people, costs, risks and responsibilities.
-
-At InkGlobe, I oversee the editorial direction across Finance, Insurance and Software. I also lead the Finance desk and write the publication's Finance articles, helping small-business owners understand the financial decisions that affect their operations.
+At InkGlobe, I lead the editorial team and oversee the publication's work across Finance, Insurance and Software. I also write and edit Finance coverage, with a focus on giving small-business owners useful information they can apply to their own decisions.
