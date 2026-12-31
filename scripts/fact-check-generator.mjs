@@ -1,734 +1,364 @@
+
 import fs from "node:fs";
 import path from "node:path";
 import crypto from "node:crypto";
-import matter from "gray-matter";
 
 const ROOT = process.cwd();
 const POSTS_DIR = path.join(ROOT, "src/content/posts");
-const INDEX_FILE = path.join(ROOT, "src/data/fact-check-index.json");
-const REPORT_DIR = path.join(ROOT, "reports");
+const OUTPUT_DIR = path.join(ROOT, "reports/fact-check-review");
+const SUMMARY_FILE = path.join(OUTPUT_DIR, "summary.json");
 
-const OPENAI_API_KEY = process.env.OPENAI_API_KEY;
-const OPENAI_MODEL = process.env.OPENAI_MODEL || "gpt-6.3-astra";
+const MAX_LINKS_PER_ARTICLE = 60;
+const REQUEST_TIMEOUT = 12000;
+const CONCURRENCY = 5;
 
-const API_URL = "https://api.openai.com/v1/responses";
-const GENERATOR_VERSION = "1.0.0";
-const MAX_TOOL_CALLS = 8;
-const MAX_CONTENT_CHARS = 42000;
-const CONCURRENCY = 2;
-
-if (!OPENAI_API_KEY) {
-  throw new Error("The OPENAI_API_KEY environment variable is required.");
-}
-
-const REPORT_SCHEMA = {
-  type: "object",
-  additionalProperties: false,
-  properties: {
-    checks: {
-      type: "array",
-      minItems: 1,
-      maxItems: 10,
-      items: {
-        type: "object",
-        additionalProperties: false,
-        properties: {
-          title: {
-            type: "string",
-          },
-          detail: {
-            type: "string",
-          },
-          references: {
-            type: "array",
-            minItems: 1,
-            maxItems: 5,
-            items: {
-              type: "object",
-              additionalProperties: false,
-              properties: {
-                label: {
-                  type: "string",
-                },
-                url: {
-                  type: "string",
-                },
-                context: {
-                  type: "string",
-                },
-              },
-              required: ["label", "url", "context"],
-            },
-          },
-        },
-        required: ["title", "detail", "references"],
-      },
-    },
-  },
-  required: ["checks"],
-};
-
-const DEVELOPER_INSTRUCTIONS = `
-You are the fact-checking research engine for InkGlobe, a publication
-covering Finance, Insurance and Software for small businesses.
-
-Your task is to examine one complete article and prepare its
-article-specific fact-check report.
-
-RESEARCH REQUIREMENTS
-
-1. Read the article carefully and identify its material factual claims.
-2. Examine the article's existing external and internal links first.
-3. Use web search to verify the important claims against the actual
-   source material.
-4. Prefer primary sources:
-   - Government agencies and regulators for laws, regulations and
-     official requirements.
-   - Official product documentation and vendor pricing pages for
-     product features, plans and prices.
-   - Original research and recognised institutions for statistics.
-   - Official company documentation for company-specific claims.
-5. Open and assess the sources. A search-result title alone is not
-   sufficient evidence.
-6. Verify numbers, dates, pricing, eligibility conditions, product
-   features and regulatory statements carefully.
-7. Check pricing against the actual billing period and plan conditions.
-   Do not turn an estimate into a confirmed price.
-8. Where a claim is outdated, ambiguous, unsupported or contradicted,
-   leave it out of the report.
-9. Do not invent a source, quotation, statistic, product feature,
-   regulatory requirement or URL.
-10. Every report item must have at least one genuine supporting source.
-11. Use the exact source URL returned by web search or supplied in the
-    article's existing source links.
-12. Do not cite the article itself as evidence for its own claims.
-13. Do not create generic checks such as "the article is accurate",
-    "the content is well researched" or "the information is reliable".
-14. Do not include opinions, recommendations or subjective rankings
-    as factual checks.
-15. Select only the most useful factual points for the reader.
-    Usually produce 3 to 8 checks. Produce fewer when the article
-    contains fewer independently verifiable factual claims.
-
-REPORT WRITING
-
-Each title should identify the factual subject being checked.
-
-Each detail should explain the specific point verified in clear,
-concise language. Include relevant conditions or qualifications
-where they materially affect the claim.
-
-Each reference must identify the actual source and explain what
-that source supports.
-
-The article's subject determines the checks. For example:
-- A software comparison may need product features, pricing and
-  integration checks.
-- An insurance article may need policy terms, coverage conditions
-  and regulatory checks.
-- A finance article may need fees, eligibility rules and official
-  financial product terms.
-- A practical business guide may need only the factual or regulatory
-  statements that appear in that particular guide.
-
-Never add checks for subjects the article does not discuss.
-
-Return only the JSON object required by the supplied schema.
-`;
+const FACTUAL_SIGNALS =
+  /\b(\d+(?:[,.]\d+)?%?|\$[\d,.]+|£[\d,.]+|€[\d,.]+|according to|reported|requires|required|regulation|law|licensed|founded|established|costs?|pricing|fees?|interest rate|coverage|eligible|eligibility|integrates? with|supports?|offers?|includes?|available in|years?|months?|states?|countries|customers|users|employees|revenue|statistics|survey|study|research)\b/i;
 
 function walk(directory) {
   if (!fs.existsSync(directory)) {
     throw new Error(`Article directory not found: ${directory}`);
   }
 
-  return fs.readdirSync(directory, { withFileTypes: true })
-    .flatMap((entry) => {
-      const fullPath = path.join(directory, entry.name);
+  return fs.readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
+    const fullPath = path.join(directory, entry.name);
 
-      if (entry.isDirectory()) {
-        return walk(fullPath);
-      }
+    if (entry.isDirectory()) return walk(fullPath);
 
-      if (
-        entry.isFile() &&
-        /\.(md|mdx)$/i.test(entry.name) &&
-        !entry.name.startsWith("-")
-      ) {
-        return [fullPath];
-      }
+    if (
+      entry.isFile() &&
+      /\.(md|mdx)$/i.test(entry.name) &&
+      !entry.name.startsWith("-")
+    ) {
+      return [fullPath];
+    }
 
-      return [];
-    });
+    return [];
+  });
+}
+
+function parseArticle(raw, file) {
+  const match = raw.match(/^---\s*\r?\n([\s\S]*?)\r?\n---\s*\r?\n?([\s\S]*)$/);
+
+  if (!match) {
+    throw new Error("Article has no valid YAML frontmatter.");
+  }
+
+  const frontmatter = match[1];
+  const body = match[2];
+
+  const titleMatch = frontmatter.match(/^title:\s*(.+)$/m);
+  const title = titleMatch
+    ? titleMatch[1].trim().replace(/^["']|["']$/g, "")
+    : path.basename(file).replace(/\.(md|mdx)$/i, "");
+
+  const draft = /^draft:\s*true\s*$/mi.test(frontmatter);
+
+  return { title, body, draft };
+}
+
+function cleanText(value) {
+  return value
+    .replace(/<[^>]*>/g, " ")
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, " ")
+    .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
+    .replace(/`([^`]+)`/g, "$1")
+    .replace(/[#>*_~]/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+function extractLinks(text) {
+  const found = new Map();
+
+  const markdown =
+    /\[([^\]]+)\]\((https?:\/\/[^)\s]+)(?:\s+[^)]*)?\)/gi;
+
+  const html =
+    /<a\b[^>]*\bhref\s*=\s*["'](https?:\/\/[^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi;
+
+  for (const match of text.matchAll(markdown)) {
+    const url = normalizeUrl(match[2]);
+    if (url) found.set(url, match[1].trim());
+  }
+
+  for (const match of text.matchAll(html)) {
+    const url = normalizeUrl(match[1]);
+    if (url) found.set(url, cleanText(match[2]) || url);
+  }
+
+  return [...found.entries()].map(([url, label]) => ({ url, label }));
 }
 
 function normalizeUrl(value) {
   try {
-    const url = new URL(value);
+    const parsed = new URL(value);
 
-    if (!["http:", "https:"].includes(url.protocol)) {
-      return null;
-    }
+    if (!["http:", "https:"].includes(parsed.protocol)) return null;
 
-    url.hash = "";
-    url.search = "";
-
-    if (url.pathname.length > 1) {
-      url.pathname = url.pathname.replace(/\/+$/, "");
-    }
-
-    return url.toString().toLowerCase();
+    parsed.hash = "";
+    return parsed.toString();
   } catch {
     return null;
   }
 }
 
-function extractArticleLinks(content) {
-  const links = new Set();
-
-  const htmlPattern =
-    /<a\b[^>]*\bhref\s*=\s*["'](https?:\/\/[^"']+)["']/gi;
-
-  const markdownPattern =
-    /\]\((https?:\/\/[^)\s]+)(?:\s+[^)]*)?\)/gi;
-
-  for (const match of content.matchAll(htmlPattern)) {
-    const normalized = normalizeUrl(match[1]);
-    if (normalized) links.add(normalized);
-  }
-
-  for (const match of content.matchAll(markdownPattern)) {
-    const normalized = normalizeUrl(match[1]);
-    if (normalized) links.add(normalized);
-  }
-
-  return [...links];
+function splitSentences(paragraph) {
+  return cleanText(paragraph)
+    .split(/(?<=[.!?])\s+(?=[A-Z0-9"'“])/)
+    .map((sentence) => sentence.trim())
+    .filter((sentence) => sentence.length >= 35);
 }
 
-function calculateContentHash(data, content) {
-  const relevantMetadata = {
-    title: data.title ?? "",
-    description: data.description ?? "",
-    date: data.date ?? "",
-    categories: data.categories ?? [],
-  };
+function extractCandidates(body) {
+  const paragraphs = body
+    .split(/\r?\n\s*\r?\n/)
+    .map((paragraph) => paragraph.trim())
+    .filter(Boolean);
 
-  return crypto
-    .createHash("sha256")
-    .update(
-      JSON.stringify({
-        metadata: relevantMetadata,
-        content,
-      }),
-    )
-    .digest("hex");
-}
+  const candidates = [];
+  const seen = new Set();
 
-function collectUrls(value, result = new Set()) {
-  if (!value) return result;
+  for (const paragraph of paragraphs) {
+    const links = extractLinks(paragraph);
+    const sentences = splitSentences(paragraph);
 
-  if (Array.isArray(value)) {
-    for (const item of value) {
-      collectUrls(item, result);
-    }
+    for (const sentence of sentences) {
+      if (!FACTUAL_SIGNALS.test(sentence)) continue;
 
-    return result;
-  }
+      const hash = crypto
+        .createHash("sha256")
+        .update(sentence.toLowerCase())
+        .digest("hex");
 
-  if (typeof value === "object") {
-    if (
-      typeof value.url === "string" &&
-      /^https?:\/\//i.test(value.url)
-    ) {
-      const normalized = normalizeUrl(value.url);
-      if (normalized) result.add(normalized);
-    }
+      if (seen.has(hash)) continue;
+      seen.add(hash);
 
-    for (const child of Object.values(value)) {
-      collectUrls(child, result);
-    }
-  }
-
-  return result;
-}
-
-function extractResponseText(response) {
-  const messages = (response.output ?? []).filter(
-    (item) =>
-      item.type === "message" &&
-      item.role === "assistant",
-  );
-
-  const parts = [];
-
-  for (const message of messages) {
-    for (const content of message.content ?? []) {
-      if (content.type === "refusal") {
-        throw new Error(
-          `The research model returned a refusal: ${content.refusal}`,
-        );
-      }
-
-      if (
-        content.type === "output_text" &&
-        typeof content.text === "string"
-      ) {
-        parts.push(content.text);
-      }
-    }
-  }
-
-  const result = parts.join("\n").trim();
-
-  if (!result) {
-    throw new Error("The research model returned no structured report.");
-  }
-
-  return result;
-}
-
-async function callOpenAI(article, articleLinks) {
-  const articleContent =
-    article.content.length <= MAX_CONTENT_CHARS
-      ? article.content
-      : [
-          article.content.slice(0, 30000),
-          "\n\n[Middle section omitted for research context]\n\n",
-          article.content.slice(-12000),
-        ].join("");
-
-  const userInput = `
-ARTICLE TITLE:
-${article.data.title}
-
-ARTICLE CATEGORY:
-${JSON.stringify(article.data.categories ?? [])}
-
-ARTICLE PUBLICATION DATE:
-${String(article.data.date ?? "Not supplied")}
-
-ARTICLE SOURCE LINKS:
-${JSON.stringify(articleLinks, null, 2)}
-
-ARTICLE CONTENT:
-${articleContent}
-
-Prepare the article-specific fact-check report.
-
-Use the article links as starting points, then independently research
-and verify the important factual claims. Use web search where necessary.
-
-Return only checks supported by genuine sources. Every check must
-include at least one supporting reference.
-`;
-
-  const requestBody = {
-    model: OPENAI_MODEL,
-    reasoning: {
-      effort: "medium",
-    },
-    tools: [
-      {
-        type: "web_search",
-        search_context_size: "medium",
-      },
-    ],
-    max_tool_calls: MAX_TOOL_CALLS,
-    include: ["web_search_call.results"],
-    input: [
-      {
-        role: "developer",
-        content: [
-          {
-            type: "input_text",
-            text: DEVELOPER_INSTRUCTIONS,
-          },
-        ],
-      },
-      {
-        role: "user",
-        content: [
-          {
-            type: "input_text",
-            text: userInput,
-          },
-        ],
-      },
-    ],
-    text: {
-      format: {
-        type: "json_schema",
-        name: "inkglobe_fact_check_report",
-        strict: true,
-        schema: REPORT_SCHEMA,
-      },
-    },
-  };
-
-  let lastError;
-
-  for (let attempt = 1; attempt <= 4; attempt += 1) {
-    try {
-      const response = await fetch(API_URL, {
-        method: "POST",
-        headers: {
-          Authorization: `Bearer ${OPENAI_API_KEY}`,
-          "Content-Type": "application/json",
-        },
-        body: JSON.stringify(requestBody),
-        signal: AbortSignal.timeout(240000),
-      });
-
-      const responseBody = await response.json();
-
-      if (!response.ok) {
-        const message =
-          responseBody?.error?.message ??
-          `OpenAI API returned HTTP ${response.status}`;
-
-        throw new Error(message);
-      }
-
-      const text = extractResponseText(responseBody);
-      const parsed = JSON.parse(text);
-
-      const sourceUrls = collectUrls(responseBody.output);
-      const checks = validateChecks(
-        parsed.checks,
-        articleLinks,
-        [...sourceUrls],
-      );
-
-      if (checks.length === 0) {
-        throw new Error(
-          "The research response contained no checks with validated supporting references.",
-        );
-      }
-
-      return checks;
-    } catch (error) {
-      lastError = error;
-
-      if (attempt === 4) break;
-
-      const waitMs = Math.min(15000 * attempt, 60000);
-      await new Promise((resolve) => setTimeout(resolve, waitMs));
-    }
-  }
-
-  throw lastError ?? new Error("Fact-check research failed.");
-}
-
-function validateChecks(modelChecks, articleLinks, searchedUrls) {
-  const allowedSources = new Set([
-    ...articleLinks,
-    ...searchedUrls,
-  ]);
-
-  const checks = [];
-
-  for (const item of modelChecks ?? []) {
-    const title = String(item.title ?? "").trim();
-    const detail = String(item.detail ?? "").trim();
-
-    if (
-      title.length < 4 ||
-      title.length > 120 ||
-      detail.length < 25 ||
-      detail.length > 900
-    ) {
-      continue;
-    }
-
-    const references = [];
-    const seen = new Set();
-
-    for (const reference of item.references ?? []) {
-      const url = String(reference.url ?? "").trim();
-      const normalized = normalizeUrl(url);
-
-      if (!normalized || !allowedSources.has(normalized)) {
-        continue;
-      }
-
-      if (seen.has(normalized)) continue;
-      seen.add(normalized);
-
-      const label = String(reference.label ?? "").trim();
-      const context = String(reference.context ?? "").trim();
-
-      if (!label) continue;
-
-      references.push({
-        label: label.slice(0, 160),
-        url,
-        ...(context
-          ? { context: context.slice(0, 400) }
-          : {}),
+      candidates.push({
+        claim: sentence,
+        evidence_links: links,
+        review_status: links.length
+          ? "source_identified_review_required"
+          : "source_needed",
       });
     }
-
-    if (references.length === 0) continue;
-
-    checks.push({
-      title,
-      detail,
-      references,
-    });
   }
 
-  return checks.slice(0, 10);
+  return candidates;
 }
 
-function readIndex() {
-  if (!fs.existsSync(INDEX_FILE)) {
-    return {
-      version: 1,
-      articles: {},
-    };
-  }
+async function checkUrl(url) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), REQUEST_TIMEOUT);
 
   try {
-    const parsed = JSON.parse(
-      fs.readFileSync(INDEX_FILE, "utf8"),
-    );
+    let response = await fetch(url, {
+      method: "HEAD",
+      redirect: "follow",
+      signal: controller.signal,
+      headers: {
+        "User-Agent": "InkGlobe-Evidence-Review/1.0",
+      },
+    });
+
+    if (response.status === 405 || response.status === 403) {
+      response = await fetch(url, {
+        method: "GET",
+        redirect: "follow",
+        signal: controller.signal,
+        headers: {
+          Range: "bytes=0-0",
+          "User-Agent": "InkGlobe-Evidence-Review/1.0",
+        },
+      });
+    }
 
     return {
-      version: 1,
-      articles:
-        parsed.articles &&
-        typeof parsed.articles === "object"
-          ? parsed.articles
-          : {},
+      url,
+      status: response.status,
+      accessible: response.ok,
+      final_url: response.url,
+      checked_at: new Date().toISOString(),
     };
-  } catch {
-    throw new Error(
-      "The fact-check index could not be read. Check src/data/fact-check-index.json.",
-    );
+  } catch (error) {
+    return {
+      url,
+      status: null,
+      accessible: false,
+      final_url: null,
+      error: error.name === "AbortError" ? "Request timed out" : error.message,
+      checked_at: new Date().toISOString(),
+    };
+  } finally {
+    clearTimeout(timer);
   }
 }
 
-function prepareArticle(file) {
+async function runWithConcurrency(items, limit, worker) {
+  const results = new Array(items.length);
+  let next = 0;
+
+  async function runWorker() {
+    while (true) {
+      const index = next++;
+      if (index >= items.length) return;
+      results[index] = await worker(items[index]);
+    }
+  }
+
+  await Promise.all(
+    Array.from(
+      { length: Math.min(limit, items.length) },
+      () => runWorker(),
+    ),
+  );
+
+  return results;
+}
+
+function writeJson(file, value) {
+  fs.mkdirSync(path.dirname(file), { recursive: true });
+  fs.writeFileSync(file, JSON.stringify(value, null, 2) + "\n", "utf8");
+}
+
+async function processArticle(file) {
   const raw = fs.readFileSync(file, "utf8");
-  const parsed = matter(raw);
-  const data = parsed.data ?? {};
+  const article = parseArticle(raw, file);
 
-  if (data.draft === true) {
-    return null;
+  if (article.draft) {
+    return { status: "draft_skipped", file };
   }
 
-  if (!String(data.title ?? "").trim()) {
-    throw new Error("The article has no title.");
+  const candidates = extractCandidates(article.body);
+  const allLinks = new Map();
+
+  for (const candidate of candidates) {
+    for (const link of candidate.evidence_links) {
+      allLinks.set(link.url, link.label);
+    }
   }
 
-  const content = String(parsed.content ?? "").trim();
+  const links = [...allLinks.entries()]
+    .slice(0, MAX_LINKS_PER_ARTICLE)
+    .map(([url, label]) => ({ url, label }));
 
-  if (!content) {
-    throw new Error("The article has no readable body content.");
-  }
+  const linkResults = await runWithConcurrency(
+    links,
+    CONCURRENCY,
+    (link) => checkUrl(link.url),
+  );
+
+  const linkMap = new Map(
+    linkResults.map((result) => [result.url, result]),
+  );
+
+  const reviewedCandidates = candidates.map((candidate) => ({
+    ...candidate,
+    evidence_links: candidate.evidence_links.map((link) => ({
+      ...link,
+      availability: linkMap.get(link.url) ?? {
+        accessible: false,
+        status: null,
+        error: "Link limit reached; not tested.",
+      },
+    })),
+  }));
 
   const relativePath = path
     .relative(ROOT, file)
     .split(path.sep)
     .join("/");
 
-  const hash = calculateContentHash(data, content);
+  const slug = path.basename(file).replace(/\.(md|mdx)$/i, "");
 
-  return {
-    file,
-    relativePath,
-    raw,
-    data,
-    content,
-    hash,
-  };
-}
-
-async function processArticle(file, index, forceRefresh) {
-  const article = prepareArticle(file);
-
-  if (!article) {
-    return {
-      status: "draft",
-      path: path.relative(ROOT, file),
-    };
-  }
-
-  const existingHash = index.articles[article.relativePath];
-
-  if (!forceRefresh && existingHash === article.hash) {
-    return {
-      status: "unchanged",
-      path: article.relativePath,
-    };
-  }
-
-  const existingChecks =
-    article.data.fact_check?.checks ?? [];
-
-  /*
-   * Existing manually prepared reports are preserved during the
-   * first backfill. Their current article hash is recorded so that
-   * future article edits can trigger a fresh research run.
-   */
-  if (
-    !forceRefresh &&
-    !existingHash &&
-    Array.isArray(existingChecks) &&
-    existingChecks.length > 0
-  ) {
-    index.articles[article.relativePath] = article.hash;
-
-    return {
-      status: "existing-report-preserved",
-      path: article.relativePath,
-    };
-  }
-
-  const articleLinks = extractArticleLinks(article.content);
-
-  const checks = await callOpenAI(
-    article,
-    articleLinks,
-  );
-
-  const updatedData = {
-    ...article.data,
-    fact_check: {
-      checks,
+  const report = {
+    system: "InkGlobe Independent Evidence Review",
+    version: 1,
+    article: {
+      title: article.title,
+      slug,
+      source_file: relativePath,
     },
+    generated_at: new Date().toISOString(),
+    status: "pending_editorial_review",
+    notice:
+      "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+    totals: {
+      candidate_claims: reviewedCandidates.length,
+      claims_with_source_links: reviewedCandidates.filter(
+        (item) => item.evidence_links.length > 0,
+      ).length,
+      claims_needing_sources: reviewedCandidates.filter(
+        (item) => item.review_status === "source_needed",
+      ).length,
+      source_links_tested: linkResults.length,
+      accessible_source_links: linkResults.filter(
+        (item) => item.accessible,
+      ).length,
+      inaccessible_source_links: linkResults.filter(
+        (item) => !item.accessible,
+      ).length,
+    },
+    candidates: reviewedCandidates,
+    source_link_checks: linkResults,
   };
 
-  const updatedContent = matter.stringify(
-    article.content,
-    updatedData,
-  );
-
-  fs.writeFileSync(
-    article.file,
-    updatedContent,
-    "utf8",
-  );
-
-  index.articles[article.relativePath] = article.hash;
+  const outputFile = path.join(OUTPUT_DIR, `${slug}.json`);
+  writeJson(outputFile, report);
 
   return {
-    status: "generated",
-    path: article.relativePath,
-    checks: checks.length,
-    references: checks.reduce(
-      (total, check) => total + check.references.length,
-      0,
-    ),
+    status: "prepared",
+    file: relativePath,
+    report: path.relative(ROOT, outputFile),
+    ...report.totals,
   };
 }
 
 async function main() {
-  const scope = process.argv.includes("--force")
-    ? "refresh"
-    : "backfill";
-
-  const forceRefresh = scope === "refresh";
-
-  fs.mkdirSync(path.dirname(INDEX_FILE), {
-    recursive: true,
-  });
-
-  fs.mkdirSync(REPORT_DIR, {
-    recursive: true,
-  });
-
-  const index = readIndex();
+  fs.mkdirSync(OUTPUT_DIR, { recursive: true });
 
   const files = walk(POSTS_DIR).sort();
-
   const results = [];
 
-  for (
-    let position = 0;
-    position < files.length;
-    position += CONCURRENCY
-  ) {
-    const batch = files.slice(
-      position,
-      position + CONCURRENCY,
-    );
+  for (const file of files) {
+    try {
+      const result = await processArticle(file);
+      results.push(result);
+      console.log(`${result.status}: ${result.file}`);
+    } catch (error) {
+      results.push({
+        status: "error",
+        file: path.relative(ROOT, file),
+        error: error.message,
+      });
 
-    const batchResults = await Promise.all(
-      batch.map(async (file) => {
-        try {
-          return await processArticle(
-            file,
-            index,
-            forceRefresh,
-          );
-        } catch (error) {
-          return {
-            status: "error",
-            path: path.relative(ROOT, file),
-            error: String(error?.message ?? error),
-          };
-        }
-      }),
-    );
-
-    results.push(...batchResults);
-
-    fs.writeFileSync(
-      INDEX_FILE,
-      JSON.stringify(index, null, 2) + "\n",
-      "utf8",
-    );
-
-    const completed = results.length;
-
-    console.log(
-      `Fact-check progress: ${completed}/${files.length}`,
-    );
+      console.error(`ERROR: ${file}: ${error.message}`);
+    }
   }
 
   const summary = {
-    generatedAt: new Date().toISOString(),
-    model: OPENAI_MODEL,
-    generatorVersion: GENERATOR_VERSION,
-    scope,
-    totalFiles: files.length,
-    generated: results.filter(
-      (item) => item.status === "generated",
+    generated_at: new Date().toISOString(),
+    system: "InkGlobe Independent Evidence Review",
+    total_articles: files.length,
+    reports_prepared: results.filter(
+      (item) => item.status === "prepared",
     ).length,
-    unchanged: results.filter(
-      (item) => item.status === "unchanged",
-    ).length,
-    existingReportsPreserved: results.filter(
-      (item) => item.status === "existing-report-preserved",
-    ).length,
-    draftsSkipped: results.filter(
-      (item) => item.status === "draft",
+    drafts_skipped: results.filter(
+      (item) => item.status === "draft_skipped",
     ).length,
     errors: results.filter(
       (item) => item.status === "error",
     ).length,
+    results,
   };
 
-  fs.writeFileSync(
-    path.join(REPORT_DIR, "fact-check-generation.json"),
-    JSON.stringify(
-      {
-        summary,
-        results,
-      },
-      null,
-      2,
-    ) + "\n",
-    "utf8",
-  );
+  writeJson(SUMMARY_FILE, summary);
 
-  console.log("\nINKGLOBE FACT-CHECK GENERATION");
+  console.log("\nINKGLOBE EVIDENCE REVIEW SUMMARY");
   console.log(JSON.stringify(summary, null, 2));
 
   if (summary.errors > 0) {
-    console.log(
-      "\nSome articles need another research attempt. Successful reports have been saved.",
-    );
+    process.exitCode = 1;
   }
 }
 
