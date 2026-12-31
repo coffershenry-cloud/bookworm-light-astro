@@ -1,17 +1,26 @@
 ---
-title: "Best Inland Marine Insurance for Video Production & Drone Operators"
-meta_title: "Best Inland Marine Insurance for Video Production & Drones"
-description: "Compare camera, production gear and drone inland marine policies, with equipment limits, rental contracts, theft exclusions and practical cost examples."
+title: Best Inland Marine Insurance for Video Production & Drone Operators
+meta_title: Best Inland Marine Insurance for Video Production & Drones
+description: >-
+  Compare camera, production gear and drone inland marine policies, with
+  equipment limits, rental contracts, theft exclusions and practical cost
+  examples.
 date: 2026-12-17
-image: "/images/posts/103-1-insurance-103-image-1.jpg"
-categories: ["Insurance"]
+image: /images/posts/103-1-insurance-103-image-1.jpg
+categories:
+  - Insurance
 industries: []
+business_types: []
+problems: []
+solutions: []
+target_keywords: []
 authors:
   - Kate M. Osborne
+fact_check:
+  checks: []
 tags: []
-draft: true
+draft: false
 ---
-
 <p>The expensive part of filming a commercial is often what leaves your studio: camera bodies, cinema lenses, lighting kits, microphones, wireless transmitters, memory cards and a drone. A commercial property policy designed around a fixed address may not adequately protect production equipment every time it travels. A portable equipment policy, commonly described as inland marine insurance, can address specified losses to business gear away from the studio. It is distinct from liability to a person injured during filming.</p>
 <p>Full Frame Insurance is worth investigating for smaller videography crews and individual camera operators, while Athos Insurance Services is an option for productions with larger rented and owned equipment schedules. For drone operators, determine whether the proposed physical damage insurance actually protects the aircraft and attached camera during the type of commercial flight involved. Do not assume a camera policy does that.</p>
 <h2>What inland marine coverage actually protects</h2>
