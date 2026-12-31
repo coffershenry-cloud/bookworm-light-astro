@@ -1,4 +1,3 @@
-
 media:
   - name: images
     label: Images
@@ -106,11 +105,46 @@ content:
       - name: fact_checker
         label: Fact-checked by
         type: reference
-        description: Select only after the reviewer has completed the review.
+        description: Select the actual reviewer only after the review is complete.
         options:
           collection: authors
           value: "{primary}"
           label: "{primary}"
+
+      - name: fact_check
+        label: Article Fact-check Report
+        type: object
+        fields:
+          - name: checks
+            label: Verified factual points
+            type: object
+            list: true
+            fields:
+              - name: title
+                label: Check heading
+                type: string
+                required: true
+              - name: detail
+                label: What was checked
+                type: text
+                required: true
+              - name: references
+                label: Supporting references
+                type: object
+                list: true
+                fields:
+                  - name: label
+                    label: Reference name
+                    type: string
+                    required: true
+                  - name: url
+                    label: Reference URL
+                    type: string
+                    required: true
+                  - name: context
+                    label: What this reference supports
+                    type: text
+
       - name: tags
         label: Tags
         type: string
