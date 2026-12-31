@@ -1,0 +1,1252 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Bill.com vs. Melio: Best Accounts Payable Software for Small Accounting Teams",
+    "slug": "bill-vs-melio-accounts-payable",
+    "source_file": "src/content/posts/bill-vs-melio-accounts-payable.md"
+  },
+  "generated_at": "2026-12-31T06:25:08.651Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 24,
+    "claims_with_source_links": 24,
+    "claims_needing_sources": 0,
+    "source_links_tested": 4,
+    "accessible_source_links": 4,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "BILL offers tiered per-user subscriptions with accounting integrations and progressively more control.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/",
+          "label": "BILL",
+          "availability": {
+            "url": "https://www.bill.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/",
+            "checked_at": "2026-12-31T06:25:08.518Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:08.579Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/pricing/",
+          "label": "BILL pricing",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing/",
+            "checked_at": "2026-12-31T06:25:08.513Z"
+          }
+        },
+        {
+          "url": "https://melio.com/pricing/",
+          "label": "Melio's fee and plan page",
+          "availability": {
+            "url": "https://melio.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/pricing/",
+            "checked_at": "2026-12-31T06:25:08.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Melio includes a simpler plan structure that can be economical when several staff need to participate in a payment workflow.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/",
+          "label": "BILL",
+          "availability": {
+            "url": "https://www.bill.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/",
+            "checked_at": "2026-12-31T06:25:08.518Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:08.579Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/pricing/",
+          "label": "BILL pricing",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing/",
+            "checked_at": "2026-12-31T06:25:08.513Z"
+          }
+        },
+        {
+          "url": "https://melio.com/pricing/",
+          "label": "Melio's fee and plan page",
+          "availability": {
+            "url": "https://melio.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/pricing/",
+            "checked_at": "2026-12-31T06:25:08.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Price and workflow comparison Product Published monthly price Practical fit BILL Essentials $49/user Standard approvals and accounting import/export BILL Team $65/user Automatic two-way accounting sync and custom roles BILL Corporate $89/user Custom approval policies and purchase-order workflows Melio Core $25 plus $10/additional user; annual discount available 20 included ACH payments monthly under listed plan Melio Boost $55 plus $10/additional user; annual discount available 50 included ACH payments and advanced approval routing Melio Unlimited $80; annual discount available Unlimited seats and eligible ACH payments Source · BILL Source · Melio Confirm these figures at BILL pricing and Melio's fee and plan page .",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/",
+          "label": "BILL",
+          "availability": {
+            "url": "https://www.bill.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/",
+            "checked_at": "2026-12-31T06:25:08.518Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:08.579Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/pricing/",
+          "label": "BILL pricing",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing/",
+            "checked_at": "2026-12-31T06:25:08.513Z"
+          }
+        },
+        {
+          "url": "https://melio.com/pricing/",
+          "label": "Melio's fee and plan page",
+          "availability": {
+            "url": "https://melio.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/pricing/",
+            "checked_at": "2026-12-31T06:25:08.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Payment fees, international transfers, optional services and contract commitments are separate.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/",
+          "label": "BILL",
+          "availability": {
+            "url": "https://www.bill.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/",
+            "checked_at": "2026-12-31T06:25:08.518Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:08.579Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/pricing/",
+          "label": "BILL pricing",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing/",
+            "checked_at": "2026-12-31T06:25:08.513Z"
+          }
+        },
+        {
+          "url": "https://melio.com/pricing/",
+          "label": "Melio's fee and plan page",
+          "availability": {
+            "url": "https://melio.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/pricing/",
+            "checked_at": "2026-12-31T06:25:08.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "How the cost changes with more approvers Consider a three-person accounts payable team: the bookkeeper captures invoices, a manager approves purchases and the owner releases payments.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/",
+          "label": "BILL",
+          "availability": {
+            "url": "https://www.bill.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/",
+            "checked_at": "2026-12-31T06:25:08.518Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:08.579Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/pricing/",
+          "label": "BILL pricing",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing/",
+            "checked_at": "2026-12-31T06:25:08.513Z"
+          }
+        },
+        {
+          "url": "https://melio.com/pricing/",
+          "label": "Melio's fee and plan page",
+          "availability": {
+            "url": "https://melio.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/pricing/",
+            "checked_at": "2026-12-31T06:25:08.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "At BILL Team's full published per-user rate, three full seats cost $195 monthly, before payment fees.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/",
+          "label": "BILL",
+          "availability": {
+            "url": "https://www.bill.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/",
+            "checked_at": "2026-12-31T06:25:08.518Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:08.579Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/pricing/",
+          "label": "BILL pricing",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing/",
+            "checked_at": "2026-12-31T06:25:08.513Z"
+          }
+        },
+        {
+          "url": "https://melio.com/pricing/",
+          "label": "Melio's fee and plan page",
+          "availability": {
+            "url": "https://melio.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/pricing/",
+            "checked_at": "2026-12-31T06:25:08.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The actual contract may offer different access arrangements for reviewers.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/",
+          "label": "BILL",
+          "availability": {
+            "url": "https://www.bill.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/",
+            "checked_at": "2026-12-31T06:25:08.518Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:08.579Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/pricing/",
+          "label": "BILL pricing",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing/",
+            "checked_at": "2026-12-31T06:25:08.513Z"
+          }
+        },
+        {
+          "url": "https://melio.com/pricing/",
+          "label": "Melio's fee and plan page",
+          "availability": {
+            "url": "https://melio.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/pricing/",
+            "checked_at": "2026-12-31T06:25:08.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "On Melio Boost, three users at the monthly listed rates cost $75, with two additional-user charges added to its $55 plan.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/",
+          "label": "BILL",
+          "availability": {
+            "url": "https://www.bill.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/",
+            "checked_at": "2026-12-31T06:25:08.518Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:08.579Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/pricing/",
+          "label": "BILL pricing",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing/",
+            "checked_at": "2026-12-31T06:25:08.513Z"
+          }
+        },
+        {
+          "url": "https://melio.com/pricing/",
+          "label": "Melio's fee and plan page",
+          "availability": {
+            "url": "https://melio.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/pricing/",
+            "checked_at": "2026-12-31T06:25:08.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If that team makes 80 standard eligible ACH payments each month, its 50-payment allowance leaves 30 payments at $0.50 each, adding $15 to the illustrative total.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/",
+          "label": "BILL",
+          "availability": {
+            "url": "https://www.bill.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/",
+            "checked_at": "2026-12-31T06:25:08.518Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:08.579Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/pricing/",
+          "label": "BILL pricing",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing/",
+            "checked_at": "2026-12-31T06:25:08.513Z"
+          }
+        },
+        {
+          "url": "https://melio.com/pricing/",
+          "label": "Melio's fee and plan page",
+          "availability": {
+            "url": "https://melio.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/pricing/",
+            "checked_at": "2026-12-31T06:25:08.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "At 80 monthly ACH payments and three staff, compare that $90 modeled Boost total with Unlimited at $80.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/",
+          "label": "BILL",
+          "availability": {
+            "url": "https://www.bill.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/",
+            "checked_at": "2026-12-31T06:25:08.518Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:08.579Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/pricing/",
+          "label": "BILL pricing",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing/",
+            "checked_at": "2026-12-31T06:25:08.513Z"
+          }
+        },
+        {
+          "url": "https://melio.com/pricing/",
+          "label": "Melio's fee and plan page",
+          "availability": {
+            "url": "https://melio.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/pricing/",
+            "checked_at": "2026-12-31T06:25:08.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "This excludes checks, cards, fast payment options and other fees.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/",
+          "label": "BILL",
+          "availability": {
+            "url": "https://www.bill.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/",
+            "checked_at": "2026-12-31T06:25:08.518Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:08.579Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/pricing/",
+          "label": "BILL pricing",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing/",
+            "checked_at": "2026-12-31T06:25:08.513Z"
+          }
+        },
+        {
+          "url": "https://melio.com/pricing/",
+          "label": "Melio's fee and plan page",
+          "availability": {
+            "url": "https://melio.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/pricing/",
+            "checked_at": "2026-12-31T06:25:08.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "It illustrates that selecting the lower subscription tier does not always reduce total cost.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/",
+          "label": "BILL",
+          "availability": {
+            "url": "https://www.bill.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/",
+            "checked_at": "2026-12-31T06:25:08.518Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:08.579Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/pricing/",
+          "label": "BILL pricing",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing/",
+            "checked_at": "2026-12-31T06:25:08.513Z"
+          }
+        },
+        {
+          "url": "https://melio.com/pricing/",
+          "label": "Melio's fee and plan page",
+          "availability": {
+            "url": "https://melio.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/pricing/",
+            "checked_at": "2026-12-31T06:25:08.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare subscription costs with the payment mix Assume the same accounting team makes 60 ordinary domestic ACH payments, 12 mailed checks and 8 card-funded supplier payments per month.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/",
+          "label": "BILL",
+          "availability": {
+            "url": "https://www.bill.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/",
+            "checked_at": "2026-12-31T06:25:08.518Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:08.579Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/pricing/",
+          "label": "BILL pricing",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing/",
+            "checked_at": "2026-12-31T06:25:08.513Z"
+          }
+        },
+        {
+          "url": "https://melio.com/pricing/",
+          "label": "Melio's fee and plan page",
+          "availability": {
+            "url": "https://melio.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/pricing/",
+            "checked_at": "2026-12-31T06:25:08.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A plan that includes 60 or even unlimited eligible ACH transfers does not make the checks or card-funded payments free.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/",
+          "label": "BILL",
+          "availability": {
+            "url": "https://www.bill.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/",
+            "checked_at": "2026-12-31T06:25:08.518Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:08.579Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/pricing/",
+          "label": "BILL pricing",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing/",
+            "checked_at": "2026-12-31T06:25:08.513Z"
+          }
+        },
+        {
+          "url": "https://melio.com/pricing/",
+          "label": "Melio's fee and plan page",
+          "availability": {
+            "url": "https://melio.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/pricing/",
+            "checked_at": "2026-12-31T06:25:08.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Request each provider's applicable check and card-funded pricing and multiply the card percentage by the amounts actually paid using that method.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/",
+          "label": "BILL",
+          "availability": {
+            "url": "https://www.bill.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/",
+            "checked_at": "2026-12-31T06:25:08.518Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:08.579Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/pricing/",
+          "label": "BILL pricing",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing/",
+            "checked_at": "2026-12-31T06:25:08.513Z"
+          }
+        },
+        {
+          "url": "https://melio.com/pricing/",
+          "label": "Melio's fee and plan page",
+          "availability": {
+            "url": "https://melio.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/pricing/",
+            "checked_at": "2026-12-31T06:25:08.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A card fee of 2.9% on an illustrative $8,000 card-funded total would be $232, before any applicable additional fee.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/",
+          "label": "BILL",
+          "availability": {
+            "url": "https://www.bill.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/",
+            "checked_at": "2026-12-31T06:25:08.518Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:08.579Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/pricing/",
+          "label": "BILL pricing",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing/",
+            "checked_at": "2026-12-31T06:25:08.513Z"
+          }
+        },
+        {
+          "url": "https://melio.com/pricing/",
+          "label": "Melio's fee and plan page",
+          "availability": {
+            "url": "https://melio.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/pricing/",
+            "checked_at": "2026-12-31T06:25:08.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Funding a bill by card solely to earn a smaller reward would increase overall cost.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/",
+          "label": "BILL",
+          "availability": {
+            "url": "https://www.bill.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/",
+            "checked_at": "2026-12-31T06:25:08.518Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:08.579Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/pricing/",
+          "label": "BILL pricing",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing/",
+            "checked_at": "2026-12-31T06:25:08.513Z"
+          }
+        },
+        {
+          "url": "https://melio.com/pricing/",
+          "label": "Melio's fee and plan page",
+          "availability": {
+            "url": "https://melio.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/pricing/",
+            "checked_at": "2026-12-31T06:25:08.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Determine whether the payer or payee bears each fee.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/",
+          "label": "BILL",
+          "availability": {
+            "url": "https://www.bill.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/",
+            "checked_at": "2026-12-31T06:25:08.518Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:08.579Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/pricing/",
+          "label": "BILL pricing",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing/",
+            "checked_at": "2026-12-31T06:25:08.513Z"
+          }
+        },
+        {
+          "url": "https://melio.com/pricing/",
+          "label": "Melio's fee and plan page",
+          "availability": {
+            "url": "https://melio.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/pricing/",
+            "checked_at": "2026-12-31T06:25:08.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Assess implementation using a representative set of 20 invoices from different vendors and purchasing categories.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/",
+          "label": "BILL",
+          "availability": {
+            "url": "https://www.bill.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/",
+            "checked_at": "2026-12-31T06:25:08.518Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:08.579Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/pricing/",
+          "label": "BILL pricing",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing/",
+            "checked_at": "2026-12-31T06:25:08.513Z"
+          }
+        },
+        {
+          "url": "https://melio.com/pricing/",
+          "label": "Melio's fee and plan page",
+          "availability": {
+            "url": "https://melio.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/pricing/",
+            "checked_at": "2026-12-31T06:25:08.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If an illustrative process saves eight hours a month at $35 in fully loaded hourly capacity, the potential administrative benefit is $280 monthly.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/",
+          "label": "BILL",
+          "availability": {
+            "url": "https://www.bill.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/",
+            "checked_at": "2026-12-31T06:25:08.518Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:08.579Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/pricing/",
+          "label": "BILL pricing",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing/",
+            "checked_at": "2026-12-31T06:25:08.513Z"
+          }
+        },
+        {
+          "url": "https://melio.com/pricing/",
+          "label": "Melio's fee and plan page",
+          "availability": {
+            "url": "https://melio.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/pricing/",
+            "checked_at": "2026-12-31T06:25:08.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Melio is worth evaluating first for small teams with straightforward invoices, standard ACH payments and a strong preference for predictable subscription costs.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/",
+          "label": "BILL",
+          "availability": {
+            "url": "https://www.bill.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/",
+            "checked_at": "2026-12-31T06:25:08.518Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:08.579Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/pricing/",
+          "label": "BILL pricing",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing/",
+            "checked_at": "2026-12-31T06:25:08.513Z"
+          }
+        },
+        {
+          "url": "https://melio.com/pricing/",
+          "label": "Melio's fee and plan page",
+          "availability": {
+            "url": "https://melio.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/pricing/",
+            "checked_at": "2026-12-31T06:25:08.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "BILL is attractive when granular approval, procurement, audit evidence or more complex accounting workflows justify the per-user cost.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/",
+          "label": "BILL",
+          "availability": {
+            "url": "https://www.bill.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/",
+            "checked_at": "2026-12-31T06:25:08.518Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:08.579Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/pricing/",
+          "label": "BILL pricing",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing/",
+            "checked_at": "2026-12-31T06:25:08.513Z"
+          }
+        },
+        {
+          "url": "https://melio.com/pricing/",
+          "label": "Melio's fee and plan page",
+          "availability": {
+            "url": "https://melio.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/pricing/",
+            "checked_at": "2026-12-31T06:25:08.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Estimate a normal month's users, bill count and payment channels, then compare an unusually busy month as well.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/",
+          "label": "BILL",
+          "availability": {
+            "url": "https://www.bill.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/",
+            "checked_at": "2026-12-31T06:25:08.518Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:08.579Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/pricing/",
+          "label": "BILL pricing",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing/",
+            "checked_at": "2026-12-31T06:25:08.513Z"
+          }
+        },
+        {
+          "url": "https://melio.com/pricing/",
+          "label": "Melio's fee and plan page",
+          "availability": {
+            "url": "https://melio.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/pricing/",
+            "checked_at": "2026-12-31T06:25:08.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The best purchase is the lowest total-cost option that implements the organization's actual controls and saves staff time without making errors harder to detect.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/",
+          "label": "BILL",
+          "availability": {
+            "url": "https://www.bill.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/",
+            "checked_at": "2026-12-31T06:25:08.518Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:08.579Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/pricing/",
+          "label": "BILL pricing",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing/",
+            "checked_at": "2026-12-31T06:25:08.513Z"
+          }
+        },
+        {
+          "url": "https://melio.com/pricing/",
+          "label": "Melio's fee and plan page",
+          "availability": {
+            "url": "https://melio.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/pricing/",
+            "checked_at": "2026-12-31T06:25:08.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.bill.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.bill.com/",
+      "checked_at": "2026-12-31T06:25:08.518Z"
+    },
+    {
+      "url": "https://melio.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://melio.com/",
+      "checked_at": "2026-12-31T06:25:08.579Z"
+    },
+    {
+      "url": "https://www.bill.com/product/pricing/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.bill.com/product/pricing/",
+      "checked_at": "2026-12-31T06:25:08.513Z"
+    },
+    {
+      "url": "https://melio.com/pricing/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://melio.com/pricing/",
+      "checked_at": "2026-12-31T06:25:08.651Z"
+    }
+  ]
+}

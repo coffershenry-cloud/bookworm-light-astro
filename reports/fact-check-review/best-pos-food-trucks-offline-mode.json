@@ -1,0 +1,858 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best POS System for Food Trucks With Offline Mode",
+    "slug": "best-pos-food-trucks-offline-mode",
+    "source_file": "src/content/posts/best-pos-food-trucks-offline-mode.md"
+  },
+  "generated_at": "2026-12-31T06:24:47.974Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 24,
+    "claims_with_source_links": 17,
+    "claims_needing_sources": 7,
+    "source_links_tested": 10,
+    "accessible_source_links": 7,
+    "inaccessible_source_links": 3
+  },
+  "candidates": [
+    {
+      "claim": "A mobile food business regularly operates where cellular coverage is inconsistent, hundreds of people overload the local network or a power interruption disconnects a router.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/restaurants/food-truck",
+          "label": "Square food truck offering",
+          "availability": {
+            "url": "https://squareup.com/us/en/restaurants/food-truck",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/restaurants/food-truck",
+            "checked_at": "2026-12-31T06:24:47.571Z"
+          }
+        },
+        {
+          "url": "https://pos.toasttab.com/restaurant-pos/food-truck",
+          "label": "Toast's mobile food service system",
+          "availability": {
+            "url": "https://pos.toasttab.com/restaurant-pos/food-truck",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/restaurant-pos/food-truck",
+            "checked_at": "2026-12-31T06:24:47.584Z"
+          }
+        },
+        {
+          "url": "https://docs.clover.com/dev/docs/handling-offline-payments",
+          "label": "Clover's offline payment guidance",
+          "availability": {
+            "url": "https://docs.clover.com/dev/docs/handling-offline-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://docs.clover.com/dev/docs/handling-offline-payments",
+            "checked_at": "2026-12-31T06:24:47.717Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en",
+          "label": "Square",
+          "availability": {
+            "url": "https://squareup.com/us/en",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en",
+            "checked_at": "2026-12-31T06:24:47.578Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The point-of-sale system (POS) must allow staff to keep taking orders, recording sales and accepting supported payments without confusing the kitchen or losing track of what customers owe.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/restaurants/food-truck",
+          "label": "Square food truck offering",
+          "availability": {
+            "url": "https://squareup.com/us/en/restaurants/food-truck",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/restaurants/food-truck",
+            "checked_at": "2026-12-31T06:24:47.571Z"
+          }
+        },
+        {
+          "url": "https://pos.toasttab.com/restaurant-pos/food-truck",
+          "label": "Toast's mobile food service system",
+          "availability": {
+            "url": "https://pos.toasttab.com/restaurant-pos/food-truck",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/restaurant-pos/food-truck",
+            "checked_at": "2026-12-31T06:24:47.584Z"
+          }
+        },
+        {
+          "url": "https://docs.clover.com/dev/docs/handling-offline-payments",
+          "label": "Clover's offline payment guidance",
+          "availability": {
+            "url": "https://docs.clover.com/dev/docs/handling-offline-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://docs.clover.com/dev/docs/handling-offline-payments",
+            "checked_at": "2026-12-31T06:24:47.717Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en",
+          "label": "Square",
+          "availability": {
+            "url": "https://squareup.com/us/en",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en",
+            "checked_at": "2026-12-31T06:24:47.578Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "All three have offline capabilities, but they do not offer identical functionality when disconnected, and offline acceptance is not guaranteed payment approval.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/restaurants/food-truck",
+          "label": "Square food truck offering",
+          "availability": {
+            "url": "https://squareup.com/us/en/restaurants/food-truck",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/restaurants/food-truck",
+            "checked_at": "2026-12-31T06:24:47.571Z"
+          }
+        },
+        {
+          "url": "https://pos.toasttab.com/restaurant-pos/food-truck",
+          "label": "Toast's mobile food service system",
+          "availability": {
+            "url": "https://pos.toasttab.com/restaurant-pos/food-truck",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/restaurant-pos/food-truck",
+            "checked_at": "2026-12-31T06:24:47.584Z"
+          }
+        },
+        {
+          "url": "https://docs.clover.com/dev/docs/handling-offline-payments",
+          "label": "Clover's offline payment guidance",
+          "availability": {
+            "url": "https://docs.clover.com/dev/docs/handling-offline-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://docs.clover.com/dev/docs/handling-offline-payments",
+            "checked_at": "2026-12-31T06:24:47.717Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en",
+          "label": "Square",
+          "availability": {
+            "url": "https://squareup.com/us/en",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en",
+            "checked_at": "2026-12-31T06:24:47.578Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Three POS choices for food trucks System Indicative US starting cost Offline considerations Square Free plan $0/month; Plus $49/month per location; hardware and payments extra Supported devices store offline payments; reconnect promptly; unsupported older readers and payment types Toast Eligible Starter Kit from $0/month; core POS from $69/month; hardware, processing and add-ons vary Cash and supported card payments remain available; disconnected terminals cannot sync orders Clover Obtain actual hardware and merchant-processing proposal Mini and Flex can accept offline payments; merchant controls determine limits and risk Compare the current Square food truck offering , Toast's mobile food service system and Clover's offline payment guidance .",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/restaurants/food-truck",
+          "label": "Square food truck offering",
+          "availability": {
+            "url": "https://squareup.com/us/en/restaurants/food-truck",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/restaurants/food-truck",
+            "checked_at": "2026-12-31T06:24:47.571Z"
+          }
+        },
+        {
+          "url": "https://pos.toasttab.com/restaurant-pos/food-truck",
+          "label": "Toast's mobile food service system",
+          "availability": {
+            "url": "https://pos.toasttab.com/restaurant-pos/food-truck",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/restaurant-pos/food-truck",
+            "checked_at": "2026-12-31T06:24:47.584Z"
+          }
+        },
+        {
+          "url": "https://docs.clover.com/dev/docs/handling-offline-payments",
+          "label": "Clover's offline payment guidance",
+          "availability": {
+            "url": "https://docs.clover.com/dev/docs/handling-offline-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://docs.clover.com/dev/docs/handling-offline-payments",
+            "checked_at": "2026-12-31T06:24:47.717Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en",
+          "label": "Square",
+          "availability": {
+            "url": "https://squareup.com/us/en",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en",
+            "checked_at": "2026-12-31T06:24:47.578Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Confirm that the actual POS app, hardware revision, merchant account and payment type you purchase support offline operation.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/restaurants/food-truck",
+          "label": "Square food truck offering",
+          "availability": {
+            "url": "https://squareup.com/us/en/restaurants/food-truck",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/restaurants/food-truck",
+            "checked_at": "2026-12-31T06:24:47.571Z"
+          }
+        },
+        {
+          "url": "https://pos.toasttab.com/restaurant-pos/food-truck",
+          "label": "Toast's mobile food service system",
+          "availability": {
+            "url": "https://pos.toasttab.com/restaurant-pos/food-truck",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/restaurant-pos/food-truck",
+            "checked_at": "2026-12-31T06:24:47.584Z"
+          }
+        },
+        {
+          "url": "https://docs.clover.com/dev/docs/handling-offline-payments",
+          "label": "Clover's offline payment guidance",
+          "availability": {
+            "url": "https://docs.clover.com/dev/docs/handling-offline-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://docs.clover.com/dev/docs/handling-offline-payments",
+            "checked_at": "2026-12-31T06:24:47.717Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en",
+          "label": "Square",
+          "availability": {
+            "url": "https://squareup.com/us/en",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en",
+            "checked_at": "2026-12-31T06:24:47.578Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Do not assume that a monthly subscription includes a card reader, cellular data or kitchen display.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/restaurants/food-truck",
+          "label": "Square food truck offering",
+          "availability": {
+            "url": "https://squareup.com/us/en/restaurants/food-truck",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/restaurants/food-truck",
+            "checked_at": "2026-12-31T06:24:47.571Z"
+          }
+        },
+        {
+          "url": "https://pos.toasttab.com/restaurant-pos/food-truck",
+          "label": "Toast's mobile food service system",
+          "availability": {
+            "url": "https://pos.toasttab.com/restaurant-pos/food-truck",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/restaurant-pos/food-truck",
+            "checked_at": "2026-12-31T06:24:47.584Z"
+          }
+        },
+        {
+          "url": "https://docs.clover.com/dev/docs/handling-offline-payments",
+          "label": "Clover's offline payment guidance",
+          "availability": {
+            "url": "https://docs.clover.com/dev/docs/handling-offline-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://docs.clover.com/dev/docs/handling-offline-payments",
+            "checked_at": "2026-12-31T06:24:47.717Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en",
+          "label": "Square",
+          "availability": {
+            "url": "https://squareup.com/us/en",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en",
+            "checked_at": "2026-12-31T06:24:47.578Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its published US pricing offers a $0 monthly plan, with higher tiers at $49 and $149 per location.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/pricing",
+          "label": "US pricing",
+          "availability": {
+            "url": "https://squareup.com/us/en/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/pricing",
+            "checked_at": "2026-12-31T06:24:47.574Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/7777-process-card-payments-with-offline-mode",
+          "label": "offline documentation",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/7777-process-card-payments-with-offline-mode",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/7777-process-card-payments-with-offline-mode",
+            "checked_at": "2026-12-31T06:24:47.974Z"
+          }
+        },
+        {
+          "url": "https://pos.toasttab.com/",
+          "label": "Toast",
+          "availability": {
+            "url": "https://pos.toasttab.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/",
+            "checked_at": "2026-12-31T06:24:47.696Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The Free plan's listed in-person rate is 2.6% plus 15 cents per qualifying transaction.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/pricing",
+          "label": "US pricing",
+          "availability": {
+            "url": "https://squareup.com/us/en/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/pricing",
+            "checked_at": "2026-12-31T06:24:47.574Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/7777-process-card-payments-with-offline-mode",
+          "label": "offline documentation",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/7777-process-card-payments-with-offline-mode",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/7777-process-card-payments-with-offline-mode",
+            "checked_at": "2026-12-31T06:24:47.974Z"
+          }
+        },
+        {
+          "url": "https://pos.toasttab.com/",
+          "label": "Toast",
+          "availability": {
+            "url": "https://pos.toasttab.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/",
+            "checked_at": "2026-12-31T06:24:47.696Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Square's offline documentation explains that eligible card payments can be stored on the POS device and submitted when connectivity is restored.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/pricing",
+          "label": "US pricing",
+          "availability": {
+            "url": "https://squareup.com/us/en/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/pricing",
+            "checked_at": "2026-12-31T06:24:47.574Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/7777-process-card-payments-with-offline-mode",
+          "label": "offline documentation",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/7777-process-card-payments-with-offline-mode",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/7777-process-card-payments-with-offline-mode",
+            "checked_at": "2026-12-31T06:24:47.974Z"
+          }
+        },
+        {
+          "url": "https://pos.toasttab.com/",
+          "label": "Toast",
+          "availability": {
+            "url": "https://pos.toasttab.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/",
+            "checked_at": "2026-12-31T06:24:47.696Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The company instructs merchants to reconnect within 24 hours, and no later than 72 hours; specific session rules can depend on the hardware.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/pricing",
+          "label": "US pricing",
+          "availability": {
+            "url": "https://squareup.com/us/en/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/pricing",
+            "checked_at": "2026-12-31T06:24:47.574Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/7777-process-card-payments-with-offline-mode",
+          "label": "offline documentation",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/7777-process-card-payments-with-offline-mode",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/7777-process-card-payments-with-offline-mode",
+            "checked_at": "2026-12-31T06:24:47.974Z"
+          }
+        },
+        {
+          "url": "https://pos.toasttab.com/",
+          "label": "Toast",
+          "availability": {
+            "url": "https://pos.toasttab.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/",
+            "checked_at": "2026-12-31T06:24:47.696Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its offline mode does not support every payment method: examples include Tap to Pay on certain mobile phones, manually entered cards, Square gift cards and certain older readers.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/pricing",
+          "label": "US pricing",
+          "availability": {
+            "url": "https://squareup.com/us/en/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/pricing",
+            "checked_at": "2026-12-31T06:24:47.574Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/7777-process-card-payments-with-offline-mode",
+          "label": "offline documentation",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/7777-process-card-payments-with-offline-mode",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/7777-process-card-payments-with-offline-mode",
+            "checked_at": "2026-12-31T06:24:47.974Z"
+          }
+        },
+        {
+          "url": "https://pos.toasttab.com/",
+          "label": "Toast",
+          "availability": {
+            "url": "https://pos.toasttab.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/",
+            "checked_at": "2026-12-31T06:24:47.696Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Validate the precise setup with Square support before placing a hardware order.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/pricing",
+          "label": "US pricing",
+          "availability": {
+            "url": "https://squareup.com/us/en/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/pricing",
+            "checked_at": "2026-12-31T06:24:47.574Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/7777-process-card-payments-with-offline-mode",
+          "label": "offline documentation",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/7777-process-card-payments-with-offline-mode",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/7777-process-card-payments-with-offline-mode",
+            "checked_at": "2026-12-31T06:24:47.974Z"
+          }
+        },
+        {
+          "url": "https://pos.toasttab.com/",
+          "label": "Toast",
+          "availability": {
+            "url": "https://pos.toasttab.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/",
+            "checked_at": "2026-12-31T06:24:47.696Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its POS pricing page describes an eligible starter kit and higher-priced standard configurations; the actual offer includes the terms for hardware, software and payment processing.",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/pricing",
+          "label": "POS pricing page",
+          "availability": {
+            "url": "https://pos.toasttab.com/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/pricing",
+            "checked_at": "2026-12-31T06:24:47.695Z"
+          }
+        },
+        {
+          "url": "https://doc.toasttab.com/doc/platformguide/platformOfflinePaymentsOverview.html",
+          "label": "Toast's offline platform documentation",
+          "availability": {
+            "url": "https://doc.toasttab.com/doc/platformguide/platformOfflinePaymentsOverview.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://doc.toasttab.com/doc/platformguide/platformOfflinePaymentsOverview.html",
+            "checked_at": "2026-12-31T06:24:47.931Z"
+          }
+        },
+        {
+          "url": "https://www.clover.com/",
+          "label": "Clover",
+          "availability": {
+            "url": "https://www.clover.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.clover.com/",
+            "checked_at": "2026-12-31T06:24:47.914Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A cellular handheld can be useful at crowded events, but a data connection can still become unavailable and may carry its own recurring fee.",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/pricing",
+          "label": "POS pricing page",
+          "availability": {
+            "url": "https://pos.toasttab.com/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/pricing",
+            "checked_at": "2026-12-31T06:24:47.695Z"
+          }
+        },
+        {
+          "url": "https://doc.toasttab.com/doc/platformguide/platformOfflinePaymentsOverview.html",
+          "label": "Toast's offline platform documentation",
+          "availability": {
+            "url": "https://doc.toasttab.com/doc/platformguide/platformOfflinePaymentsOverview.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://doc.toasttab.com/doc/platformguide/platformOfflinePaymentsOverview.html",
+            "checked_at": "2026-12-31T06:24:47.931Z"
+          }
+        },
+        {
+          "url": "https://www.clover.com/",
+          "label": "Clover",
+          "availability": {
+            "url": "https://www.clover.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.clover.com/",
+            "checked_at": "2026-12-31T06:24:47.914Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "According to Toast's offline platform documentation , a device enters offline mode after loss of connectivity or a qualifying service disruption.",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/pricing",
+          "label": "POS pricing page",
+          "availability": {
+            "url": "https://pos.toasttab.com/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/pricing",
+            "checked_at": "2026-12-31T06:24:47.695Z"
+          }
+        },
+        {
+          "url": "https://doc.toasttab.com/doc/platformguide/platformOfflinePaymentsOverview.html",
+          "label": "Toast's offline platform documentation",
+          "availability": {
+            "url": "https://doc.toasttab.com/doc/platformguide/platformOfflinePaymentsOverview.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://doc.toasttab.com/doc/platformguide/platformOfflinePaymentsOverview.html",
+            "checked_at": "2026-12-31T06:24:47.931Z"
+          }
+        },
+        {
+          "url": "https://www.clover.com/",
+          "label": "Clover",
+          "availability": {
+            "url": "https://www.clover.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.clover.com/",
+            "checked_at": "2026-12-31T06:24:47.914Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Toast may justify its higher effective cost when the business needs structured menu modifiers, separate payment and preparation stations, advance ordering or several trucks.",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/pricing",
+          "label": "POS pricing page",
+          "availability": {
+            "url": "https://pos.toasttab.com/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/pricing",
+            "checked_at": "2026-12-31T06:24:47.695Z"
+          }
+        },
+        {
+          "url": "https://doc.toasttab.com/doc/platformguide/platformOfflinePaymentsOverview.html",
+          "label": "Toast's offline platform documentation",
+          "availability": {
+            "url": "https://doc.toasttab.com/doc/platformguide/platformOfflinePaymentsOverview.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://doc.toasttab.com/doc/platformguide/platformOfflinePaymentsOverview.html",
+            "checked_at": "2026-12-31T06:24:47.931Z"
+          }
+        },
+        {
+          "url": "https://www.clover.com/",
+          "label": "Clover",
+          "availability": {
+            "url": "https://www.clover.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.clover.com/",
+            "checked_at": "2026-12-31T06:24:47.914Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Investigate the transaction rate and term for any $0 upfront hardware deal.",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/pricing",
+          "label": "POS pricing page",
+          "availability": {
+            "url": "https://pos.toasttab.com/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/pricing",
+            "checked_at": "2026-12-31T06:24:47.695Z"
+          }
+        },
+        {
+          "url": "https://doc.toasttab.com/doc/platformguide/platformOfflinePaymentsOverview.html",
+          "label": "Toast's offline platform documentation",
+          "availability": {
+            "url": "https://doc.toasttab.com/doc/platformguide/platformOfflinePaymentsOverview.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://doc.toasttab.com/doc/platformguide/platformOfflinePaymentsOverview.html",
+            "checked_at": "2026-12-31T06:24:47.931Z"
+          }
+        },
+        {
+          "url": "https://www.clover.com/",
+          "label": "Clover",
+          "availability": {
+            "url": "https://www.clover.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.clover.com/",
+            "checked_at": "2026-12-31T06:24:47.914Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Different Clover resellers may offer different terms.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Estimate the monthly cost using your own sales pattern Assume a truck takes $20,000 in monthly card sales over 1,600 qualifying in-person card payments, averaging $12.50 each.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Applying Square Free's published 2.6% plus $0.15 rate gives $520 plus $240, or $760 in monthly processing costs, excluding hardware, taxes, cellular service and any unusual transaction categories.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Consider an illustrative alternative offer of 2.4% plus $0.20 per comparable transaction and a $49 software fee.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Its monthly total would be $480 plus $320 plus $49, or $849.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Forty offline orders averaging $14 create $560 in payment exposure.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "If reconnection reveals that three $14 transactions cannot be collected, that corresponds to $42 in unpaid sales, even though goods and labor have already been provided.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://squareup.com/us/en/restaurants/food-truck",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://squareup.com/us/en/restaurants/food-truck",
+      "checked_at": "2026-12-31T06:24:47.571Z"
+    },
+    {
+      "url": "https://pos.toasttab.com/restaurant-pos/food-truck",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://pos.toasttab.com/restaurant-pos/food-truck",
+      "checked_at": "2026-12-31T06:24:47.584Z"
+    },
+    {
+      "url": "https://docs.clover.com/dev/docs/handling-offline-payments",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://docs.clover.com/dev/docs/handling-offline-payments",
+      "checked_at": "2026-12-31T06:24:47.717Z"
+    },
+    {
+      "url": "https://squareup.com/us/en",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://squareup.com/us/en",
+      "checked_at": "2026-12-31T06:24:47.578Z"
+    },
+    {
+      "url": "https://squareup.com/us/en/pricing",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://squareup.com/us/en/pricing",
+      "checked_at": "2026-12-31T06:24:47.574Z"
+    },
+    {
+      "url": "https://squareup.com/help/us/en/article/7777-process-card-payments-with-offline-mode",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://squareup.com/help/us/en/article/7777-process-card-payments-with-offline-mode",
+      "checked_at": "2026-12-31T06:24:47.974Z"
+    },
+    {
+      "url": "https://pos.toasttab.com/",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://pos.toasttab.com/",
+      "checked_at": "2026-12-31T06:24:47.696Z"
+    },
+    {
+      "url": "https://pos.toasttab.com/pricing",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://pos.toasttab.com/pricing",
+      "checked_at": "2026-12-31T06:24:47.695Z"
+    },
+    {
+      "url": "https://doc.toasttab.com/doc/platformguide/platformOfflinePaymentsOverview.html",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://doc.toasttab.com/doc/platformguide/platformOfflinePaymentsOverview.html",
+      "checked_at": "2026-12-31T06:24:47.931Z"
+    },
+    {
+      "url": "https://www.clover.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.clover.com/",
+      "checked_at": "2026-12-31T06:24:47.914Z"
+    }
+  ]
+}

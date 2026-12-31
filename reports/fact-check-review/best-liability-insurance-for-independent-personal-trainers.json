@@ -1,0 +1,445 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best Malpractice & Liability Insurance for Independent Personal Trainers",
+    "slug": "best-liability-insurance-for-independent-personal-trainers",
+    "source_file": "src/content/posts/best-liability-insurance-for-independent-personal-trainers.md"
+  },
+  "generated_at": "2026-12-31T06:24:41.071Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 19,
+    "claims_with_source_links": 19,
+    "claims_needing_sources": 0,
+    "source_links_tested": 3,
+    "accessible_source_links": 3,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "For trainer coverage, it is particularly important to know whether participant injury is included rather than assuming a generic liability policy covers exercise sessions.",
+      "evidence_links": [
+        {
+          "url": "https://www.ideafit.com/professional-liability-insurance/member-plans/",
+          "label": "IDEA",
+          "availability": {
+            "url": "https://www.ideafit.com/professional-liability-insurance/member-plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ideafit.com/professional-liability-insurance/member-plans/",
+            "checked_at": "2026-12-31T06:24:40.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A trainer who offers remote sessions, downloadable programs, outdoor classes or nutrition guidance must describe each activity.",
+      "evidence_links": [
+        {
+          "url": "https://www.ideafit.com/professional-liability-insurance/member-plans/",
+          "label": "IDEA",
+          "availability": {
+            "url": "https://www.ideafit.com/professional-liability-insurance/member-plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ideafit.com/professional-liability-insurance/member-plans/",
+            "checked_at": "2026-12-31T06:24:40.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "IDEA Health &amp; Fitness Association's insurance program advertises annual coverage from $91 across eligible fitness professions and publishes examples that vary by certification, full-time versus part-time status and selected limits.",
+      "evidence_links": [
+        {
+          "url": "https://www.ideafit.com/professional-liability-insurance/member-plans/",
+          "label": "IDEA Health &amp; Fitness Association's insurance program",
+          "availability": {
+            "url": "https://www.ideafit.com/professional-liability-insurance/member-plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ideafit.com/professional-liability-insurance/member-plans/",
+            "checked_at": "2026-12-31T06:24:40.803Z"
+          }
+        },
+        {
+          "url": "https://www.kandkinsurance.com/Programs/Health-club-insurance/Fitness-Instructors-and-Personal-Trainers",
+          "label": "K&amp;K Insurance",
+          "availability": {
+            "url": "https://www.kandkinsurance.com/Programs/Health-club-insurance/Fitness-Instructors-and-Personal-Trainers",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.kandkinsurance.com/Programs/Health-club-insurance/Fitness-Instructors-and-Personal-Trainers",
+            "checked_at": "2026-12-31T06:24:41.071Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "It describes professional and general liability with examples including $1 million per claim and $3 million aggregate.",
+      "evidence_links": [
+        {
+          "url": "https://www.ideafit.com/professional-liability-insurance/member-plans/",
+          "label": "IDEA Health &amp; Fitness Association's insurance program",
+          "availability": {
+            "url": "https://www.ideafit.com/professional-liability-insurance/member-plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ideafit.com/professional-liability-insurance/member-plans/",
+            "checked_at": "2026-12-31T06:24:40.803Z"
+          }
+        },
+        {
+          "url": "https://www.kandkinsurance.com/Programs/Health-club-insurance/Fitness-Instructors-and-Personal-Trainers",
+          "label": "K&amp;K Insurance",
+          "availability": {
+            "url": "https://www.kandkinsurance.com/Programs/Health-club-insurance/Fitness-Instructors-and-Personal-Trainers",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.kandkinsurance.com/Programs/Health-club-insurance/Fitness-Instructors-and-Personal-Trainers",
+            "checked_at": "2026-12-31T06:24:41.071Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask whether defense costs erode your limit and whether your gym can be appropriately added when required by contract.",
+      "evidence_links": [
+        {
+          "url": "https://www.ideafit.com/professional-liability-insurance/member-plans/",
+          "label": "IDEA Health &amp; Fitness Association's insurance program",
+          "availability": {
+            "url": "https://www.ideafit.com/professional-liability-insurance/member-plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ideafit.com/professional-liability-insurance/member-plans/",
+            "checked_at": "2026-12-31T06:24:40.803Z"
+          }
+        },
+        {
+          "url": "https://www.kandkinsurance.com/Programs/Health-club-insurance/Fitness-Instructors-and-Personal-Trainers",
+          "label": "K&amp;K Insurance",
+          "availability": {
+            "url": "https://www.kandkinsurance.com/Programs/Health-club-insurance/Fitness-Instructors-and-Personal-Trainers",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.kandkinsurance.com/Programs/Health-club-insurance/Fitness-Instructors-and-Personal-Trainers",
+            "checked_at": "2026-12-31T06:24:41.071Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "K&amp;K: compare eligible activities and participant coverage Source · K&amp;K Insurance",
+      "evidence_links": [
+        {
+          "url": "https://www.ideafit.com/professional-liability-insurance/member-plans/",
+          "label": "IDEA Health &amp; Fitness Association's insurance program",
+          "availability": {
+            "url": "https://www.ideafit.com/professional-liability-insurance/member-plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ideafit.com/professional-liability-insurance/member-plans/",
+            "checked_at": "2026-12-31T06:24:40.803Z"
+          }
+        },
+        {
+          "url": "https://www.kandkinsurance.com/Programs/Health-club-insurance/Fitness-Instructors-and-Personal-Trainers",
+          "label": "K&amp;K Insurance",
+          "availability": {
+            "url": "https://www.kandkinsurance.com/Programs/Health-club-insurance/Fitness-Instructors-and-Personal-Trainers",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.kandkinsurance.com/Programs/Health-club-insurance/Fitness-Instructors-and-Personal-Trainers",
+            "checked_at": "2026-12-31T06:24:41.071Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "K&amp;K's fitness instructor insurance program describes coverage for personal trainers, various fitness classes and professional acts, as well as bodily injury to participants.",
+      "evidence_links": [
+        {
+          "url": "https://www.kandkinsurance.com/Programs/Health-club-insurance/Fitness-Instructors-and-Personal-Trainers",
+          "label": "K&amp;K's fitness instructor insurance program",
+          "availability": {
+            "url": "https://www.kandkinsurance.com/Programs/Health-club-insurance/Fitness-Instructors-and-Personal-Trainers",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.kandkinsurance.com/Programs/Health-club-insurance/Fitness-Instructors-and-Personal-Trainers",
+            "checked_at": "2026-12-31T06:24:41.071Z"
+          }
+        },
+        {
+          "url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+          "label": "NEXT Personal Trainer",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+            "checked_at": "2026-12-31T06:24:41.038Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its website advertises premiums starting at $179.",
+      "evidence_links": [
+        {
+          "url": "https://www.kandkinsurance.com/Programs/Health-club-insurance/Fitness-Instructors-and-Personal-Trainers",
+          "label": "K&amp;K's fitness instructor insurance program",
+          "availability": {
+            "url": "https://www.kandkinsurance.com/Programs/Health-club-insurance/Fitness-Instructors-and-Personal-Trainers",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.kandkinsurance.com/Programs/Health-club-insurance/Fitness-Instructors-and-Personal-Trainers",
+            "checked_at": "2026-12-31T06:24:41.071Z"
+          }
+        },
+        {
+          "url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+          "label": "NEXT Personal Trainer",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+            "checked_at": "2026-12-31T06:24:41.038Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "It also publishes a list of ineligible activities, including fully virtual training operations, with conditional virtual-training protection in eligible cases.",
+      "evidence_links": [
+        {
+          "url": "https://www.kandkinsurance.com/Programs/Health-club-insurance/Fitness-Instructors-and-Personal-Trainers",
+          "label": "K&amp;K's fitness instructor insurance program",
+          "availability": {
+            "url": "https://www.kandkinsurance.com/Programs/Health-club-insurance/Fitness-Instructors-and-Personal-Trainers",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.kandkinsurance.com/Programs/Health-club-insurance/Fitness-Instructors-and-Personal-Trainers",
+            "checked_at": "2026-12-31T06:24:41.071Z"
+          }
+        },
+        {
+          "url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+          "label": "NEXT Personal Trainer",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+            "checked_at": "2026-12-31T06:24:41.038Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "It reports coverage for many forms of remote training but recommends confirming the model's eligibility with its representatives.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+          "label": "ERGO NEXT's personal trainer insurance",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+            "checked_at": "2026-12-31T06:24:41.038Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Request a quote that states professional liability and participant injury protection explicitly, rather than relying on the general business description.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+          "label": "ERGO NEXT's personal trainer insurance",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+            "checked_at": "2026-12-31T06:24:41.038Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "An insurer may investigate whether the activity falls within the insured service and whether the trainer met any conditions of coverage.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+          "label": "ERGO NEXT's personal trainer insurance",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+            "checked_at": "2026-12-31T06:24:41.038Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "An additional insured endorsement may extend coverage for defined claims, but it does not necessarily make the trainer an insured under the gym's own policy.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+          "label": "ERGO NEXT's personal trainer insurance",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+            "checked_at": "2026-12-31T06:24:41.038Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "K&amp;K's public eligibility notes demonstrate why that should not be assumed.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+          "label": "ERGO NEXT's personal trainer insurance",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+            "checked_at": "2026-12-31T06:24:41.038Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If customers are located in multiple states or abroad, discuss territorial terms and applicable legal obligations.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+          "label": "ERGO NEXT's personal trainer insurance",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+            "checked_at": "2026-12-31T06:24:41.038Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If an annual plan costs $150 and a membership-based program costs $100 plus a $75 required membership, the second option totals $175.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+          "label": "ERGO NEXT's personal trainer insurance",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+            "checked_at": "2026-12-31T06:24:41.038Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "These hypothetical figures show why program membership dues and mandatory fees should be included in the annual price, rather than comparing only an advertised premium.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+          "label": "ERGO NEXT's personal trainer insurance",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+            "checked_at": "2026-12-31T06:24:41.038Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "You must understand the scope of coverage, especially when training minors Keep client intake forms and consent records, document training plans and ask a legal professional about suitable waivers.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+          "label": "ERGO NEXT's personal trainer insurance",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+            "checked_at": "2026-12-31T06:24:41.038Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "IDEA offers useful publicly described pricing examples; K&amp;K publishes detailed eligibility guidance.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+          "label": "ERGO NEXT's personal trainer insurance",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+            "checked_at": "2026-12-31T06:24:41.038Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.ideafit.com/professional-liability-insurance/member-plans/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.ideafit.com/professional-liability-insurance/member-plans/",
+      "checked_at": "2026-12-31T06:24:40.803Z"
+    },
+    {
+      "url": "https://www.kandkinsurance.com/Programs/Health-club-insurance/Fitness-Instructors-and-Personal-Trainers",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.kandkinsurance.com/Programs/Health-club-insurance/Fitness-Instructors-and-Personal-Trainers",
+      "checked_at": "2026-12-31T06:24:41.071Z"
+    },
+    {
+      "url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.nextinsurance.com/business/personal-trainer-insurance/",
+      "checked_at": "2026-12-31T06:24:41.038Z"
+    }
+  ]
+}

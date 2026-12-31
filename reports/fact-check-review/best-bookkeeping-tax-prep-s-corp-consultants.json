@@ -1,0 +1,1063 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best Bookkeeping & Tax Prep Service for S-Corp Solo Consultants",
+    "slug": "best-bookkeeping-tax-prep-s-corp-consultants",
+    "source_file": "src/content/posts/best-bookkeeping-tax-prep-s-corp-consultants.md"
+  },
+  "generated_at": "2026-12-31T06:24:17.938Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 30,
+    "claims_with_source_links": 30,
+    "claims_needing_sources": 0,
+    "source_links_tested": 8,
+    "accessible_source_links": 7,
+    "inaccessible_source_links": 1
+  },
+  "candidates": [
+    {
+      "claim": "Bench is worth comparing if you value a dedicated bookkeeping relationship, and 1-800Accountant offers a fuller service package with a different annual commitment.",
+      "evidence_links": [
+        {
+          "url": "https://www.collective.com/",
+          "label": "Collective",
+          "availability": {
+            "url": "https://www.collective.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.collective.com/",
+            "checked_at": "2026-12-31T06:24:17.719Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A qualified independent CPA may make more sense if the business has multiple owners, complex state obligations or sophisticated compensation arrangements.",
+      "evidence_links": [
+        {
+          "url": "https://www.collective.com/",
+          "label": "Collective",
+          "availability": {
+            "url": "https://www.collective.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.collective.com/",
+            "checked_at": "2026-12-31T06:24:17.719Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare services based on what your S corporation actually needs Option Published price at review What to verify before buying Collective S Corp $349/month Personal return add-on price, prior-year cleanup, state filings and eligibility Bench Bookkeeping + Tax $649/month or $6,230/year 1120-S scope, individual return, payroll provider integration and extras 1-800Accountant Business Complete $469/month equivalent, billed annually Exact transaction cap, owner payroll support, state filings and annual contract terms Independent CPA plus payroll and bookkeeping Request quotes Responsibility split, availability and cost of catch-up bookkeeping Prices here come from published service descriptions and are not quotations for your business.",
+      "evidence_links": [
+        {
+          "url": "https://www.collective.com/",
+          "label": "Collective",
+          "availability": {
+            "url": "https://www.collective.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.collective.com/",
+            "checked_at": "2026-12-31T06:24:17.719Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Tax engagement and software conditions can change, and special cases may incur additional fees.",
+      "evidence_links": [
+        {
+          "url": "https://www.collective.com/",
+          "label": "Collective",
+          "availability": {
+            "url": "https://www.collective.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.collective.com/",
+            "checked_at": "2026-12-31T06:24:17.719Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Collective's membership pricing identifies $349 per month for the S Corp tier and includes business setup, ongoing bookkeeping, owner payroll, invoicing, assistance with quarterly estimated taxes and annual business tax filing.",
+      "evidence_links": [
+        {
+          "url": "https://help.collective.com/hc/en-us/articles/49074690553363-Locating-Your-Membership-Costs-and-Payment-History",
+          "label": "Collective's membership pricing",
+          "availability": {
+            "url": "https://help.collective.com/hc/en-us/articles/49074690553363-Locating-Your-Membership-Costs-and-Payment-History",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.collective.com/hc/en-us/articles/49074690553363-Locating-Your-Membership-Costs-and-Payment-History",
+            "checked_at": "2026-12-31T06:24:17.799Z"
+          }
+        },
+        {
+          "url": "https://www.bench.co/",
+          "label": "Bench",
+          "availability": {
+            "url": "https://www.bench.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bench.co/",
+            "checked_at": "2026-12-31T06:24:17.687Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its help page states individual tax filing is an add-on.",
+      "evidence_links": [
+        {
+          "url": "https://help.collective.com/hc/en-us/articles/49074690553363-Locating-Your-Membership-Costs-and-Payment-History",
+          "label": "Collective's membership pricing",
+          "availability": {
+            "url": "https://help.collective.com/hc/en-us/articles/49074690553363-Locating-Your-Membership-Costs-and-Payment-History",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.collective.com/hc/en-us/articles/49074690553363-Locating-Your-Membership-Costs-and-Payment-History",
+            "checked_at": "2026-12-31T06:24:17.799Z"
+          }
+        },
+        {
+          "url": "https://www.bench.co/",
+          "label": "Bench",
+          "availability": {
+            "url": "https://www.bench.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bench.co/",
+            "checked_at": "2026-12-31T06:24:17.687Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Confirm whether your existing S corporation qualifies, whether the service can migrate existing books, whether it handles your state's corporate or franchise taxes, and whether it can support unusual transactions such as a home-office reimbursement plan.",
+      "evidence_links": [
+        {
+          "url": "https://help.collective.com/hc/en-us/articles/49074690553363-Locating-Your-Membership-Costs-and-Payment-History",
+          "label": "Collective's membership pricing",
+          "availability": {
+            "url": "https://help.collective.com/hc/en-us/articles/49074690553363-Locating-Your-Membership-Costs-and-Payment-History",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.collective.com/hc/en-us/articles/49074690553363-Locating-Your-Membership-Costs-and-Payment-History",
+            "checked_at": "2026-12-31T06:24:17.799Z"
+          }
+        },
+        {
+          "url": "https://www.bench.co/",
+          "label": "Bench",
+          "availability": {
+            "url": "https://www.bench.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bench.co/",
+            "checked_at": "2026-12-31T06:24:17.687Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Starting a new entity and cleaning up a business that has several years of incorrectly coded owner draws are different assignments.",
+      "evidence_links": [
+        {
+          "url": "https://help.collective.com/hc/en-us/articles/49074690553363-Locating-Your-Membership-Costs-and-Payment-History",
+          "label": "Collective's membership pricing",
+          "availability": {
+            "url": "https://help.collective.com/hc/en-us/articles/49074690553363-Locating-Your-Membership-Costs-and-Payment-History",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.collective.com/hc/en-us/articles/49074690553363-Locating-Your-Membership-Costs-and-Payment-History",
+            "checked_at": "2026-12-31T06:24:17.799Z"
+          }
+        },
+        {
+          "url": "https://www.bench.co/",
+          "label": "Bench",
+          "availability": {
+            "url": "https://www.bench.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bench.co/",
+            "checked_at": "2026-12-31T06:24:17.687Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Bench's published plans list its Bookkeeping + Tax service at $649 monthly or $6,230 for an annually prepaid subscription.",
+      "evidence_links": [
+        {
+          "url": "https://www.bench.co/pricing",
+          "label": "Bench's published plans",
+          "availability": {
+            "url": "https://www.bench.co/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bench.co/pricing",
+            "checked_at": "2026-12-31T06:24:17.677Z"
+          }
+        },
+        {
+          "url": "https://1800accountant.com/",
+          "label": "1-800Accountant",
+          "availability": {
+            "url": "https://1800accountant.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://1800accountant.com/",
+            "checked_at": "2026-12-31T06:24:17.937Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "It advertises licensed tax professionals, year-end financials and up to four tax advisory calls each year.",
+      "evidence_links": [
+        {
+          "url": "https://www.bench.co/pricing",
+          "label": "Bench's published plans",
+          "availability": {
+            "url": "https://www.bench.co/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bench.co/pricing",
+            "checked_at": "2026-12-31T06:24:17.677Z"
+          }
+        },
+        {
+          "url": "https://1800accountant.com/",
+          "label": "1-800Accountant",
+          "availability": {
+            "url": "https://1800accountant.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://1800accountant.com/",
+            "checked_at": "2026-12-31T06:24:17.937Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The Bookkeeping Light tier is $199 a month for businesses within its stated revenue limit; it is not a substitute for corporate tax preparation.",
+      "evidence_links": [
+        {
+          "url": "https://www.bench.co/pricing",
+          "label": "Bench's published plans",
+          "availability": {
+            "url": "https://www.bench.co/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bench.co/pricing",
+            "checked_at": "2026-12-31T06:24:17.677Z"
+          }
+        },
+        {
+          "url": "https://1800accountant.com/",
+          "label": "1-800Accountant",
+          "availability": {
+            "url": "https://1800accountant.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://1800accountant.com/",
+            "checked_at": "2026-12-31T06:24:17.937Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask whether the engagement includes your precise 1120-S and state requirements, and obtain a separate price for payroll if necessary.",
+      "evidence_links": [
+        {
+          "url": "https://www.bench.co/pricing",
+          "label": "Bench's published plans",
+          "availability": {
+            "url": "https://www.bench.co/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bench.co/pricing",
+            "checked_at": "2026-12-31T06:24:17.677Z"
+          }
+        },
+        {
+          "url": "https://1800accountant.com/",
+          "label": "1-800Accountant",
+          "availability": {
+            "url": "https://1800accountant.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://1800accountant.com/",
+            "checked_at": "2026-12-31T06:24:17.937Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "1-800Accountant: compare the annual package carefully Source · 1-800Accountant",
+      "evidence_links": [
+        {
+          "url": "https://www.bench.co/pricing",
+          "label": "Bench's published plans",
+          "availability": {
+            "url": "https://www.bench.co/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bench.co/pricing",
+            "checked_at": "2026-12-31T06:24:17.677Z"
+          }
+        },
+        {
+          "url": "https://1800accountant.com/",
+          "label": "1-800Accountant",
+          "availability": {
+            "url": "https://1800accountant.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://1800accountant.com/",
+            "checked_at": "2026-12-31T06:24:17.937Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "1-800Accountant's pricing describes the Business Complete tier at $469 per month, billed annually.",
+      "evidence_links": [
+        {
+          "url": "https://1800accountant.com/pricing",
+          "label": "1-800Accountant's pricing",
+          "availability": {
+            "url": "https://1800accountant.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://1800accountant.com/pricing",
+            "checked_at": "2026-12-31T06:24:17.938Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+          "label": "compensation guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+            "checked_at": "2026-12-31T06:24:17.790Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/instructions/i1120s",
+          "label": "IRS instructions for Form 1120-S",
+          "availability": {
+            "url": "https://www.irs.gov/instructions/i1120s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/instructions/i1120s",
+            "checked_at": "2026-12-31T06:24:17.756Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "It includes services starting at 75 monthly transactions, owner payroll, and business and personal return coverage inherited from its Starter tier.",
+      "evidence_links": [
+        {
+          "url": "https://1800accountant.com/pricing",
+          "label": "1-800Accountant's pricing",
+          "availability": {
+            "url": "https://1800accountant.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://1800accountant.com/pricing",
+            "checked_at": "2026-12-31T06:24:17.938Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+          "label": "compensation guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+            "checked_at": "2026-12-31T06:24:17.790Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/instructions/i1120s",
+          "label": "IRS instructions for Form 1120-S",
+          "availability": {
+            "url": "https://www.irs.gov/instructions/i1120s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/instructions/i1120s",
+            "checked_at": "2026-12-31T06:24:17.756Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "In a solo consulting firm, where the owner is usually the principal revenue-producing worker, a bookkeeping team cannot simply mark all outgoing payments as distributions.",
+      "evidence_links": [
+        {
+          "url": "https://1800accountant.com/pricing",
+          "label": "1-800Accountant's pricing",
+          "availability": {
+            "url": "https://1800accountant.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://1800accountant.com/pricing",
+            "checked_at": "2026-12-31T06:24:17.938Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+          "label": "compensation guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+            "checked_at": "2026-12-31T06:24:17.790Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/instructions/i1120s",
+          "label": "IRS instructions for Form 1120-S",
+          "availability": {
+            "url": "https://www.irs.gov/instructions/i1120s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/instructions/i1120s",
+            "checked_at": "2026-12-31T06:24:17.756Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The IRS instructions for Form 1120-S generally place the corporate return due date on the fifteenth day of the third month after the tax year closes, subject to calendar and filing rules.",
+      "evidence_links": [
+        {
+          "url": "https://1800accountant.com/pricing",
+          "label": "1-800Accountant's pricing",
+          "availability": {
+            "url": "https://1800accountant.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://1800accountant.com/pricing",
+            "checked_at": "2026-12-31T06:24:17.938Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+          "label": "compensation guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+            "checked_at": "2026-12-31T06:24:17.790Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/instructions/i1120s",
+          "label": "IRS instructions for Form 1120-S",
+          "availability": {
+            "url": "https://www.irs.gov/instructions/i1120s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/instructions/i1120s",
+            "checked_at": "2026-12-31T06:24:17.756Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A calendar-year entity commonly works toward a March filing date and needs to provide the shareholder's Schedule K-1 for their individual return.",
+      "evidence_links": [
+        {
+          "url": "https://1800accountant.com/pricing",
+          "label": "1-800Accountant's pricing",
+          "availability": {
+            "url": "https://1800accountant.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://1800accountant.com/pricing",
+            "checked_at": "2026-12-31T06:24:17.938Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+          "label": "compensation guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+            "checked_at": "2026-12-31T06:24:17.790Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/instructions/i1120s",
+          "label": "IRS instructions for Form 1120-S",
+          "availability": {
+            "url": "https://www.irs.gov/instructions/i1120s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/instructions/i1120s",
+            "checked_at": "2026-12-31T06:24:17.756Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Illustrative annual cost for a consultant Imagine an established solo consultant has 40 business transactions a month, straightforward U.S. client invoices and an existing payroll arrangement.",
+      "evidence_links": [
+        {
+          "url": "https://1800accountant.com/pricing",
+          "label": "1-800Accountant's pricing",
+          "availability": {
+            "url": "https://1800accountant.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://1800accountant.com/pricing",
+            "checked_at": "2026-12-31T06:24:17.938Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+          "label": "compensation guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+            "checked_at": "2026-12-31T06:24:17.790Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/instructions/i1120s",
+          "label": "IRS instructions for Form 1120-S",
+          "availability": {
+            "url": "https://www.irs.gov/instructions/i1120s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/instructions/i1120s",
+            "checked_at": "2026-12-31T06:24:17.756Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Annualizing the posted base rates gives $4,188 for Collective's S Corp tier, $7,788 for Bench's monthly Bookkeeping + Tax plan or $6,230 for its annual offer, and $5,628 for 1-800Accountant Business Complete.",
+      "evidence_links": [
+        {
+          "url": "https://1800accountant.com/pricing",
+          "label": "1-800Accountant's pricing",
+          "availability": {
+            "url": "https://1800accountant.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://1800accountant.com/pricing",
+            "checked_at": "2026-12-31T06:24:17.938Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+          "label": "compensation guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+            "checked_at": "2026-12-31T06:24:17.790Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/instructions/i1120s",
+          "label": "IRS instructions for Form 1120-S",
+          "availability": {
+            "url": "https://www.irs.gov/instructions/i1120s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/instructions/i1120s",
+            "checked_at": "2026-12-31T06:24:17.756Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For example, if personal tax preparation and a cleanup assignment add $600 and $800 to the first quote, that hypothetical total becomes $5,588.",
+      "evidence_links": [
+        {
+          "url": "https://1800accountant.com/pricing",
+          "label": "1-800Accountant's pricing",
+          "availability": {
+            "url": "https://1800accountant.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://1800accountant.com/pricing",
+            "checked_at": "2026-12-31T06:24:17.938Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+          "label": "compensation guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+            "checked_at": "2026-12-31T06:24:17.790Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/instructions/i1120s",
+          "label": "IRS instructions for Form 1120-S",
+          "availability": {
+            "url": "https://www.irs.gov/instructions/i1120s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/instructions/i1120s",
+            "checked_at": "2026-12-31T06:24:17.756Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Your actual quote could differ, and the temporary cost of migration is not a recurring monthly cost.",
+      "evidence_links": [
+        {
+          "url": "https://1800accountant.com/pricing",
+          "label": "1-800Accountant's pricing",
+          "availability": {
+            "url": "https://1800accountant.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://1800accountant.com/pricing",
+            "checked_at": "2026-12-31T06:24:17.938Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+          "label": "compensation guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+            "checked_at": "2026-12-31T06:24:17.790Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/instructions/i1120s",
+          "label": "IRS instructions for Form 1120-S",
+          "availability": {
+            "url": "https://www.irs.gov/instructions/i1120s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/instructions/i1120s",
+            "checked_at": "2026-12-31T06:24:17.756Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A consultant who can maintain organized books might need less paid help; one who regularly travels, pays contractors and operates in several states may benefit from ongoing professional oversight.",
+      "evidence_links": [
+        {
+          "url": "https://1800accountant.com/pricing",
+          "label": "1-800Accountant's pricing",
+          "availability": {
+            "url": "https://1800accountant.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://1800accountant.com/pricing",
+            "checked_at": "2026-12-31T06:24:17.938Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+          "label": "compensation guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+            "checked_at": "2026-12-31T06:24:17.790Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/instructions/i1120s",
+          "label": "IRS instructions for Form 1120-S",
+          "availability": {
+            "url": "https://www.irs.gov/instructions/i1120s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/instructions/i1120s",
+            "checked_at": "2026-12-31T06:24:17.756Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A lower fee that shifts reconciliation back to the owner could cost more in unbillable hours.",
+      "evidence_links": [
+        {
+          "url": "https://1800accountant.com/pricing",
+          "label": "1-800Accountant's pricing",
+          "availability": {
+            "url": "https://1800accountant.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://1800accountant.com/pricing",
+            "checked_at": "2026-12-31T06:24:17.938Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+          "label": "compensation guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+            "checked_at": "2026-12-31T06:24:17.790Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/instructions/i1120s",
+          "label": "IRS instructions for Form 1120-S",
+          "availability": {
+            "url": "https://www.irs.gov/instructions/i1120s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/instructions/i1120s",
+            "checked_at": "2026-12-31T06:24:17.756Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Provide the bank reconciliations, opening balances and year-to-date ledger from your present system.",
+      "evidence_links": [
+        {
+          "url": "https://1800accountant.com/pricing",
+          "label": "1-800Accountant's pricing",
+          "availability": {
+            "url": "https://1800accountant.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://1800accountant.com/pricing",
+            "checked_at": "2026-12-31T06:24:17.938Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+          "label": "compensation guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+            "checked_at": "2026-12-31T06:24:17.790Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/instructions/i1120s",
+          "label": "IRS instructions for Form 1120-S",
+          "availability": {
+            "url": "https://www.irs.gov/instructions/i1120s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/instructions/i1120s",
+            "checked_at": "2026-12-31T06:24:17.756Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Get written confirmation of who handles corporate, individual, state and payroll filings, including the cost of amendments or notices.",
+      "evidence_links": [
+        {
+          "url": "https://1800accountant.com/pricing",
+          "label": "1-800Accountant's pricing",
+          "availability": {
+            "url": "https://1800accountant.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://1800accountant.com/pricing",
+            "checked_at": "2026-12-31T06:24:17.938Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+          "label": "compensation guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+            "checked_at": "2026-12-31T06:24:17.790Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/instructions/i1120s",
+          "label": "IRS instructions for Form 1120-S",
+          "availability": {
+            "url": "https://www.irs.gov/instructions/i1120s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/instructions/i1120s",
+            "checked_at": "2026-12-31T06:24:17.756Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Set a monthly close schedule; agree on when the provider requires uncategorized transaction explanations and receipts.",
+      "evidence_links": [
+        {
+          "url": "https://1800accountant.com/pricing",
+          "label": "1-800Accountant's pricing",
+          "availability": {
+            "url": "https://1800accountant.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://1800accountant.com/pricing",
+            "checked_at": "2026-12-31T06:24:17.938Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+          "label": "compensation guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+            "checked_at": "2026-12-31T06:24:17.790Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/instructions/i1120s",
+          "label": "IRS instructions for Form 1120-S",
+          "availability": {
+            "url": "https://www.irs.gov/instructions/i1120s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/instructions/i1120s",
+            "checked_at": "2026-12-31T06:24:17.756Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "When evaluating the first month's delivery, check whether balances agree to bank and credit card statements, whether unpaid invoices are visible, and whether distributions and payroll are clearly separated.",
+      "evidence_links": [
+        {
+          "url": "https://1800accountant.com/pricing",
+          "label": "1-800Accountant's pricing",
+          "availability": {
+            "url": "https://1800accountant.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://1800accountant.com/pricing",
+            "checked_at": "2026-12-31T06:24:17.938Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+          "label": "compensation guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+            "checked_at": "2026-12-31T06:24:17.790Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/instructions/i1120s",
+          "label": "IRS instructions for Form 1120-S",
+          "availability": {
+            "url": "https://www.irs.gov/instructions/i1120s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/instructions/i1120s",
+            "checked_at": "2026-12-31T06:24:17.756Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "1-800Accountant offers a broader annually billed package, but inspect the contract and limits before comparing its price.",
+      "evidence_links": [
+        {
+          "url": "https://1800accountant.com/pricing",
+          "label": "1-800Accountant's pricing",
+          "availability": {
+            "url": "https://1800accountant.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://1800accountant.com/pricing",
+            "checked_at": "2026-12-31T06:24:17.938Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+          "label": "compensation guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+            "checked_at": "2026-12-31T06:24:17.790Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/instructions/i1120s",
+          "label": "IRS instructions for Form 1120-S",
+          "availability": {
+            "url": "https://www.irs.gov/instructions/i1120s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/instructions/i1120s",
+            "checked_at": "2026-12-31T06:24:17.756Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A CPA-led arrangement can be a better fit when tax treatment requires individual analysis.",
+      "evidence_links": [
+        {
+          "url": "https://1800accountant.com/pricing",
+          "label": "1-800Accountant's pricing",
+          "availability": {
+            "url": "https://1800accountant.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://1800accountant.com/pricing",
+            "checked_at": "2026-12-31T06:24:17.938Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+          "label": "compensation guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+            "checked_at": "2026-12-31T06:24:17.790Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/instructions/i1120s",
+          "label": "IRS instructions for Form 1120-S",
+          "availability": {
+            "url": "https://www.irs.gov/instructions/i1120s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/instructions/i1120s",
+            "checked_at": "2026-12-31T06:24:17.756Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.collective.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.collective.com/",
+      "checked_at": "2026-12-31T06:24:17.719Z"
+    },
+    {
+      "url": "https://help.collective.com/hc/en-us/articles/49074690553363-Locating-Your-Membership-Costs-and-Payment-History",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://help.collective.com/hc/en-us/articles/49074690553363-Locating-Your-Membership-Costs-and-Payment-History",
+      "checked_at": "2026-12-31T06:24:17.799Z"
+    },
+    {
+      "url": "https://www.bench.co/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.bench.co/",
+      "checked_at": "2026-12-31T06:24:17.687Z"
+    },
+    {
+      "url": "https://www.bench.co/pricing",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.bench.co/pricing",
+      "checked_at": "2026-12-31T06:24:17.677Z"
+    },
+    {
+      "url": "https://1800accountant.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://1800accountant.com/",
+      "checked_at": "2026-12-31T06:24:17.937Z"
+    },
+    {
+      "url": "https://1800accountant.com/pricing",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://1800accountant.com/pricing",
+      "checked_at": "2026-12-31T06:24:17.938Z"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues",
+      "checked_at": "2026-12-31T06:24:17.790Z"
+    },
+    {
+      "url": "https://www.irs.gov/instructions/i1120s",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.irs.gov/instructions/i1120s",
+      "checked_at": "2026-12-31T06:24:17.756Z"
+    }
+  ]
+}

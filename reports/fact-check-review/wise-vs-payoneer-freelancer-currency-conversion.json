@@ -1,0 +1,2442 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": ">-",
+    "slug": "wise-vs-payoneer-freelancer-currency-conversion",
+    "source_file": "src/content/posts/wise-vs-payoneer-freelancer-currency-conversion.md"
+  },
+  "generated_at": "2026-12-31T06:25:46.788Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 33,
+    "claims_with_source_links": 33,
+    "claims_needing_sources": 0,
+    "source_links_tested": 6,
+    "accessible_source_links": 3,
+    "inaccessible_source_links": 3
+  },
+  "candidates": [
+    {
+      "claim": "Wise Business and Payoneer both support international payments, but they are not interchangeable in every market.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/pricing/business",
+          "label": "Wise's US business pricing",
+          "availability": {
+            "url": "https://wise.com/us/pricing/business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/pricing/business",
+            "checked_at": "2026-12-31T06:25:45.952Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+          "label": "USD receiving guide",
+          "availability": {
+            "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "checked_at": "2026-12-31T06:25:46.005Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/pricing/",
+          "label": "Payoneer fee schedule",
+          "availability": {
+            "url": "https://www.payoneer.com/pricing/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/pricing/",
+            "checked_at": "2026-12-31T06:25:45.855Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/",
+          "label": "Payoneer",
+          "availability": {
+            "url": "https://www.payoneer.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/",
+            "checked_at": "2026-12-31T06:25:45.857Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/receiving-accounts/",
+          "label": "Payoneer's receiving-account documentation",
+          "availability": {
+            "url": "https://www.payoneer.com/receiving-accounts/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/receiving-accounts/",
+            "checked_at": "2026-12-31T06:25:45.870Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:25:46.788Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The lowest-cost route depends on the countries, currency pair, payment method and the actual ability to open and use each account.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/pricing/business",
+          "label": "Wise's US business pricing",
+          "availability": {
+            "url": "https://wise.com/us/pricing/business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/pricing/business",
+            "checked_at": "2026-12-31T06:25:45.952Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+          "label": "USD receiving guide",
+          "availability": {
+            "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "checked_at": "2026-12-31T06:25:46.005Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/pricing/",
+          "label": "Payoneer fee schedule",
+          "availability": {
+            "url": "https://www.payoneer.com/pricing/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/pricing/",
+            "checked_at": "2026-12-31T06:25:45.855Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/",
+          "label": "Payoneer",
+          "availability": {
+            "url": "https://www.payoneer.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/",
+            "checked_at": "2026-12-31T06:25:45.857Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/receiving-accounts/",
+          "label": "Payoneer's receiving-account documentation",
+          "availability": {
+            "url": "https://www.payoneer.com/receiving-accounts/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/receiving-accounts/",
+            "checked_at": "2026-12-31T06:25:45.870Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:25:46.788Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Comparison of common payment routes Cost component Wise Business (US example) Payoneer Account access One-time setup charge for account details and business features; published US example $31 Account-level and country-dependent fees may apply Incoming USD US ACH receipts are fee-free; published incoming wire fee $6.11 Receiving-account fees vary; published schedule includes 1% in some non-local currency scenarios Conversion Uses mid-market exchange rate with separate fee; quote varies by currency Depends on payment and withdrawal route; confirm final quote Marketplace payout Depends on marketplace and available account details Integrated with certain marketplaces; fees may differ under their arrangements Review Wise's US business pricing , its USD receiving guide and the Payoneer fee schedule .",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/pricing/business",
+          "label": "Wise's US business pricing",
+          "availability": {
+            "url": "https://wise.com/us/pricing/business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/pricing/business",
+            "checked_at": "2026-12-31T06:25:45.952Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+          "label": "USD receiving guide",
+          "availability": {
+            "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "checked_at": "2026-12-31T06:25:46.005Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/pricing/",
+          "label": "Payoneer fee schedule",
+          "availability": {
+            "url": "https://www.payoneer.com/pricing/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/pricing/",
+            "checked_at": "2026-12-31T06:25:45.855Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/",
+          "label": "Payoneer",
+          "availability": {
+            "url": "https://www.payoneer.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/",
+            "checked_at": "2026-12-31T06:25:45.857Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/receiving-accounts/",
+          "label": "Payoneer's receiving-account documentation",
+          "availability": {
+            "url": "https://www.payoneer.com/receiving-accounts/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/receiving-accounts/",
+            "checked_at": "2026-12-31T06:25:45.870Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:25:46.788Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The latter specifically notes that fees depend on location, destination, currency and method.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/pricing/business",
+          "label": "Wise's US business pricing",
+          "availability": {
+            "url": "https://wise.com/us/pricing/business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/pricing/business",
+            "checked_at": "2026-12-31T06:25:45.952Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+          "label": "USD receiving guide",
+          "availability": {
+            "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "checked_at": "2026-12-31T06:25:46.005Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/pricing/",
+          "label": "Payoneer fee schedule",
+          "availability": {
+            "url": "https://www.payoneer.com/pricing/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/pricing/",
+            "checked_at": "2026-12-31T06:25:45.855Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/",
+          "label": "Payoneer",
+          "availability": {
+            "url": "https://www.payoneer.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/",
+            "checked_at": "2026-12-31T06:25:45.857Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/receiving-accounts/",
+          "label": "Payoneer's receiving-account documentation",
+          "availability": {
+            "url": "https://www.payoneer.com/receiving-accounts/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/receiving-accounts/",
+            "checked_at": "2026-12-31T06:25:45.870Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:25:46.788Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A US business's Wise fees should not be presented as the fee schedule for a business in another country.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/pricing/business",
+          "label": "Wise's US business pricing",
+          "availability": {
+            "url": "https://wise.com/us/pricing/business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/pricing/business",
+            "checked_at": "2026-12-31T06:25:45.952Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+          "label": "USD receiving guide",
+          "availability": {
+            "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "checked_at": "2026-12-31T06:25:46.005Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/pricing/",
+          "label": "Payoneer fee schedule",
+          "availability": {
+            "url": "https://www.payoneer.com/pricing/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/pricing/",
+            "checked_at": "2026-12-31T06:25:45.855Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/",
+          "label": "Payoneer",
+          "availability": {
+            "url": "https://www.payoneer.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/",
+            "checked_at": "2026-12-31T06:25:45.857Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/receiving-accounts/",
+          "label": "Payoneer's receiving-account documentation",
+          "availability": {
+            "url": "https://www.payoneer.com/receiving-accounts/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/receiving-accounts/",
+            "checked_at": "2026-12-31T06:25:45.870Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:25:46.788Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare the money that arrives, not individual fees Suppose a freelancer bills a client $2,000 and asks to receive the equivalent in their local currency.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/pricing/business",
+          "label": "Wise's US business pricing",
+          "availability": {
+            "url": "https://wise.com/us/pricing/business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/pricing/business",
+            "checked_at": "2026-12-31T06:25:45.952Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+          "label": "USD receiving guide",
+          "availability": {
+            "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "checked_at": "2026-12-31T06:25:46.005Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/pricing/",
+          "label": "Payoneer fee schedule",
+          "availability": {
+            "url": "https://www.payoneer.com/pricing/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/pricing/",
+            "checked_at": "2026-12-31T06:25:45.855Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/",
+          "label": "Payoneer",
+          "availability": {
+            "url": "https://www.payoneer.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/",
+            "checked_at": "2026-12-31T06:25:45.857Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/receiving-accounts/",
+          "label": "Payoneer's receiving-account documentation",
+          "availability": {
+            "url": "https://www.payoneer.com/receiving-accounts/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/receiving-accounts/",
+            "checked_at": "2026-12-31T06:25:45.870Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:25:46.788Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "An illustrative route charging $12 to receive the payment and $15 to convert and withdraw would leave $1,973 before conversion at the assumed reference rate.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/pricing/business",
+          "label": "Wise's US business pricing",
+          "availability": {
+            "url": "https://wise.com/us/pricing/business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/pricing/business",
+            "checked_at": "2026-12-31T06:25:45.952Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+          "label": "USD receiving guide",
+          "availability": {
+            "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "checked_at": "2026-12-31T06:25:46.005Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/pricing/",
+          "label": "Payoneer fee schedule",
+          "availability": {
+            "url": "https://www.payoneer.com/pricing/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/pricing/",
+            "checked_at": "2026-12-31T06:25:45.855Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/",
+          "label": "Payoneer",
+          "availability": {
+            "url": "https://www.payoneer.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/",
+            "checked_at": "2026-12-31T06:25:45.857Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/receiving-accounts/",
+          "label": "Payoneer's receiving-account documentation",
+          "availability": {
+            "url": "https://www.payoneer.com/receiving-accounts/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/receiving-accounts/",
+            "checked_at": "2026-12-31T06:25:45.870Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:25:46.788Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If an alternative charged nothing to collect but $38 at conversion and withdrawal, that route would effectively leave $1,962.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/pricing/business",
+          "label": "Wise's US business pricing",
+          "availability": {
+            "url": "https://wise.com/us/pricing/business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/pricing/business",
+            "checked_at": "2026-12-31T06:25:45.952Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+          "label": "USD receiving guide",
+          "availability": {
+            "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "checked_at": "2026-12-31T06:25:46.005Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/pricing/",
+          "label": "Payoneer fee schedule",
+          "availability": {
+            "url": "https://www.payoneer.com/pricing/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/pricing/",
+            "checked_at": "2026-12-31T06:25:45.855Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/",
+          "label": "Payoneer",
+          "availability": {
+            "url": "https://www.payoneer.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/",
+            "checked_at": "2026-12-31T06:25:45.857Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/receiving-accounts/",
+          "label": "Payoneer's receiving-account documentation",
+          "availability": {
+            "url": "https://www.payoneer.com/receiving-accounts/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/receiving-accounts/",
+            "checked_at": "2026-12-31T06:25:45.870Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:25:46.788Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The apparently free collection method would cost more overall.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/pricing/business",
+          "label": "Wise's US business pricing",
+          "availability": {
+            "url": "https://wise.com/us/pricing/business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/pricing/business",
+            "checked_at": "2026-12-31T06:25:45.952Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+          "label": "USD receiving guide",
+          "availability": {
+            "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "checked_at": "2026-12-31T06:25:46.005Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/pricing/",
+          "label": "Payoneer fee schedule",
+          "availability": {
+            "url": "https://www.payoneer.com/pricing/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/pricing/",
+            "checked_at": "2026-12-31T06:25:45.855Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/",
+          "label": "Payoneer",
+          "availability": {
+            "url": "https://www.payoneer.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/",
+            "checked_at": "2026-12-31T06:25:45.857Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/receiving-accounts/",
+          "label": "Payoneer's receiving-account documentation",
+          "availability": {
+            "url": "https://www.payoneer.com/receiving-accounts/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/receiving-accounts/",
+            "checked_at": "2026-12-31T06:25:45.870Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:25:46.788Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "In a live comparison record the amount the client pays, currency, payment rail, exchange rate, fee stated at checkout, intermediary charges if any and final amount sent.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/pricing/business",
+          "label": "Wise's US business pricing",
+          "availability": {
+            "url": "https://wise.com/us/pricing/business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/pricing/business",
+            "checked_at": "2026-12-31T06:25:45.952Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+          "label": "USD receiving guide",
+          "availability": {
+            "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "checked_at": "2026-12-31T06:25:46.005Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/pricing/",
+          "label": "Payoneer fee schedule",
+          "availability": {
+            "url": "https://www.payoneer.com/pricing/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/pricing/",
+            "checked_at": "2026-12-31T06:25:45.855Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/",
+          "label": "Payoneer",
+          "availability": {
+            "url": "https://www.payoneer.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/",
+            "checked_at": "2026-12-31T06:25:45.857Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/receiving-accounts/",
+          "label": "Payoneer's receiving-account documentation",
+          "availability": {
+            "url": "https://www.payoneer.com/receiving-accounts/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/receiving-accounts/",
+            "checked_at": "2026-12-31T06:25:45.870Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:25:46.788Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Divide the effective total cost by the original invoice amount to compare across invoice sizes.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/pricing/business",
+          "label": "Wise's US business pricing",
+          "availability": {
+            "url": "https://wise.com/us/pricing/business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/pricing/business",
+            "checked_at": "2026-12-31T06:25:45.952Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+          "label": "USD receiving guide",
+          "availability": {
+            "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "checked_at": "2026-12-31T06:25:46.005Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/pricing/",
+          "label": "Payoneer fee schedule",
+          "availability": {
+            "url": "https://www.payoneer.com/pricing/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/pricing/",
+            "checked_at": "2026-12-31T06:25:45.855Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/",
+          "label": "Payoneer",
+          "availability": {
+            "url": "https://www.payoneer.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/",
+            "checked_at": "2026-12-31T06:25:45.857Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/receiving-accounts/",
+          "label": "Payoneer's receiving-account documentation",
+          "availability": {
+            "url": "https://www.payoneer.com/receiving-accounts/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/receiving-accounts/",
+            "checked_at": "2026-12-31T06:25:45.870Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:25:46.788Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "When Payoneer is the practical option Source · Payoneer Payoneer's receiving-account documentation explains how local account details can support payment through domestic networks such as US ACH or British BACS.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/pricing/business",
+          "label": "Wise's US business pricing",
+          "availability": {
+            "url": "https://wise.com/us/pricing/business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/pricing/business",
+            "checked_at": "2026-12-31T06:25:45.952Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+          "label": "USD receiving guide",
+          "availability": {
+            "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "checked_at": "2026-12-31T06:25:46.005Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/pricing/",
+          "label": "Payoneer fee schedule",
+          "availability": {
+            "url": "https://www.payoneer.com/pricing/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/pricing/",
+            "checked_at": "2026-12-31T06:25:45.855Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/",
+          "label": "Payoneer",
+          "availability": {
+            "url": "https://www.payoneer.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/",
+            "checked_at": "2026-12-31T06:25:45.857Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/receiving-accounts/",
+          "label": "Payoneer's receiving-account documentation",
+          "availability": {
+            "url": "https://www.payoneer.com/receiving-accounts/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/receiving-accounts/",
+            "checked_at": "2026-12-31T06:25:45.870Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:25:46.788Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Confirm whether any account fees apply when activity drops, particularly for freelancers with irregular contracts.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/pricing/business",
+          "label": "Wise's US business pricing",
+          "availability": {
+            "url": "https://wise.com/us/pricing/business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/pricing/business",
+            "checked_at": "2026-12-31T06:25:45.952Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+          "label": "USD receiving guide",
+          "availability": {
+            "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "checked_at": "2026-12-31T06:25:46.005Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/pricing/",
+          "label": "Payoneer fee schedule",
+          "availability": {
+            "url": "https://www.payoneer.com/pricing/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/pricing/",
+            "checked_at": "2026-12-31T06:25:45.855Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/",
+          "label": "Payoneer",
+          "availability": {
+            "url": "https://www.payoneer.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/",
+            "checked_at": "2026-12-31T06:25:45.857Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/receiving-accounts/",
+          "label": "Payoneer's receiving-account documentation",
+          "availability": {
+            "url": "https://www.payoneer.com/receiving-accounts/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/receiving-accounts/",
+            "checked_at": "2026-12-31T06:25:45.870Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:25:46.788Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Wise publishes conversion estimates and separates its fee from the exchange rate.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/pricing/business",
+          "label": "Wise's US business pricing",
+          "availability": {
+            "url": "https://wise.com/us/pricing/business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/pricing/business",
+            "checked_at": "2026-12-31T06:25:45.952Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+          "label": "USD receiving guide",
+          "availability": {
+            "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "checked_at": "2026-12-31T06:25:46.005Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/pricing/",
+          "label": "Payoneer fee schedule",
+          "availability": {
+            "url": "https://www.payoneer.com/pricing/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/pricing/",
+            "checked_at": "2026-12-31T06:25:45.855Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/",
+          "label": "Payoneer",
+          "availability": {
+            "url": "https://www.payoneer.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/",
+            "checked_at": "2026-12-31T06:25:45.857Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/receiving-accounts/",
+          "label": "Payoneer's receiving-account documentation",
+          "availability": {
+            "url": "https://www.payoneer.com/receiving-accounts/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/receiving-accounts/",
+            "checked_at": "2026-12-31T06:25:45.870Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:25:46.788Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A freelancer who already spends in euros or US dollars might be able to match income with eligible expenses in the same currency, reducing unnecessary conversions.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/pricing/business",
+          "label": "Wise's US business pricing",
+          "availability": {
+            "url": "https://wise.com/us/pricing/business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/pricing/business",
+            "checked_at": "2026-12-31T06:25:45.952Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+          "label": "USD receiving guide",
+          "availability": {
+            "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "checked_at": "2026-12-31T06:25:46.005Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/pricing/",
+          "label": "Payoneer fee schedule",
+          "availability": {
+            "url": "https://www.payoneer.com/pricing/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/pricing/",
+            "checked_at": "2026-12-31T06:25:45.855Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/",
+          "label": "Payoneer",
+          "availability": {
+            "url": "https://www.payoneer.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/",
+            "checked_at": "2026-12-31T06:25:45.857Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/receiving-accounts/",
+          "label": "Payoneer's receiving-account documentation",
+          "availability": {
+            "url": "https://www.payoneer.com/receiving-accounts/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/receiving-accounts/",
+            "checked_at": "2026-12-31T06:25:45.870Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:25:46.788Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Measure the effective exchange rate on a real invoice Suppose you invoice a US client $2,000 and want payment in another currency.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/pricing/business",
+          "label": "Wise's US business pricing",
+          "availability": {
+            "url": "https://wise.com/us/pricing/business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/pricing/business",
+            "checked_at": "2026-12-31T06:25:45.952Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+          "label": "USD receiving guide",
+          "availability": {
+            "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "checked_at": "2026-12-31T06:25:46.005Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/pricing/",
+          "label": "Payoneer fee schedule",
+          "availability": {
+            "url": "https://www.payoneer.com/pricing/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/pricing/",
+            "checked_at": "2026-12-31T06:25:45.855Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/",
+          "label": "Payoneer",
+          "availability": {
+            "url": "https://www.payoneer.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/",
+            "checked_at": "2026-12-31T06:25:45.857Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/receiving-accounts/",
+          "label": "Payoneer's receiving-account documentation",
+          "availability": {
+            "url": "https://www.payoneer.com/receiving-accounts/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/receiving-accounts/",
+            "checked_at": "2026-12-31T06:25:45.870Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:25:46.788Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If the mid-market reference rate at quotation is 0.90 units per dollar, the corresponding reference amount is 1,800 currency units.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/pricing/business",
+          "label": "Wise's US business pricing",
+          "availability": {
+            "url": "https://wise.com/us/pricing/business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/pricing/business",
+            "checked_at": "2026-12-31T06:25:45.952Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+          "label": "USD receiving guide",
+          "availability": {
+            "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "checked_at": "2026-12-31T06:25:46.005Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/pricing/",
+          "label": "Payoneer fee schedule",
+          "availability": {
+            "url": "https://www.payoneer.com/pricing/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/pricing/",
+            "checked_at": "2026-12-31T06:25:45.855Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/",
+          "label": "Payoneer",
+          "availability": {
+            "url": "https://www.payoneer.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/",
+            "checked_at": "2026-12-31T06:25:45.857Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/receiving-accounts/",
+          "label": "Payoneer's receiving-account documentation",
+          "availability": {
+            "url": "https://www.payoneer.com/receiving-accounts/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/receiving-accounts/",
+            "checked_at": "2026-12-31T06:25:45.870Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:25:46.788Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Route A's illustrative final payout is 1,775 units, while Route B pays 1,752.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/pricing/business",
+          "label": "Wise's US business pricing",
+          "availability": {
+            "url": "https://wise.com/us/pricing/business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/pricing/business",
+            "checked_at": "2026-12-31T06:25:45.952Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+          "label": "USD receiving guide",
+          "availability": {
+            "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "checked_at": "2026-12-31T06:25:46.005Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/pricing/",
+          "label": "Payoneer fee schedule",
+          "availability": {
+            "url": "https://www.payoneer.com/pricing/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/pricing/",
+            "checked_at": "2026-12-31T06:25:45.855Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/",
+          "label": "Payoneer",
+          "availability": {
+            "url": "https://www.payoneer.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/",
+            "checked_at": "2026-12-31T06:25:45.857Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/receiving-accounts/",
+          "label": "Payoneer's receiving-account documentation",
+          "availability": {
+            "url": "https://www.payoneer.com/receiving-accounts/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/receiving-accounts/",
+            "checked_at": "2026-12-31T06:25:45.870Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:25:46.788Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Their effective reductions from the same reference amount are 25 units (about 1.39%) and 48 units (about 2.67%), respectively.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/pricing/business",
+          "label": "Wise's US business pricing",
+          "availability": {
+            "url": "https://wise.com/us/pricing/business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/pricing/business",
+            "checked_at": "2026-12-31T06:25:45.952Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+          "label": "USD receiving guide",
+          "availability": {
+            "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "checked_at": "2026-12-31T06:25:46.005Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/pricing/",
+          "label": "Payoneer fee schedule",
+          "availability": {
+            "url": "https://www.payoneer.com/pricing/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/pricing/",
+            "checked_at": "2026-12-31T06:25:45.855Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/",
+          "label": "Payoneer",
+          "availability": {
+            "url": "https://www.payoneer.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/",
+            "checked_at": "2026-12-31T06:25:45.857Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/receiving-accounts/",
+          "label": "Payoneer's receiving-account documentation",
+          "availability": {
+            "url": "https://www.payoneer.com/receiving-accounts/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/receiving-accounts/",
+            "checked_at": "2026-12-31T06:25:45.870Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:25:46.788Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare the actual final quoted amounts and note which charges the quotes include.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/pricing/business",
+          "label": "Wise's US business pricing",
+          "availability": {
+            "url": "https://wise.com/us/pricing/business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/pricing/business",
+            "checked_at": "2026-12-31T06:25:45.952Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+          "label": "USD receiving guide",
+          "availability": {
+            "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "checked_at": "2026-12-31T06:25:46.005Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/pricing/",
+          "label": "Payoneer fee schedule",
+          "availability": {
+            "url": "https://www.payoneer.com/pricing/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/pricing/",
+            "checked_at": "2026-12-31T06:25:45.855Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/",
+          "label": "Payoneer",
+          "availability": {
+            "url": "https://www.payoneer.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/",
+            "checked_at": "2026-12-31T06:25:45.857Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/receiving-accounts/",
+          "label": "Payoneer's receiving-account documentation",
+          "availability": {
+            "url": "https://www.payoneer.com/receiving-accounts/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/receiving-accounts/",
+            "checked_at": "2026-12-31T06:25:45.870Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:25:46.788Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If a provider does not know an intermediary bank fee in advance, record it as an uncertainty rather than treating it as zero.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/pricing/business",
+          "label": "Wise's US business pricing",
+          "availability": {
+            "url": "https://wise.com/us/pricing/business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/pricing/business",
+            "checked_at": "2026-12-31T06:25:45.952Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+          "label": "USD receiving guide",
+          "availability": {
+            "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "checked_at": "2026-12-31T06:25:46.005Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/pricing/",
+          "label": "Payoneer fee schedule",
+          "availability": {
+            "url": "https://www.payoneer.com/pricing/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/pricing/",
+            "checked_at": "2026-12-31T06:25:45.855Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/",
+          "label": "Payoneer",
+          "availability": {
+            "url": "https://www.payoneer.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/",
+            "checked_at": "2026-12-31T06:25:45.857Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/receiving-accounts/",
+          "label": "Payoneer's receiving-account documentation",
+          "availability": {
+            "url": "https://www.payoneer.com/receiving-accounts/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/receiving-accounts/",
+            "checked_at": "2026-12-31T06:25:45.870Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:25:46.788Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Confirm who pays the transfer fees too.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/pricing/business",
+          "label": "Wise's US business pricing",
+          "availability": {
+            "url": "https://wise.com/us/pricing/business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/pricing/business",
+            "checked_at": "2026-12-31T06:25:45.952Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+          "label": "USD receiving guide",
+          "availability": {
+            "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "checked_at": "2026-12-31T06:25:46.005Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/pricing/",
+          "label": "Payoneer fee schedule",
+          "availability": {
+            "url": "https://www.payoneer.com/pricing/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/pricing/",
+            "checked_at": "2026-12-31T06:25:45.855Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/",
+          "label": "Payoneer",
+          "availability": {
+            "url": "https://www.payoneer.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/",
+            "checked_at": "2026-12-31T06:25:45.857Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/receiving-accounts/",
+          "label": "Payoneer's receiving-account documentation",
+          "availability": {
+            "url": "https://www.payoneer.com/receiving-accounts/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/receiving-accounts/",
+            "checked_at": "2026-12-31T06:25:45.870Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:25:46.788Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Separate market movement from provider costs wherever possible.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/pricing/business",
+          "label": "Wise's US business pricing",
+          "availability": {
+            "url": "https://wise.com/us/pricing/business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/pricing/business",
+            "checked_at": "2026-12-31T06:25:45.952Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+          "label": "USD receiving guide",
+          "availability": {
+            "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "checked_at": "2026-12-31T06:25:46.005Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/pricing/",
+          "label": "Payoneer fee schedule",
+          "availability": {
+            "url": "https://www.payoneer.com/pricing/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/pricing/",
+            "checked_at": "2026-12-31T06:25:45.855Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/",
+          "label": "Payoneer",
+          "availability": {
+            "url": "https://www.payoneer.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/",
+            "checked_at": "2026-12-31T06:25:45.857Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/receiving-accounts/",
+          "label": "Payoneer's receiving-account documentation",
+          "availability": {
+            "url": "https://www.payoneer.com/receiving-accounts/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/receiving-accounts/",
+            "checked_at": "2026-12-31T06:25:45.870Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:25:46.788Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Evaluate monthly and occasional payouts A $31 one-time setup fee has a very different impact on one $500 invoice than on twelve $2,000 invoices.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/pricing/business",
+          "label": "Wise's US business pricing",
+          "availability": {
+            "url": "https://wise.com/us/pricing/business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/pricing/business",
+            "checked_at": "2026-12-31T06:25:45.952Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+          "label": "USD receiving guide",
+          "availability": {
+            "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "checked_at": "2026-12-31T06:25:46.005Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/pricing/",
+          "label": "Payoneer fee schedule",
+          "availability": {
+            "url": "https://www.payoneer.com/pricing/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/pricing/",
+            "checked_at": "2026-12-31T06:25:45.855Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/",
+          "label": "Payoneer",
+          "availability": {
+            "url": "https://www.payoneer.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/",
+            "checked_at": "2026-12-31T06:25:45.857Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/receiving-accounts/",
+          "label": "Payoneer's receiving-account documentation",
+          "availability": {
+            "url": "https://www.payoneer.com/receiving-accounts/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/receiving-accounts/",
+            "checked_at": "2026-12-31T06:25:45.870Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:25:46.788Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Amortized simply over the latter example, $31 is about 0.13% of the $24,000 invoiced during the year, before transfer or exchange expenses.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/pricing/business",
+          "label": "Wise's US business pricing",
+          "availability": {
+            "url": "https://wise.com/us/pricing/business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/pricing/business",
+            "checked_at": "2026-12-31T06:25:45.952Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+          "label": "USD receiving guide",
+          "availability": {
+            "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "checked_at": "2026-12-31T06:25:46.005Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/pricing/",
+          "label": "Payoneer fee schedule",
+          "availability": {
+            "url": "https://www.payoneer.com/pricing/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/pricing/",
+            "checked_at": "2026-12-31T06:25:45.855Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/",
+          "label": "Payoneer",
+          "availability": {
+            "url": "https://www.payoneer.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/",
+            "checked_at": "2026-12-31T06:25:45.857Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/receiving-accounts/",
+          "label": "Payoneer's receiving-account documentation",
+          "availability": {
+            "url": "https://www.payoneer.com/receiving-accounts/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/receiving-accounts/",
+            "checked_at": "2026-12-31T06:25:45.870Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:25:46.788Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Conversely, the same $31 is 6.2% of $500 if the account is only used once.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/pricing/business",
+          "label": "Wise's US business pricing",
+          "availability": {
+            "url": "https://wise.com/us/pricing/business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/pricing/business",
+            "checked_at": "2026-12-31T06:25:45.952Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+          "label": "USD receiving guide",
+          "availability": {
+            "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "checked_at": "2026-12-31T06:25:46.005Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/pricing/",
+          "label": "Payoneer fee schedule",
+          "availability": {
+            "url": "https://www.payoneer.com/pricing/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/pricing/",
+            "checked_at": "2026-12-31T06:25:45.855Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/",
+          "label": "Payoneer",
+          "availability": {
+            "url": "https://www.payoneer.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/",
+            "checked_at": "2026-12-31T06:25:45.857Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/receiving-accounts/",
+          "label": "Payoneer's receiving-account documentation",
+          "availability": {
+            "url": "https://www.payoneer.com/receiving-accounts/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/receiving-accounts/",
+            "checked_at": "2026-12-31T06:25:45.870Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:25:46.788Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Setup costs are only part of the picture; check whether account, inactivity, withdrawal or intermediary charges apply to your selected payment route.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/pricing/business",
+          "label": "Wise's US business pricing",
+          "availability": {
+            "url": "https://wise.com/us/pricing/business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/pricing/business",
+            "checked_at": "2026-12-31T06:25:45.952Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+          "label": "USD receiving guide",
+          "availability": {
+            "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "checked_at": "2026-12-31T06:25:46.005Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/pricing/",
+          "label": "Payoneer fee schedule",
+          "availability": {
+            "url": "https://www.payoneer.com/pricing/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/pricing/",
+            "checked_at": "2026-12-31T06:25:45.855Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/",
+          "label": "Payoneer",
+          "availability": {
+            "url": "https://www.payoneer.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/",
+            "checked_at": "2026-12-31T06:25:45.857Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/receiving-accounts/",
+          "label": "Payoneer's receiving-account documentation",
+          "availability": {
+            "url": "https://www.payoneer.com/receiving-accounts/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/receiving-accounts/",
+            "checked_at": "2026-12-31T06:25:45.870Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:25:46.788Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Confirm whether the provider allows that workflow in your specific country and whether card or merchant fees offset the benefit.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/pricing/business",
+          "label": "Wise's US business pricing",
+          "availability": {
+            "url": "https://wise.com/us/pricing/business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/pricing/business",
+            "checked_at": "2026-12-31T06:25:45.952Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+          "label": "USD receiving guide",
+          "availability": {
+            "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "checked_at": "2026-12-31T06:25:46.005Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/pricing/",
+          "label": "Payoneer fee schedule",
+          "availability": {
+            "url": "https://www.payoneer.com/pricing/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/pricing/",
+            "checked_at": "2026-12-31T06:25:45.855Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/",
+          "label": "Payoneer",
+          "availability": {
+            "url": "https://www.payoneer.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/",
+            "checked_at": "2026-12-31T06:25:45.857Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/receiving-accounts/",
+          "label": "Payoneer's receiving-account documentation",
+          "availability": {
+            "url": "https://www.payoneer.com/receiving-accounts/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/receiving-accounts/",
+            "checked_at": "2026-12-31T06:25:45.870Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:25:46.788Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Do not hold significant unneeded foreign currency just to avoid an immediate conversion fee without considering exchange-rate exposure and legal obligations.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/pricing/business",
+          "label": "Wise's US business pricing",
+          "availability": {
+            "url": "https://wise.com/us/pricing/business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/pricing/business",
+            "checked_at": "2026-12-31T06:25:45.952Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+          "label": "USD receiving guide",
+          "availability": {
+            "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "checked_at": "2026-12-31T06:25:46.005Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/pricing/",
+          "label": "Payoneer fee schedule",
+          "availability": {
+            "url": "https://www.payoneer.com/pricing/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/pricing/",
+            "checked_at": "2026-12-31T06:25:45.855Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/",
+          "label": "Payoneer",
+          "availability": {
+            "url": "https://www.payoneer.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/",
+            "checked_at": "2026-12-31T06:25:45.857Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/receiving-accounts/",
+          "label": "Payoneer's receiving-account documentation",
+          "availability": {
+            "url": "https://www.payoneer.com/receiving-accounts/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/receiving-accounts/",
+            "checked_at": "2026-12-31T06:25:45.870Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:25:46.788Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Keep a simple payment ledger containing invoice number, agreed invoice currency, amount deposited, provider fees, date of conversion, displayed conversion rate and actual local-currency proceeds.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/pricing/business",
+          "label": "Wise's US business pricing",
+          "availability": {
+            "url": "https://wise.com/us/pricing/business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/pricing/business",
+            "checked_at": "2026-12-31T06:25:45.952Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+          "label": "USD receiving guide",
+          "availability": {
+            "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "checked_at": "2026-12-31T06:25:46.005Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/pricing/",
+          "label": "Payoneer fee schedule",
+          "availability": {
+            "url": "https://www.payoneer.com/pricing/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/pricing/",
+            "checked_at": "2026-12-31T06:25:45.855Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/",
+          "label": "Payoneer",
+          "availability": {
+            "url": "https://www.payoneer.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/",
+            "checked_at": "2026-12-31T06:25:45.857Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/receiving-accounts/",
+          "label": "Payoneer's receiving-account documentation",
+          "availability": {
+            "url": "https://www.payoneer.com/receiving-accounts/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/receiving-accounts/",
+            "checked_at": "2026-12-31T06:25:45.870Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:25:46.788Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "This makes genuine provider-cost comparisons possible over time.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/pricing/business",
+          "label": "Wise's US business pricing",
+          "availability": {
+            "url": "https://wise.com/us/pricing/business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/pricing/business",
+            "checked_at": "2026-12-31T06:25:45.952Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+          "label": "USD receiving guide",
+          "availability": {
+            "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "checked_at": "2026-12-31T06:25:46.005Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/pricing/",
+          "label": "Payoneer fee schedule",
+          "availability": {
+            "url": "https://www.payoneer.com/pricing/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/pricing/",
+            "checked_at": "2026-12-31T06:25:45.855Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/",
+          "label": "Payoneer",
+          "availability": {
+            "url": "https://www.payoneer.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/",
+            "checked_at": "2026-12-31T06:25:45.857Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/receiving-accounts/",
+          "label": "Payoneer's receiving-account documentation",
+          "availability": {
+            "url": "https://www.payoneer.com/receiving-accounts/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/receiving-accounts/",
+            "checked_at": "2026-12-31T06:25:45.870Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:25:46.788Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The best decision for frequent international invoices Run one test payment using your actual countries and currencies, and compare the net amount rather than assumptions about a universally cheapest service.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/pricing/business",
+          "label": "Wise's US business pricing",
+          "availability": {
+            "url": "https://wise.com/us/pricing/business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/pricing/business",
+            "checked_at": "2026-12-31T06:25:45.952Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+          "label": "USD receiving guide",
+          "availability": {
+            "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "checked_at": "2026-12-31T06:25:46.005Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/pricing/",
+          "label": "Payoneer fee schedule",
+          "availability": {
+            "url": "https://www.payoneer.com/pricing/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/pricing/",
+            "checked_at": "2026-12-31T06:25:45.855Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/",
+          "label": "Payoneer",
+          "availability": {
+            "url": "https://www.payoneer.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/",
+            "checked_at": "2026-12-31T06:25:45.857Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/receiving-accounts/",
+          "label": "Payoneer's receiving-account documentation",
+          "availability": {
+            "url": "https://www.payoneer.com/receiving-accounts/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/receiving-accounts/",
+            "checked_at": "2026-12-31T06:25:45.870Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:25:46.788Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Use whichever service fits both your client's payment process and your accounting needs, and review the result quarterly because pricing, exchange rates and local availability can change.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/pricing/business",
+          "label": "Wise's US business pricing",
+          "availability": {
+            "url": "https://wise.com/us/pricing/business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/pricing/business",
+            "checked_at": "2026-12-31T06:25:45.952Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+          "label": "USD receiving guide",
+          "availability": {
+            "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+            "checked_at": "2026-12-31T06:25:46.005Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/pricing/",
+          "label": "Payoneer fee schedule",
+          "availability": {
+            "url": "https://www.payoneer.com/pricing/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/pricing/",
+            "checked_at": "2026-12-31T06:25:45.855Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/",
+          "label": "Payoneer",
+          "availability": {
+            "url": "https://www.payoneer.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/",
+            "checked_at": "2026-12-31T06:25:45.857Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/receiving-accounts/",
+          "label": "Payoneer's receiving-account documentation",
+          "availability": {
+            "url": "https://www.payoneer.com/receiving-accounts/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/receiving-accounts/",
+            "checked_at": "2026-12-31T06:25:45.870Z"
+          }
+        },
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:25:46.788Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://wise.com/us/pricing/business",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://wise.com/us/pricing/business",
+      "checked_at": "2026-12-31T06:25:45.952Z"
+    },
+    {
+      "url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://wise.com/us/blog/how-to-get-paid-in-usd-as-a-consultant-using-wise-business",
+      "checked_at": "2026-12-31T06:25:46.005Z"
+    },
+    {
+      "url": "https://www.payoneer.com/pricing/",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://www.payoneer.com/pricing/",
+      "checked_at": "2026-12-31T06:25:45.855Z"
+    },
+    {
+      "url": "https://www.payoneer.com/",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://www.payoneer.com/",
+      "checked_at": "2026-12-31T06:25:45.857Z"
+    },
+    {
+      "url": "https://www.payoneer.com/receiving-accounts/",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://www.payoneer.com/receiving-accounts/",
+      "checked_at": "2026-12-31T06:25:45.870Z"
+    },
+    {
+      "url": "https://wise.com/us/business/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://wise.com/us/business/",
+      "checked_at": "2026-12-31T06:25:46.788Z"
+    }
+  ]
+}

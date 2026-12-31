@@ -1,0 +1,1322 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Shopify Payments vs. Authorize.net: Best Payment Gateway for High-Risk Niches",
+    "slug": "shopify-payments-vs-authorize-net-high-risk",
+    "source_file": "src/content/posts/shopify-payments-vs-authorize-net-high-risk.md"
+  },
+  "generated_at": "2026-12-31T06:25:40.732Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 26,
+    "claims_with_source_links": 26,
+    "claims_needing_sources": 0,
+    "source_links_tested": 6,
+    "accessible_source_links": 6,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "Shopify Payments is the simplest route for an eligible Shopify merchant because it is integrated with the store.",
+      "evidence_links": [
+        {
+          "url": "https://www.shopify.com/payments",
+          "label": "Shopify Payments",
+          "availability": {
+            "url": "https://www.shopify.com/payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/payments",
+            "checked_at": "2026-12-31T06:25:37.112Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/",
+          "label": "Authorize.net",
+          "availability": {
+            "url": "https://www.authorize.net/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/",
+            "checked_at": "2026-12-31T06:25:37.476Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Gateway versus acquiring relationship Consideration Shopify Payments Authorize.net Processing relationship Integrated payment service subject to Shopify Payments eligibility and risk reviews Gateway-only option with existing merchant account or bundled processing option Published pricing basis Depends on Shopify plan, payment method, country and transaction type Gateway-only: $25/month plus $0.10/transaction and $0.10 daily batch fee Risk management Merchant eligibility, ongoing review, reserves or payout restrictions possible Gateway tools plus acquiring bank or processor underwriting and contract Suitability Eligible merchants who value native checkout and reporting Lawful but higher-risk merchants with an expressly approved compatible processing relationship Source · Shopify Payments Source · Authorize.net",
+      "evidence_links": [
+        {
+          "url": "https://www.shopify.com/payments",
+          "label": "Shopify Payments",
+          "availability": {
+            "url": "https://www.shopify.com/payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/payments",
+            "checked_at": "2026-12-31T06:25:37.112Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/",
+          "label": "Authorize.net",
+          "availability": {
+            "url": "https://www.authorize.net/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/",
+            "checked_at": "2026-12-31T06:25:37.476Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Shopify eligibility requirements explain the need to operate in a supported country and avoid prohibited product categories.",
+      "evidence_links": [
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+          "label": "Shopify eligibility requirements",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "checked_at": "2026-12-31T06:25:37.338Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+          "label": "risk evaluation guidance",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "checked_at": "2026-12-31T06:25:37.295Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+          "label": "gateway-only arrangement from combined processing and gateway",
+          "availability": {
+            "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "checked_at": "2026-12-31T06:25:37.238Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+          "label": "published gateway rates",
+          "availability": {
+            "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "checked_at": "2026-12-31T06:25:40.732Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The gateway transports transaction information and supports tools for fraud management, reporting and recurring billing.",
+      "evidence_links": [
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+          "label": "Shopify eligibility requirements",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "checked_at": "2026-12-31T06:25:37.338Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+          "label": "risk evaluation guidance",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "checked_at": "2026-12-31T06:25:37.295Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+          "label": "gateway-only arrangement from combined processing and gateway",
+          "availability": {
+            "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "checked_at": "2026-12-31T06:25:37.238Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+          "label": "published gateway rates",
+          "availability": {
+            "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "checked_at": "2026-12-31T06:25:40.732Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The published gateway rates include an all-in-one option priced at $25 monthly plus 2.9% and $0.30 per transaction, but high-risk underwriting does not necessarily produce that price or approval.",
+      "evidence_links": [
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+          "label": "Shopify eligibility requirements",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "checked_at": "2026-12-31T06:25:37.338Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+          "label": "risk evaluation guidance",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "checked_at": "2026-12-31T06:25:37.295Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+          "label": "gateway-only arrangement from combined processing and gateway",
+          "availability": {
+            "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "checked_at": "2026-12-31T06:25:37.238Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+          "label": "published gateway rates",
+          "availability": {
+            "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "checked_at": "2026-12-31T06:25:40.732Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Do not characterize these rates as guaranteed high-risk merchant pricing.",
+      "evidence_links": [
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+          "label": "Shopify eligibility requirements",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "checked_at": "2026-12-31T06:25:37.338Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+          "label": "risk evaluation guidance",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "checked_at": "2026-12-31T06:25:37.295Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+          "label": "gateway-only arrangement from combined processing and gateway",
+          "availability": {
+            "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "checked_at": "2026-12-31T06:25:37.238Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+          "label": "published gateway rates",
+          "availability": {
+            "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "checked_at": "2026-12-31T06:25:40.732Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask a prospective acquirer about licensing, underwriting setup fees, monthly minimums, chargebacks and rolling reserves before signing.",
+      "evidence_links": [
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+          "label": "Shopify eligibility requirements",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "checked_at": "2026-12-31T06:25:37.338Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+          "label": "risk evaluation guidance",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "checked_at": "2026-12-31T06:25:37.295Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+          "label": "gateway-only arrangement from combined processing and gateway",
+          "availability": {
+            "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "checked_at": "2026-12-31T06:25:37.238Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+          "label": "published gateway rates",
+          "availability": {
+            "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "checked_at": "2026-12-31T06:25:40.732Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Model the total cost, including reserves A store processing $40,000 per month in 500 transactions might pay $25 plus $50 in transaction fees and $3 in batch fees under the published gateway-only schedule, assuming one batch every day over 30 days.",
+      "evidence_links": [
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+          "label": "Shopify eligibility requirements",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "checked_at": "2026-12-31T06:25:37.338Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+          "label": "risk evaluation guidance",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "checked_at": "2026-12-31T06:25:37.295Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+          "label": "gateway-only arrangement from combined processing and gateway",
+          "availability": {
+            "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "checked_at": "2026-12-31T06:25:37.238Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+          "label": "published gateway rates",
+          "availability": {
+            "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "checked_at": "2026-12-31T06:25:40.732Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "That $78 is the gateway component only.",
+      "evidence_links": [
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+          "label": "Shopify eligibility requirements",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "checked_at": "2026-12-31T06:25:37.338Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+          "label": "risk evaluation guidance",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "checked_at": "2026-12-31T06:25:37.295Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+          "label": "gateway-only arrangement from combined processing and gateway",
+          "availability": {
+            "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "checked_at": "2026-12-31T06:25:37.238Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+          "label": "published gateway rates",
+          "availability": {
+            "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "checked_at": "2026-12-31T06:25:40.732Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The acquirer's processing, risk reserve, dispute fees and the ecommerce platform's applicable external payment provider charges are separate.",
+      "evidence_links": [
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+          "label": "Shopify eligibility requirements",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "checked_at": "2026-12-31T06:25:37.338Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+          "label": "risk evaluation guidance",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "checked_at": "2026-12-31T06:25:37.295Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+          "label": "gateway-only arrangement from combined processing and gateway",
+          "availability": {
+            "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "checked_at": "2026-12-31T06:25:37.238Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+          "label": "published gateway rates",
+          "availability": {
+            "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "checked_at": "2026-12-31T06:25:40.732Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Confirm how refunds, declines and authorizations are counted toward gateway fees.",
+      "evidence_links": [
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+          "label": "Shopify eligibility requirements",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "checked_at": "2026-12-31T06:25:37.338Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+          "label": "risk evaluation guidance",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "checked_at": "2026-12-31T06:25:37.295Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+          "label": "gateway-only arrangement from combined processing and gateway",
+          "availability": {
+            "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "checked_at": "2026-12-31T06:25:37.238Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+          "label": "published gateway rates",
+          "availability": {
+            "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "checked_at": "2026-12-31T06:25:40.732Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If an illustrative processing arrangement temporarily holds 10% of settlement in a reserve, as much as $4,000 from the month's sales could become unavailable under its particular contract.",
+      "evidence_links": [
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+          "label": "Shopify eligibility requirements",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "checked_at": "2026-12-31T06:25:37.338Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+          "label": "risk evaluation guidance",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "checked_at": "2026-12-31T06:25:37.295Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+          "label": "gateway-only arrangement from combined processing and gateway",
+          "availability": {
+            "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "checked_at": "2026-12-31T06:25:37.238Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+          "label": "published gateway rates",
+          "availability": {
+            "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "checked_at": "2026-12-31T06:25:40.732Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A reserve is not necessarily a final fee, but it changes available working capital.",
+      "evidence_links": [
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+          "label": "Shopify eligibility requirements",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "checked_at": "2026-12-31T06:25:37.338Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+          "label": "risk evaluation guidance",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "checked_at": "2026-12-31T06:25:37.295Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+          "label": "gateway-only arrangement from combined processing and gateway",
+          "availability": {
+            "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "checked_at": "2026-12-31T06:25:37.238Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+          "label": "published gateway rates",
+          "availability": {
+            "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "checked_at": "2026-12-31T06:25:40.732Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Obtain written authorization of the goods and services and confirm that the account supports the intended checkout integration.",
+      "evidence_links": [
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+          "label": "Shopify eligibility requirements",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "checked_at": "2026-12-31T06:25:37.338Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+          "label": "risk evaluation guidance",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "checked_at": "2026-12-31T06:25:37.295Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+          "label": "gateway-only arrangement from combined processing and gateway",
+          "availability": {
+            "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "checked_at": "2026-12-31T06:25:37.238Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+          "label": "published gateway rates",
+          "availability": {
+            "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "checked_at": "2026-12-31T06:25:40.732Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Inspect settlement schedules, reserve release terms, refund costs, dispute fees and termination rules.",
+      "evidence_links": [
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+          "label": "Shopify eligibility requirements",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "checked_at": "2026-12-31T06:25:37.338Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+          "label": "risk evaluation guidance",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "checked_at": "2026-12-31T06:25:37.295Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+          "label": "gateway-only arrangement from combined processing and gateway",
+          "availability": {
+            "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "checked_at": "2026-12-31T06:25:37.238Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+          "label": "published gateway rates",
+          "availability": {
+            "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "checked_at": "2026-12-31T06:25:40.732Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Build a complete comparable processing quote Request two written proposals with the same assumptions: merchant legal entity, product types, expected monthly card volume, average ticket, countries served, fulfillment lead times, refunds and dispute history.",
+      "evidence_links": [
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+          "label": "Shopify eligibility requirements",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "checked_at": "2026-12-31T06:25:37.338Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+          "label": "risk evaluation guidance",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "checked_at": "2026-12-31T06:25:37.295Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+          "label": "gateway-only arrangement from combined processing and gateway",
+          "availability": {
+            "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "checked_at": "2026-12-31T06:25:37.238Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+          "label": "published gateway rates",
+          "availability": {
+            "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "checked_at": "2026-12-31T06:25:40.732Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For each offer, ask whether the rate is percentage-plus-fixed-fee, interchange-plus, or another arrangement, and list the gateway fees, processor fees, fixed subscription fee, disputed transaction fees and other payable charges separately.",
+      "evidence_links": [
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+          "label": "Shopify eligibility requirements",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "checked_at": "2026-12-31T06:25:37.338Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+          "label": "risk evaluation guidance",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "checked_at": "2026-12-31T06:25:37.295Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+          "label": "gateway-only arrangement from combined processing and gateway",
+          "availability": {
+            "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "checked_at": "2026-12-31T06:25:37.238Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+          "label": "published gateway rates",
+          "availability": {
+            "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "checked_at": "2026-12-31T06:25:40.732Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For illustration, compare an eligible ordinary-risk offer charging 2.9% plus $0.30 on 500 qualifying transactions and $40,000 volume with a hypothetical specialized arrangement charging 4% plus $0.25 on the same activity.",
+      "evidence_links": [
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+          "label": "Shopify eligibility requirements",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "checked_at": "2026-12-31T06:25:37.338Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+          "label": "risk evaluation guidance",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "checked_at": "2026-12-31T06:25:37.295Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+          "label": "gateway-only arrangement from combined processing and gateway",
+          "availability": {
+            "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "checked_at": "2026-12-31T06:25:37.238Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+          "label": "published gateway rates",
+          "availability": {
+            "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "checked_at": "2026-12-31T06:25:40.732Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The first modeled payment cost is $1,160 plus $150, or $1,310.",
+      "evidence_links": [
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+          "label": "Shopify eligibility requirements",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "checked_at": "2026-12-31T06:25:37.338Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+          "label": "risk evaluation guidance",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "checked_at": "2026-12-31T06:25:37.295Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+          "label": "gateway-only arrangement from combined processing and gateway",
+          "availability": {
+            "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "checked_at": "2026-12-31T06:25:37.238Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+          "label": "published gateway rates",
+          "availability": {
+            "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "checked_at": "2026-12-31T06:25:40.732Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The second is $1,600 plus $125, or $1,725, before gateway and any platform fees.",
+      "evidence_links": [
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+          "label": "Shopify eligibility requirements",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "checked_at": "2026-12-31T06:25:37.338Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+          "label": "risk evaluation guidance",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "checked_at": "2026-12-31T06:25:37.295Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+          "label": "gateway-only arrangement from combined processing and gateway",
+          "availability": {
+            "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "checked_at": "2026-12-31T06:25:37.238Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+          "label": "published gateway rates",
+          "availability": {
+            "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "checked_at": "2026-12-31T06:25:40.732Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "These are hypothetical cost scenarios, not quotes for a particular high-risk niche.",
+      "evidence_links": [
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+          "label": "Shopify eligibility requirements",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "checked_at": "2026-12-31T06:25:37.338Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+          "label": "risk evaluation guidance",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "checked_at": "2026-12-31T06:25:37.295Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+          "label": "gateway-only arrangement from combined processing and gateway",
+          "availability": {
+            "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "checked_at": "2026-12-31T06:25:37.238Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+          "label": "published gateway rates",
+          "availability": {
+            "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "checked_at": "2026-12-31T06:25:40.732Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Eligibility is a necessary condition for a valid cost comparison.",
+      "evidence_links": [
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+          "label": "Shopify eligibility requirements",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "checked_at": "2026-12-31T06:25:37.338Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+          "label": "risk evaluation guidance",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "checked_at": "2026-12-31T06:25:37.295Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+          "label": "gateway-only arrangement from combined processing and gateway",
+          "availability": {
+            "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "checked_at": "2026-12-31T06:25:37.238Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+          "label": "published gateway rates",
+          "availability": {
+            "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "checked_at": "2026-12-31T06:25:40.732Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If a hypothetical merchant processes $40,000 monthly and 10% is held for six months, the outstanding withheld balance could reach approximately $24,000 before the earliest release, assuming no chargebacks, volume fluctuations or reserve adjustments.",
+      "evidence_links": [
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+          "label": "Shopify eligibility requirements",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "checked_at": "2026-12-31T06:25:37.338Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+          "label": "risk evaluation guidance",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "checked_at": "2026-12-31T06:25:37.295Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+          "label": "gateway-only arrangement from combined processing and gateway",
+          "availability": {
+            "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "checked_at": "2026-12-31T06:25:37.238Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+          "label": "published gateway rates",
+          "availability": {
+            "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "checked_at": "2026-12-31T06:25:40.732Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Such funds are restricted cash, not automatically lost sales revenue or a permanent processing fee.",
+      "evidence_links": [
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+          "label": "Shopify eligibility requirements",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "checked_at": "2026-12-31T06:25:37.338Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+          "label": "risk evaluation guidance",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "checked_at": "2026-12-31T06:25:37.295Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+          "label": "gateway-only arrangement from combined processing and gateway",
+          "availability": {
+            "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "checked_at": "2026-12-31T06:25:37.238Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+          "label": "published gateway rates",
+          "availability": {
+            "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "checked_at": "2026-12-31T06:25:40.732Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Check integration and customer experience before launch Obtain confirmation that the exact authorized gateway, merchant account and Shopify setup support the intended products and subscription or recurring billing needs.",
+      "evidence_links": [
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+          "label": "Shopify eligibility requirements",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "checked_at": "2026-12-31T06:25:37.338Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+          "label": "risk evaluation guidance",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "checked_at": "2026-12-31T06:25:37.295Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+          "label": "gateway-only arrangement from combined processing and gateway",
+          "availability": {
+            "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "checked_at": "2026-12-31T06:25:37.238Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+          "label": "published gateway rates",
+          "availability": {
+            "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "checked_at": "2026-12-31T06:25:40.732Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The reliable choice is the arrangement that supports transparent processing and sustainable cash flow, not simply the gateway with the lowest advertised fee.",
+      "evidence_links": [
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+          "label": "Shopify eligibility requirements",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+            "checked_at": "2026-12-31T06:25:37.338Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+          "label": "risk evaluation guidance",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+            "checked_at": "2026-12-31T06:25:37.295Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+          "label": "gateway-only arrangement from combined processing and gateway",
+          "availability": {
+            "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+            "checked_at": "2026-12-31T06:25:37.238Z"
+          }
+        },
+        {
+          "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+          "label": "published gateway rates",
+          "availability": {
+            "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+            "checked_at": "2026-12-31T06:25:40.732Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.shopify.com/payments",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.shopify.com/payments",
+      "checked_at": "2026-12-31T06:25:37.112Z"
+    },
+    {
+      "url": "https://www.authorize.net/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.authorize.net/",
+      "checked_at": "2026-12-31T06:25:37.476Z"
+    },
+    {
+      "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/eligibility",
+      "checked_at": "2026-12-31T06:25:37.338Z"
+    },
+    {
+      "url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://help.shopify.com/en/manual/payments/shopify-payments/onboarding/acceptable-business-practices",
+      "checked_at": "2026-12-31T06:25:37.295Z"
+    },
+    {
+      "url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.authorize.net/blog/payment-processing/add-ecommerce-payments-without-a-developer.html",
+      "checked_at": "2026-12-31T06:25:37.238Z"
+    },
+    {
+      "url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.authorize.net/sign-up/pricing.html?resellerId=3000",
+      "checked_at": "2026-12-31T06:25:40.732Z"
+    }
+  ]
+}

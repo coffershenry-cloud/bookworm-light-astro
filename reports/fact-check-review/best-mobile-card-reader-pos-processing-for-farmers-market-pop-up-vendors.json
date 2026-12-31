@@ -1,0 +1,1982 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best Mobile Card Reader & POS Processing for Farmers Market & Pop-Up Vendors",
+    "slug": "best-mobile-card-reader-pos-processing-for-farmers-market-pop-up-vendors",
+    "source_file": "src/content/posts/best-mobile-card-reader-pos-processing-for-farmers-market-pop-up-vendors.md"
+  },
+  "generated_at": "2026-12-31T06:24:42.862Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 23,
+    "claims_with_source_links": 23,
+    "claims_needing_sources": 0,
+    "source_links_tested": 7,
+    "accessible_source_links": 6,
+    "inaccessible_source_links": 1
+  },
+  "candidates": [
+    {
+      "claim": "That makes the fixed part of each card fee, device battery life and ability to operate when a market has poor Wi-Fi just as important as the percentage rate.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/hardware",
+          "label": "Square Hardware",
+          "availability": {
+            "url": "https://squareup.com/us/en/hardware",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/hardware",
+            "checked_at": "2026-12-31T06:24:41.968Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square processing fees",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:42.348Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+          "label": "SumUp US pricing",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "checked_at": "2026-12-31T06:24:42.859Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos/pricing",
+          "label": "Shopify POS pricing",
+          "availability": {
+            "url": "https://www.shopify.com/pos/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos/pricing",
+            "checked_at": "2026-12-31T06:24:41.986Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/",
+          "label": "SumUp",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/",
+            "checked_at": "2026-12-31T06:24:42.862Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos",
+          "label": "Shopify POS",
+          "availability": {
+            "url": "https://www.shopify.com/pos",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos",
+            "checked_at": "2026-12-31T06:24:42.046Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+          "label": "Shopify's setup guide",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "checked_at": "2026-12-31T06:24:42.071Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Mobile processing costs at a glance Platform Standard US in-person rate Other cost or conditions Square Free 2.6% + $0.15 Contactless/chip reader listed at $59; Terminal $299 SumUp standard 2.6% + $0.10 One-time device cost; standard option has no recurring subscription Shopify Basic Starting at 2.6% + $0.10 $39/month on the published monthly plan; basic POS included Sources: Square hardware , Square processing fees , SumUp US pricing and Shopify POS pricing .",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/hardware",
+          "label": "Square Hardware",
+          "availability": {
+            "url": "https://squareup.com/us/en/hardware",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/hardware",
+            "checked_at": "2026-12-31T06:24:41.968Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square processing fees",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:42.348Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+          "label": "SumUp US pricing",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "checked_at": "2026-12-31T06:24:42.859Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos/pricing",
+          "label": "Shopify POS pricing",
+          "availability": {
+            "url": "https://www.shopify.com/pos/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos/pricing",
+            "checked_at": "2026-12-31T06:24:41.986Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/",
+          "label": "SumUp",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/",
+            "checked_at": "2026-12-31T06:24:42.862Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos",
+          "label": "Shopify POS",
+          "availability": {
+            "url": "https://www.shopify.com/pos",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos",
+            "checked_at": "2026-12-31T06:24:42.046Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+          "label": "Shopify's setup guide",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "checked_at": "2026-12-31T06:24:42.071Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Square offers supported offline payment capability, but offline acceptance means delayed authorization, not a guarantee that the issuer will pay.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/hardware",
+          "label": "Square Hardware",
+          "availability": {
+            "url": "https://squareup.com/us/en/hardware",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/hardware",
+            "checked_at": "2026-12-31T06:24:41.968Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square processing fees",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:42.348Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+          "label": "SumUp US pricing",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "checked_at": "2026-12-31T06:24:42.859Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos/pricing",
+          "label": "Shopify POS pricing",
+          "availability": {
+            "url": "https://www.shopify.com/pos/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos/pricing",
+            "checked_at": "2026-12-31T06:24:41.986Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/",
+          "label": "SumUp",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/",
+            "checked_at": "2026-12-31T06:24:42.862Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos",
+          "label": "Shopify POS",
+          "availability": {
+            "url": "https://www.shopify.com/pos",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos",
+            "checked_at": "2026-12-31T06:24:42.046Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+          "label": "Shopify's setup guide",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "checked_at": "2026-12-31T06:24:42.071Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Confirm device support, upload deadlines and seller liability before relying on this feature at a remote site.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/hardware",
+          "label": "Square Hardware",
+          "availability": {
+            "url": "https://squareup.com/us/en/hardware",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/hardware",
+            "checked_at": "2026-12-31T06:24:41.968Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square processing fees",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:42.348Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+          "label": "SumUp US pricing",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "checked_at": "2026-12-31T06:24:42.859Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos/pricing",
+          "label": "Shopify POS pricing",
+          "availability": {
+            "url": "https://www.shopify.com/pos/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos/pricing",
+            "checked_at": "2026-12-31T06:24:41.986Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/",
+          "label": "SumUp",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/",
+            "checked_at": "2026-12-31T06:24:42.862Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos",
+          "label": "Shopify POS",
+          "availability": {
+            "url": "https://www.shopify.com/pos",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos",
+            "checked_at": "2026-12-31T06:24:42.046Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+          "label": "Shopify's setup guide",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "checked_at": "2026-12-31T06:24:42.071Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Consider Square when starting without an ecommerce storefront or when sales may include cash alongside cards.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/hardware",
+          "label": "Square Hardware",
+          "availability": {
+            "url": "https://squareup.com/us/en/hardware",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/hardware",
+            "checked_at": "2026-12-31T06:24:41.968Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square processing fees",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:42.348Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+          "label": "SumUp US pricing",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "checked_at": "2026-12-31T06:24:42.859Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos/pricing",
+          "label": "Shopify POS pricing",
+          "availability": {
+            "url": "https://www.shopify.com/pos/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos/pricing",
+            "checked_at": "2026-12-31T06:24:41.986Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/",
+          "label": "SumUp",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/",
+            "checked_at": "2026-12-31T06:24:42.862Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos",
+          "label": "Shopify POS",
+          "availability": {
+            "url": "https://www.shopify.com/pos",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos",
+            "checked_at": "2026-12-31T06:24:42.046Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+          "label": "Shopify's setup guide",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "checked_at": "2026-12-31T06:24:42.071Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "SumUp: a simpler fee structure for frequent small sales Source · SumUp Its standard in-person rate of 2.6% plus 10 cents has a five-cent lower fixed charge than Square Free.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/hardware",
+          "label": "Square Hardware",
+          "availability": {
+            "url": "https://squareup.com/us/en/hardware",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/hardware",
+            "checked_at": "2026-12-31T06:24:41.968Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square processing fees",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:42.348Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+          "label": "SumUp US pricing",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "checked_at": "2026-12-31T06:24:42.859Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos/pricing",
+          "label": "Shopify POS pricing",
+          "availability": {
+            "url": "https://www.shopify.com/pos/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos/pricing",
+            "checked_at": "2026-12-31T06:24:41.986Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/",
+          "label": "SumUp",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/",
+            "checked_at": "2026-12-31T06:24:42.862Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos",
+          "label": "Shopify POS",
+          "availability": {
+            "url": "https://www.shopify.com/pos",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos",
+            "checked_at": "2026-12-31T06:24:42.046Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+          "label": "Shopify's setup guide",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "checked_at": "2026-12-31T06:24:42.071Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For a seller processing 250 card transactions averaging $15, the total volume is $3,750.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/hardware",
+          "label": "Square Hardware",
+          "availability": {
+            "url": "https://squareup.com/us/en/hardware",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/hardware",
+            "checked_at": "2026-12-31T06:24:41.968Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square processing fees",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:42.348Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+          "label": "SumUp US pricing",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "checked_at": "2026-12-31T06:24:42.859Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos/pricing",
+          "label": "Shopify POS pricing",
+          "availability": {
+            "url": "https://www.shopify.com/pos/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos/pricing",
+            "checked_at": "2026-12-31T06:24:41.986Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/",
+          "label": "SumUp",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/",
+            "checked_at": "2026-12-31T06:24:42.862Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos",
+          "label": "Shopify POS",
+          "availability": {
+            "url": "https://www.shopify.com/pos",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos",
+            "checked_at": "2026-12-31T06:24:42.046Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+          "label": "Shopify's setup guide",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "checked_at": "2026-12-31T06:24:42.071Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "On those assumptions, Square’s fees are approximately $135 and SumUp’s $122.50, a difference of $12.50.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/hardware",
+          "label": "Square Hardware",
+          "availability": {
+            "url": "https://squareup.com/us/en/hardware",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/hardware",
+            "checked_at": "2026-12-31T06:24:41.968Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square processing fees",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:42.348Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+          "label": "SumUp US pricing",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "checked_at": "2026-12-31T06:24:42.859Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos/pricing",
+          "label": "Shopify POS pricing",
+          "availability": {
+            "url": "https://www.shopify.com/pos/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos/pricing",
+            "checked_at": "2026-12-31T06:24:41.986Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/",
+          "label": "SumUp",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/",
+            "checked_at": "2026-12-31T06:24:42.862Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos",
+          "label": "Shopify POS",
+          "availability": {
+            "url": "https://www.shopify.com/pos",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos",
+            "checked_at": "2026-12-31T06:24:42.046Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+          "label": "Shopify's setup guide",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "checked_at": "2026-12-31T06:24:42.071Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Device costs, optional plans, refund handling and availability matter too, so price alone should not determine the purchase.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/hardware",
+          "label": "Square Hardware",
+          "availability": {
+            "url": "https://squareup.com/us/en/hardware",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/hardware",
+            "checked_at": "2026-12-31T06:24:41.968Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square processing fees",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:42.348Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+          "label": "SumUp US pricing",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "checked_at": "2026-12-31T06:24:42.859Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos/pricing",
+          "label": "Shopify POS pricing",
+          "availability": {
+            "url": "https://www.shopify.com/pos/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos/pricing",
+            "checked_at": "2026-12-31T06:24:41.986Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/",
+          "label": "SumUp",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/",
+            "checked_at": "2026-12-31T06:24:42.862Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos",
+          "label": "Shopify POS",
+          "availability": {
+            "url": "https://www.shopify.com/pos",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos",
+            "checked_at": "2026-12-31T06:24:42.046Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+          "label": "Shopify's setup guide",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "checked_at": "2026-12-31T06:24:42.071Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Consider a stall selling individual $4 bakery items at a hypothetical rate of 2.6% plus 15 cents.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/hardware",
+          "label": "Square Hardware",
+          "availability": {
+            "url": "https://squareup.com/us/en/hardware",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/hardware",
+            "checked_at": "2026-12-31T06:24:41.968Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square processing fees",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:42.348Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+          "label": "SumUp US pricing",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "checked_at": "2026-12-31T06:24:42.859Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos/pricing",
+          "label": "Shopify POS pricing",
+          "availability": {
+            "url": "https://www.shopify.com/pos/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos/pricing",
+            "checked_at": "2026-12-31T06:24:41.986Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/",
+          "label": "SumUp",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/",
+            "checked_at": "2026-12-31T06:24:42.862Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos",
+          "label": "Shopify POS",
+          "availability": {
+            "url": "https://www.shopify.com/pos",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos",
+            "checked_at": "2026-12-31T06:24:42.046Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+          "label": "Shopify's setup guide",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "checked_at": "2026-12-31T06:24:42.071Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A single payment costs about 25 cents, or 6.35% of the sale.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/hardware",
+          "label": "Square Hardware",
+          "availability": {
+            "url": "https://squareup.com/us/en/hardware",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/hardware",
+            "checked_at": "2026-12-31T06:24:41.968Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square processing fees",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:42.348Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+          "label": "SumUp US pricing",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "checked_at": "2026-12-31T06:24:42.859Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos/pricing",
+          "label": "Shopify POS pricing",
+          "availability": {
+            "url": "https://www.shopify.com/pos/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos/pricing",
+            "checked_at": "2026-12-31T06:24:41.986Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/",
+          "label": "SumUp",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/",
+            "checked_at": "2026-12-31T06:24:42.862Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos",
+          "label": "Shopify POS",
+          "availability": {
+            "url": "https://www.shopify.com/pos",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos",
+            "checked_at": "2026-12-31T06:24:42.046Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+          "label": "Shopify's setup guide",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "checked_at": "2026-12-31T06:24:42.071Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If a shopper purchases three such items, a single $12 payment costs about 46 cents, or 3.85% of the purchase.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/hardware",
+          "label": "Square Hardware",
+          "availability": {
+            "url": "https://squareup.com/us/en/hardware",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/hardware",
+            "checked_at": "2026-12-31T06:24:41.968Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square processing fees",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:42.348Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+          "label": "SumUp US pricing",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "checked_at": "2026-12-31T06:24:42.859Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos/pricing",
+          "label": "Shopify POS pricing",
+          "availability": {
+            "url": "https://www.shopify.com/pos/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos/pricing",
+            "checked_at": "2026-12-31T06:24:41.986Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/",
+          "label": "SumUp",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/",
+            "checked_at": "2026-12-31T06:24:42.862Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos",
+          "label": "Shopify POS",
+          "availability": {
+            "url": "https://www.shopify.com/pos",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos",
+            "checked_at": "2026-12-31T06:24:42.046Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+          "label": "Shopify's setup guide",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "checked_at": "2026-12-31T06:24:42.071Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "There is no need to pressure customers into spending more; selling convenient multi-item bundles can increase average order size naturally while reducing repeated payment handling.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/hardware",
+          "label": "Square Hardware",
+          "availability": {
+            "url": "https://squareup.com/us/en/hardware",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/hardware",
+            "checked_at": "2026-12-31T06:24:41.968Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square processing fees",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:42.348Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+          "label": "SumUp US pricing",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "checked_at": "2026-12-31T06:24:42.859Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos/pricing",
+          "label": "Shopify POS pricing",
+          "availability": {
+            "url": "https://www.shopify.com/pos/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos/pricing",
+            "checked_at": "2026-12-31T06:24:41.986Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/",
+          "label": "SumUp",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/",
+            "checked_at": "2026-12-31T06:24:42.862Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos",
+          "label": "Shopify POS",
+          "availability": {
+            "url": "https://www.shopify.com/pos",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos",
+            "checked_at": "2026-12-31T06:24:42.046Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+          "label": "Shopify's setup guide",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "checked_at": "2026-12-31T06:24:42.071Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Suppose the POS shows $900 of card sales and $200 of cash sales, after discounts but before a $30 card refund.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/hardware",
+          "label": "Square Hardware",
+          "availability": {
+            "url": "https://squareup.com/us/en/hardware",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/hardware",
+            "checked_at": "2026-12-31T06:24:41.968Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square processing fees",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:42.348Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+          "label": "SumUp US pricing",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "checked_at": "2026-12-31T06:24:42.859Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos/pricing",
+          "label": "Shopify POS pricing",
+          "availability": {
+            "url": "https://www.shopify.com/pos/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos/pricing",
+            "checked_at": "2026-12-31T06:24:41.986Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/",
+          "label": "SumUp",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/",
+            "checked_at": "2026-12-31T06:24:42.862Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos",
+          "label": "Shopify POS",
+          "availability": {
+            "url": "https://www.shopify.com/pos",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos",
+            "checked_at": "2026-12-31T06:24:42.046Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+          "label": "Shopify's setup guide",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "checked_at": "2026-12-31T06:24:42.071Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If the processor charged $25 for the day's transactions, the expected net card settlement would be $845, subject to payout timing and any other adjustments.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/hardware",
+          "label": "Square Hardware",
+          "availability": {
+            "url": "https://squareup.com/us/en/hardware",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/hardware",
+            "checked_at": "2026-12-31T06:24:41.968Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square processing fees",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:42.348Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+          "label": "SumUp US pricing",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "checked_at": "2026-12-31T06:24:42.859Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos/pricing",
+          "label": "Shopify POS pricing",
+          "availability": {
+            "url": "https://www.shopify.com/pos/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos/pricing",
+            "checked_at": "2026-12-31T06:24:41.986Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/",
+          "label": "SumUp",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/",
+            "checked_at": "2026-12-31T06:24:42.862Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos",
+          "label": "Shopify POS",
+          "availability": {
+            "url": "https://www.shopify.com/pos",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos",
+            "checked_at": "2026-12-31T06:24:42.046Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+          "label": "Shopify's setup guide",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "checked_at": "2026-12-31T06:24:42.071Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The cash drawer requires a separate count against change float and the recorded cash sales.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/hardware",
+          "label": "Square Hardware",
+          "availability": {
+            "url": "https://squareup.com/us/en/hardware",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/hardware",
+            "checked_at": "2026-12-31T06:24:41.968Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square processing fees",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:42.348Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+          "label": "SumUp US pricing",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "checked_at": "2026-12-31T06:24:42.859Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos/pricing",
+          "label": "Shopify POS pricing",
+          "availability": {
+            "url": "https://www.shopify.com/pos/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos/pricing",
+            "checked_at": "2026-12-31T06:24:41.986Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/",
+          "label": "SumUp",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/",
+            "checked_at": "2026-12-31T06:24:42.862Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos",
+          "label": "Shopify POS",
+          "availability": {
+            "url": "https://www.shopify.com/pos",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos",
+            "checked_at": "2026-12-31T06:24:42.046Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+          "label": "Shopify's setup guide",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "checked_at": "2026-12-31T06:24:42.071Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Track the fee and settlement difference over three weekends rather than one unusually busy event.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/hardware",
+          "label": "Square Hardware",
+          "availability": {
+            "url": "https://squareup.com/us/en/hardware",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/hardware",
+            "checked_at": "2026-12-31T06:24:41.968Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square processing fees",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:42.348Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+          "label": "SumUp US pricing",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "checked_at": "2026-12-31T06:24:42.859Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos/pricing",
+          "label": "Shopify POS pricing",
+          "availability": {
+            "url": "https://www.shopify.com/pos/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos/pricing",
+            "checked_at": "2026-12-31T06:24:41.986Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/",
+          "label": "SumUp",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/",
+            "checked_at": "2026-12-31T06:24:42.862Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos",
+          "label": "Shopify POS",
+          "availability": {
+            "url": "https://www.shopify.com/pos",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos",
+            "checked_at": "2026-12-31T06:24:42.046Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+          "label": "Shopify's setup guide",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "checked_at": "2026-12-31T06:24:42.071Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "How to prepare for a successful market day 1.&nbsp;&nbsp;&nbsp;&nbsp; Run a small real test payment and confirm where it settles.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/hardware",
+          "label": "Square Hardware",
+          "availability": {
+            "url": "https://squareup.com/us/en/hardware",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/hardware",
+            "checked_at": "2026-12-31T06:24:41.968Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square processing fees",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:42.348Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+          "label": "SumUp US pricing",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "checked_at": "2026-12-31T06:24:42.859Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos/pricing",
+          "label": "Shopify POS pricing",
+          "availability": {
+            "url": "https://www.shopify.com/pos/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos/pricing",
+            "checked_at": "2026-12-31T06:24:41.986Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/",
+          "label": "SumUp",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/",
+            "checked_at": "2026-12-31T06:24:42.862Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos",
+          "label": "Shopify POS",
+          "availability": {
+            "url": "https://www.shopify.com/pos",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos",
+            "checked_at": "2026-12-31T06:24:42.046Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+          "label": "Shopify's setup guide",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "checked_at": "2026-12-31T06:24:42.071Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "2.&nbsp;&nbsp;&nbsp;&nbsp; Fully charge your phone, reader and battery bank; carry compatible charging cables.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/hardware",
+          "label": "Square Hardware",
+          "availability": {
+            "url": "https://squareup.com/us/en/hardware",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/hardware",
+            "checked_at": "2026-12-31T06:24:41.968Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square processing fees",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:42.348Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+          "label": "SumUp US pricing",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "checked_at": "2026-12-31T06:24:42.859Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos/pricing",
+          "label": "Shopify POS pricing",
+          "availability": {
+            "url": "https://www.shopify.com/pos/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos/pricing",
+            "checked_at": "2026-12-31T06:24:41.986Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/",
+          "label": "SumUp",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/",
+            "checked_at": "2026-12-31T06:24:42.862Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos",
+          "label": "Shopify POS",
+          "availability": {
+            "url": "https://www.shopify.com/pos",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos",
+            "checked_at": "2026-12-31T06:24:42.046Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+          "label": "Shopify's setup guide",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "checked_at": "2026-12-31T06:24:42.071Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "3.&nbsp;&nbsp;&nbsp;&nbsp; Sync products and stock before leaving home; set up receipts and cash change.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/hardware",
+          "label": "Square Hardware",
+          "availability": {
+            "url": "https://squareup.com/us/en/hardware",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/hardware",
+            "checked_at": "2026-12-31T06:24:41.968Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square processing fees",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:42.348Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+          "label": "SumUp US pricing",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "checked_at": "2026-12-31T06:24:42.859Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos/pricing",
+          "label": "Shopify POS pricing",
+          "availability": {
+            "url": "https://www.shopify.com/pos/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos/pricing",
+            "checked_at": "2026-12-31T06:24:41.986Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/",
+          "label": "SumUp",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/",
+            "checked_at": "2026-12-31T06:24:42.862Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos",
+          "label": "Shopify POS",
+          "availability": {
+            "url": "https://www.shopify.com/pos",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos",
+            "checked_at": "2026-12-31T06:24:42.046Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+          "label": "Shopify's setup guide",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "checked_at": "2026-12-31T06:24:42.071Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "4.&nbsp;&nbsp;&nbsp;&nbsp; Learn your provider’s offline limits and whether tap payments work offline on your device.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/hardware",
+          "label": "Square Hardware",
+          "availability": {
+            "url": "https://squareup.com/us/en/hardware",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/hardware",
+            "checked_at": "2026-12-31T06:24:41.968Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square processing fees",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:42.348Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+          "label": "SumUp US pricing",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "checked_at": "2026-12-31T06:24:42.859Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos/pricing",
+          "label": "Shopify POS pricing",
+          "availability": {
+            "url": "https://www.shopify.com/pos/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos/pricing",
+            "checked_at": "2026-12-31T06:24:41.986Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/",
+          "label": "SumUp",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/",
+            "checked_at": "2026-12-31T06:24:42.862Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos",
+          "label": "Shopify POS",
+          "availability": {
+            "url": "https://www.shopify.com/pos",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos",
+            "checked_at": "2026-12-31T06:24:42.046Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+          "label": "Shopify's setup guide",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "checked_at": "2026-12-31T06:24:42.071Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "5.&nbsp;&nbsp;&nbsp;&nbsp; Keep transactions and returns in the POS record; reconcile payouts against sales before preparing accounts.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/hardware",
+          "label": "Square Hardware",
+          "availability": {
+            "url": "https://squareup.com/us/en/hardware",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/hardware",
+            "checked_at": "2026-12-31T06:24:41.968Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square processing fees",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:42.348Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+          "label": "SumUp US pricing",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "checked_at": "2026-12-31T06:24:42.859Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos/pricing",
+          "label": "Shopify POS pricing",
+          "availability": {
+            "url": "https://www.shopify.com/pos/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos/pricing",
+            "checked_at": "2026-12-31T06:24:41.986Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/",
+          "label": "SumUp",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/",
+            "checked_at": "2026-12-31T06:24:42.862Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos",
+          "label": "Shopify POS",
+          "availability": {
+            "url": "https://www.shopify.com/pos",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos",
+            "checked_at": "2026-12-31T06:24:42.046Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+          "label": "Shopify's setup guide",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "checked_at": "2026-12-31T06:24:42.071Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If an online Shopify catalog already drives your revenue, begin with Shopify POS and compare additional hardware against the cost of maintaining separate systems.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/hardware",
+          "label": "Square Hardware",
+          "availability": {
+            "url": "https://squareup.com/us/en/hardware",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/hardware",
+            "checked_at": "2026-12-31T06:24:41.968Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square processing fees",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:42.348Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+          "label": "SumUp US pricing",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+            "checked_at": "2026-12-31T06:24:42.859Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos/pricing",
+          "label": "Shopify POS pricing",
+          "availability": {
+            "url": "https://www.shopify.com/pos/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos/pricing",
+            "checked_at": "2026-12-31T06:24:41.986Z"
+          }
+        },
+        {
+          "url": "https://www.sumup.com/en-us/",
+          "label": "SumUp",
+          "availability": {
+            "url": "https://www.sumup.com/en-us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sumup.com/en-us/",
+            "checked_at": "2026-12-31T06:24:42.862Z"
+          }
+        },
+        {
+          "url": "https://www.shopify.com/pos",
+          "label": "Shopify POS",
+          "availability": {
+            "url": "https://www.shopify.com/pos",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.shopify.com/pos",
+            "checked_at": "2026-12-31T06:24:42.046Z"
+          }
+        },
+        {
+          "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+          "label": "Shopify's setup guide",
+          "availability": {
+            "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+            "checked_at": "2026-12-31T06:24:42.071Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://squareup.com/us/en/hardware",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://squareup.com/us/en/hardware",
+      "checked_at": "2026-12-31T06:24:41.968Z"
+    },
+    {
+      "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+      "checked_at": "2026-12-31T06:24:42.348Z"
+    },
+    {
+      "url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.sumup.com/en-us/credit-card-processing-fees/",
+      "checked_at": "2026-12-31T06:24:42.859Z"
+    },
+    {
+      "url": "https://www.shopify.com/pos/pricing",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.shopify.com/pos/pricing",
+      "checked_at": "2026-12-31T06:24:41.986Z"
+    },
+    {
+      "url": "https://www.sumup.com/en-us/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.sumup.com/en-us/",
+      "checked_at": "2026-12-31T06:24:42.862Z"
+    },
+    {
+      "url": "https://www.shopify.com/pos",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.shopify.com/pos",
+      "checked_at": "2026-12-31T06:24:42.046Z"
+    },
+    {
+      "url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://help.shopify.com/en/manual/sell-in-person/getting-started",
+      "checked_at": "2026-12-31T06:24:42.071Z"
+    }
+  ]
+}

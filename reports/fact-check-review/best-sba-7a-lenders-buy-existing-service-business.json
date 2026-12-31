@@ -1,0 +1,1402 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best SBA 7(a) Lenders for Buying an Existing Local Service Business",
+    "slug": "best-sba-7a-lenders-buy-existing-service-business",
+    "source_file": "src/content/posts/best-sba-7a-lenders-buy-existing-service-business.md"
+  },
+  "generated_at": "2026-12-31T06:25:03.585Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 27,
+    "claims_with_source_links": 27,
+    "claims_needing_sources": 0,
+    "source_links_tested": 4,
+    "accessible_source_links": 4,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "Buying an established plumbing company, cleaning service or repair shop requires financing a different set of assets from starting a business from scratch.",
+      "evidence_links": [
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program description",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:25:02.795Z"
+          }
+        },
+        {
+          "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+          "label": "Live Oak Bank",
+          "availability": {
+            "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:02.940Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+          "label": "SBA Lender Match",
+          "availability": {
+            "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/lender-match/",
+            "checked_at": "2026-12-31T06:25:03.585Z"
+          }
+        },
+        {
+          "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+          "label": "Huntington",
+          "availability": {
+            "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "checked_at": "2026-12-31T06:25:02.998Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The purchase price may include equipment, vehicles, customer contracts, trade name and goodwill.",
+      "evidence_links": [
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program description",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:25:02.795Z"
+          }
+        },
+        {
+          "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+          "label": "Live Oak Bank",
+          "availability": {
+            "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:02.940Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+          "label": "SBA Lender Match",
+          "availability": {
+            "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/lender-match/",
+            "checked_at": "2026-12-31T06:25:03.585Z"
+          }
+        },
+        {
+          "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+          "label": "Huntington",
+          "availability": {
+            "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "checked_at": "2026-12-31T06:25:02.998Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "An SBA 7(a) loan can be a suitable route, but its government guarantee benefits the lender, not an unconditional approval or guarantee that the acquisition will succeed.",
+      "evidence_links": [
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program description",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:25:02.795Z"
+          }
+        },
+        {
+          "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+          "label": "Live Oak Bank",
+          "availability": {
+            "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:02.940Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+          "label": "SBA Lender Match",
+          "availability": {
+            "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/lender-match/",
+            "checked_at": "2026-12-31T06:25:03.585Z"
+          }
+        },
+        {
+          "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+          "label": "Huntington",
+          "availability": {
+            "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "checked_at": "2026-12-31T06:25:02.998Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The SBA 7(a) program description states that loans can extend to $5 million.",
+      "evidence_links": [
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program description",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:25:02.795Z"
+          }
+        },
+        {
+          "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+          "label": "Live Oak Bank",
+          "availability": {
+            "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:02.940Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+          "label": "SBA Lender Match",
+          "availability": {
+            "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/lender-match/",
+            "checked_at": "2026-12-31T06:25:03.585Z"
+          }
+        },
+        {
+          "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+          "label": "Huntington",
+          "availability": {
+            "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "checked_at": "2026-12-31T06:25:02.998Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "It outlines required eligibility, including an operating, for-profit US small business that is creditworthy, can repay and cannot obtain the desired credit on reasonable terms from other specified sources.",
+      "evidence_links": [
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program description",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:25:02.795Z"
+          }
+        },
+        {
+          "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+          "label": "Live Oak Bank",
+          "availability": {
+            "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:02.940Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+          "label": "SBA Lender Match",
+          "availability": {
+            "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/lender-match/",
+            "checked_at": "2026-12-31T06:25:03.585Z"
+          }
+        },
+        {
+          "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+          "label": "Huntington",
+          "availability": {
+            "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "checked_at": "2026-12-31T06:25:02.998Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Candidate Why consider it Ask before proceeding Live Oak Bank Preferred lender advertising acquisition and partner buyout experience across industries Experience financing your specific service sector; minimum deal size Huntington Bank SBA lending for acquisition, working capital and equipment Location coverage, equity injection, exact security and closing requirements SBA Lender Match Search route for qualified participating lenders Determine which actual lenders specialize in the transaction Source · Live Oak Bank Source · SBA Lender Match Live Oak Bank specifically discusses acquisitions, partner buyouts and combined financing structures.",
+      "evidence_links": [
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program description",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:25:02.795Z"
+          }
+        },
+        {
+          "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+          "label": "Live Oak Bank",
+          "availability": {
+            "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:02.940Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+          "label": "SBA Lender Match",
+          "availability": {
+            "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/lender-match/",
+            "checked_at": "2026-12-31T06:25:03.585Z"
+          }
+        },
+        {
+          "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+          "label": "Huntington",
+          "availability": {
+            "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "checked_at": "2026-12-31T06:25:02.998Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Huntington offers 7(a) financing for acquisition alongside other business purposes.",
+      "evidence_links": [
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program description",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:25:02.795Z"
+          }
+        },
+        {
+          "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+          "label": "Live Oak Bank",
+          "availability": {
+            "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:02.940Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+          "label": "SBA Lender Match",
+          "availability": {
+            "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/lender-match/",
+            "checked_at": "2026-12-31T06:25:03.585Z"
+          }
+        },
+        {
+          "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+          "label": "Huntington",
+          "availability": {
+            "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "checked_at": "2026-12-31T06:25:02.998Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Establish how much debt the purchased service company can cover Assume a buyer proposes a $600,000 acquisition consisting of an illustrative $90,000 cash investment and $510,000 of acquisition debt.",
+      "evidence_links": [
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program description",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:25:02.795Z"
+          }
+        },
+        {
+          "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+          "label": "Live Oak Bank",
+          "availability": {
+            "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:02.940Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+          "label": "SBA Lender Match",
+          "availability": {
+            "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/lender-match/",
+            "checked_at": "2026-12-31T06:25:03.585Z"
+          }
+        },
+        {
+          "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+          "label": "Huntington",
+          "availability": {
+            "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "checked_at": "2026-12-31T06:25:02.998Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A fully amortizing example with 10% annual interest over 120 months gives a monthly loan payment of roughly $6,740, or $80,900 annually.",
+      "evidence_links": [
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program description",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:25:02.795Z"
+          }
+        },
+        {
+          "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+          "label": "Live Oak Bank",
+          "availability": {
+            "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:02.940Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+          "label": "SBA Lender Match",
+          "availability": {
+            "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/lender-match/",
+            "checked_at": "2026-12-31T06:25:03.585Z"
+          }
+        },
+        {
+          "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+          "label": "Huntington",
+          "availability": {
+            "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "checked_at": "2026-12-31T06:25:02.998Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "This is hypothetical; actual down-payment and loan structures, rates, fees and allowed seller financing depend on the program's current rules and the lender’s decision.",
+      "evidence_links": [
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program description",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:25:02.795Z"
+          }
+        },
+        {
+          "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+          "label": "Live Oak Bank",
+          "availability": {
+            "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:02.940Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+          "label": "SBA Lender Match",
+          "availability": {
+            "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/lender-match/",
+            "checked_at": "2026-12-31T06:25:03.585Z"
+          }
+        },
+        {
+          "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+          "label": "Huntington",
+          "availability": {
+            "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "checked_at": "2026-12-31T06:25:02.998Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If the acquired business generates $120,000 of annual adjusted cash flow available for debt service after reasonable operating expenses and owner compensation, the simplified coverage ratio is about 1.48.",
+      "evidence_links": [
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program description",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:25:02.795Z"
+          }
+        },
+        {
+          "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+          "label": "Live Oak Bank",
+          "availability": {
+            "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:02.940Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+          "label": "SBA Lender Match",
+          "availability": {
+            "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/lender-match/",
+            "checked_at": "2026-12-31T06:25:03.585Z"
+          }
+        },
+        {
+          "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+          "label": "Huntington",
+          "availability": {
+            "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "checked_at": "2026-12-31T06:25:02.998Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If customer losses reduce cash flow to $80,000, it falls below 1.0.",
+      "evidence_links": [
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program description",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:25:02.795Z"
+          }
+        },
+        {
+          "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+          "label": "Live Oak Bank",
+          "availability": {
+            "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:02.940Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+          "label": "SBA Lender Match",
+          "availability": {
+            "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/lender-match/",
+            "checked_at": "2026-12-31T06:25:03.585Z"
+          }
+        },
+        {
+          "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+          "label": "Huntington",
+          "availability": {
+            "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "checked_at": "2026-12-31T06:25:02.998Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Include post-closing working capital, professional fees, deferred maintenance and necessary vehicle replacement in the transaction budget.",
+      "evidence_links": [
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program description",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:25:02.795Z"
+          }
+        },
+        {
+          "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+          "label": "Live Oak Bank",
+          "availability": {
+            "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:02.940Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+          "label": "SBA Lender Match",
+          "availability": {
+            "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/lender-match/",
+            "checked_at": "2026-12-31T06:25:03.585Z"
+          }
+        },
+        {
+          "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+          "label": "Huntington",
+          "availability": {
+            "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "checked_at": "2026-12-31T06:25:02.998Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Due diligence before lender application Obtain historical financial statements and tax records, recent business performance and revenue concentration.",
+      "evidence_links": [
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program description",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:25:02.795Z"
+          }
+        },
+        {
+          "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+          "label": "Live Oak Bank",
+          "availability": {
+            "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:02.940Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+          "label": "SBA Lender Match",
+          "availability": {
+            "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/lender-match/",
+            "checked_at": "2026-12-31T06:25:03.585Z"
+          }
+        },
+        {
+          "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+          "label": "Huntington",
+          "availability": {
+            "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "checked_at": "2026-12-31T06:25:02.998Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Build a complete sources-and-uses statement before pricing an offer An acquisition often costs more than the amount in the advertisement.",
+      "evidence_links": [
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program description",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:25:02.795Z"
+          }
+        },
+        {
+          "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+          "label": "Live Oak Bank",
+          "availability": {
+            "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:02.940Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+          "label": "SBA Lender Match",
+          "availability": {
+            "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/lender-match/",
+            "checked_at": "2026-12-31T06:25:03.585Z"
+          }
+        },
+        {
+          "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+          "label": "Huntington",
+          "availability": {
+            "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "checked_at": "2026-12-31T06:25:02.998Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Consider an illustrative purchase at $650,000 with $40,000 in transaction-related costs and $75,000 of initial working capital.",
+      "evidence_links": [
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program description",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:25:02.795Z"
+          }
+        },
+        {
+          "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+          "label": "Live Oak Bank",
+          "availability": {
+            "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:02.940Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+          "label": "SBA Lender Match",
+          "availability": {
+            "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/lender-match/",
+            "checked_at": "2026-12-31T06:25:03.585Z"
+          }
+        },
+        {
+          "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+          "label": "Huntington",
+          "availability": {
+            "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "checked_at": "2026-12-31T06:25:02.998Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Total anticipated uses are $765,000.",
+      "evidence_links": [
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program description",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:25:02.795Z"
+          }
+        },
+        {
+          "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+          "label": "Live Oak Bank",
+          "availability": {
+            "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:02.940Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+          "label": "SBA Lender Match",
+          "availability": {
+            "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/lender-match/",
+            "checked_at": "2026-12-31T06:25:03.585Z"
+          }
+        },
+        {
+          "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+          "label": "Huntington",
+          "availability": {
+            "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "checked_at": "2026-12-31T06:25:02.998Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If the buyer has $115,000 available, the remaining gap is $650,000, before any reserves or additional fees not yet included.",
+      "evidence_links": [
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program description",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:25:02.795Z"
+          }
+        },
+        {
+          "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+          "label": "Live Oak Bank",
+          "availability": {
+            "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:02.940Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+          "label": "SBA Lender Match",
+          "availability": {
+            "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/lender-match/",
+            "checked_at": "2026-12-31T06:25:03.585Z"
+          }
+        },
+        {
+          "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+          "label": "Huntington",
+          "availability": {
+            "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "checked_at": "2026-12-31T06:25:02.998Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "This is a planning example, not a representation of the SBA's required equity or an offer from a lender.",
+      "evidence_links": [
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program description",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:25:02.795Z"
+          }
+        },
+        {
+          "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+          "label": "Live Oak Bank",
+          "availability": {
+            "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:02.940Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+          "label": "SBA Lender Match",
+          "availability": {
+            "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/lender-match/",
+            "checked_at": "2026-12-31T06:25:03.585Z"
+          }
+        },
+        {
+          "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+          "label": "Huntington",
+          "availability": {
+            "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "checked_at": "2026-12-31T06:25:02.998Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask the lender which costs are eligible and how it will evaluate the injection and working capital.",
+      "evidence_links": [
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program description",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:25:02.795Z"
+          }
+        },
+        {
+          "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+          "label": "Live Oak Bank",
+          "availability": {
+            "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:02.940Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+          "label": "SBA Lender Match",
+          "availability": {
+            "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/lender-match/",
+            "checked_at": "2026-12-31T06:25:03.585Z"
+          }
+        },
+        {
+          "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+          "label": "Huntington",
+          "availability": {
+            "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "checked_at": "2026-12-31T06:25:02.998Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For a service business, working capital is particularly important when payroll is due before customers pay.",
+      "evidence_links": [
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program description",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:25:02.795Z"
+          }
+        },
+        {
+          "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+          "label": "Live Oak Bank",
+          "availability": {
+            "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:02.940Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+          "label": "SBA Lender Match",
+          "availability": {
+            "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/lender-match/",
+            "checked_at": "2026-12-31T06:25:03.585Z"
+          }
+        },
+        {
+          "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+          "label": "Huntington",
+          "availability": {
+            "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "checked_at": "2026-12-31T06:25:02.998Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Stress-test the debt coverage with lower sales and higher labor costs.",
+      "evidence_links": [
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program description",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:25:02.795Z"
+          }
+        },
+        {
+          "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+          "label": "Live Oak Bank",
+          "availability": {
+            "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:02.940Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+          "label": "SBA Lender Match",
+          "availability": {
+            "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/lender-match/",
+            "checked_at": "2026-12-31T06:25:03.585Z"
+          }
+        },
+        {
+          "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+          "label": "Huntington",
+          "availability": {
+            "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "checked_at": "2026-12-31T06:25:02.998Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Suppose normalized annual operating cash available for debt service is $150,000 against $110,000 in annual required debt payments.",
+      "evidence_links": [
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program description",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:25:02.795Z"
+          }
+        },
+        {
+          "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+          "label": "Live Oak Bank",
+          "availability": {
+            "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:02.940Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+          "label": "SBA Lender Match",
+          "availability": {
+            "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/lender-match/",
+            "checked_at": "2026-12-31T06:25:03.585Z"
+          }
+        },
+        {
+          "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+          "label": "Huntington",
+          "availability": {
+            "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "checked_at": "2026-12-31T06:25:02.998Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Coverage is roughly 1.36 before any overlooked replacement costs.",
+      "evidence_links": [
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program description",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:25:02.795Z"
+          }
+        },
+        {
+          "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+          "label": "Live Oak Bank",
+          "availability": {
+            "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:02.940Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+          "label": "SBA Lender Match",
+          "availability": {
+            "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/lender-match/",
+            "checked_at": "2026-12-31T06:25:03.585Z"
+          }
+        },
+        {
+          "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+          "label": "Huntington",
+          "availability": {
+            "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "checked_at": "2026-12-31T06:25:02.998Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If losing a contract or hiring a replacement manager reduces recurring available cash by $35,000, coverage drops to roughly 1.05.",
+      "evidence_links": [
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program description",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:25:02.795Z"
+          }
+        },
+        {
+          "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+          "label": "Live Oak Bank",
+          "availability": {
+            "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:02.940Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+          "label": "SBA Lender Match",
+          "availability": {
+            "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/lender-match/",
+            "checked_at": "2026-12-31T06:25:03.585Z"
+          }
+        },
+        {
+          "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+          "label": "Huntington",
+          "availability": {
+            "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "checked_at": "2026-12-31T06:25:02.998Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The $5,000 annual margin is thin compared with the remaining obligations.",
+      "evidence_links": [
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program description",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:25:02.795Z"
+          }
+        },
+        {
+          "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+          "label": "Live Oak Bank",
+          "availability": {
+            "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:02.940Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+          "label": "SBA Lender Match",
+          "availability": {
+            "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/lender-match/",
+            "checked_at": "2026-12-31T06:25:03.585Z"
+          }
+        },
+        {
+          "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+          "label": "Huntington",
+          "availability": {
+            "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "checked_at": "2026-12-31T06:25:02.998Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask which factors could prevent the deal from funding, what documentation remains, how the lender will assess the purchase price and what its full closing costs are.",
+      "evidence_links": [
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program description",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:25:02.795Z"
+          }
+        },
+        {
+          "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+          "label": "Live Oak Bank",
+          "availability": {
+            "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:02.940Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+          "label": "SBA Lender Match",
+          "availability": {
+            "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/lender-match/",
+            "checked_at": "2026-12-31T06:25:03.585Z"
+          }
+        },
+        {
+          "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+          "label": "Huntington",
+          "availability": {
+            "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+            "checked_at": "2026-12-31T06:25:02.998Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.sba.gov/loans/7a-loans/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.sba.gov/loans/7a-loans/",
+      "checked_at": "2026-12-31T06:25:02.795Z"
+    },
+    {
+      "url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.liveoak.bank/business-loans/sba-lenders/",
+      "checked_at": "2026-12-31T06:25:02.940Z"
+    },
+    {
+      "url": "https://www.sba.gov/funding-programs/loans/lender-match",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.sba.gov/loans/lender-match/",
+      "checked_at": "2026-12-31T06:25:03.585Z"
+    },
+    {
+      "url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.huntington.com/SmallBusiness/loans/sba-guarantee-business-loans",
+      "checked_at": "2026-12-31T06:25:02.998Z"
+    }
+  ]
+}

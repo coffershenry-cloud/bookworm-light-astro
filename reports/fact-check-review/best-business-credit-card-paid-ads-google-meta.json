@@ -1,0 +1,1137 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best Business Credit Card for Paid Ads Spend (Meta & Google Ads Cashback)",
+    "slug": "best-business-credit-card-paid-ads-google-meta",
+    "source_file": "src/content/posts/best-business-credit-card-paid-ads-google-meta.md"
+  },
+  "generated_at": "2026-12-31T06:24:21.824Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 28,
+    "claims_with_source_links": 28,
+    "claims_needing_sources": 0,
+    "source_links_tested": 3,
+    "accessible_source_links": 3,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "An advertising-heavy agency or online retailer may spend thousands every month on Google and Meta campaigns.",
+      "evidence_links": [
+        {
+          "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+          "label": "Chase’s product details",
+          "availability": {
+            "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "checked_at": "2026-12-31T06:24:21.824Z"
+          }
+        },
+        {
+          "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "label": "American Express's Business Gold page",
+          "availability": {
+            "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "checked_at": "2026-12-31T06:24:21.338Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+          "label": "Capital One's Spark Cash Select page",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "checked_at": "2026-12-31T06:24:21.523Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "It is equally important that billing limits support the campaign and cash flow is strong enough to repay the balance without interest.",
+      "evidence_links": [
+        {
+          "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+          "label": "Chase’s product details",
+          "availability": {
+            "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "checked_at": "2026-12-31T06:24:21.824Z"
+          }
+        },
+        {
+          "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "label": "American Express's Business Gold page",
+          "availability": {
+            "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "checked_at": "2026-12-31T06:24:21.338Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+          "label": "Capital One's Spark Cash Select page",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "checked_at": "2026-12-31T06:24:21.523Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Which business cards reward eligible ad spending?",
+      "evidence_links": [
+        {
+          "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+          "label": "Chase’s product details",
+          "availability": {
+            "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "checked_at": "2026-12-31T06:24:21.824Z"
+          }
+        },
+        {
+          "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "label": "American Express's Business Gold page",
+          "availability": {
+            "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "checked_at": "2026-12-31T06:24:21.338Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+          "label": "Capital One's Spark Cash Select page",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "checked_at": "2026-12-31T06:24:21.523Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Card Published reward structure Annual fee Chase Ink Business Preferred 3 points per dollar on first $150,000 combined eligible category spend per account anniversary year, including social media and search engine ads $95 Amex Business Gold 4 points per dollar in top two eligible monthly categories, up to $150,000 combined per calendar year; eligible US media advertising included, terms apply $375 Capital One Spark 1.5% Cash Select Unlimited 1.5% cash back on eligible purchases without category restrictions $0 Source · Chase Ink Preferred Source · Amex Business Gold Source · Spark Cash Select Chase’s product details specify advertising purchases through social media and search engines within its shared cap.",
+      "evidence_links": [
+        {
+          "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+          "label": "Chase’s product details",
+          "availability": {
+            "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "checked_at": "2026-12-31T06:24:21.824Z"
+          }
+        },
+        {
+          "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "label": "American Express's Business Gold page",
+          "availability": {
+            "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "checked_at": "2026-12-31T06:24:21.338Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+          "label": "Capital One's Spark Cash Select page",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "checked_at": "2026-12-31T06:24:21.523Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "American Express's current disclosure also indicates forthcoming select-merchant eligibility changes effective February 17, 2027, so recheck the specific ad platforms before publication or applying.",
+      "evidence_links": [
+        {
+          "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+          "label": "Chase’s product details",
+          "availability": {
+            "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "checked_at": "2026-12-31T06:24:21.824Z"
+          }
+        },
+        {
+          "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "label": "American Express's Business Gold page",
+          "availability": {
+            "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "checked_at": "2026-12-31T06:24:21.338Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+          "label": "Capital One's Spark Cash Select page",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "checked_at": "2026-12-31T06:24:21.523Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Calculate net reward rather than treating points as cash Imagine a business charging $60,000 annually in eligible ad purchases, with advertising qualifying for the full multiplier or cash-back rate and no additional card spending in capped categories.",
+      "evidence_links": [
+        {
+          "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+          "label": "Chase’s product details",
+          "availability": {
+            "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "checked_at": "2026-12-31T06:24:21.824Z"
+          }
+        },
+        {
+          "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "label": "American Express's Business Gold page",
+          "availability": {
+            "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "checked_at": "2026-12-31T06:24:21.338Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+          "label": "Capital One's Spark Cash Select page",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "checked_at": "2026-12-31T06:24:21.523Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Card Annual reward Hypothetical value after fee Chase 180,000 points $1,705 if points are valued at one cent each Amex 240,000 points $2,025 if points are valued at one cent each Capital One $900 cash back $900 The one-cent point valuation is an assumption for comparison, not a guaranteed redemption value.",
+      "evidence_links": [
+        {
+          "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+          "label": "Chase’s product details",
+          "availability": {
+            "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "checked_at": "2026-12-31T06:24:21.824Z"
+          }
+        },
+        {
+          "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "label": "American Express's Business Gold page",
+          "availability": {
+            "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "checked_at": "2026-12-31T06:24:21.338Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+          "label": "Capital One's Spark Cash Select page",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "checked_at": "2026-12-31T06:24:21.523Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If an Amex cardholder redeems points for less, has advertising outside eligible merchants, or spends more in other eligible categories, the result changes.",
+      "evidence_links": [
+        {
+          "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+          "label": "Chase’s product details",
+          "availability": {
+            "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "checked_at": "2026-12-31T06:24:21.824Z"
+          }
+        },
+        {
+          "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "label": "American Express's Business Gold page",
+          "availability": {
+            "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "checked_at": "2026-12-31T06:24:21.338Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+          "label": "Capital One's Spark Cash Select page",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "checked_at": "2026-12-31T06:24:21.523Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The example excludes introductory bonuses, benefits, interest charges and any transaction fees.",
+      "evidence_links": [
+        {
+          "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+          "label": "Chase’s product details",
+          "availability": {
+            "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "checked_at": "2026-12-31T06:24:21.824Z"
+          }
+        },
+        {
+          "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "label": "American Express's Business Gold page",
+          "availability": {
+            "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "checked_at": "2026-12-31T06:24:21.338Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+          "label": "Capital One's Spark Cash Select page",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "checked_at": "2026-12-31T06:24:21.523Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Notice that both points cards share their respective $150,000 cap with other rewards categories.",
+      "evidence_links": [
+        {
+          "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+          "label": "Chase’s product details",
+          "availability": {
+            "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "checked_at": "2026-12-31T06:24:21.824Z"
+          }
+        },
+        {
+          "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "label": "American Express's Business Gold page",
+          "availability": {
+            "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "checked_at": "2026-12-31T06:24:21.338Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+          "label": "Capital One's Spark Cash Select page",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "checked_at": "2026-12-31T06:24:21.523Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A high-spending ecommerce company paying for shipping, telecom or eligible software may use the entire cap before the advertising year finishes.",
+      "evidence_links": [
+        {
+          "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+          "label": "Chase’s product details",
+          "availability": {
+            "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "checked_at": "2026-12-31T06:24:21.824Z"
+          }
+        },
+        {
+          "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "label": "American Express's Business Gold page",
+          "availability": {
+            "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "checked_at": "2026-12-31T06:24:21.338Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+          "label": "Capital One's Spark Cash Select page",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "checked_at": "2026-12-31T06:24:21.523Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Track card limits, billing cycles, upcoming large campaigns and when your bank will receive customer revenue.",
+      "evidence_links": [
+        {
+          "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+          "label": "Chase’s product details",
+          "availability": {
+            "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "checked_at": "2026-12-31T06:24:21.824Z"
+          }
+        },
+        {
+          "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "label": "American Express's Business Gold page",
+          "availability": {
+            "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "checked_at": "2026-12-31T06:24:21.338Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+          "label": "Capital One's Spark Cash Select page",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "checked_at": "2026-12-31T06:24:21.523Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Consider a hypothetical campaign costing $10,000.",
+      "evidence_links": [
+        {
+          "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+          "label": "Chase’s product details",
+          "availability": {
+            "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "checked_at": "2026-12-31T06:24:21.824Z"
+          }
+        },
+        {
+          "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "label": "American Express's Business Gold page",
+          "availability": {
+            "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "checked_at": "2026-12-31T06:24:21.338Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+          "label": "Capital One's Spark Cash Select page",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "checked_at": "2026-12-31T06:24:21.523Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "It produces $15,000 in sales, but those sales require $9,000 in product, fulfillment and customer-service costs.",
+      "evidence_links": [
+        {
+          "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+          "label": "Chase’s product details",
+          "availability": {
+            "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "checked_at": "2026-12-31T06:24:21.824Z"
+          }
+        },
+        {
+          "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "label": "American Express's Business Gold page",
+          "availability": {
+            "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "checked_at": "2026-12-31T06:24:21.338Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+          "label": "Capital One's Spark Cash Select page",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "checked_at": "2026-12-31T06:24:21.523Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Contribution before advertising is $6,000, leaving a $4,000 loss after ad spend.",
+      "evidence_links": [
+        {
+          "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+          "label": "Chase’s product details",
+          "availability": {
+            "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "checked_at": "2026-12-31T06:24:21.824Z"
+          }
+        },
+        {
+          "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "label": "American Express's Business Gold page",
+          "availability": {
+            "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "checked_at": "2026-12-31T06:24:21.338Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+          "label": "Capital One's Spark Cash Select page",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "checked_at": "2026-12-31T06:24:21.523Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Even $300 of cash rewards would leave the campaign roughly $3,700 short of break-even.",
+      "evidence_links": [
+        {
+          "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+          "label": "Chase’s product details",
+          "availability": {
+            "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "checked_at": "2026-12-31T06:24:21.824Z"
+          }
+        },
+        {
+          "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "label": "American Express's Business Gold page",
+          "availability": {
+            "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "checked_at": "2026-12-31T06:24:21.338Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+          "label": "Capital One's Spark Cash Select page",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "checked_at": "2026-12-31T06:24:21.523Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "By contrast, improving targeting, purchase conversion and fulfillment cost can change the economics materially.",
+      "evidence_links": [
+        {
+          "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+          "label": "Chase’s product details",
+          "availability": {
+            "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "checked_at": "2026-12-31T06:24:21.824Z"
+          }
+        },
+        {
+          "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "label": "American Express's Business Gold page",
+          "availability": {
+            "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "checked_at": "2026-12-31T06:24:21.338Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+          "label": "Capital One's Spark Cash Select page",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "checked_at": "2026-12-31T06:24:21.523Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A campaign booked on a card statement this month may generate orders that settle over several weeks.",
+      "evidence_links": [
+        {
+          "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+          "label": "Chase’s product details",
+          "availability": {
+            "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "checked_at": "2026-12-31T06:24:21.824Z"
+          }
+        },
+        {
+          "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "label": "American Express's Business Gold page",
+          "availability": {
+            "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "checked_at": "2026-12-31T06:24:21.338Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+          "label": "Capital One's Spark Cash Select page",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "checked_at": "2026-12-31T06:24:21.523Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Review the actual issuer treatment of any carried balance and interest-free period: card programs differ, and the value of rewards can be substantially lower than financing costs.",
+      "evidence_links": [
+        {
+          "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+          "label": "Chase’s product details",
+          "availability": {
+            "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "checked_at": "2026-12-31T06:24:21.824Z"
+          }
+        },
+        {
+          "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "label": "American Express's Business Gold page",
+          "availability": {
+            "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "checked_at": "2026-12-31T06:24:21.338Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+          "label": "Capital One's Spark Cash Select page",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "checked_at": "2026-12-31T06:24:21.523Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Track spend in the same currency, together with processing charges, applicable exchange fees, credits and adjustments.",
+      "evidence_links": [
+        {
+          "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+          "label": "Chase’s product details",
+          "availability": {
+            "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "checked_at": "2026-12-31T06:24:21.824Z"
+          }
+        },
+        {
+          "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "label": "American Express's Business Gold page",
+          "availability": {
+            "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "checked_at": "2026-12-31T06:24:21.338Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+          "label": "Capital One's Spark Cash Select page",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "checked_at": "2026-12-31T06:24:21.523Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A statement credit from the platform and a reward redemption from the card issuer are distinct items; reconcile both properly and avoid counting them as customer revenue.",
+      "evidence_links": [
+        {
+          "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+          "label": "Chase’s product details",
+          "availability": {
+            "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "checked_at": "2026-12-31T06:24:21.824Z"
+          }
+        },
+        {
+          "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "label": "American Express's Business Gold page",
+          "availability": {
+            "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "checked_at": "2026-12-31T06:24:21.338Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+          "label": "Capital One's Spark Cash Select page",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "checked_at": "2026-12-31T06:24:21.523Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Review each card's actual reward eligibility and caps when spending patterns change or the qualifying year restarts.",
+      "evidence_links": [
+        {
+          "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+          "label": "Chase’s product details",
+          "availability": {
+            "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "checked_at": "2026-12-31T06:24:21.824Z"
+          }
+        },
+        {
+          "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "label": "American Express's Business Gold page",
+          "availability": {
+            "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "checked_at": "2026-12-31T06:24:21.338Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+          "label": "Capital One's Spark Cash Select page",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "checked_at": "2026-12-31T06:24:21.523Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Use rewards to support, not distort, advertising decisions Confirm merchant coding with current issuer terms; not every vendor labeled advertising qualifies.",
+      "evidence_links": [
+        {
+          "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+          "label": "Chase’s product details",
+          "availability": {
+            "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "checked_at": "2026-12-31T06:24:21.824Z"
+          }
+        },
+        {
+          "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "label": "American Express's Business Gold page",
+          "availability": {
+            "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "checked_at": "2026-12-31T06:24:21.338Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+          "label": "Capital One's Spark Cash Select page",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "checked_at": "2026-12-31T06:24:21.523Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Assess annual fees against the rewards you can realistically redeem.",
+      "evidence_links": [
+        {
+          "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+          "label": "Chase’s product details",
+          "availability": {
+            "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "checked_at": "2026-12-31T06:24:21.824Z"
+          }
+        },
+        {
+          "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "label": "American Express's Business Gold page",
+          "availability": {
+            "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "checked_at": "2026-12-31T06:24:21.338Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+          "label": "Capital One's Spark Cash Select page",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "checked_at": "2026-12-31T06:24:21.523Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Measure the marketing campaign's contribution margin and customer acquisition cost independently.",
+      "evidence_links": [
+        {
+          "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+          "label": "Chase’s product details",
+          "availability": {
+            "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "checked_at": "2026-12-31T06:24:21.824Z"
+          }
+        },
+        {
+          "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "label": "American Express's Business Gold page",
+          "availability": {
+            "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "checked_at": "2026-12-31T06:24:21.338Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+          "label": "Capital One's Spark Cash Select page",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "checked_at": "2026-12-31T06:24:21.523Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Chase is a good card to investigate for a business focused on eligible search and social advertising.",
+      "evidence_links": [
+        {
+          "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+          "label": "Chase’s product details",
+          "availability": {
+            "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "checked_at": "2026-12-31T06:24:21.824Z"
+          }
+        },
+        {
+          "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "label": "American Express's Business Gold page",
+          "availability": {
+            "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "checked_at": "2026-12-31T06:24:21.338Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+          "label": "Capital One's Spark Cash Select page",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "checked_at": "2026-12-31T06:24:21.523Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Amex may offer a stronger theoretical multiplier when its top monthly categories and redemption options align, subject to its updated terms.",
+      "evidence_links": [
+        {
+          "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+          "label": "Chase’s product details",
+          "availability": {
+            "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "checked_at": "2026-12-31T06:24:21.824Z"
+          }
+        },
+        {
+          "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "label": "American Express's Business Gold page",
+          "availability": {
+            "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "checked_at": "2026-12-31T06:24:21.338Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+          "label": "Capital One's Spark Cash Select page",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "checked_at": "2026-12-31T06:24:21.523Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare current eligibility, fees, APR and actual redemption before applying.",
+      "evidence_links": [
+        {
+          "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+          "label": "Chase’s product details",
+          "availability": {
+            "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+            "checked_at": "2026-12-31T06:24:21.824Z"
+          }
+        },
+        {
+          "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+          "label": "American Express's Business Gold page",
+          "availability": {
+            "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+            "checked_at": "2026-12-31T06:24:21.338Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+          "label": "Capital One's Spark Cash Select page",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+            "checked_at": "2026-12-31T06:24:21.523Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+      "checked_at": "2026-12-31T06:24:21.824Z"
+    },
+    {
+      "url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+      "checked_at": "2026-12-31T06:24:21.338Z"
+    },
+    {
+      "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-select/",
+      "checked_at": "2026-12-31T06:24:21.523Z"
+    }
+  ]
+}

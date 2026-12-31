@@ -1,0 +1,383 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "How Accurate Are AI Content Detectors?",
+    "slug": "how-accurate-are-ai-content-detectors",
+    "source_file": "src/content/posts/how-accurate-are-ai-content-detectors.md"
+  },
+  "generated_at": "2026-12-31T06:25:25.963Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 49,
+    "claims_with_source_links": 6,
+    "claims_needing_sources": 43,
+    "source_links_tested": 6,
+    "accessible_source_links": 5,
+    "inaccessible_source_links": 1
+  },
+  "candidates": [
+    {
+      "claim": "If you purchase or sign up for a product through certain links, InkGlobe may earn a commission at no additional cost to you.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Their results can vary according to the model being tested, the length and subject of the text, the language, the amount of editing and the detector itself.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Recent research has also found that mixed human and AI writing can be harder to classify than completely human-written or completely AI-generated samples.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "What recent research tells us False positives and false negatives AI detection and watermarking What Google actually says about AI content A better AI content review process for businesses Where Semrush fits into content quality management Frequently asked questions",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Someone may also use AI for research or outlining before writing the final article independently.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "A result such as 70% AI does not automatically mean that 70% of the words were written by an AI system.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "What Recent Research Tells Us About AI Detection",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Research published in 2026 provides a more balanced picture than the simple claim that AI detectors either work perfectly or cannot work at all.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "A 2026 study found weaker performance on mixed and rewritten text",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "A study published in Studies in Educational Evaluation in September 2026 examined five AI detection tools using 500 academic text excerpts.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The study reported very strong discrimination between fully human-written and fully AI-generated samples in its test setting.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "A writer might use AI to create an outline, draft selected paragraphs, summarize research or suggest revisions before editing the final article.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Read the 2026 study on interpreting AI text detection outputs .",
+      "evidence_links": [
+        {
+          "url": "https://doi.org/10.1016/j.stueduc.2026.101665",
+          "label": "Read the 2026 study on interpreting AI text detection outputs",
+          "availability": {
+            "url": "https://doi.org/10.1016/j.stueduc.2026.101665",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0191491X26001082",
+            "checked_at": "2026-12-31T06:25:25.405Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Another study examined language and writing variation",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Research published in the International Journal for Educational Integrity in February 2026 compared two commercial detection systems using a dataset of 192 texts.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The study found differences in the tools' overall performance and reported difficulties with hybrid writing.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Read the research on AI detector accuracy and reliability in academic contexts .",
+      "evidence_links": [
+        {
+          "url": "https://link.springer.com/article/10.1007/s40979-026-00213-1",
+          "label": "Read the research on AI detector accuracy and reliability in academic contexts",
+          "availability": {
+            "url": "https://link.springer.com/article/10.1007/s40979-026-00213-1",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://idp.springer.com/transit?redirect_uri=https%3A%2F%2Flink.springer.com%2Farticle%2F10.1007%2Fs40979-026-00213-1&code=cbcc3219-f2c2-4bba-9c09-ad13dcad42e6",
+            "checked_at": "2026-12-31T06:25:25.524Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A 2026 benchmark also found differences between detection systems",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "A separate 2026 benchmarking study published in Procedia Computer Science evaluated four detectors on Russian-language academic material.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The researchers reported variation between detectors in accuracy, precision, recall and false positive rates.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The study is particularly useful because it demonstrates why detector performance should be tested across languages and transformations.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Read the 2026 AI-generated text benchmarking study .",
+      "evidence_links": [
+        {
+          "url": "https://doi.org/10.1016/j.procs.2026.09.208",
+          "label": "Read the 2026 AI-generated text benchmarking study",
+          "availability": {
+            "url": "https://doi.org/10.1016/j.procs.2026.09.208",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S1877050926033612",
+            "checked_at": "2026-12-31T06:25:25.404Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A detector result should not replace a review of the writing process, supporting research, drafts and other relevant evidence.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The team may choose whichever result supports its preferred conclusion.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Google's explanation is available in its technical overview of SynthID text and video watermarking .",
+      "evidence_links": [
+        {
+          "url": "https://deepmind.google/blog/watermarking-ai-generated-text-and-video-with-synthid/",
+          "label": "technical overview of SynthID text and video watermarking",
+          "availability": {
+            "url": "https://deepmind.google/blog/watermarking-ai-generated-text-and-video-with-synthid/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://deepmind.google/blog/watermarking-ai-generated-text-and-video-with-synthid/",
+            "checked_at": "2026-12-31T06:25:25.050Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Anthropic announced its Claude text watermarking approach in August 2026.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "This involves producing large quantities of unoriginal pages primarily to manipulate search rankings rather than to help users.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "This applies to important factual claims, metadata and other information presented to users.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "This is where keyword research becomes important.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "AI can help organize research, generate an outline, summarize material or suggest improvements to a rough draft.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Look for invented statistics, outdated product information, missing limitations and claims that sound convincing but cannot be supported.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "It should offer useful explanations, relevant examples, meaningful comparisons or other information that improves the reader's understanding.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Read the article as someone who has never seen the research or the writing process.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "This is where SEO and content research platforms can be useful.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Semrush offers several tools that support different stages of this process.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The Semrush Content Toolkit brings together content research, planning, creation and optimization features.",
+      "evidence_links": [
+        {
+          "url": "http://semrush.sjv.io/QY9LmA",
+          "label": "Semrush Content Toolkit",
+          "availability": {
+            "url": "http://semrush.sjv.io/QY9LmA",
+            "status": 401,
+            "accessible": false,
+            "final_url": "https://www.semrush.com/knowledge-base/en/articles/18179845-content",
+            "checked_at": "2026-12-31T06:25:25.963Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its features include topic suggestions, competitor content-gap research and location-based topic exploration.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "For publishers building a long-term content strategy, topic research can be more valuable than simply increasing the number of articles produced each week.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Semrush's Social Toolkit includes social media management and reporting capabilities.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Semrush's Local Toolkit includes tools for managing local business information and customer review workflows.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The broader point is that marketers should evaluate content according to its purpose.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Research tools, writing tools, plagiarism checks, social reporting and AI detectors each answer different questions.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "A useful tool should provide enough information for users to understand its limitations and interpret its output responsibly.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "They can be accurate in particular testing conditions, but performance varies according to the detector, language, text type and amount of editing.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Research has found that some systems perform less reliably on mixed human-AI writing than on completely human-written or completely AI-generated samples.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Its originality feature includes plagiarism checking.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "A detector score cannot tell you whether an article answers a customer's question, whether its information is accurate or whether it offers something better than competing pages.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "If you want to research topics, plan content and improve drafts with more structured SEO guidance, explore the Semrush free trial offer and review the tools that fit your publishing needs.",
+      "evidence_links": [
+        {
+          "url": "https://semrush.sjv.io/c/6154593/995972/13053",
+          "label": "Semrush free trial offer",
+          "availability": {
+            "url": "https://semrush.sjv.io/c/6154593/995972/13053",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.semrush.com/?irclickid=SA1UTA0juxyeU7Iz1-ReM0pLUkrTc21ggyrqS00&utm_source=affiliate&utm_Medium=impact&utm_campaign=6154593&utm_terms=&utm_content=&irgwc=1&afsrc=1&utm_medium=impact&utm_term=&ir_partnerid=6154593&ir_adid=995972&ir_campaignid=13053",
+            "checked_at": "2026-12-31T06:25:25.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Editorial note: Research and product information in this article reflect the sources linked above.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://doi.org/10.1016/j.stueduc.2026.101665",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S0191491X26001082",
+      "checked_at": "2026-12-31T06:25:25.405Z"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/s40979-026-00213-1",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://idp.springer.com/transit?redirect_uri=https%3A%2F%2Flink.springer.com%2Farticle%2F10.1007%2Fs40979-026-00213-1&code=cbcc3219-f2c2-4bba-9c09-ad13dcad42e6",
+      "checked_at": "2026-12-31T06:25:25.524Z"
+    },
+    {
+      "url": "https://doi.org/10.1016/j.procs.2026.09.208",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://linkinghub.elsevier.com/retrieve/pii/S1877050926033612",
+      "checked_at": "2026-12-31T06:25:25.404Z"
+    },
+    {
+      "url": "https://deepmind.google/blog/watermarking-ai-generated-text-and-video-with-synthid/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://deepmind.google/blog/watermarking-ai-generated-text-and-video-with-synthid/",
+      "checked_at": "2026-12-31T06:25:25.050Z"
+    },
+    {
+      "url": "http://semrush.sjv.io/QY9LmA",
+      "status": 401,
+      "accessible": false,
+      "final_url": "https://www.semrush.com/knowledge-base/en/articles/18179845-content",
+      "checked_at": "2026-12-31T06:25:25.963Z"
+    },
+    {
+      "url": "https://semrush.sjv.io/c/6154593/995972/13053",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.semrush.com/?irclickid=SA1UTA0juxyeU7Iz1-ReM0pLUkrTc21ggyrqS00&utm_source=affiliate&utm_Medium=impact&utm_campaign=6154593&utm_terms=&utm_content=&irgwc=1&afsrc=1&utm_medium=impact&utm_term=&ir_partnerid=6154593&ir_adid=995972&ir_campaignid=13053",
+      "checked_at": "2026-12-31T06:25:25.803Z"
+    }
+  ]
+}

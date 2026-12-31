@@ -1,0 +1,2314 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best Field Service Software for 1–5 Person HVAC Crews",
+    "slug": "best-field-service-software-small-hvac-crews",
+    "source_file": "src/content/posts/best-field-service-software-small-hvac-crews.md"
+  },
+  "generated_at": "2026-12-31T06:24:33.905Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 27,
+    "claims_with_source_links": 27,
+    "claims_needing_sources": 0,
+    "source_links_tested": 7,
+    "accessible_source_links": 6,
+    "inaccessible_source_links": 1
+  },
+  "candidates": [
+    {
+      "claim": "When the first HVAC service call of the day turns into an emergency repair, the owner must reschedule subsequent jobs, notify customers and ensure the right parts and technician reach the next site.",
+      "evidence_links": [
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber's plan page",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:33.845Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/industries/hvac-software/",
+          "label": "Housecall Pro's HVAC-specific information",
+          "availability": {
+            "url": "https://www.housecallpro.com/industries/hvac-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/industries/hvac-software/",
+            "checked_at": "2026-12-31T06:24:33.618Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+          "label": "Workiz plan details",
+          "availability": {
+            "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "checked_at": "2026-12-31T06:24:33.784Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:33.772Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/",
+          "label": "Housecall Pro",
+          "availability": {
+            "url": "https://www.housecallpro.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/",
+            "checked_at": "2026-12-31T06:24:33.657Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/",
+          "label": "Workiz",
+          "availability": {
+            "url": "https://www.workiz.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/",
+            "checked_at": "2026-12-31T06:24:33.771Z"
+          }
+        },
+        {
+          "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+          "label": "Workiz billing guidance",
+          "availability": {
+            "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "checked_at": "2026-12-31T06:24:33.905Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Best platforms for a small HVAC operation Software Published entry point Likely fit Jobber Core from $29/month billed annually for one user; higher tiers or team rates apply Scheduling, quotes and invoices Housecall Pro Basic $79/month in published HVAC pricing for one user HVAC-focused dispatch and service history Workiz Request pricing; seat and feature tiers differ Call-to-dispatch workflows and automation Pricing comes from Jobber's plan page , Housecall Pro's HVAC-specific information and Workiz plan details .",
+      "evidence_links": [
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber's plan page",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:33.845Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/industries/hvac-software/",
+          "label": "Housecall Pro's HVAC-specific information",
+          "availability": {
+            "url": "https://www.housecallpro.com/industries/hvac-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/industries/hvac-software/",
+            "checked_at": "2026-12-31T06:24:33.618Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+          "label": "Workiz plan details",
+          "availability": {
+            "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "checked_at": "2026-12-31T06:24:33.784Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:33.772Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/",
+          "label": "Housecall Pro",
+          "availability": {
+            "url": "https://www.housecallpro.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/",
+            "checked_at": "2026-12-31T06:24:33.657Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/",
+          "label": "Workiz",
+          "availability": {
+            "url": "https://www.workiz.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/",
+            "checked_at": "2026-12-31T06:24:33.771Z"
+          }
+        },
+        {
+          "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+          "label": "Workiz billing guidance",
+          "availability": {
+            "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "checked_at": "2026-12-31T06:24:33.905Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Providers may change offers or present industry- and contract-specific prices.",
+      "evidence_links": [
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber's plan page",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:33.845Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/industries/hvac-software/",
+          "label": "Housecall Pro's HVAC-specific information",
+          "availability": {
+            "url": "https://www.housecallpro.com/industries/hvac-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/industries/hvac-software/",
+            "checked_at": "2026-12-31T06:24:33.618Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+          "label": "Workiz plan details",
+          "availability": {
+            "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "checked_at": "2026-12-31T06:24:33.784Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:33.772Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/",
+          "label": "Housecall Pro",
+          "availability": {
+            "url": "https://www.housecallpro.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/",
+            "checked_at": "2026-12-31T06:24:33.657Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/",
+          "label": "Workiz",
+          "availability": {
+            "url": "https://www.workiz.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/",
+            "checked_at": "2026-12-31T06:24:33.771Z"
+          }
+        },
+        {
+          "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+          "label": "Workiz billing guidance",
+          "availability": {
+            "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "checked_at": "2026-12-31T06:24:33.905Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The $29 annual-billing entry point is explicitly for a single user.",
+      "evidence_links": [
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber's plan page",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:33.845Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/industries/hvac-software/",
+          "label": "Housecall Pro's HVAC-specific information",
+          "availability": {
+            "url": "https://www.housecallpro.com/industries/hvac-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/industries/hvac-software/",
+            "checked_at": "2026-12-31T06:24:33.618Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+          "label": "Workiz plan details",
+          "availability": {
+            "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "checked_at": "2026-12-31T06:24:33.784Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:33.772Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/",
+          "label": "Housecall Pro",
+          "availability": {
+            "url": "https://www.housecallpro.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/",
+            "checked_at": "2026-12-31T06:24:33.657Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/",
+          "label": "Workiz",
+          "availability": {
+            "url": "https://www.workiz.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/",
+            "checked_at": "2026-12-31T06:24:33.771Z"
+          }
+        },
+        {
+          "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+          "label": "Workiz billing guidance",
+          "availability": {
+            "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "checked_at": "2026-12-31T06:24:33.905Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A company with four technicians and a dispatcher has five users rather than four.",
+      "evidence_links": [
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber's plan page",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:33.845Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/industries/hvac-software/",
+          "label": "Housecall Pro's HVAC-specific information",
+          "availability": {
+            "url": "https://www.housecallpro.com/industries/hvac-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/industries/hvac-software/",
+            "checked_at": "2026-12-31T06:24:33.618Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+          "label": "Workiz plan details",
+          "availability": {
+            "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "checked_at": "2026-12-31T06:24:33.784Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:33.772Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/",
+          "label": "Housecall Pro",
+          "availability": {
+            "url": "https://www.housecallpro.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/",
+            "checked_at": "2026-12-31T06:24:33.657Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/",
+          "label": "Workiz",
+          "availability": {
+            "url": "https://www.workiz.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/",
+            "checked_at": "2026-12-31T06:24:33.771Z"
+          }
+        },
+        {
+          "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+          "label": "Workiz billing guidance",
+          "availability": {
+            "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "checked_at": "2026-12-31T06:24:33.905Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Plan and team prices increase; confirm how many employees require accounts and which permissions are necessary.",
+      "evidence_links": [
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber's plan page",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:33.845Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/industries/hvac-software/",
+          "label": "Housecall Pro's HVAC-specific information",
+          "availability": {
+            "url": "https://www.housecallpro.com/industries/hvac-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/industries/hvac-software/",
+            "checked_at": "2026-12-31T06:24:33.618Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+          "label": "Workiz plan details",
+          "availability": {
+            "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "checked_at": "2026-12-31T06:24:33.784Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:33.772Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/",
+          "label": "Housecall Pro",
+          "availability": {
+            "url": "https://www.housecallpro.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/",
+            "checked_at": "2026-12-31T06:24:33.657Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/",
+          "label": "Workiz",
+          "availability": {
+            "url": "https://www.workiz.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/",
+            "checked_at": "2026-12-31T06:24:33.771Z"
+          }
+        },
+        {
+          "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+          "label": "Workiz billing guidance",
+          "availability": {
+            "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "checked_at": "2026-12-31T06:24:33.905Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Charging only for field technicians in the comparison can underestimate actual software costs.",
+      "evidence_links": [
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber's plan page",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:33.845Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/industries/hvac-software/",
+          "label": "Housecall Pro's HVAC-specific information",
+          "availability": {
+            "url": "https://www.housecallpro.com/industries/hvac-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/industries/hvac-software/",
+            "checked_at": "2026-12-31T06:24:33.618Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+          "label": "Workiz plan details",
+          "availability": {
+            "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "checked_at": "2026-12-31T06:24:33.784Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:33.772Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/",
+          "label": "Housecall Pro",
+          "availability": {
+            "url": "https://www.housecallpro.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/",
+            "checked_at": "2026-12-31T06:24:33.657Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/",
+          "label": "Workiz",
+          "availability": {
+            "url": "https://www.workiz.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/",
+            "checked_at": "2026-12-31T06:24:33.771Z"
+          }
+        },
+        {
+          "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+          "label": "Workiz billing guidance",
+          "availability": {
+            "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "checked_at": "2026-12-31T06:24:33.905Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its industry page lists Basic for one user at $79 monthly, and team Essentials at $299 per month with five users.",
+      "evidence_links": [
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber's plan page",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:33.845Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/industries/hvac-software/",
+          "label": "Housecall Pro's HVAC-specific information",
+          "availability": {
+            "url": "https://www.housecallpro.com/industries/hvac-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/industries/hvac-software/",
+            "checked_at": "2026-12-31T06:24:33.618Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+          "label": "Workiz plan details",
+          "availability": {
+            "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "checked_at": "2026-12-31T06:24:33.784Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:33.772Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/",
+          "label": "Housecall Pro",
+          "availability": {
+            "url": "https://www.housecallpro.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/",
+            "checked_at": "2026-12-31T06:24:33.657Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/",
+          "label": "Workiz",
+          "availability": {
+            "url": "https://www.workiz.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/",
+            "checked_at": "2026-12-31T06:24:33.771Z"
+          }
+        },
+        {
+          "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+          "label": "Workiz billing guidance",
+          "availability": {
+            "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "checked_at": "2026-12-31T06:24:33.905Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Features and price points differ between individual and team configurations, and general pricing pages can show different offers.",
+      "evidence_links": [
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber's plan page",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:33.845Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/industries/hvac-software/",
+          "label": "Housecall Pro's HVAC-specific information",
+          "availability": {
+            "url": "https://www.housecallpro.com/industries/hvac-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/industries/hvac-software/",
+            "checked_at": "2026-12-31T06:24:33.618Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+          "label": "Workiz plan details",
+          "availability": {
+            "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "checked_at": "2026-12-31T06:24:33.784Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:33.772Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/",
+          "label": "Housecall Pro",
+          "availability": {
+            "url": "https://www.housecallpro.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/",
+            "checked_at": "2026-12-31T06:24:33.657Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/",
+          "label": "Workiz",
+          "availability": {
+            "url": "https://www.workiz.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/",
+            "checked_at": "2026-12-31T06:24:33.771Z"
+          }
+        },
+        {
+          "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+          "label": "Workiz billing guidance",
+          "availability": {
+            "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "checked_at": "2026-12-31T06:24:33.905Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A five-account business at $299 monthly would model $3,588 in annual software cost before payment processing, tax, advanced tools or added users.",
+      "evidence_links": [
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber's plan page",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:33.845Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/industries/hvac-software/",
+          "label": "Housecall Pro's HVAC-specific information",
+          "availability": {
+            "url": "https://www.housecallpro.com/industries/hvac-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/industries/hvac-software/",
+            "checked_at": "2026-12-31T06:24:33.618Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+          "label": "Workiz plan details",
+          "availability": {
+            "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "checked_at": "2026-12-31T06:24:33.784Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:33.772Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/",
+          "label": "Housecall Pro",
+          "availability": {
+            "url": "https://www.housecallpro.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/",
+            "checked_at": "2026-12-31T06:24:33.657Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/",
+          "label": "Workiz",
+          "availability": {
+            "url": "https://www.workiz.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/",
+            "checked_at": "2026-12-31T06:24:33.771Z"
+          }
+        },
+        {
+          "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+          "label": "Workiz billing guidance",
+          "availability": {
+            "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "checked_at": "2026-12-31T06:24:33.905Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A separate office administrator could trigger an additional seat charge if the five included users were already assigned to field staff.",
+      "evidence_links": [
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber's plan page",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:33.845Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/industries/hvac-software/",
+          "label": "Housecall Pro's HVAC-specific information",
+          "availability": {
+            "url": "https://www.housecallpro.com/industries/hvac-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/industries/hvac-software/",
+            "checked_at": "2026-12-31T06:24:33.618Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+          "label": "Workiz plan details",
+          "availability": {
+            "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "checked_at": "2026-12-31T06:24:33.784Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:33.772Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/",
+          "label": "Housecall Pro",
+          "availability": {
+            "url": "https://www.housecallpro.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/",
+            "checked_at": "2026-12-31T06:24:33.657Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/",
+          "label": "Workiz",
+          "availability": {
+            "url": "https://www.workiz.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/",
+            "checked_at": "2026-12-31T06:24:33.771Z"
+          }
+        },
+        {
+          "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+          "label": "Workiz billing guidance",
+          "availability": {
+            "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "checked_at": "2026-12-31T06:24:33.905Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Before buying, show the current six-month service calendar and ask for the exact account configuration.",
+      "evidence_links": [
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber's plan page",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:33.845Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/industries/hvac-software/",
+          "label": "Housecall Pro's HVAC-specific information",
+          "availability": {
+            "url": "https://www.housecallpro.com/industries/hvac-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/industries/hvac-software/",
+            "checked_at": "2026-12-31T06:24:33.618Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+          "label": "Workiz plan details",
+          "availability": {
+            "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "checked_at": "2026-12-31T06:24:33.784Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:33.772Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/",
+          "label": "Housecall Pro",
+          "availability": {
+            "url": "https://www.housecallpro.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/",
+            "checked_at": "2026-12-31T06:24:33.657Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/",
+          "label": "Workiz",
+          "availability": {
+            "url": "https://www.workiz.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/",
+            "checked_at": "2026-12-31T06:24:33.771Z"
+          }
+        },
+        {
+          "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+          "label": "Workiz billing guidance",
+          "availability": {
+            "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "checked_at": "2026-12-31T06:24:33.905Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Workiz: best when incoming call conversion is a priority Source · Workiz Workiz's published Standard tier includes scheduling, invoices, estimates and customer management.",
+      "evidence_links": [
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber's plan page",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:33.845Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/industries/hvac-software/",
+          "label": "Housecall Pro's HVAC-specific information",
+          "availability": {
+            "url": "https://www.housecallpro.com/industries/hvac-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/industries/hvac-software/",
+            "checked_at": "2026-12-31T06:24:33.618Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+          "label": "Workiz plan details",
+          "availability": {
+            "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "checked_at": "2026-12-31T06:24:33.784Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:33.772Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/",
+          "label": "Housecall Pro",
+          "availability": {
+            "url": "https://www.housecallpro.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/",
+            "checked_at": "2026-12-31T06:24:33.657Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/",
+          "label": "Workiz",
+          "availability": {
+            "url": "https://www.workiz.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/",
+            "checked_at": "2026-12-31T06:24:33.771Z"
+          }
+        },
+        {
+          "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+          "label": "Workiz billing guidance",
+          "availability": {
+            "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "checked_at": "2026-12-31T06:24:33.905Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Workiz billing guidance says seat additions can increase cost and removing a user may not reduce billing during a contract.",
+      "evidence_links": [
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber's plan page",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:33.845Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/industries/hvac-software/",
+          "label": "Housecall Pro's HVAC-specific information",
+          "availability": {
+            "url": "https://www.housecallpro.com/industries/hvac-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/industries/hvac-software/",
+            "checked_at": "2026-12-31T06:24:33.618Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+          "label": "Workiz plan details",
+          "availability": {
+            "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "checked_at": "2026-12-31T06:24:33.784Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:33.772Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/",
+          "label": "Housecall Pro",
+          "availability": {
+            "url": "https://www.housecallpro.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/",
+            "checked_at": "2026-12-31T06:24:33.657Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/",
+          "label": "Workiz",
+          "availability": {
+            "url": "https://www.workiz.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/",
+            "checked_at": "2026-12-31T06:24:33.771Z"
+          }
+        },
+        {
+          "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+          "label": "Workiz billing guidance",
+          "availability": {
+            "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "checked_at": "2026-12-31T06:24:33.905Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Verify whether work notes remain available when network coverage drops and what happens when connection returns.",
+      "evidence_links": [
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber's plan page",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:33.845Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/industries/hvac-software/",
+          "label": "Housecall Pro's HVAC-specific information",
+          "availability": {
+            "url": "https://www.housecallpro.com/industries/hvac-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/industries/hvac-software/",
+            "checked_at": "2026-12-31T06:24:33.618Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+          "label": "Workiz plan details",
+          "availability": {
+            "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "checked_at": "2026-12-31T06:24:33.784Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:33.772Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/",
+          "label": "Housecall Pro",
+          "availability": {
+            "url": "https://www.housecallpro.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/",
+            "checked_at": "2026-12-31T06:24:33.657Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/",
+          "label": "Workiz",
+          "availability": {
+            "url": "https://www.workiz.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/",
+            "checked_at": "2026-12-31T06:24:33.771Z"
+          }
+        },
+        {
+          "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+          "label": "Workiz billing guidance",
+          "availability": {
+            "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "checked_at": "2026-12-31T06:24:33.905Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A workflow that saves two office calls per job but adds substantial field work may simply shift costs.",
+      "evidence_links": [
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber's plan page",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:33.845Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/industries/hvac-software/",
+          "label": "Housecall Pro's HVAC-specific information",
+          "availability": {
+            "url": "https://www.housecallpro.com/industries/hvac-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/industries/hvac-software/",
+            "checked_at": "2026-12-31T06:24:33.618Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+          "label": "Workiz plan details",
+          "availability": {
+            "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "checked_at": "2026-12-31T06:24:33.784Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:33.772Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/",
+          "label": "Housecall Pro",
+          "availability": {
+            "url": "https://www.housecallpro.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/",
+            "checked_at": "2026-12-31T06:24:33.657Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/",
+          "label": "Workiz",
+          "availability": {
+            "url": "https://www.workiz.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/",
+            "checked_at": "2026-12-31T06:24:33.771Z"
+          }
+        },
+        {
+          "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+          "label": "Workiz billing guidance",
+          "availability": {
+            "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "checked_at": "2026-12-31T06:24:33.905Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Suppose the office spends two avoidable hours weekly re-entering completed job records at a loaded administrative labor cost of $25/hour.",
+      "evidence_links": [
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber's plan page",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:33.845Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/industries/hvac-software/",
+          "label": "Housecall Pro's HVAC-specific information",
+          "availability": {
+            "url": "https://www.housecallpro.com/industries/hvac-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/industries/hvac-software/",
+            "checked_at": "2026-12-31T06:24:33.618Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+          "label": "Workiz plan details",
+          "availability": {
+            "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "checked_at": "2026-12-31T06:24:33.784Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:33.772Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/",
+          "label": "Housecall Pro",
+          "availability": {
+            "url": "https://www.housecallpro.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/",
+            "checked_at": "2026-12-31T06:24:33.657Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/",
+          "label": "Workiz",
+          "availability": {
+            "url": "https://www.workiz.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/",
+            "checked_at": "2026-12-31T06:24:33.771Z"
+          }
+        },
+        {
+          "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+          "label": "Workiz billing guidance",
+          "availability": {
+            "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "checked_at": "2026-12-31T06:24:33.905Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Eliminating that work could save approximately $200 in a four-week month.",
+      "evidence_links": [
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber's plan page",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:33.845Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/industries/hvac-software/",
+          "label": "Housecall Pro's HVAC-specific information",
+          "availability": {
+            "url": "https://www.housecallpro.com/industries/hvac-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/industries/hvac-software/",
+            "checked_at": "2026-12-31T06:24:33.618Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+          "label": "Workiz plan details",
+          "availability": {
+            "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "checked_at": "2026-12-31T06:24:33.784Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:33.772Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/",
+          "label": "Housecall Pro",
+          "availability": {
+            "url": "https://www.housecallpro.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/",
+            "checked_at": "2026-12-31T06:24:33.657Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/",
+          "label": "Workiz",
+          "availability": {
+            "url": "https://www.workiz.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/",
+            "checked_at": "2026-12-31T06:24:33.771Z"
+          }
+        },
+        {
+          "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+          "label": "Workiz billing guidance",
+          "availability": {
+            "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "checked_at": "2026-12-31T06:24:33.905Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare those benefits with total subscription, payment fees and migration costs.",
+      "evidence_links": [
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber's plan page",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:33.845Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/industries/hvac-software/",
+          "label": "Housecall Pro's HVAC-specific information",
+          "availability": {
+            "url": "https://www.housecallpro.com/industries/hvac-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/industries/hvac-software/",
+            "checked_at": "2026-12-31T06:24:33.618Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+          "label": "Workiz plan details",
+          "availability": {
+            "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "checked_at": "2026-12-31T06:24:33.784Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:33.772Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/",
+          "label": "Housecall Pro",
+          "availability": {
+            "url": "https://www.housecallpro.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/",
+            "checked_at": "2026-12-31T06:24:33.657Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/",
+          "label": "Workiz",
+          "availability": {
+            "url": "https://www.workiz.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/",
+            "checked_at": "2026-12-31T06:24:33.771Z"
+          }
+        },
+        {
+          "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+          "label": "Workiz billing guidance",
+          "availability": {
+            "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "checked_at": "2026-12-31T06:24:33.905Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Build capacity around service agreements and seasonal demand Consider a three-technician company with 24 combined field hours on a typical weekday, before breaks, travel and non-service tasks.",
+      "evidence_links": [
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber's plan page",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:33.845Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/industries/hvac-software/",
+          "label": "Housecall Pro's HVAC-specific information",
+          "availability": {
+            "url": "https://www.housecallpro.com/industries/hvac-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/industries/hvac-software/",
+            "checked_at": "2026-12-31T06:24:33.618Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+          "label": "Workiz plan details",
+          "availability": {
+            "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "checked_at": "2026-12-31T06:24:33.784Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:33.772Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/",
+          "label": "Housecall Pro",
+          "availability": {
+            "url": "https://www.housecallpro.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/",
+            "checked_at": "2026-12-31T06:24:33.657Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/",
+          "label": "Workiz",
+          "availability": {
+            "url": "https://www.workiz.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/",
+            "checked_at": "2026-12-31T06:24:33.771Z"
+          }
+        },
+        {
+          "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+          "label": "Workiz billing guidance",
+          "availability": {
+            "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "checked_at": "2026-12-31T06:24:33.905Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "It commits to six scheduled two-hour maintenance appointments, consuming 12 hours of nominal site time.",
+      "evidence_links": [
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber's plan page",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:33.845Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/industries/hvac-software/",
+          "label": "Housecall Pro's HVAC-specific information",
+          "availability": {
+            "url": "https://www.housecallpro.com/industries/hvac-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/industries/hvac-software/",
+            "checked_at": "2026-12-31T06:24:33.618Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+          "label": "Workiz plan details",
+          "availability": {
+            "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "checked_at": "2026-12-31T06:24:33.784Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:33.772Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/",
+          "label": "Housecall Pro",
+          "availability": {
+            "url": "https://www.housecallpro.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/",
+            "checked_at": "2026-12-31T06:24:33.657Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/",
+          "label": "Workiz",
+          "availability": {
+            "url": "https://www.workiz.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/",
+            "checked_at": "2026-12-31T06:24:33.771Z"
+          }
+        },
+        {
+          "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+          "label": "Workiz billing guidance",
+          "availability": {
+            "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "checked_at": "2026-12-31T06:24:33.905Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If each visit requires 30 minutes of driving and 15 minutes of administrative closeout, those six jobs require another four and a half hours.",
+      "evidence_links": [
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber's plan page",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:33.845Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/industries/hvac-software/",
+          "label": "Housecall Pro's HVAC-specific information",
+          "availability": {
+            "url": "https://www.housecallpro.com/industries/hvac-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/industries/hvac-software/",
+            "checked_at": "2026-12-31T06:24:33.618Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+          "label": "Workiz plan details",
+          "availability": {
+            "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "checked_at": "2026-12-31T06:24:33.784Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:33.772Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/",
+          "label": "Housecall Pro",
+          "availability": {
+            "url": "https://www.housecallpro.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/",
+            "checked_at": "2026-12-31T06:24:33.657Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/",
+          "label": "Workiz",
+          "availability": {
+            "url": "https://www.workiz.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/",
+            "checked_at": "2026-12-31T06:24:33.771Z"
+          }
+        },
+        {
+          "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+          "label": "Workiz billing guidance",
+          "availability": {
+            "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "checked_at": "2026-12-31T06:24:33.905Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Scheduling every technician tightly to the next appointment can eliminate the flexibility that a breakdown requires.",
+      "evidence_links": [
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber's plan page",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:33.845Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/industries/hvac-software/",
+          "label": "Housecall Pro's HVAC-specific information",
+          "availability": {
+            "url": "https://www.housecallpro.com/industries/hvac-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/industries/hvac-software/",
+            "checked_at": "2026-12-31T06:24:33.618Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+          "label": "Workiz plan details",
+          "availability": {
+            "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "checked_at": "2026-12-31T06:24:33.784Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:33.772Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/",
+          "label": "Housecall Pro",
+          "availability": {
+            "url": "https://www.housecallpro.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/",
+            "checked_at": "2026-12-31T06:24:33.657Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/",
+          "label": "Workiz",
+          "availability": {
+            "url": "https://www.workiz.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/",
+            "checked_at": "2026-12-31T06:24:33.771Z"
+          }
+        },
+        {
+          "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+          "label": "Workiz billing guidance",
+          "availability": {
+            "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "checked_at": "2026-12-31T06:24:33.905Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Avoid collecting more customer information than necessary, and ensure that fields containing access instructions are not visible to unnecessary users.",
+      "evidence_links": [
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber's plan page",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:33.845Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/industries/hvac-software/",
+          "label": "Housecall Pro's HVAC-specific information",
+          "availability": {
+            "url": "https://www.housecallpro.com/industries/hvac-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/industries/hvac-software/",
+            "checked_at": "2026-12-31T06:24:33.618Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+          "label": "Workiz plan details",
+          "availability": {
+            "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "checked_at": "2026-12-31T06:24:33.784Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:33.772Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/",
+          "label": "Housecall Pro",
+          "availability": {
+            "url": "https://www.housecallpro.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/",
+            "checked_at": "2026-12-31T06:24:33.657Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/",
+          "label": "Workiz",
+          "availability": {
+            "url": "https://www.workiz.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/",
+            "checked_at": "2026-12-31T06:24:33.771Z"
+          }
+        },
+        {
+          "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+          "label": "Workiz billing guidance",
+          "availability": {
+            "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "checked_at": "2026-12-31T06:24:33.905Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "That is a potential improvement in timing, not an automatic increase in revenue or a promise that customers pay sooner.",
+      "evidence_links": [
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber's plan page",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:33.845Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/industries/hvac-software/",
+          "label": "Housecall Pro's HVAC-specific information",
+          "availability": {
+            "url": "https://www.housecallpro.com/industries/hvac-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/industries/hvac-software/",
+            "checked_at": "2026-12-31T06:24:33.618Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+          "label": "Workiz plan details",
+          "availability": {
+            "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "checked_at": "2026-12-31T06:24:33.784Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:33.772Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/",
+          "label": "Housecall Pro",
+          "availability": {
+            "url": "https://www.housecallpro.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/",
+            "checked_at": "2026-12-31T06:24:33.657Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/",
+          "label": "Workiz",
+          "availability": {
+            "url": "https://www.workiz.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/",
+            "checked_at": "2026-12-31T06:24:33.771Z"
+          }
+        },
+        {
+          "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+          "label": "Workiz billing guidance",
+          "availability": {
+            "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "checked_at": "2026-12-31T06:24:33.905Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The recommendation for a 1–5-person company Start with Jobber if basic scheduling and invoices dominate your workflow.",
+      "evidence_links": [
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber's plan page",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:33.845Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/industries/hvac-software/",
+          "label": "Housecall Pro's HVAC-specific information",
+          "availability": {
+            "url": "https://www.housecallpro.com/industries/hvac-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/industries/hvac-software/",
+            "checked_at": "2026-12-31T06:24:33.618Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+          "label": "Workiz plan details",
+          "availability": {
+            "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "checked_at": "2026-12-31T06:24:33.784Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:33.772Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/",
+          "label": "Housecall Pro",
+          "availability": {
+            "url": "https://www.housecallpro.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/",
+            "checked_at": "2026-12-31T06:24:33.657Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/",
+          "label": "Workiz",
+          "availability": {
+            "url": "https://www.workiz.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/",
+            "checked_at": "2026-12-31T06:24:33.771Z"
+          }
+        },
+        {
+          "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+          "label": "Workiz billing guidance",
+          "availability": {
+            "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "checked_at": "2026-12-31T06:24:33.905Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Request Workiz pricing when incoming calls and routing automation are the bottleneck.",
+      "evidence_links": [
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber's plan page",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:33.845Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/industries/hvac-software/",
+          "label": "Housecall Pro's HVAC-specific information",
+          "availability": {
+            "url": "https://www.housecallpro.com/industries/hvac-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/industries/hvac-software/",
+            "checked_at": "2026-12-31T06:24:33.618Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+          "label": "Workiz plan details",
+          "availability": {
+            "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+            "checked_at": "2026-12-31T06:24:33.784Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:33.772Z"
+          }
+        },
+        {
+          "url": "https://www.housecallpro.com/",
+          "label": "Housecall Pro",
+          "availability": {
+            "url": "https://www.housecallpro.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.housecallpro.com/",
+            "checked_at": "2026-12-31T06:24:33.657Z"
+          }
+        },
+        {
+          "url": "https://www.workiz.com/",
+          "label": "Workiz",
+          "availability": {
+            "url": "https://www.workiz.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.workiz.com/",
+            "checked_at": "2026-12-31T06:24:33.771Z"
+          }
+        },
+        {
+          "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+          "label": "Workiz billing guidance",
+          "availability": {
+            "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+            "checked_at": "2026-12-31T06:24:33.905Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.getjobber.com/pricing/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.getjobber.com/pricing/",
+      "checked_at": "2026-12-31T06:24:33.845Z"
+    },
+    {
+      "url": "https://www.housecallpro.com/industries/hvac-software/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.housecallpro.com/industries/hvac-software/",
+      "checked_at": "2026-12-31T06:24:33.618Z"
+    },
+    {
+      "url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.workiz.com/pricing-plans/?partner_key=trane",
+      "checked_at": "2026-12-31T06:24:33.784Z"
+    },
+    {
+      "url": "https://www.getjobber.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.getjobber.com/",
+      "checked_at": "2026-12-31T06:24:33.772Z"
+    },
+    {
+      "url": "https://www.housecallpro.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.housecallpro.com/",
+      "checked_at": "2026-12-31T06:24:33.657Z"
+    },
+    {
+      "url": "https://www.workiz.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.workiz.com/",
+      "checked_at": "2026-12-31T06:24:33.771Z"
+    },
+    {
+      "url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://help.workiz.com/hc/en-us/articles/45353069664785-Billing-FAQ",
+      "checked_at": "2026-12-31T06:24:33.905Z"
+    }
+  ]
+}

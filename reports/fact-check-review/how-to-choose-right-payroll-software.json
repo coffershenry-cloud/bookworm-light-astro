@@ -1,0 +1,677 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": " How to Choose the Right Payroll Software for Your Business",
+    "slug": "how-to-choose-right-payroll-software",
+    "source_file": "src/content/posts/how-to-choose-right-payroll-software.md"
+  },
+  "generated_at": "2026-12-31T06:25:29.347Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 38,
+    "claims_with_source_links": 38,
+    "claims_needing_sources": 0,
+    "source_links_tested": 1,
+    "accessible_source_links": 1,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "A few employees receive their salaries, the business keeps records, and payments are processed on schedule.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Choosing one, however, requires more than picking the first popular platform you find.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A company with five employees has different requirements from a company with fifty or five hundred employees.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A company expecting to hire significantly over the next few years may benefit from choosing a platform that can support a larger workforce.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Look at the Full Payroll Process Payroll involves more than sending money to employees.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A typical payroll process may include calculating wages, handling overtime, managing deductions, maintaining employee records, preparing tax information, and keeping accurate payment records.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For example, a business with hourly employees may place more importance on time tracking.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A company with salaried employees may focus more heavily on payroll processing, employee records, and reporting.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Consider Tax and Compliance Support Payroll responsibilities can involve several tax and compliance requirements.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "These responsibilities can become more complex as a business grows, hires employees in different locations, or introduces additional forms of compensation.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Payroll platforms can help businesses organize payroll records and support the preparation of required information.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Think About Employee Self Service Employees often need access to information related to their pay and employment.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "This may include pay statements, tax documents, personal details, benefits information, and other employment records.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Instead of directing every question to a payroll administrator, employees can access certain records through their own accounts.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "This can save time for both employees and the people responsible for payroll.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For growing companies, this feature can become increasingly useful as the number of employees increases.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Look for HR Features That Support Growth Payroll and HR often work closely together.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Companies looking for a broader workforce management solution may consider providers such as Paypro, which offers payroll and HR related services.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The right approach depends on how the business manages its employees and internal processes.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Reports can help management understand payroll costs, employee compensation, workforce expenses, and other financial information.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "As a business grows, having access to organized reports can support better planning.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Understand the Costs Payroll software pricing can vary depending on the number of employees, the features included, and the level of service provided.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Understanding the full cost of the platform helps when comparing options.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Think About Support Payroll is an important part of business operations.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "When questions arise, access to knowledgeable support can be valuable.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Before choosing a provider, look at the type of customer support available and how the company assists businesses with implementation.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Businesses moving from one payroll system to another may also benefit from support during the transition.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A smooth setup process can make it easier for employees and administrators to begin using the new system.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A company may hire more employees, expand into new locations, introduce new benefits, or develop more structured HR processes.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Payroll software should support that growth.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A well chosen payroll system can help organize employee payments, maintain important records, support business administration, and create a smoother process as the company grows.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Look at payroll processing, employee management, reporting, tax support, HR features, integrations, pricing, and customer support.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The most suitable platform depends on the number of employees and the complexity of the payroll process.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Can payroll software include HR features?",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "These can include employee records, onboarding tools, time management, benefits administration, and workforce reporting.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "How much does payroll software cost?",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Costs vary based on the provider, number of employees, and features included.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Businesses should review the full pricing structure and compare it with their payroll and workforce management requirements.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+            "checked_at": "2026-12-31T06:25:29.346Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBpnDZ4XgrQn3QNDq2azxwJ8u2LJ-eht-Fe_E8hKw4qq_yea4WfIrga08MA7x5k1enk4NqKHArvg6dAgCg6-an5tnPs4VeCFYkQjn-AFqHT3U8M79ZjiaIMp4weGAShWSVilTzK6AlTwnUHyGSC_9PVbR9qsDRzjselGQBB2pE2nIwwhV_xRqnTkbtWDQ/s5000/account-assets-audit-bank-bookkeeping-finance-concept.jpg",
+      "checked_at": "2026-12-31T06:25:29.346Z"
+    }
+  ]
+}

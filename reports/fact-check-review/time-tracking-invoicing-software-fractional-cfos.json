@@ -1,0 +1,285 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best Time-Tracking & Invoicing Software for Fractional CFOs",
+    "slug": "time-tracking-invoicing-software-fractional-cfos",
+    "source_file": "src/content/posts/time-tracking-invoicing-software-fractional-cfos.md"
+  },
+  "generated_at": "2026-12-31T06:25:43.003Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 17,
+    "claims_with_source_links": 5,
+    "claims_needing_sources": 12,
+    "source_links_tested": 4,
+    "accessible_source_links": 4,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "A fractional CFO might spend Monday closing the month for one business, Tuesday reviewing a lender's covenants for another and Thursday preparing a board package for a third.",
+      "evidence_links": [
+        {
+          "url": "https://www.getharvest.com/pricing",
+          "label": "Harvest pricing",
+          "availability": {
+            "url": "https://www.getharvest.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getharvest.com/pricing",
+            "checked_at": "2026-12-31T06:25:42.409Z"
+          }
+        },
+        {
+          "url": "https://toggl.com/pricing",
+          "label": "Toggl pricing",
+          "availability": {
+            "url": "https://toggl.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://toggl.com/pricing",
+            "checked_at": "2026-12-31T06:25:42.495Z"
+          }
+        },
+        {
+          "url": "https://www.getharvest.com/",
+          "label": "Harvest",
+          "availability": {
+            "url": "https://www.getharvest.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getharvest.com/",
+            "checked_at": "2026-12-31T06:25:42.418Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The billable work is mixed with proposals, research and internal administration.",
+      "evidence_links": [
+        {
+          "url": "https://www.getharvest.com/pricing",
+          "label": "Harvest pricing",
+          "availability": {
+            "url": "https://www.getharvest.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getharvest.com/pricing",
+            "checked_at": "2026-12-31T06:25:42.409Z"
+          }
+        },
+        {
+          "url": "https://toggl.com/pricing",
+          "label": "Toggl pricing",
+          "availability": {
+            "url": "https://toggl.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://toggl.com/pricing",
+            "checked_at": "2026-12-31T06:25:42.495Z"
+          }
+        },
+        {
+          "url": "https://www.getharvest.com/",
+          "label": "Harvest",
+          "availability": {
+            "url": "https://www.getharvest.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getharvest.com/",
+            "checked_at": "2026-12-31T06:25:42.418Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A spreadsheet of hours may produce an invoice, but it rarely shows whether fixed-fee client engagements are still economically viable.",
+      "evidence_links": [
+        {
+          "url": "https://www.getharvest.com/pricing",
+          "label": "Harvest pricing",
+          "availability": {
+            "url": "https://www.getharvest.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getharvest.com/pricing",
+            "checked_at": "2026-12-31T06:25:42.409Z"
+          }
+        },
+        {
+          "url": "https://toggl.com/pricing",
+          "label": "Toggl pricing",
+          "availability": {
+            "url": "https://toggl.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://toggl.com/pricing",
+            "checked_at": "2026-12-31T06:25:42.495Z"
+          }
+        },
+        {
+          "url": "https://www.getharvest.com/",
+          "label": "Harvest",
+          "availability": {
+            "url": "https://www.getharvest.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getharvest.com/",
+            "checked_at": "2026-12-31T06:25:42.418Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "What each product costs Tool Published starting plan Best use Harvest Free $0, one seat, two projects Solo consultant testing time tracking and invoice generation Harvest Teams Starts at $11/seat/month or $9 annual monthly equivalent Multiple client projects, team reporting and consolidated time-to-invoice workflow Toggl Starter $9/user/month on annual pricing display Billable rate tracking and client/project reporting See Harvest pricing and Toggl pricing .",
+      "evidence_links": [
+        {
+          "url": "https://www.getharvest.com/pricing",
+          "label": "Harvest pricing",
+          "availability": {
+            "url": "https://www.getharvest.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getharvest.com/pricing",
+            "checked_at": "2026-12-31T06:25:42.409Z"
+          }
+        },
+        {
+          "url": "https://toggl.com/pricing",
+          "label": "Toggl pricing",
+          "availability": {
+            "url": "https://toggl.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://toggl.com/pricing",
+            "checked_at": "2026-12-31T06:25:42.495Z"
+          }
+        },
+        {
+          "url": "https://www.getharvest.com/",
+          "label": "Harvest",
+          "availability": {
+            "url": "https://www.getharvest.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getharvest.com/",
+            "checked_at": "2026-12-31T06:25:42.418Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its free tier includes two projects.",
+      "evidence_links": [
+        {
+          "url": "https://toggl.com/track/",
+          "label": "Toggl",
+          "availability": {
+            "url": "https://toggl.com/track/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://toggl.com/",
+            "checked_at": "2026-12-31T06:25:43.003Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If you spend 30 minutes cleaning up each month's report, the software's convenience is reduced.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Turn time data into commercial decisions Assume a consultant charges one client a $3,500 monthly retainer for an expected 20 hours of work.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The target effective hourly rate is $175.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "If the work expands to 29 hours, the realized rate becomes $120.69 before costs.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Another client may pay $200 per billable hour and require 14 hours this month, resulting in a $2,800 invoice before applicable taxes and expenses.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Consider a practice that charges $4,000 per month for a fixed engagement and tracks 24 hours of senior time and six hours of analyst time.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "At hypothetical internal costs of $80 and $35 per hour respectively, its direct labour cost would be $1,920 + $210 = $2,130.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The difference of $1,870 represents 46.75% of the retainer before other costs and taxes.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "If the client adds a new reporting package that uses another eight senior hours, direct labour cost under the same model becomes $2,770, leaving $1,230 before other expenses.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Review the contract and any scope-change procedure before determining whether a revised fee is appropriate.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "At the end of each month, compare billed revenue, delivery hours, labour costs and outstanding invoices separately.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The software should help distinguish collection issues from pricing problems.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.getharvest.com/pricing",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.getharvest.com/pricing",
+      "checked_at": "2026-12-31T06:25:42.409Z"
+    },
+    {
+      "url": "https://toggl.com/pricing",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://toggl.com/pricing",
+      "checked_at": "2026-12-31T06:25:42.495Z"
+    },
+    {
+      "url": "https://www.getharvest.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.getharvest.com/",
+      "checked_at": "2026-12-31T06:25:42.418Z"
+    },
+    {
+      "url": "https://toggl.com/track/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://toggl.com/",
+      "checked_at": "2026-12-31T06:25:43.003Z"
+    }
+  ]
+}

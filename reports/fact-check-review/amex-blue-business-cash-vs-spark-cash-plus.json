@@ -1,0 +1,738 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Amex Blue Business Cash vs. Capital One Spark Cash Plus for High Monthly Spend",
+    "slug": "amex-blue-business-cash-vs-spark-cash-plus",
+    "source_file": "src/content/posts/amex-blue-business-cash-vs-spark-cash-plus.md"
+  },
+  "generated_at": "2026-12-31T06:24:13.405Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 25,
+    "claims_with_source_links": 25,
+    "claims_needing_sources": 0,
+    "source_links_tested": 2,
+    "accessible_source_links": 2,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "Two business credit cards can both advertise 2% cash back yet produce very different results for a business spending $8,000 or $15,000 every month.",
+      "evidence_links": [
+        {
+          "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+          "label": "American Express product terms",
+          "availability": {
+            "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "checked_at": "2026-12-31T06:24:13.362Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+          "label": "Capital One Spark Cash Plus product details",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "checked_at": "2026-12-31T06:24:13.405Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "American Express Blue Business Cash is designed around a $50,000 calendar-year bonus-earning ceiling, while Capital One Spark Cash Plus offers unlimited 2% cash back on eligible purchases as a charge card with a recurring fee.",
+      "evidence_links": [
+        {
+          "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+          "label": "American Express product terms",
+          "availability": {
+            "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "checked_at": "2026-12-31T06:24:13.362Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+          "label": "Capital One Spark Cash Plus product details",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "checked_at": "2026-12-31T06:24:13.405Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For a business with high and predictable expenses, the most important differences are the rewards ceiling, required repayment and fee refund.",
+      "evidence_links": [
+        {
+          "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+          "label": "American Express product terms",
+          "availability": {
+            "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "checked_at": "2026-12-31T06:24:13.362Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+          "label": "Capital One Spark Cash Plus product details",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "checked_at": "2026-12-31T06:24:13.405Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Features and rewards rules Feature Amex Blue Business Cash Capital One Spark Cash Plus Base annual fee $0 $150; eligible refund at $150,000 annual net purchases Standard cash back 2% on eligible purchases up to $50,000 each calendar year, then 1% Unlimited 2% on purchases under published terms Payment structure Revolving business credit card, subject to card terms Charge card with payment obligations; no preset spending limit does not mean unlimited spend Best fit Lower annual purchases and no annual fee Large, consistent eligible purchases and strong liquidity Source · Amex Blue Business Cash Source · Spark Cash Plus Review the current American Express product terms and Capital One Spark Cash Plus product details before applying.",
+      "evidence_links": [
+        {
+          "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+          "label": "American Express product terms",
+          "availability": {
+            "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "checked_at": "2026-12-31T06:24:13.362Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+          "label": "Capital One Spark Cash Plus product details",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "checked_at": "2026-12-31T06:24:13.405Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The reward rates below assume purchases qualify, no refunds or statement credits reduce eligible spending, and neither interest nor late fees are incurred.",
+      "evidence_links": [
+        {
+          "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+          "label": "American Express product terms",
+          "availability": {
+            "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "checked_at": "2026-12-31T06:24:13.362Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+          "label": "Capital One Spark Cash Plus product details",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "checked_at": "2026-12-31T06:24:13.405Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The break-even calculation On $50,000 of eligible calendar-year purchases, Blue Business Cash earns $1,000.",
+      "evidence_links": [
+        {
+          "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+          "label": "American Express product terms",
+          "availability": {
+            "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "checked_at": "2026-12-31T06:24:13.362Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+          "label": "Capital One Spark Cash Plus product details",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "checked_at": "2026-12-31T06:24:13.405Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Spark Cash Plus would earn $1,000 before the $150 fee, netting $850 if the spend threshold for its annual fee refund is not reached.",
+      "evidence_links": [
+        {
+          "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+          "label": "American Express product terms",
+          "availability": {
+            "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "checked_at": "2026-12-31T06:24:13.362Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+          "label": "Capital One Spark Cash Plus product details",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "checked_at": "2026-12-31T06:24:13.405Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "At $65,000, Amex earns $1,000 plus 1% on $15,000, totaling $1,150; Capital One earns $1,300 less $150, also $1,150.",
+      "evidence_links": [
+        {
+          "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+          "label": "American Express product terms",
+          "availability": {
+            "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "checked_at": "2026-12-31T06:24:13.362Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+          "label": "Capital One Spark Cash Plus product details",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "checked_at": "2026-12-31T06:24:13.405Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Eligible annual purchases Amex cash back Spark Cash Plus after fee $40,000 $800 $650 $65,000 $1,150 $1,150 $100,000 $1,500 $1,850 $150,000 $2,000 $3,000 if fee refunded $200,000 $2,500 $4,000 if fee refunded The threshold for the Spark fee refund follows its membership-anniversary period, not necessarily the calendar year used for the Amex reward ceiling.",
+      "evidence_links": [
+        {
+          "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+          "label": "American Express product terms",
+          "availability": {
+            "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "checked_at": "2026-12-31T06:24:13.362Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+          "label": "Capital One Spark Cash Plus product details",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "checked_at": "2026-12-31T06:24:13.405Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A business applying in September could reach its Amex ceiling on different dates, so a month-by-month forecast is appropriate.",
+      "evidence_links": [
+        {
+          "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+          "label": "American Express product terms",
+          "availability": {
+            "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "checked_at": "2026-12-31T06:24:13.362Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+          "label": "Capital One Spark Cash Plus product details",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "checked_at": "2026-12-31T06:24:13.405Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Card acceptance and repayment Suppose a business spends $100,000 a year but its largest supplier adds a 3% surcharge for card payments.",
+      "evidence_links": [
+        {
+          "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+          "label": "American Express product terms",
+          "availability": {
+            "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "checked_at": "2026-12-31T06:24:13.362Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+          "label": "Capital One Spark Cash Plus product details",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "checked_at": "2026-12-31T06:24:13.405Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Moving a $20,000 supplier invoice onto a 2% card earns $400 and costs $600 in surcharge, reducing net savings rather than increasing them.",
+      "evidence_links": [
+        {
+          "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+          "label": "American Express product terms",
+          "availability": {
+            "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "checked_at": "2026-12-31T06:24:13.362Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+          "label": "Capital One Spark Cash Plus product details",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "checked_at": "2026-12-31T06:24:13.405Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Model spending across reward and fee periods Consider a company averaging $12,000 in eligible monthly purchases.",
+      "evidence_links": [
+        {
+          "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+          "label": "American Express product terms",
+          "availability": {
+            "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "checked_at": "2026-12-31T06:24:13.362Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+          "label": "Capital One Spark Cash Plus product details",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "checked_at": "2026-12-31T06:24:13.405Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "That is $144,000 in annual net purchases under a steady-state assumption.",
+      "evidence_links": [
+        {
+          "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+          "label": "American Express product terms",
+          "availability": {
+            "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "checked_at": "2026-12-31T06:24:13.362Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+          "label": "Capital One Spark Cash Plus product details",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "checked_at": "2026-12-31T06:24:13.405Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Amex's modeled reward is $1,000 on the first $50,000 plus $940 on the remaining $94,000, or $1,940.",
+      "evidence_links": [
+        {
+          "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+          "label": "American Express product terms",
+          "availability": {
+            "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "checked_at": "2026-12-31T06:24:13.362Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+          "label": "Capital One Spark Cash Plus product details",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "checked_at": "2026-12-31T06:24:13.405Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Spark Cash Plus would generate $2,880 before its annual fee and $2,730 net if the fee-refund threshold is not achieved.",
+      "evidence_links": [
+        {
+          "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+          "label": "American Express product terms",
+          "availability": {
+            "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "checked_at": "2026-12-31T06:24:13.362Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+          "label": "Capital One Spark Cash Plus product details",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "checked_at": "2026-12-31T06:24:13.405Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The modeled difference is $790, before any financing costs, surcharges or additional expenses.",
+      "evidence_links": [
+        {
+          "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+          "label": "American Express product terms",
+          "availability": {
+            "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "checked_at": "2026-12-31T06:24:13.362Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+          "label": "Capital One Spark Cash Plus product details",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "checked_at": "2026-12-31T06:24:13.405Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A company spending $148,000 would not necessarily benefit from spending another $2,000 simply to receive a $150 fee refund: if the additional expenditure is not otherwise useful, buying it merely to unlock a rebate is uneconomic.",
+      "evidence_links": [
+        {
+          "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+          "label": "American Express product terms",
+          "availability": {
+            "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "checked_at": "2026-12-31T06:24:13.362Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+          "label": "Capital One Spark Cash Plus product details",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "checked_at": "2026-12-31T06:24:13.405Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Evaluate expected, genuinely necessary transactions during the correct calendar or cardholder-year period, with a buffer rather than treating the fee threshold as guaranteed.",
+      "evidence_links": [
+        {
+          "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+          "label": "American Express product terms",
+          "availability": {
+            "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "checked_at": "2026-12-31T06:24:13.362Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+          "label": "Capital One Spark Cash Plus product details",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "checked_at": "2026-12-31T06:24:13.405Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For a business that cannot route nearly all spending through one provider, the actual amount eligible for rewards can be materially less than the total expenses in the income statement.",
+      "evidence_links": [
+        {
+          "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+          "label": "American Express product terms",
+          "availability": {
+            "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "checked_at": "2026-12-31T06:24:13.362Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+          "label": "Capital One Spark Cash Plus product details",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "checked_at": "2026-12-31T06:24:13.405Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A company spending $35,000 in a peak season might have sufficient long-term assets but still lack cash in the payment account on the due date, especially if a large customer pays after the statement closes.",
+      "evidence_links": [
+        {
+          "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+          "label": "American Express product terms",
+          "availability": {
+            "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "checked_at": "2026-12-31T06:24:13.362Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+          "label": "Capital One Spark Cash Plus product details",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "checked_at": "2026-12-31T06:24:13.405Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The same caution applies to a revolving business credit card when balances are carried, even if it offers an introductory promotional rate.",
+      "evidence_links": [
+        {
+          "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+          "label": "American Express product terms",
+          "availability": {
+            "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "checked_at": "2026-12-31T06:24:13.362Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+          "label": "Capital One Spark Cash Plus product details",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "checked_at": "2026-12-31T06:24:13.405Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Estimate qualifying annual card purchases based on supplier acceptance and normal expenses, not total revenue.",
+      "evidence_links": [
+        {
+          "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+          "label": "American Express product terms",
+          "availability": {
+            "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "checked_at": "2026-12-31T06:24:13.362Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+          "label": "Capital One Spark Cash Plus product details",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "checked_at": "2026-12-31T06:24:13.405Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If that estimate is clearly below $65,000, Amex's fee-free structure is appealing.",
+      "evidence_links": [
+        {
+          "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+          "label": "American Express product terms",
+          "availability": {
+            "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "checked_at": "2026-12-31T06:24:13.362Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+          "label": "Capital One Spark Cash Plus product details",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "checked_at": "2026-12-31T06:24:13.405Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Above $65,000, Spark can return more under the modeled assumptions.",
+      "evidence_links": [
+        {
+          "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+          "label": "American Express product terms",
+          "availability": {
+            "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+            "checked_at": "2026-12-31T06:24:13.362Z"
+          }
+        },
+        {
+          "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+          "label": "Capital One Spark Cash Plus product details",
+          "availability": {
+            "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+            "checked_at": "2026-12-31T06:24:13.405Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.americanexpress.com/en-us/business/credit-cards/blue-business-cash/65147/",
+      "checked_at": "2026-12-31T06:24:13.362Z"
+    },
+    {
+      "url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+      "checked_at": "2026-12-31T06:24:13.405Z"
+    }
+  ]
+}

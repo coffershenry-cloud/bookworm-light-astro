@@ -1,0 +1,541 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": " How to Manage Cash Flow in a Growing Business",
+    "slug": "to-manage-cash-flow-in-growing-business",
+    "source_file": "src/content/posts/to-manage-cash-flow-in-growing-business.md"
+  },
+  "generated_at": "2026-12-31T06:25:43.388Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 30,
+    "claims_with_source_links": 30,
+    "claims_needing_sources": 0,
+    "source_links_tested": 1,
+    "accessible_source_links": 1,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "Software subscriptions renew every month.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "checked_at": "2026-12-31T06:25:43.388Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "New opportunities require money before they start generating revenue.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "checked_at": "2026-12-31T06:25:43.388Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Revenue tells you how much money your business is generating.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "checked_at": "2026-12-31T06:25:43.388Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Here is how to build a cash flow system that supports a growing business.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "checked_at": "2026-12-31T06:25:43.388Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "This includes customer payments, invoices, payroll, supplier payments, rent, subscriptions, marketing costs, taxes, and every other expense involved in keeping the business running.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "checked_at": "2026-12-31T06:25:43.388Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Which customers still have outstanding invoices?",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "checked_at": "2026-12-31T06:25:43.388Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "How much money is expected to arrive this month?",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "checked_at": "2026-12-31T06:25:43.388Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Keep a Close Eye on Customer Payments Sales only become available cash when customers complete their payments.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "checked_at": "2026-12-31T06:25:43.388Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Payment terms should also be easy for customers to understand.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "checked_at": "2026-12-31T06:25:43.388Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "As the number of customers increases, keeping track of every invoice manually can take a significant amount of time.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "checked_at": "2026-12-31T06:25:43.388Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For example, a business may have several invoices due throughout the month.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "checked_at": "2026-12-31T06:25:43.388Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For example, imagine your business currently has $20,000 available.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "checked_at": "2026-12-31T06:25:43.388Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "You expect to receive $30,000 from customers over the next month.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "checked_at": "2026-12-31T06:25:43.388Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "During the same month, you expect to spend $25,000 on payroll, suppliers, rent, and other expenses.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "checked_at": "2026-12-31T06:25:43.388Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Financial software can make these workflows easier to manage, especially when a business is handling a large number of payments each month.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "checked_at": "2026-12-31T06:25:43.388Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Software tools, marketing platforms, storage services, communication tools, and other subscriptions may all support daily operations.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "checked_at": "2026-12-31T06:25:43.388Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Reviewing these expenses regularly helps you understand exactly what the business is paying for each month.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "checked_at": "2026-12-31T06:25:43.388Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "This is also a good opportunity to look at whether each service still supports the company’s current goals.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "checked_at": "2026-12-31T06:25:43.388Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A tool that made sense six months ago may have been replaced by a more useful platform or become unnecessary.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "checked_at": "2026-12-31T06:25:43.388Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A cash reserve can also provide breathing room when expenses increase or revenue takes longer to arrive than expected.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "checked_at": "2026-12-31T06:25:43.388Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The amount a business keeps in reserve will depend on its industry, operating costs, and revenue patterns.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "checked_at": "2026-12-31T06:25:43.388Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Use Software That Fits the Size of Your Business The financial tools used by a freelancer will usually look different from those used by a growing company with multiple employees and vendors.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "checked_at": "2026-12-31T06:25:43.388Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "When choosing financial software, consider questions such as: How many invoices does the business process each month?",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "checked_at": "2026-12-31T06:25:43.388Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "During that review, look at: Current available cash Customer payments received Outstanding invoices Upcoming bills Major expenses Expected revenue Changes in spending This habit can make a major difference over time because it gives you a clearer picture of what is happening inside the business.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "checked_at": "2026-12-31T06:25:43.388Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Make Cash Flow Part of Your Growth Strategy Business growth requires more than generating additional sales.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "checked_at": "2026-12-31T06:25:43.388Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "More customers can lead to more invoices.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "checked_at": "2026-12-31T06:25:43.388Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "More sales can lead to higher inventory costs.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "checked_at": "2026-12-31T06:25:43.388Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A simple forecast can help you understand how these numbers may change over the coming weeks and months.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "checked_at": "2026-12-31T06:25:43.388Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "What should a cash flow forecast include?",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "checked_at": "2026-12-31T06:25:43.388Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A cash flow forecast can include current available cash, expected customer payments, payroll, supplier invoices, recurring expenses, taxes, loan payments, and planned investments.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+            "checked_at": "2026-12-31T06:25:43.388Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRiatGi6jkpPu0rE7IIHFRCLhwt9OsZwGgZRtgFBdRTI-bCFl8HGLGPqDvzEttndBLEc_UpkitCXqAMzYW1SSepL2pHVbp2iT2hKPyMnbdI_lmMA1Tn5_PRQcWa5gOCqiJciyDSOpmIYKToauOqNx5I-6uwScg8r-_L9sdjh8Ms6qveWryVxcpM6cfm4w/s5280/general-director-examining-statistics-big-data-computer-control-room.jpg",
+      "checked_at": "2026-12-31T06:25:43.388Z"
+    }
+  ]
+}

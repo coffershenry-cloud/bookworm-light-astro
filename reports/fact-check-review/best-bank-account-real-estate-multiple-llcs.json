@@ -1,0 +1,605 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best Business Bank Account for Real Estate Investors Managing Multiple LLCs",
+    "slug": "best-bank-account-real-estate-multiple-llcs",
+    "source_file": "src/content/posts/best-bank-account-real-estate-multiple-llcs.md"
+  },
+  "generated_at": "2026-12-31T06:24:17.160Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 14,
+    "claims_with_source_links": 7,
+    "claims_needing_sources": 7,
+    "source_links_tested": 6,
+    "accessible_source_links": 5,
+    "inaccessible_source_links": 1
+  },
+  "candidates": [
+    {
+      "claim": "Evaluate account opening, ownership controls, transfers and bookkeeping as well as monthly fees.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/real-estate-investors/",
+          "label": "Relay's real estate banking page",
+          "availability": {
+            "url": "https://relayfi.com/real-estate-investors/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/real-estate-investors/",
+            "checked_at": "2026-12-31T06:24:16.951Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/360061980512-How-to-Register-a-Second-Business-with-the-Same-Login/",
+          "label": "multi-business registration instructions",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/360061980512-How-to-Register-a-Second-Business-with-the-Same-Login/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/360061980512-How-to-Register-a-Second-Business-with-the-Same-Login/",
+            "checked_at": "2026-12-31T06:24:16.931Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/llc-banking",
+          "label": "Mercury's LLC banking page",
+          "availability": {
+            "url": "https://mercury.com/llc-banking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/llc-banking",
+            "checked_at": "2026-12-31T06:24:17.160Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471923347988-Linking-and-switching-Mercury-accounts",
+          "label": "account-switching guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471923347988-Linking-and-switching-Mercury-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471923347988-Linking-and-switching-Mercury-accounts",
+            "checked_at": "2026-12-31T06:24:17.032Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:16.963Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:17.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare multi-entity banking platforms Relay's real estate banking page advertises up to 20 checking accounts and purpose-specific allocations under its platform.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/real-estate-investors/",
+          "label": "Relay's real estate banking page",
+          "availability": {
+            "url": "https://relayfi.com/real-estate-investors/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/real-estate-investors/",
+            "checked_at": "2026-12-31T06:24:16.951Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/360061980512-How-to-Register-a-Second-Business-with-the-Same-Login/",
+          "label": "multi-business registration instructions",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/360061980512-How-to-Register-a-Second-Business-with-the-Same-Login/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/360061980512-How-to-Register-a-Second-Business-with-the-Same-Login/",
+            "checked_at": "2026-12-31T06:24:16.931Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/llc-banking",
+          "label": "Mercury's LLC banking page",
+          "availability": {
+            "url": "https://mercury.com/llc-banking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/llc-banking",
+            "checked_at": "2026-12-31T06:24:17.160Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471923347988-Linking-and-switching-Mercury-accounts",
+          "label": "account-switching guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471923347988-Linking-and-switching-Mercury-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471923347988-Linking-and-switching-Mercury-accounts",
+            "checked_at": "2026-12-31T06:24:17.032Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:16.963Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:17.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Mercury's LLC banking page supports eligible LLCs and describes team access for bookkeepers.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/real-estate-investors/",
+          "label": "Relay's real estate banking page",
+          "availability": {
+            "url": "https://relayfi.com/real-estate-investors/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/real-estate-investors/",
+            "checked_at": "2026-12-31T06:24:16.951Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/360061980512-How-to-Register-a-Second-Business-with-the-Same-Login/",
+          "label": "multi-business registration instructions",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/360061980512-How-to-Register-a-Second-Business-with-the-Same-Login/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/360061980512-How-to-Register-a-Second-Business-with-the-Same-Login/",
+            "checked_at": "2026-12-31T06:24:16.931Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/llc-banking",
+          "label": "Mercury's LLC banking page",
+          "availability": {
+            "url": "https://mercury.com/llc-banking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/llc-banking",
+            "checked_at": "2026-12-31T06:24:17.160Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471923347988-Linking-and-switching-Mercury-accounts",
+          "label": "account-switching guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471923347988-Linking-and-switching-Mercury-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471923347988-Linking-and-switching-Mercury-accounts",
+            "checked_at": "2026-12-31T06:24:17.032Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:16.963Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:17.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A traditional commercial bank relationship may remain important when the investor requires branch cash access, property-specific lending or treasury services.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/real-estate-investors/",
+          "label": "Relay's real estate banking page",
+          "availability": {
+            "url": "https://relayfi.com/real-estate-investors/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/real-estate-investors/",
+            "checked_at": "2026-12-31T06:24:16.951Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/360061980512-How-to-Register-a-Second-Business-with-the-Same-Login/",
+          "label": "multi-business registration instructions",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/360061980512-How-to-Register-a-Second-Business-with-the-Same-Login/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/360061980512-How-to-Register-a-Second-Business-with-the-Same-Login/",
+            "checked_at": "2026-12-31T06:24:16.931Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/llc-banking",
+          "label": "Mercury's LLC banking page",
+          "availability": {
+            "url": "https://mercury.com/llc-banking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/llc-banking",
+            "checked_at": "2026-12-31T06:24:17.160Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471923347988-Linking-and-switching-Mercury-accounts",
+          "label": "account-switching guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471923347988-Linking-and-switching-Mercury-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471923347988-Linking-and-switching-Mercury-accounts",
+            "checked_at": "2026-12-31T06:24:17.032Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:16.963Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:17.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Request the bank's written account agreement and compare monthly fees per entity, minimum balances and payment limits.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/real-estate-investors/",
+          "label": "Relay's real estate banking page",
+          "availability": {
+            "url": "https://relayfi.com/real-estate-investors/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/real-estate-investors/",
+            "checked_at": "2026-12-31T06:24:16.951Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/360061980512-How-to-Register-a-Second-Business-with-the-Same-Login/",
+          "label": "multi-business registration instructions",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/360061980512-How-to-Register-a-Second-Business-with-the-Same-Login/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/360061980512-How-to-Register-a-Second-Business-with-the-Same-Login/",
+            "checked_at": "2026-12-31T06:24:16.931Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/llc-banking",
+          "label": "Mercury's LLC banking page",
+          "availability": {
+            "url": "https://mercury.com/llc-banking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/llc-banking",
+            "checked_at": "2026-12-31T06:24:17.160Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471923347988-Linking-and-switching-Mercury-accounts",
+          "label": "account-switching guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471923347988-Linking-and-switching-Mercury-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471923347988-Linking-and-switching-Mercury-accounts",
+            "checked_at": "2026-12-31T06:24:17.032Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:16.963Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:17.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Option Distinctive use What to verify Relay Separately approved entities and multiple operating accounts Account limits per entity, security deposit rules, payment rails and plans Mercury Linked access to separately approved company accounts Eligible real-estate entities, partner-bank structure and transfer controls Traditional business bank Branch support and potential property banking relationship Fees for each account, cash handling, authority access and integrations Source · Relay Source · Mercury Build the right account structure for four property LLCs Consider LLC A with two apartments, LLC B with one duplex, LLC C with a single family rental, and a separate management LLC.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/real-estate-investors/",
+          "label": "Relay's real estate banking page",
+          "availability": {
+            "url": "https://relayfi.com/real-estate-investors/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/real-estate-investors/",
+            "checked_at": "2026-12-31T06:24:16.951Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/360061980512-How-to-Register-a-Second-Business-with-the-Same-Login/",
+          "label": "multi-business registration instructions",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/360061980512-How-to-Register-a-Second-Business-with-the-Same-Login/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/360061980512-How-to-Register-a-Second-Business-with-the-Same-Login/",
+            "checked_at": "2026-12-31T06:24:16.931Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/llc-banking",
+          "label": "Mercury's LLC banking page",
+          "availability": {
+            "url": "https://mercury.com/llc-banking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/llc-banking",
+            "checked_at": "2026-12-31T06:24:17.160Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471923347988-Linking-and-switching-Mercury-accounts",
+          "label": "account-switching guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471923347988-Linking-and-switching-Mercury-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471923347988-Linking-and-switching-Mercury-accounts",
+            "checked_at": "2026-12-31T06:24:17.032Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:16.963Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:17.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Where security deposits must be held in a trust or separately designated account, comply with the property's state and local rules and confirm the provider supports that account structure.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/real-estate-investors/",
+          "label": "Relay's real estate banking page",
+          "availability": {
+            "url": "https://relayfi.com/real-estate-investors/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/real-estate-investors/",
+            "checked_at": "2026-12-31T06:24:16.951Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/360061980512-How-to-Register-a-Second-Business-with-the-Same-Login/",
+          "label": "multi-business registration instructions",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/360061980512-How-to-Register-a-Second-Business-with-the-Same-Login/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/360061980512-How-to-Register-a-Second-Business-with-the-Same-Login/",
+            "checked_at": "2026-12-31T06:24:16.931Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/llc-banking",
+          "label": "Mercury's LLC banking page",
+          "availability": {
+            "url": "https://mercury.com/llc-banking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/llc-banking",
+            "checked_at": "2026-12-31T06:24:17.160Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471923347988-Linking-and-switching-Mercury-accounts",
+          "label": "account-switching guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471923347988-Linking-and-switching-Mercury-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471923347988-Linking-and-switching-Mercury-accounts",
+            "checked_at": "2026-12-31T06:24:17.032Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:16.963Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:17.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Confirm the identity of the underlying banks, the current sweep arrangements, eligibility and FDIC insurance conditions.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Multiple account labels do not by themselves multiply the available insurance coverage at one insured bank for the same depositor and ownership category.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "If property A receives $8,000 in rent and pays $5,500 in property expenses, its own accounting record should reflect the remaining $2,500 before any management fee, owner distribution or reserve allocation.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "At sale, review transfer or wire limits and the names required on incoming wires with the bank and closing agent in advance.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "For unusually large temporary proceeds, evaluate deposit insurance based on the actual bank, depositor and ownership category rather than relying on an app's generic statement about maximum coverage.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Mercury deserves a comparison for investors needing linked access to eligible company accounts.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Confirm the entity-specific restrictions, borrowing requirements and state deposit rules before opening or moving the portfolio's operating accounts.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://relayfi.com/real-estate-investors/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://relayfi.com/real-estate-investors/",
+      "checked_at": "2026-12-31T06:24:16.951Z"
+    },
+    {
+      "url": "https://relayfi.com/hc/en-us/articles/360061980512-How-to-Register-a-Second-Business-with-the-Same-Login/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://relayfi.com/hc/en-us/articles/360061980512-How-to-Register-a-Second-Business-with-the-Same-Login/",
+      "checked_at": "2026-12-31T06:24:16.931Z"
+    },
+    {
+      "url": "https://mercury.com/llc-banking",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://mercury.com/llc-banking",
+      "checked_at": "2026-12-31T06:24:17.160Z"
+    },
+    {
+      "url": "https://support.mercury.com/hc/en-us/articles/30471923347988-Linking-and-switching-Mercury-accounts",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://support.mercury.com/hc/en-us/articles/30471923347988-Linking-and-switching-Mercury-accounts",
+      "checked_at": "2026-12-31T06:24:17.032Z"
+    },
+    {
+      "url": "https://relayfi.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://relayfi.com/",
+      "checked_at": "2026-12-31T06:24:16.963Z"
+    },
+    {
+      "url": "https://mercury.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://mercury.com/",
+      "checked_at": "2026-12-31T06:24:17.074Z"
+    }
+  ]
+}

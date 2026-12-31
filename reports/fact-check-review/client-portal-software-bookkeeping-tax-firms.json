@@ -1,0 +1,1650 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best Client Portal Software for Bookkeeping & Tax Firms",
+    "slug": "client-portal-software-bookkeeping-tax-firms",
+    "source_file": "src/content/posts/client-portal-software-bookkeeping-tax-firms.md"
+  },
+  "generated_at": "2026-12-31T06:25:13.695Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 19,
+    "claims_with_source_links": 19,
+    "claims_needing_sources": 0,
+    "source_links_tested": 7,
+    "accessible_source_links": 4,
+    "inaccessible_source_links": 3
+  },
+  "candidates": [
+    {
+      "claim": "A monthly bookkeeping engagement often stalls for a predictable reason: the client forgot to upload a bank statement, an invoice has no receipt, or somebody sent the wrong month's sales report.",
+      "evidence_links": [
+        {
+          "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+          "label": "Financial Cents pricing FAQs",
+          "availability": {
+            "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "checked_at": "2026-12-31T06:25:13.695Z"
+          }
+        },
+        {
+          "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+          "label": "TaxDome's US/Canada client-based pricing",
+          "availability": {
+            "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "checked_at": "2026-12-31T06:25:13.274Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/",
+          "label": "Financial Cents",
+          "availability": {
+            "url": "https://financial-cents.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/",
+            "checked_at": "2026-12-31T06:25:13.441Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+          "label": "product cost guide",
+          "availability": {
+            "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "checked_at": "2026-12-31T06:25:13.443Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/",
+          "label": "TaxDome",
+          "availability": {
+            "url": "https://taxdome.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/",
+            "checked_at": "2026-12-31T06:25:13.344Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/pricing",
+          "label": "published pricing",
+          "availability": {
+            "url": "https://taxdome.com/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/pricing",
+            "checked_at": "2026-12-31T06:25:13.399Z"
+          }
+        },
+        {
+          "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+          "label": "FTC's Safeguards Rule business guidance",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "checked_at": "2026-12-31T06:25:13.539Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "What the two pricing approaches mean in practice Product Published starting price Scaling driver Financial Cents Solo $19/month equivalent billed annually Solo practitioner; additional plans needed for teams Financial Cents Team $49/user/month annual equivalent, $69 monthly Number of team users TaxDome $1,500/year for first 150 active client accounts Number of active client accounts, with up to 20 team members under the stated model Consult Financial Cents pricing FAQs and TaxDome's US/Canada client-based pricing .",
+      "evidence_links": [
+        {
+          "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+          "label": "Financial Cents pricing FAQs",
+          "availability": {
+            "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "checked_at": "2026-12-31T06:25:13.695Z"
+          }
+        },
+        {
+          "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+          "label": "TaxDome's US/Canada client-based pricing",
+          "availability": {
+            "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "checked_at": "2026-12-31T06:25:13.274Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/",
+          "label": "Financial Cents",
+          "availability": {
+            "url": "https://financial-cents.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/",
+            "checked_at": "2026-12-31T06:25:13.441Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+          "label": "product cost guide",
+          "availability": {
+            "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "checked_at": "2026-12-31T06:25:13.443Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/",
+          "label": "TaxDome",
+          "availability": {
+            "url": "https://taxdome.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/",
+            "checked_at": "2026-12-31T06:25:13.344Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/pricing",
+          "label": "published pricing",
+          "availability": {
+            "url": "https://taxdome.com/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/pricing",
+            "checked_at": "2026-12-31T06:25:13.399Z"
+          }
+        },
+        {
+          "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+          "label": "FTC's Safeguards Rule business guidance",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "checked_at": "2026-12-31T06:25:13.539Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Because each system charges for different things, total license pricing depends heavily on firm structure.",
+      "evidence_links": [
+        {
+          "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+          "label": "Financial Cents pricing FAQs",
+          "availability": {
+            "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "checked_at": "2026-12-31T06:25:13.695Z"
+          }
+        },
+        {
+          "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+          "label": "TaxDome's US/Canada client-based pricing",
+          "availability": {
+            "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "checked_at": "2026-12-31T06:25:13.274Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/",
+          "label": "Financial Cents",
+          "availability": {
+            "url": "https://financial-cents.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/",
+            "checked_at": "2026-12-31T06:25:13.441Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+          "label": "product cost guide",
+          "availability": {
+            "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "checked_at": "2026-12-31T06:25:13.443Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/",
+          "label": "TaxDome",
+          "availability": {
+            "url": "https://taxdome.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/",
+            "checked_at": "2026-12-31T06:25:13.344Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/pricing",
+          "label": "published pricing",
+          "availability": {
+            "url": "https://taxdome.com/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/pricing",
+            "checked_at": "2026-12-31T06:25:13.399Z"
+          }
+        },
+        {
+          "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+          "label": "FTC's Safeguards Rule business guidance",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "checked_at": "2026-12-31T06:25:13.539Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its product cost guide describes Solo, Team and higher plans.",
+      "evidence_links": [
+        {
+          "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+          "label": "Financial Cents pricing FAQs",
+          "availability": {
+            "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "checked_at": "2026-12-31T06:25:13.695Z"
+          }
+        },
+        {
+          "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+          "label": "TaxDome's US/Canada client-based pricing",
+          "availability": {
+            "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "checked_at": "2026-12-31T06:25:13.274Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/",
+          "label": "Financial Cents",
+          "availability": {
+            "url": "https://financial-cents.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/",
+            "checked_at": "2026-12-31T06:25:13.441Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+          "label": "product cost guide",
+          "availability": {
+            "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "checked_at": "2026-12-31T06:25:13.443Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/",
+          "label": "TaxDome",
+          "availability": {
+            "url": "https://taxdome.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/",
+            "checked_at": "2026-12-31T06:25:13.344Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/pricing",
+          "label": "published pricing",
+          "availability": {
+            "url": "https://taxdome.com/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/pricing",
+            "checked_at": "2026-12-31T06:25:13.399Z"
+          }
+        },
+        {
+          "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+          "label": "FTC's Safeguards Rule business guidance",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "checked_at": "2026-12-31T06:25:13.539Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Confirm specifically whether required e-signatures, organizer forms, storage, communication and integrations fit into the selected plan, rather than assuming all tax office functions are included.",
+      "evidence_links": [
+        {
+          "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+          "label": "Financial Cents pricing FAQs",
+          "availability": {
+            "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "checked_at": "2026-12-31T06:25:13.695Z"
+          }
+        },
+        {
+          "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+          "label": "TaxDome's US/Canada client-based pricing",
+          "availability": {
+            "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "checked_at": "2026-12-31T06:25:13.274Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/",
+          "label": "Financial Cents",
+          "availability": {
+            "url": "https://financial-cents.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/",
+            "checked_at": "2026-12-31T06:25:13.441Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+          "label": "product cost guide",
+          "availability": {
+            "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "checked_at": "2026-12-31T06:25:13.443Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/",
+          "label": "TaxDome",
+          "availability": {
+            "url": "https://taxdome.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/",
+            "checked_at": "2026-12-31T06:25:13.344Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/pricing",
+          "label": "published pricing",
+          "availability": {
+            "url": "https://taxdome.com/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/pricing",
+            "checked_at": "2026-12-31T06:25:13.399Z"
+          }
+        },
+        {
+          "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+          "label": "FTC's Safeguards Rule business guidance",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "checked_at": "2026-12-31T06:25:13.539Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "TaxDome: useful for the complete tax client experience Source · TaxDome TaxDome's published pricing identifies its client-based subscription and minimum active-client allowance.",
+      "evidence_links": [
+        {
+          "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+          "label": "Financial Cents pricing FAQs",
+          "availability": {
+            "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "checked_at": "2026-12-31T06:25:13.695Z"
+          }
+        },
+        {
+          "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+          "label": "TaxDome's US/Canada client-based pricing",
+          "availability": {
+            "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "checked_at": "2026-12-31T06:25:13.274Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/",
+          "label": "Financial Cents",
+          "availability": {
+            "url": "https://financial-cents.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/",
+            "checked_at": "2026-12-31T06:25:13.441Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+          "label": "product cost guide",
+          "availability": {
+            "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "checked_at": "2026-12-31T06:25:13.443Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/",
+          "label": "TaxDome",
+          "availability": {
+            "url": "https://taxdome.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/",
+            "checked_at": "2026-12-31T06:25:13.344Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/pricing",
+          "label": "published pricing",
+          "availability": {
+            "url": "https://taxdome.com/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/pricing",
+            "checked_at": "2026-12-31T06:25:13.399Z"
+          }
+        },
+        {
+          "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+          "label": "FTC's Safeguards Rule business guidance",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "checked_at": "2026-12-31T06:25:13.539Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The provider charges for additional active accounts and has separate pricing rules for volume packs and overages.",
+      "evidence_links": [
+        {
+          "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+          "label": "Financial Cents pricing FAQs",
+          "availability": {
+            "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "checked_at": "2026-12-31T06:25:13.695Z"
+          }
+        },
+        {
+          "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+          "label": "TaxDome's US/Canada client-based pricing",
+          "availability": {
+            "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "checked_at": "2026-12-31T06:25:13.274Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/",
+          "label": "Financial Cents",
+          "availability": {
+            "url": "https://financial-cents.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/",
+            "checked_at": "2026-12-31T06:25:13.441Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+          "label": "product cost guide",
+          "availability": {
+            "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "checked_at": "2026-12-31T06:25:13.443Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/",
+          "label": "TaxDome",
+          "availability": {
+            "url": "https://taxdome.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/",
+            "checked_at": "2026-12-31T06:25:13.344Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/pricing",
+          "label": "published pricing",
+          "availability": {
+            "url": "https://taxdome.com/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/pricing",
+            "checked_at": "2026-12-31T06:25:13.399Z"
+          }
+        },
+        {
+          "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+          "label": "FTC's Safeguards Rule business guidance",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "checked_at": "2026-12-31T06:25:13.539Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Instead of calculating a subscription solely around the number of staff seats, it can budget around its active client universe, subject to the 20-team-member allowance and the vendor's definitions.",
+      "evidence_links": [
+        {
+          "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+          "label": "Financial Cents pricing FAQs",
+          "availability": {
+            "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "checked_at": "2026-12-31T06:25:13.695Z"
+          }
+        },
+        {
+          "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+          "label": "TaxDome's US/Canada client-based pricing",
+          "availability": {
+            "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "checked_at": "2026-12-31T06:25:13.274Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/",
+          "label": "Financial Cents",
+          "availability": {
+            "url": "https://financial-cents.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/",
+            "checked_at": "2026-12-31T06:25:13.441Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+          "label": "product cost guide",
+          "availability": {
+            "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "checked_at": "2026-12-31T06:25:13.443Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/",
+          "label": "TaxDome",
+          "availability": {
+            "url": "https://taxdome.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/",
+            "checked_at": "2026-12-31T06:25:13.344Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/pricing",
+          "label": "published pricing",
+          "availability": {
+            "url": "https://taxdome.com/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/pricing",
+            "checked_at": "2026-12-31T06:25:13.399Z"
+          }
+        },
+        {
+          "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+          "label": "FTC's Safeguards Rule business guidance",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "checked_at": "2026-12-31T06:25:13.539Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "In the portal demonstration, test how a client signs when identity authentication is required, whether each taxpayer's authorization can be distinguished properly, how signed documents are archived, and whether audit records are retained.",
+      "evidence_links": [
+        {
+          "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+          "label": "Financial Cents pricing FAQs",
+          "availability": {
+            "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "checked_at": "2026-12-31T06:25:13.695Z"
+          }
+        },
+        {
+          "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+          "label": "TaxDome's US/Canada client-based pricing",
+          "availability": {
+            "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "checked_at": "2026-12-31T06:25:13.274Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/",
+          "label": "Financial Cents",
+          "availability": {
+            "url": "https://financial-cents.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/",
+            "checked_at": "2026-12-31T06:25:13.441Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+          "label": "product cost guide",
+          "availability": {
+            "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "checked_at": "2026-12-31T06:25:13.443Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/",
+          "label": "TaxDome",
+          "availability": {
+            "url": "https://taxdome.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/",
+            "checked_at": "2026-12-31T06:25:13.344Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/pricing",
+          "label": "published pricing",
+          "availability": {
+            "url": "https://taxdome.com/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/pricing",
+            "checked_at": "2026-12-31T06:25:13.399Z"
+          }
+        },
+        {
+          "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+          "label": "FTC's Safeguards Rule business guidance",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "checked_at": "2026-12-31T06:25:13.539Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Cost comparisons for a small practice and a growing firm A solo bookkeeper with 45 clients could pay Financial Cents $228 per year on the published Solo annual rate, before other necessary services.",
+      "evidence_links": [
+        {
+          "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+          "label": "Financial Cents pricing FAQs",
+          "availability": {
+            "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "checked_at": "2026-12-31T06:25:13.695Z"
+          }
+        },
+        {
+          "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+          "label": "TaxDome's US/Canada client-based pricing",
+          "availability": {
+            "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "checked_at": "2026-12-31T06:25:13.274Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/",
+          "label": "Financial Cents",
+          "availability": {
+            "url": "https://financial-cents.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/",
+            "checked_at": "2026-12-31T06:25:13.441Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+          "label": "product cost guide",
+          "availability": {
+            "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "checked_at": "2026-12-31T06:25:13.443Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/",
+          "label": "TaxDome",
+          "availability": {
+            "url": "https://taxdome.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/",
+            "checked_at": "2026-12-31T06:25:13.344Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/pricing",
+          "label": "published pricing",
+          "availability": {
+            "url": "https://taxdome.com/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/pricing",
+            "checked_at": "2026-12-31T06:25:13.399Z"
+          }
+        },
+        {
+          "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+          "label": "FTC's Safeguards Rule business guidance",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "checked_at": "2026-12-31T06:25:13.539Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "TaxDome's $1,500 annual minimum applies even below 150 active accounts.",
+      "evidence_links": [
+        {
+          "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+          "label": "Financial Cents pricing FAQs",
+          "availability": {
+            "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "checked_at": "2026-12-31T06:25:13.695Z"
+          }
+        },
+        {
+          "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+          "label": "TaxDome's US/Canada client-based pricing",
+          "availability": {
+            "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "checked_at": "2026-12-31T06:25:13.274Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/",
+          "label": "Financial Cents",
+          "availability": {
+            "url": "https://financial-cents.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/",
+            "checked_at": "2026-12-31T06:25:13.441Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+          "label": "product cost guide",
+          "availability": {
+            "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "checked_at": "2026-12-31T06:25:13.443Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/",
+          "label": "TaxDome",
+          "availability": {
+            "url": "https://taxdome.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/",
+            "checked_at": "2026-12-31T06:25:13.344Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/pricing",
+          "label": "published pricing",
+          "availability": {
+            "url": "https://taxdome.com/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/pricing",
+            "checked_at": "2026-12-31T06:25:13.399Z"
+          }
+        },
+        {
+          "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+          "label": "FTC's Safeguards Rule business guidance",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "checked_at": "2026-12-31T06:25:13.539Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "That is a difference of $1,272 before accounting for features.",
+      "evidence_links": [
+        {
+          "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+          "label": "Financial Cents pricing FAQs",
+          "availability": {
+            "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "checked_at": "2026-12-31T06:25:13.695Z"
+          }
+        },
+        {
+          "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+          "label": "TaxDome's US/Canada client-based pricing",
+          "availability": {
+            "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "checked_at": "2026-12-31T06:25:13.274Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/",
+          "label": "Financial Cents",
+          "availability": {
+            "url": "https://financial-cents.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/",
+            "checked_at": "2026-12-31T06:25:13.441Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+          "label": "product cost guide",
+          "availability": {
+            "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "checked_at": "2026-12-31T06:25:13.443Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/",
+          "label": "TaxDome",
+          "availability": {
+            "url": "https://taxdome.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/",
+            "checked_at": "2026-12-31T06:25:13.344Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/pricing",
+          "label": "published pricing",
+          "availability": {
+            "url": "https://taxdome.com/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/pricing",
+            "checked_at": "2026-12-31T06:25:13.399Z"
+          }
+        },
+        {
+          "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+          "label": "FTC's Safeguards Rule business guidance",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "checked_at": "2026-12-31T06:25:13.539Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For a three-person firm, the Financial Cents Team annual rate is $49 × 3 × 12, or $1,764 per year.",
+      "evidence_links": [
+        {
+          "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+          "label": "Financial Cents pricing FAQs",
+          "availability": {
+            "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "checked_at": "2026-12-31T06:25:13.695Z"
+          }
+        },
+        {
+          "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+          "label": "TaxDome's US/Canada client-based pricing",
+          "availability": {
+            "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "checked_at": "2026-12-31T06:25:13.274Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/",
+          "label": "Financial Cents",
+          "availability": {
+            "url": "https://financial-cents.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/",
+            "checked_at": "2026-12-31T06:25:13.441Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+          "label": "product cost guide",
+          "availability": {
+            "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "checked_at": "2026-12-31T06:25:13.443Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/",
+          "label": "TaxDome",
+          "availability": {
+            "url": "https://taxdome.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/",
+            "checked_at": "2026-12-31T06:25:13.344Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/pricing",
+          "label": "published pricing",
+          "availability": {
+            "url": "https://taxdome.com/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/pricing",
+            "checked_at": "2026-12-31T06:25:13.399Z"
+          }
+        },
+        {
+          "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+          "label": "FTC's Safeguards Rule business guidance",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "checked_at": "2026-12-31T06:25:13.539Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "TaxDome's minimum would be $1,500 if the firm fits inside the stated active-account and team limits.",
+      "evidence_links": [
+        {
+          "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+          "label": "Financial Cents pricing FAQs",
+          "availability": {
+            "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "checked_at": "2026-12-31T06:25:13.695Z"
+          }
+        },
+        {
+          "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+          "label": "TaxDome's US/Canada client-based pricing",
+          "availability": {
+            "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "checked_at": "2026-12-31T06:25:13.274Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/",
+          "label": "Financial Cents",
+          "availability": {
+            "url": "https://financial-cents.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/",
+            "checked_at": "2026-12-31T06:25:13.441Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+          "label": "product cost guide",
+          "availability": {
+            "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "checked_at": "2026-12-31T06:25:13.443Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/",
+          "label": "TaxDome",
+          "availability": {
+            "url": "https://taxdome.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/",
+            "checked_at": "2026-12-31T06:25:13.344Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/pricing",
+          "label": "published pricing",
+          "availability": {
+            "url": "https://taxdome.com/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/pricing",
+            "checked_at": "2026-12-31T06:25:13.399Z"
+          }
+        },
+        {
+          "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+          "label": "FTC's Safeguards Rule business guidance",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "checked_at": "2026-12-31T06:25:13.539Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Consider a firm preparing 80 tax files in a busy month.",
+      "evidence_links": [
+        {
+          "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+          "label": "Financial Cents pricing FAQs",
+          "availability": {
+            "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "checked_at": "2026-12-31T06:25:13.695Z"
+          }
+        },
+        {
+          "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+          "label": "TaxDome's US/Canada client-based pricing",
+          "availability": {
+            "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "checked_at": "2026-12-31T06:25:13.274Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/",
+          "label": "Financial Cents",
+          "availability": {
+            "url": "https://financial-cents.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/",
+            "checked_at": "2026-12-31T06:25:13.441Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+          "label": "product cost guide",
+          "availability": {
+            "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "checked_at": "2026-12-31T06:25:13.443Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/",
+          "label": "TaxDome",
+          "availability": {
+            "url": "https://taxdome.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/",
+            "checked_at": "2026-12-31T06:25:13.344Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/pricing",
+          "label": "published pricing",
+          "availability": {
+            "url": "https://taxdome.com/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/pricing",
+            "checked_at": "2026-12-31T06:25:13.399Z"
+          }
+        },
+        {
+          "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+          "label": "FTC's Safeguards Rule business guidance",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "checked_at": "2026-12-31T06:25:13.539Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If each file has four client requests and twenty percent arrive incomplete, there are 320 original requests and 64 that require additional review under this illustrative model.",
+      "evidence_links": [
+        {
+          "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+          "label": "Financial Cents pricing FAQs",
+          "availability": {
+            "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "checked_at": "2026-12-31T06:25:13.695Z"
+          }
+        },
+        {
+          "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+          "label": "TaxDome's US/Canada client-based pricing",
+          "availability": {
+            "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "checked_at": "2026-12-31T06:25:13.274Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/",
+          "label": "Financial Cents",
+          "availability": {
+            "url": "https://financial-cents.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/",
+            "checked_at": "2026-12-31T06:25:13.441Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+          "label": "product cost guide",
+          "availability": {
+            "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "checked_at": "2026-12-31T06:25:13.443Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/",
+          "label": "TaxDome",
+          "availability": {
+            "url": "https://taxdome.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/",
+            "checked_at": "2026-12-31T06:25:13.344Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/pricing",
+          "label": "published pricing",
+          "availability": {
+            "url": "https://taxdome.com/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/pricing",
+            "checked_at": "2026-12-31T06:25:13.399Z"
+          }
+        },
+        {
+          "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+          "label": "FTC's Safeguards Rule business guidance",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "checked_at": "2026-12-31T06:25:13.539Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "When pricing the new subscription, subtract only existing services that can actually be retired, after retaining any necessary audit, retention and communication function.",
+      "evidence_links": [
+        {
+          "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+          "label": "Financial Cents pricing FAQs",
+          "availability": {
+            "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "checked_at": "2026-12-31T06:25:13.695Z"
+          }
+        },
+        {
+          "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+          "label": "TaxDome's US/Canada client-based pricing",
+          "availability": {
+            "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "checked_at": "2026-12-31T06:25:13.274Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/",
+          "label": "Financial Cents",
+          "availability": {
+            "url": "https://financial-cents.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/",
+            "checked_at": "2026-12-31T06:25:13.441Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+          "label": "product cost guide",
+          "availability": {
+            "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "checked_at": "2026-12-31T06:25:13.443Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/",
+          "label": "TaxDome",
+          "availability": {
+            "url": "https://taxdome.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/",
+            "checked_at": "2026-12-31T06:25:13.344Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/pricing",
+          "label": "published pricing",
+          "availability": {
+            "url": "https://taxdome.com/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/pricing",
+            "checked_at": "2026-12-31T06:25:13.399Z"
+          }
+        },
+        {
+          "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+          "label": "FTC's Safeguards Rule business guidance",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "checked_at": "2026-12-31T06:25:13.539Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Pilot two workflows: one ordinary month-end engagement and a mock tax return.",
+      "evidence_links": [
+        {
+          "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+          "label": "Financial Cents pricing FAQs",
+          "availability": {
+            "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "checked_at": "2026-12-31T06:25:13.695Z"
+          }
+        },
+        {
+          "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+          "label": "TaxDome's US/Canada client-based pricing",
+          "availability": {
+            "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "checked_at": "2026-12-31T06:25:13.274Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/",
+          "label": "Financial Cents",
+          "availability": {
+            "url": "https://financial-cents.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/",
+            "checked_at": "2026-12-31T06:25:13.441Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+          "label": "product cost guide",
+          "availability": {
+            "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "checked_at": "2026-12-31T06:25:13.443Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/",
+          "label": "TaxDome",
+          "availability": {
+            "url": "https://taxdome.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/",
+            "checked_at": "2026-12-31T06:25:13.344Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/pricing",
+          "label": "published pricing",
+          "availability": {
+            "url": "https://taxdome.com/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/pricing",
+            "checked_at": "2026-12-31T06:25:13.399Z"
+          }
+        },
+        {
+          "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+          "label": "FTC's Safeguards Rule business guidance",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "checked_at": "2026-12-31T06:25:13.539Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Choose Financial Cents if recurring work and requests are the main bottleneck, or TaxDome if its broader end-to-end tax experience justifies the actual annual client-based cost.",
+      "evidence_links": [
+        {
+          "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+          "label": "Financial Cents pricing FAQs",
+          "availability": {
+            "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+            "checked_at": "2026-12-31T06:25:13.695Z"
+          }
+        },
+        {
+          "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+          "label": "TaxDome's US/Canada client-based pricing",
+          "availability": {
+            "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+            "checked_at": "2026-12-31T06:25:13.274Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/",
+          "label": "Financial Cents",
+          "availability": {
+            "url": "https://financial-cents.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/",
+            "checked_at": "2026-12-31T06:25:13.441Z"
+          }
+        },
+        {
+          "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+          "label": "product cost guide",
+          "availability": {
+            "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+            "checked_at": "2026-12-31T06:25:13.443Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/",
+          "label": "TaxDome",
+          "availability": {
+            "url": "https://taxdome.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/",
+            "checked_at": "2026-12-31T06:25:13.344Z"
+          }
+        },
+        {
+          "url": "https://taxdome.com/pricing",
+          "label": "published pricing",
+          "availability": {
+            "url": "https://taxdome.com/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://taxdome.com/pricing",
+            "checked_at": "2026-12-31T06:25:13.399Z"
+          }
+        },
+        {
+          "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+          "label": "FTC's Safeguards Rule business guidance",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+            "checked_at": "2026-12-31T06:25:13.539Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://help.financial-cents.com/en/articles/6079564-pricing-faq-s",
+      "checked_at": "2026-12-31T06:25:13.695Z"
+    },
+    {
+      "url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://help.taxdome.com/article/usage-based-pricing-plans-us-ca",
+      "checked_at": "2026-12-31T06:25:13.274Z"
+    },
+    {
+      "url": "https://financial-cents.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://financial-cents.com/",
+      "checked_at": "2026-12-31T06:25:13.441Z"
+    },
+    {
+      "url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://financial-cents.com/resources/articles/cost-of-accounting-practice-management-software/",
+      "checked_at": "2026-12-31T06:25:13.443Z"
+    },
+    {
+      "url": "https://taxdome.com/",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://taxdome.com/",
+      "checked_at": "2026-12-31T06:25:13.344Z"
+    },
+    {
+      "url": "https://taxdome.com/pricing",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://taxdome.com/pricing",
+      "checked_at": "2026-12-31T06:25:13.399Z"
+    },
+    {
+      "url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know",
+      "checked_at": "2026-12-31T06:25:13.539Z"
+    }
+  ]
+}

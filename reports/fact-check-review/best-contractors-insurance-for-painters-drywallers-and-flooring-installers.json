@@ -1,0 +1,380 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best Contractors Insurance for Painters, Drywallers & Flooring Installers",
+    "slug": "best-contractors-insurance-for-painters-drywallers-and-flooring-installers",
+    "source_file": "src/content/posts/best-contractors-insurance-for-painters-drywallers-and-flooring-installers.md"
+  },
+  "generated_at": "2026-12-31T06:24:27.631Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 18,
+    "claims_with_source_links": 18,
+    "claims_needing_sources": 0,
+    "source_links_tested": 4,
+    "accessible_source_links": 2,
+    "inaccessible_source_links": 2
+  },
+  "candidates": [
+    {
+      "claim": "Spilled paint can ruin furniture, wall installation can damage hidden utilities, and a flooring claim may arise months after the crew finishes.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/",
+          "label": "ERGO NEXT",
+          "availability": {
+            "url": "https://www.nextinsurance.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/",
+            "checked_at": "2026-12-31T06:24:27.631Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "General liability helps protect against eligible third-party injury and damage claims, but defective workmanship itself and the cost of redoing a job may be excluded.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/",
+          "label": "ERGO NEXT",
+          "availability": {
+            "url": "https://www.nextinsurance.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/",
+            "checked_at": "2026-12-31T06:24:27.631Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The guide also describes subcontractor insurance conditions: protection provided for certain subcontracted work may only apply in excess of the subcontractor's own liability policy, and additional insured status and specified limits are required.",
+      "evidence_links": [
+        {
+          "url": "https://assets-prod.nextinsurance.com/resources/gl-coverage-guide",
+          "label": "ERGO NEXT's general liability guide",
+          "availability": {
+            "url": "https://assets-prod.nextinsurance.com/resources/gl-coverage-guide",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://assets-prod.nextinsurance.com/resources/gl-coverage-guide",
+            "checked_at": "2026-12-31T06:24:27.620Z"
+          }
+        },
+        {
+          "url": "https://www.hiscox.com/",
+          "label": "Hiscox",
+          "availability": {
+            "url": "https://www.hiscox.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/",
+            "checked_at": "2026-12-31T06:24:27.600Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Hiscox: compare painting liability coverage Source · Hiscox",
+      "evidence_links": [
+        {
+          "url": "https://assets-prod.nextinsurance.com/resources/gl-coverage-guide",
+          "label": "ERGO NEXT's general liability guide",
+          "availability": {
+            "url": "https://assets-prod.nextinsurance.com/resources/gl-coverage-guide",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://assets-prod.nextinsurance.com/resources/gl-coverage-guide",
+            "checked_at": "2026-12-31T06:24:27.620Z"
+          }
+        },
+        {
+          "url": "https://www.hiscox.com/",
+          "label": "Hiscox",
+          "availability": {
+            "url": "https://www.hiscox.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/",
+            "checked_at": "2026-12-31T06:24:27.600Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If your operation involves older buildings, asbestos, lead paint, silica, environmental exposure or extensive commercial contracting, ask a specialist broker to review coverage.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+          "label": "Hiscox's painter insurance page",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+            "checked_at": "2026-12-31T06:24:27.596Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Coverage Why it matters General liability plus completed operations Covered third-party job-site and post-completion claims Tools and equipment Sprayers, sanders, saws and portable equipment Installation floater or inland marine Specified materials during transit, staging or installation Workers' compensation Required or appropriate employee injury protection Commercial auto Work trucks, vans and transport activities How three common job scenarios expose policy exclusions Imagine a painter working in an occupied house sprays paint onto a customer's sofa.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+          "label": "Hiscox's painter insurance page",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+            "checked_at": "2026-12-31T06:24:27.596Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If the painter instead must redo an uneven wall finish without other damage, the cost of correcting the painter's own work may be treated differently.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+          "label": "Hiscox's painter insurance page",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+            "checked_at": "2026-12-31T06:24:27.596Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask whether the actual proposed form includes an endorsement for damage to the work area, corrections or contractors' professional errors.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+          "label": "Hiscox's painter insurance page",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+            "checked_at": "2026-12-31T06:24:27.596Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Coverage might depend on when damage happened, how the claim relates to the crew's operations, and whether completed operations and your-work exclusions apply.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+          "label": "Hiscox's painter insurance page",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+            "checked_at": "2026-12-31T06:24:27.596Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "In a third example, a flooring installer takes responsibility for 1,500 square feet of flooring materials worth $9 per square foot.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+          "label": "Hiscox's painter insurance page",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+            "checked_at": "2026-12-31T06:24:27.596Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "That is $13,500 of property at issue before delivery or fitting expenses.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+          "label": "Hiscox's painter insurance page",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+            "checked_at": "2026-12-31T06:24:27.596Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Request coverage from transit through installation and any required period before customer acceptance.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+          "label": "Hiscox's painter insurance page",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+            "checked_at": "2026-12-31T06:24:27.596Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "When specialist coverage is necessary Discuss work in older structures, removal of potentially hazardous coatings, sanding or cutting materials and remediation activities before you accept an insurance proposal.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+          "label": "Hiscox's painter insurance page",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+            "checked_at": "2026-12-31T06:24:27.596Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask a specialist broker about any separate contractors pollution protection and whether the operation is eligible for that insurance.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+          "label": "Hiscox's painter insurance page",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+            "checked_at": "2026-12-31T06:24:27.596Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Obtain the subcontractor's actual insurance evidence, including specified endorsements when required, and record policy dates, limits and accepted trades.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+          "label": "Hiscox's painter insurance page",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+            "checked_at": "2026-12-31T06:24:27.596Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Consult a licensed agent and qualified attorney where appropriate about the relationship between indemnity provisions and insurance endorsements.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+          "label": "Hiscox's painter insurance page",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+            "checked_at": "2026-12-31T06:24:27.596Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Quote checklist for small contractors Gather annual revenue and payroll, subcontracted costs, trade descriptions, prior claims, maximum project size and estimated tools and materials values.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+          "label": "Hiscox's painter insurance page",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+            "checked_at": "2026-12-31T06:24:27.596Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "ERGO NEXT is a practical first comparison for eligible small trades, and Hiscox is worth considering for suitable painting businesses.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+          "label": "Hiscox's painter insurance page",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+            "checked_at": "2026-12-31T06:24:27.596Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.nextinsurance.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.nextinsurance.com/",
+      "checked_at": "2026-12-31T06:24:27.631Z"
+    },
+    {
+      "url": "https://assets-prod.nextinsurance.com/resources/gl-coverage-guide",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://assets-prod.nextinsurance.com/resources/gl-coverage-guide",
+      "checked_at": "2026-12-31T06:24:27.620Z"
+    },
+    {
+      "url": "https://www.hiscox.com/",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://www.hiscox.com/",
+      "checked_at": "2026-12-31T06:24:27.600Z"
+    },
+    {
+      "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/painters-insurance",
+      "checked_at": "2026-12-31T06:24:27.596Z"
+    }
+  ]
+}

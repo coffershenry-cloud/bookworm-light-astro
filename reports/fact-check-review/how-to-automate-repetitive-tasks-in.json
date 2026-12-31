@@ -1,0 +1,509 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "How to Automate Repetitive Tasks in a Small Business Using Automation Software",
+    "slug": "how-to-automate-repetitive-tasks-in",
+    "source_file": "src/content/posts/how-to-automate-repetitive-tasks-in.md"
+  },
+  "generated_at": "2026-12-31T06:25:28.793Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 71,
+    "claims_with_source_links": 4,
+    "claims_needing_sources": 67,
+    "source_links_tested": 7,
+    "accessible_source_links": 7,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "Automation offers a way to reduce some of this manual work.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Example: Automating a customer enquiry 1.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Trigger Customer submits an enquiry form ↓ 2.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Action Save the customer's details in the CRM ↓ 3.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Action Send an automatic confirmation email ↓ 4.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Small businesses frequently prepare invoices, send them to customers and monitor payment dates.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Consultants, salons, repair services and other appointment-based businesses often spend time arranging meetings and reminding customers about upcoming bookings.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Customer Support and Service Requests",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "When customers contact a business for assistance, their messages may need to be assigned to different employees or departments.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Automation can help route requests according to predefined rules.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "A customer submits a support request.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The system creates a support ticket.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The ticket is categorized according to its subject.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Businesses selling physical products may need to monitor stock levels and keep customers informed about orders.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "However, sensitive decisions such as employment eligibility, disciplinary action and access to confidential information should remain subject to appropriate human review and authorization.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Step 1: Identify a Task That Repeats Frequently",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Step 3: Choose the Applications You Need to Connect",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Check that your chosen automation platform supports the required applications and specific actions.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Action 2: Send a confirmation email.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Zapier is a workflow automation platform that connects different applications and allows users to create automated sequences called Zaps.",
+      "evidence_links": [
+        {
+          "url": "https://zapier.com/",
+          "label": "Zapier",
+          "availability": {
+            "url": "https://zapier.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://zapier.com/",
+            "checked_at": "2026-12-31T06:25:28.575Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Connecting marketing, sales and customer-support applications.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Zapier's pricing page lists a free plan with 100 tasks per month and a Professional plan starting at $19.99 per month.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The actual cost depends on usage and billing selection.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Make provides a visual workflow builder that allows users to connect applications and create more detailed automation scenarios.",
+      "evidence_links": [
+        {
+          "url": "https://www.make.com/",
+          "label": "Make",
+          "availability": {
+            "url": "https://www.make.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.make.com/",
+            "checked_at": "2026-12-31T06:25:28.488Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its visual interface can be useful when a process includes multiple steps, conditional routes or data transformations.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Free: Up to 1,000 credits per month.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Core: Listed at $12 per month for 10,000 credits.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Pro: Listed at $21 per month for 10,000 credits.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Teams: Listed at $38 per month for 10,000 credits.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Unlike tools that charge for each individual action, n8n Cloud pricing is based on workflow executions.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Its official pricing page lists the Starter plan at €20 per month when billed annually, including 2,500 workflow executions per month.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The Pro plan is listed at €50 per month when billed annually, including 10,000 executions.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "n8n also offers a self-hosted Community edition.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Best suited for: Businesses with technical support or an experienced operator who needs greater flexibility, API connectivity or deployment control.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Microsoft Power Automate is a low-code automation service that supports workflows across Microsoft services and other connected applications.",
+      "evidence_links": [
+        {
+          "url": "https://www.microsoft.com/en-us/power-platform/products/power-automate",
+          "label": "Microsoft Power Automate",
+          "availability": {
+            "url": "https://www.microsoft.com/en-us/power-platform/products/power-automate",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.microsoft.com/en-us/power-platform/products/power-automate",
+            "checked_at": "2026-12-31T06:25:28.793Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "It can be particularly useful for businesses already working with Microsoft 365, SharePoint, Teams, Outlook and other Microsoft products.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Microsoft lists Power Automate Premium at $15 per user per month when billed annually on its US pricing page.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Process and Hosted Process licensing are separate options with different costs and purposes.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Zapier Connecting popular applications You want a straightforward way to connect cloud apps Make Visual, multi-step workflows You need branching and more detailed workflow logic n8n Technical flexibility and deployment control You have technical support for custom workflows Power Automate Microsoft ecosystem and desktop automation Your business relies on Microsoft applications",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Estimate the cost of the same real workflow at your expected monthly usage before deciding.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Consider a business that spends approximately 10 minutes processing each new customer enquiry.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "This includes copying information, sending a confirmation and creating a follow-up reminder.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "If the business receives 60 enquiries per month, the manual work takes:",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "60 enquiries × 10 minutes = 600 minutes 10 hours per month Illustrative calculation, not a measured industry average.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "If an automated workflow handles most of the routine steps, employees may spend less time on data entry and repetitive notifications.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Staff may still need to review enquiries, answer questions, correct errors and follow up with customers.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Measure how many times the task occurs each month.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Estimate the time required to monitor and maintain the workflow.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Compare the potential time savings with the software and implementation costs.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Its value depends on whether employees can use that time for productive work that benefits the business.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Before building a workflow, agree on who is responsible for each step, which information is required and what should happen when something goes wrong.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Some triggers can run more than once, especially when applications retry events or users submit forms repeatedly.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Use secure authentication, limit permissions to what each workflow requires and review which applications receive customer information.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "A Simple 30-Day Plan for Introducing Automation",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Week 1 — Identify the opportunity List repetitive tasks, identify the most time-consuming suitable process and record how it currently works.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Week 2 — Choose and build Select an automation platform, check the necessary integrations and build a simple version of the workflow.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Week 3 — Test and refine Run test scenarios, check for errors and duplicates, and improve the workflow before depending on it.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Week 4 — Measure and expand Review the results, compare time spent before and after automation, and decide whether another process is worth automating.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "At the end of the month, you should have a clearer understanding of whether the automation is reliable, useful and worth its ongoing cost.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Platforms such as Zapier and Make provide visual interfaces that allow users to connect supported applications and create workflows without writing traditional code.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Some platforms provide free plans or trials, while paid plans charge according to tasks, credits, executions, users or other usage limits.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The total cost depends on the workflow and the amount of activity it generates.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Does business automation replace employees?",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Automation can reduce repetitive administrative work, but it does not remove the need for employees to make judgments, solve problems, manage relationships and supervise important processes.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Its value often comes from allowing people to spend more time on work that requires human attention.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Business management software helps organize activities such as projects, customers, finances or inventory.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Some business management platforms include built-in automation features, while others integrate with dedicated automation tools.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "As your business grows, you can gradually introduce more advanced workflows for invoicing, customer support, scheduling, inventory and internal operations.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Explore more small business software guides &nbsp; 4 Best Business Automation Software for Small Businesse s.&nbsp; &nbsp; 5 Best CRM Software for Small Businesses Best Email Marketing Software for Small Businesses Best Project Management Software for Small Businesses",
+      "evidence_links": [
+        {
+          "url": "https://www.inkglobe.com/2026/11/4-best-business-automation-software-for.html",
+          "label": "4 Best Business Automation Software for Small Businesse",
+          "availability": {
+            "url": "https://www.inkglobe.com/2026/11/4-best-business-automation-software-for.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.inkglobe.com/blog/best-business-automation-software-small-businesses-2027/",
+            "checked_at": "2026-12-31T06:25:28.595Z"
+          }
+        },
+        {
+          "url": "https://www.inkglobe.com/2026/11/best-crm-software-for-small-businesses.html",
+          "label": "5 Best CRM Software for Small Businesses",
+          "availability": {
+            "url": "https://www.inkglobe.com/2026/11/best-crm-software-for-small-businesses.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.inkglobe.com/blog/best-crm-software-for-small-businesses/",
+            "checked_at": "2026-12-31T06:25:28.541Z"
+          }
+        },
+        {
+          "url": "https://www.inkglobe.com/2026/11/best-email-marketing-software-for-small.html",
+          "label": "Best Email Marketing Software for Small Businesses",
+          "availability": {
+            "url": "https://www.inkglobe.com/2026/11/best-email-marketing-software-for-small.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.inkglobe.com/blog/best-email-marketing-software-for-small/",
+            "checked_at": "2026-12-31T06:25:28.593Z"
+          }
+        },
+        {
+          "url": "https://www.inkglobe.com/2026/11/best-project-management-software-for.html",
+          "label": "Best Project Management Software for Small Businesses",
+          "availability": {
+            "url": "https://www.inkglobe.com/2026/11/best-project-management-software-for.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.inkglobe.com/blog/best-project-management-software-for/",
+            "checked_at": "2026-12-31T06:25:28.624Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Software features, integrations, pricing and usage limits can change.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Pricing examples are based on publicly listed US or vendor-published prices checked November 20, 2026.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://zapier.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://zapier.com/",
+      "checked_at": "2026-12-31T06:25:28.575Z"
+    },
+    {
+      "url": "https://www.make.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.make.com/",
+      "checked_at": "2026-12-31T06:25:28.488Z"
+    },
+    {
+      "url": "https://www.microsoft.com/en-us/power-platform/products/power-automate",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.microsoft.com/en-us/power-platform/products/power-automate",
+      "checked_at": "2026-12-31T06:25:28.793Z"
+    },
+    {
+      "url": "https://www.inkglobe.com/2026/11/4-best-business-automation-software-for.html",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.inkglobe.com/blog/best-business-automation-software-small-businesses-2027/",
+      "checked_at": "2026-12-31T06:25:28.595Z"
+    },
+    {
+      "url": "https://www.inkglobe.com/2026/11/best-crm-software-for-small-businesses.html",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.inkglobe.com/blog/best-crm-software-for-small-businesses/",
+      "checked_at": "2026-12-31T06:25:28.541Z"
+    },
+    {
+      "url": "https://www.inkglobe.com/2026/11/best-email-marketing-software-for-small.html",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.inkglobe.com/blog/best-email-marketing-software-for-small/",
+      "checked_at": "2026-12-31T06:25:28.593Z"
+    },
+    {
+      "url": "https://www.inkglobe.com/2026/11/best-project-management-software-for.html",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.inkglobe.com/blog/best-project-management-software-for/",
+      "checked_at": "2026-12-31T06:25:28.624Z"
+    }
+  ]
+}

@@ -1,0 +1,1938 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best Helpdesk Software for Shopify Stores Under 10,000 Monthly Orders",
+    "slug": "shopify-helpdesk-software-under-10000-orders",
+    "source_file": "src/content/posts/shopify-helpdesk-software-under-10000-orders.md"
+  },
+  "generated_at": "2026-12-31T06:25:37.040Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 26,
+    "claims_with_source_links": 26,
+    "claims_needing_sources": 0,
+    "source_links_tested": 6,
+    "accessible_source_links": 6,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "A Shopify store taking 8,000 orders every month might have two support agents or a much larger team.",
+      "evidence_links": [
+        {
+          "url": "https://apps.shopify.com/helpdesk",
+          "label": "Gorgias Shopify listing",
+          "availability": {
+            "url": "https://apps.shopify.com/helpdesk",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://apps.shopify.com/helpdesk",
+            "checked_at": "2026-12-31T06:25:36.913Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/pricing",
+          "label": "Re:amaze price page",
+          "availability": {
+            "url": "https://www.reamaze.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/pricing",
+            "checked_at": "2026-12-31T06:25:36.713Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/",
+          "label": "Gorgias",
+          "availability": {
+            "url": "https://www.gorgias.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/",
+            "checked_at": "2026-12-31T06:25:36.741Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/blog/gorgias-plan",
+          "label": "plan guide",
+          "availability": {
+            "url": "https://www.gorgias.com/blog/gorgias-plan",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/blog/gorgias-plan",
+            "checked_at": "2026-12-31T06:25:36.740Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/",
+          "label": "Reamaze",
+          "availability": {
+            "url": "https://www.reamaze.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/",
+            "checked_at": "2026-12-31T06:25:36.751Z"
+          }
+        },
+        {
+          "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+          "label": "volume-based structure",
+          "availability": {
+            "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "checked_at": "2026-12-31T06:25:37.040Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Re:amaze is a strong contender for stores with a small team and frequent conversations because it offers a per-user plan rather than making every additional conversation increase the bill.",
+      "evidence_links": [
+        {
+          "url": "https://apps.shopify.com/helpdesk",
+          "label": "Gorgias Shopify listing",
+          "availability": {
+            "url": "https://apps.shopify.com/helpdesk",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://apps.shopify.com/helpdesk",
+            "checked_at": "2026-12-31T06:25:36.913Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/pricing",
+          "label": "Re:amaze price page",
+          "availability": {
+            "url": "https://www.reamaze.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/pricing",
+            "checked_at": "2026-12-31T06:25:36.713Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/",
+          "label": "Gorgias",
+          "availability": {
+            "url": "https://www.gorgias.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/",
+            "checked_at": "2026-12-31T06:25:36.741Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/blog/gorgias-plan",
+          "label": "plan guide",
+          "availability": {
+            "url": "https://www.gorgias.com/blog/gorgias-plan",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/blog/gorgias-plan",
+            "checked_at": "2026-12-31T06:25:36.740Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/",
+          "label": "Reamaze",
+          "availability": {
+            "url": "https://www.reamaze.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/",
+            "checked_at": "2026-12-31T06:25:36.751Z"
+          }
+        },
+        {
+          "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+          "label": "volume-based structure",
+          "availability": {
+            "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "checked_at": "2026-12-31T06:25:37.040Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Neither is automatically cheapest at 10,000 orders.",
+      "evidence_links": [
+        {
+          "url": "https://apps.shopify.com/helpdesk",
+          "label": "Gorgias Shopify listing",
+          "availability": {
+            "url": "https://apps.shopify.com/helpdesk",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://apps.shopify.com/helpdesk",
+            "checked_at": "2026-12-31T06:25:36.913Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/pricing",
+          "label": "Re:amaze price page",
+          "availability": {
+            "url": "https://www.reamaze.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/pricing",
+            "checked_at": "2026-12-31T06:25:36.713Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/",
+          "label": "Gorgias",
+          "availability": {
+            "url": "https://www.gorgias.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/",
+            "checked_at": "2026-12-31T06:25:36.741Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/blog/gorgias-plan",
+          "label": "plan guide",
+          "availability": {
+            "url": "https://www.gorgias.com/blog/gorgias-plan",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/blog/gorgias-plan",
+            "checked_at": "2026-12-31T06:25:36.740Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/",
+          "label": "Reamaze",
+          "availability": {
+            "url": "https://www.reamaze.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/",
+            "checked_at": "2026-12-31T06:25:36.751Z"
+          }
+        },
+        {
+          "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+          "label": "volume-based structure",
+          "availability": {
+            "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "checked_at": "2026-12-31T06:25:37.040Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare the two pricing models Platform Monthly published plan Billing unit Gorgias Starter $10 for 50 tickets, 3 agents Billable ticket volume Gorgias Basic $60 for 300 tickets Billable ticket volume Gorgias Pro $360 for 2,000 tickets Billable ticket volume Re:amaze Basic $29 per team member; $26.10 monthly equivalent when annual billing applies User seats; unlimited conversations on user-based plans These prices are from the Gorgias Shopify listing and Re:amaze price page .",
+      "evidence_links": [
+        {
+          "url": "https://apps.shopify.com/helpdesk",
+          "label": "Gorgias Shopify listing",
+          "availability": {
+            "url": "https://apps.shopify.com/helpdesk",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://apps.shopify.com/helpdesk",
+            "checked_at": "2026-12-31T06:25:36.913Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/pricing",
+          "label": "Re:amaze price page",
+          "availability": {
+            "url": "https://www.reamaze.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/pricing",
+            "checked_at": "2026-12-31T06:25:36.713Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/",
+          "label": "Gorgias",
+          "availability": {
+            "url": "https://www.gorgias.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/",
+            "checked_at": "2026-12-31T06:25:36.741Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/blog/gorgias-plan",
+          "label": "plan guide",
+          "availability": {
+            "url": "https://www.gorgias.com/blog/gorgias-plan",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/blog/gorgias-plan",
+            "checked_at": "2026-12-31T06:25:36.740Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/",
+          "label": "Reamaze",
+          "availability": {
+            "url": "https://www.reamaze.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/",
+            "checked_at": "2026-12-31T06:25:36.751Z"
+          }
+        },
+        {
+          "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+          "label": "volume-based structure",
+          "availability": {
+            "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "checked_at": "2026-12-31T06:25:37.040Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Gorgias: the right fit for a commerce-centered inbox Source · Gorgias Gorgias's plan guide explains that the key limit is the number of billable support tickets.",
+      "evidence_links": [
+        {
+          "url": "https://apps.shopify.com/helpdesk",
+          "label": "Gorgias Shopify listing",
+          "availability": {
+            "url": "https://apps.shopify.com/helpdesk",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://apps.shopify.com/helpdesk",
+            "checked_at": "2026-12-31T06:25:36.913Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/pricing",
+          "label": "Re:amaze price page",
+          "availability": {
+            "url": "https://www.reamaze.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/pricing",
+            "checked_at": "2026-12-31T06:25:36.713Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/",
+          "label": "Gorgias",
+          "availability": {
+            "url": "https://www.gorgias.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/",
+            "checked_at": "2026-12-31T06:25:36.741Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/blog/gorgias-plan",
+          "label": "plan guide",
+          "availability": {
+            "url": "https://www.gorgias.com/blog/gorgias-plan",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/blog/gorgias-plan",
+            "checked_at": "2026-12-31T06:25:36.740Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/",
+          "label": "Reamaze",
+          "availability": {
+            "url": "https://www.reamaze.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/",
+            "checked_at": "2026-12-31T06:25:36.751Z"
+          }
+        },
+        {
+          "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+          "label": "volume-based structure",
+          "availability": {
+            "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "checked_at": "2026-12-31T06:25:37.040Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The appeal for a Shopify merchant is the ability to organize the support workflow around orders rather than copying information repeatedly between the inbox and store admin.",
+      "evidence_links": [
+        {
+          "url": "https://apps.shopify.com/helpdesk",
+          "label": "Gorgias Shopify listing",
+          "availability": {
+            "url": "https://apps.shopify.com/helpdesk",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://apps.shopify.com/helpdesk",
+            "checked_at": "2026-12-31T06:25:36.913Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/pricing",
+          "label": "Re:amaze price page",
+          "availability": {
+            "url": "https://www.reamaze.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/pricing",
+            "checked_at": "2026-12-31T06:25:36.713Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/",
+          "label": "Gorgias",
+          "availability": {
+            "url": "https://www.gorgias.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/",
+            "checked_at": "2026-12-31T06:25:36.741Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/blog/gorgias-plan",
+          "label": "plan guide",
+          "availability": {
+            "url": "https://www.gorgias.com/blog/gorgias-plan",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/blog/gorgias-plan",
+            "checked_at": "2026-12-31T06:25:36.740Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/",
+          "label": "Reamaze",
+          "availability": {
+            "url": "https://www.reamaze.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/",
+            "checked_at": "2026-12-31T06:25:36.751Z"
+          }
+        },
+        {
+          "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+          "label": "volume-based structure",
+          "availability": {
+            "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "checked_at": "2026-12-31T06:25:37.040Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Do not forecast costs merely by counting email messages.",
+      "evidence_links": [
+        {
+          "url": "https://apps.shopify.com/helpdesk",
+          "label": "Gorgias Shopify listing",
+          "availability": {
+            "url": "https://apps.shopify.com/helpdesk",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://apps.shopify.com/helpdesk",
+            "checked_at": "2026-12-31T06:25:36.913Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/pricing",
+          "label": "Re:amaze price page",
+          "availability": {
+            "url": "https://www.reamaze.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/pricing",
+            "checked_at": "2026-12-31T06:25:36.713Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/",
+          "label": "Gorgias",
+          "availability": {
+            "url": "https://www.gorgias.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/",
+            "checked_at": "2026-12-31T06:25:36.741Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/blog/gorgias-plan",
+          "label": "plan guide",
+          "availability": {
+            "url": "https://www.gorgias.com/blog/gorgias-plan",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/blog/gorgias-plan",
+            "checked_at": "2026-12-31T06:25:36.740Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/",
+          "label": "Reamaze",
+          "availability": {
+            "url": "https://www.reamaze.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/",
+            "checked_at": "2026-12-31T06:25:36.751Z"
+          }
+        },
+        {
+          "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+          "label": "volume-based structure",
+          "availability": {
+            "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "checked_at": "2026-12-31T06:25:37.040Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Re:amaze: attractive when a small team handles lots of messages Source · Reamaze On its per-user plans, Re:amaze includes shared inboxes, chat, social messaging, knowledge-base functions and workflow automation without making the core subscription depend on conversation volume.",
+      "evidence_links": [
+        {
+          "url": "https://apps.shopify.com/helpdesk",
+          "label": "Gorgias Shopify listing",
+          "availability": {
+            "url": "https://apps.shopify.com/helpdesk",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://apps.shopify.com/helpdesk",
+            "checked_at": "2026-12-31T06:25:36.913Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/pricing",
+          "label": "Re:amaze price page",
+          "availability": {
+            "url": "https://www.reamaze.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/pricing",
+            "checked_at": "2026-12-31T06:25:36.713Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/",
+          "label": "Gorgias",
+          "availability": {
+            "url": "https://www.gorgias.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/",
+            "checked_at": "2026-12-31T06:25:36.741Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/blog/gorgias-plan",
+          "label": "plan guide",
+          "availability": {
+            "url": "https://www.gorgias.com/blog/gorgias-plan",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/blog/gorgias-plan",
+            "checked_at": "2026-12-31T06:25:36.740Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/",
+          "label": "Reamaze",
+          "availability": {
+            "url": "https://www.reamaze.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/",
+            "checked_at": "2026-12-31T06:25:36.751Z"
+          }
+        },
+        {
+          "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+          "label": "volume-based structure",
+          "availability": {
+            "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "checked_at": "2026-12-31T06:25:37.040Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The provider also offers a separate volume-based structure .",
+      "evidence_links": [
+        {
+          "url": "https://apps.shopify.com/helpdesk",
+          "label": "Gorgias Shopify listing",
+          "availability": {
+            "url": "https://apps.shopify.com/helpdesk",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://apps.shopify.com/helpdesk",
+            "checked_at": "2026-12-31T06:25:36.913Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/pricing",
+          "label": "Re:amaze price page",
+          "availability": {
+            "url": "https://www.reamaze.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/pricing",
+            "checked_at": "2026-12-31T06:25:36.713Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/",
+          "label": "Gorgias",
+          "availability": {
+            "url": "https://www.gorgias.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/",
+            "checked_at": "2026-12-31T06:25:36.741Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/blog/gorgias-plan",
+          "label": "plan guide",
+          "availability": {
+            "url": "https://www.gorgias.com/blog/gorgias-plan",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/blog/gorgias-plan",
+            "checked_at": "2026-12-31T06:25:36.740Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/",
+          "label": "Reamaze",
+          "availability": {
+            "url": "https://www.reamaze.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/",
+            "checked_at": "2026-12-31T06:25:36.751Z"
+          }
+        },
+        {
+          "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+          "label": "volume-based structure",
+          "availability": {
+            "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "checked_at": "2026-12-31T06:25:37.040Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare both pricing models against your staffing plan and the actual features you require.",
+      "evidence_links": [
+        {
+          "url": "https://apps.shopify.com/helpdesk",
+          "label": "Gorgias Shopify listing",
+          "availability": {
+            "url": "https://apps.shopify.com/helpdesk",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://apps.shopify.com/helpdesk",
+            "checked_at": "2026-12-31T06:25:36.913Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/pricing",
+          "label": "Re:amaze price page",
+          "availability": {
+            "url": "https://www.reamaze.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/pricing",
+            "checked_at": "2026-12-31T06:25:36.713Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/",
+          "label": "Gorgias",
+          "availability": {
+            "url": "https://www.gorgias.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/",
+            "checked_at": "2026-12-31T06:25:36.741Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/blog/gorgias-plan",
+          "label": "plan guide",
+          "availability": {
+            "url": "https://www.gorgias.com/blog/gorgias-plan",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/blog/gorgias-plan",
+            "checked_at": "2026-12-31T06:25:36.740Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/",
+          "label": "Reamaze",
+          "availability": {
+            "url": "https://www.reamaze.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/",
+            "checked_at": "2026-12-31T06:25:36.751Z"
+          }
+        },
+        {
+          "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+          "label": "volume-based structure",
+          "availability": {
+            "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "checked_at": "2026-12-31T06:25:37.040Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A sample bill for 8,000 monthly orders Assume 6% of orders generate one billable support ticket, plus 120 pre-purchase tickets, for a total of 600 tickets per month.",
+      "evidence_links": [
+        {
+          "url": "https://apps.shopify.com/helpdesk",
+          "label": "Gorgias Shopify listing",
+          "availability": {
+            "url": "https://apps.shopify.com/helpdesk",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://apps.shopify.com/helpdesk",
+            "checked_at": "2026-12-31T06:25:36.913Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/pricing",
+          "label": "Re:amaze price page",
+          "availability": {
+            "url": "https://www.reamaze.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/pricing",
+            "checked_at": "2026-12-31T06:25:36.713Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/",
+          "label": "Gorgias",
+          "availability": {
+            "url": "https://www.gorgias.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/",
+            "checked_at": "2026-12-31T06:25:36.741Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/blog/gorgias-plan",
+          "label": "plan guide",
+          "availability": {
+            "url": "https://www.gorgias.com/blog/gorgias-plan",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/blog/gorgias-plan",
+            "checked_at": "2026-12-31T06:25:36.740Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/",
+          "label": "Reamaze",
+          "availability": {
+            "url": "https://www.reamaze.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/",
+            "checked_at": "2026-12-31T06:25:36.751Z"
+          }
+        },
+        {
+          "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+          "label": "volume-based structure",
+          "availability": {
+            "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "checked_at": "2026-12-31T06:25:37.040Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If the Gorgias Basic plan bills an extra $40 for each additional 100 tickets, a 600-ticket month would be $180 for the helpdesk, excluding other charges.",
+      "evidence_links": [
+        {
+          "url": "https://apps.shopify.com/helpdesk",
+          "label": "Gorgias Shopify listing",
+          "availability": {
+            "url": "https://apps.shopify.com/helpdesk",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://apps.shopify.com/helpdesk",
+            "checked_at": "2026-12-31T06:25:36.913Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/pricing",
+          "label": "Re:amaze price page",
+          "availability": {
+            "url": "https://www.reamaze.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/pricing",
+            "checked_at": "2026-12-31T06:25:36.713Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/",
+          "label": "Gorgias",
+          "availability": {
+            "url": "https://www.gorgias.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/",
+            "checked_at": "2026-12-31T06:25:36.741Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/blog/gorgias-plan",
+          "label": "plan guide",
+          "availability": {
+            "url": "https://www.gorgias.com/blog/gorgias-plan",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/blog/gorgias-plan",
+            "checked_at": "2026-12-31T06:25:36.740Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/",
+          "label": "Reamaze",
+          "availability": {
+            "url": "https://www.reamaze.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/",
+            "checked_at": "2026-12-31T06:25:36.751Z"
+          }
+        },
+        {
+          "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+          "label": "volume-based structure",
+          "availability": {
+            "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "checked_at": "2026-12-31T06:25:37.040Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Three Re:amaze Basic agents would cost $87/month on monthly billing.",
+      "evidence_links": [
+        {
+          "url": "https://apps.shopify.com/helpdesk",
+          "label": "Gorgias Shopify listing",
+          "availability": {
+            "url": "https://apps.shopify.com/helpdesk",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://apps.shopify.com/helpdesk",
+            "checked_at": "2026-12-31T06:25:36.913Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/pricing",
+          "label": "Re:amaze price page",
+          "availability": {
+            "url": "https://www.reamaze.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/pricing",
+            "checked_at": "2026-12-31T06:25:36.713Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/",
+          "label": "Gorgias",
+          "availability": {
+            "url": "https://www.gorgias.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/",
+            "checked_at": "2026-12-31T06:25:36.741Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/blog/gorgias-plan",
+          "label": "plan guide",
+          "availability": {
+            "url": "https://www.gorgias.com/blog/gorgias-plan",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/blog/gorgias-plan",
+            "checked_at": "2026-12-31T06:25:36.740Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/",
+          "label": "Reamaze",
+          "availability": {
+            "url": "https://www.reamaze.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/",
+            "checked_at": "2026-12-31T06:25:36.751Z"
+          }
+        },
+        {
+          "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+          "label": "volume-based structure",
+          "availability": {
+            "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "checked_at": "2026-12-31T06:25:37.040Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The difference is $93 in this hypothetical scenario, before feature differences and labor savings.",
+      "evidence_links": [
+        {
+          "url": "https://apps.shopify.com/helpdesk",
+          "label": "Gorgias Shopify listing",
+          "availability": {
+            "url": "https://apps.shopify.com/helpdesk",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://apps.shopify.com/helpdesk",
+            "checked_at": "2026-12-31T06:25:36.913Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/pricing",
+          "label": "Re:amaze price page",
+          "availability": {
+            "url": "https://www.reamaze.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/pricing",
+            "checked_at": "2026-12-31T06:25:36.713Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/",
+          "label": "Gorgias",
+          "availability": {
+            "url": "https://www.gorgias.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/",
+            "checked_at": "2026-12-31T06:25:36.741Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/blog/gorgias-plan",
+          "label": "plan guide",
+          "availability": {
+            "url": "https://www.gorgias.com/blog/gorgias-plan",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/blog/gorgias-plan",
+            "checked_at": "2026-12-31T06:25:36.740Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/",
+          "label": "Reamaze",
+          "availability": {
+            "url": "https://www.reamaze.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/",
+            "checked_at": "2026-12-31T06:25:36.751Z"
+          }
+        },
+        {
+          "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+          "label": "volume-based structure",
+          "availability": {
+            "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "checked_at": "2026-12-31T06:25:37.040Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "When a fourth seasonal agent joins for the holidays, the Re:amaze seat-based amount increases; the Gorgias ticket-based cost responds to ticket volume.",
+      "evidence_links": [
+        {
+          "url": "https://apps.shopify.com/helpdesk",
+          "label": "Gorgias Shopify listing",
+          "availability": {
+            "url": "https://apps.shopify.com/helpdesk",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://apps.shopify.com/helpdesk",
+            "checked_at": "2026-12-31T06:25:36.913Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/pricing",
+          "label": "Re:amaze price page",
+          "availability": {
+            "url": "https://www.reamaze.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/pricing",
+            "checked_at": "2026-12-31T06:25:36.713Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/",
+          "label": "Gorgias",
+          "availability": {
+            "url": "https://www.gorgias.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/",
+            "checked_at": "2026-12-31T06:25:36.741Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/blog/gorgias-plan",
+          "label": "plan guide",
+          "availability": {
+            "url": "https://www.gorgias.com/blog/gorgias-plan",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/blog/gorgias-plan",
+            "checked_at": "2026-12-31T06:25:36.740Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/",
+          "label": "Reamaze",
+          "availability": {
+            "url": "https://www.reamaze.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/",
+            "checked_at": "2026-12-31T06:25:36.751Z"
+          }
+        },
+        {
+          "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+          "label": "volume-based structure",
+          "availability": {
+            "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "checked_at": "2026-12-31T06:25:37.040Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If the seasonal campaign also doubles support requests, recalculate both.",
+      "evidence_links": [
+        {
+          "url": "https://apps.shopify.com/helpdesk",
+          "label": "Gorgias Shopify listing",
+          "availability": {
+            "url": "https://apps.shopify.com/helpdesk",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://apps.shopify.com/helpdesk",
+            "checked_at": "2026-12-31T06:25:36.913Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/pricing",
+          "label": "Re:amaze price page",
+          "availability": {
+            "url": "https://www.reamaze.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/pricing",
+            "checked_at": "2026-12-31T06:25:36.713Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/",
+          "label": "Gorgias",
+          "availability": {
+            "url": "https://www.gorgias.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/",
+            "checked_at": "2026-12-31T06:25:36.741Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/blog/gorgias-plan",
+          "label": "plan guide",
+          "availability": {
+            "url": "https://www.gorgias.com/blog/gorgias-plan",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/blog/gorgias-plan",
+            "checked_at": "2026-12-31T06:25:36.740Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/",
+          "label": "Reamaze",
+          "availability": {
+            "url": "https://www.reamaze.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/",
+            "checked_at": "2026-12-31T06:25:36.751Z"
+          }
+        },
+        {
+          "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+          "label": "volume-based structure",
+          "availability": {
+            "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "checked_at": "2026-12-31T06:25:37.040Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A dollar saved on helpdesk fees is not worth much if an agent spends several extra hours each month manually looking up orders.",
+      "evidence_links": [
+        {
+          "url": "https://apps.shopify.com/helpdesk",
+          "label": "Gorgias Shopify listing",
+          "availability": {
+            "url": "https://apps.shopify.com/helpdesk",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://apps.shopify.com/helpdesk",
+            "checked_at": "2026-12-31T06:25:36.913Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/pricing",
+          "label": "Re:amaze price page",
+          "availability": {
+            "url": "https://www.reamaze.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/pricing",
+            "checked_at": "2026-12-31T06:25:36.713Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/",
+          "label": "Gorgias",
+          "availability": {
+            "url": "https://www.gorgias.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/",
+            "checked_at": "2026-12-31T06:25:36.741Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/blog/gorgias-plan",
+          "label": "plan guide",
+          "availability": {
+            "url": "https://www.gorgias.com/blog/gorgias-plan",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/blog/gorgias-plan",
+            "checked_at": "2026-12-31T06:25:36.740Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/",
+          "label": "Reamaze",
+          "availability": {
+            "url": "https://www.reamaze.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/",
+            "checked_at": "2026-12-31T06:25:36.751Z"
+          }
+        },
+        {
+          "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+          "label": "volume-based structure",
+          "availability": {
+            "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "checked_at": "2026-12-31T06:25:37.040Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Segment ordinary support from expensive exceptions Support costs are rarely distributed evenly across all tickets.",
+      "evidence_links": [
+        {
+          "url": "https://apps.shopify.com/helpdesk",
+          "label": "Gorgias Shopify listing",
+          "availability": {
+            "url": "https://apps.shopify.com/helpdesk",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://apps.shopify.com/helpdesk",
+            "checked_at": "2026-12-31T06:25:36.913Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/pricing",
+          "label": "Re:amaze price page",
+          "availability": {
+            "url": "https://www.reamaze.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/pricing",
+            "checked_at": "2026-12-31T06:25:36.713Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/",
+          "label": "Gorgias",
+          "availability": {
+            "url": "https://www.gorgias.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/",
+            "checked_at": "2026-12-31T06:25:36.741Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/blog/gorgias-plan",
+          "label": "plan guide",
+          "availability": {
+            "url": "https://www.gorgias.com/blog/gorgias-plan",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/blog/gorgias-plan",
+            "checked_at": "2026-12-31T06:25:36.740Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/",
+          "label": "Reamaze",
+          "availability": {
+            "url": "https://www.reamaze.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/",
+            "checked_at": "2026-12-31T06:25:36.751Z"
+          }
+        },
+        {
+          "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+          "label": "volume-based structure",
+          "availability": {
+            "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "checked_at": "2026-12-31T06:25:37.040Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Start with a month of conversations, classify them by reason, then estimate how much human time each group requires.",
+      "evidence_links": [
+        {
+          "url": "https://apps.shopify.com/helpdesk",
+          "label": "Gorgias Shopify listing",
+          "availability": {
+            "url": "https://apps.shopify.com/helpdesk",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://apps.shopify.com/helpdesk",
+            "checked_at": "2026-12-31T06:25:36.913Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/pricing",
+          "label": "Re:amaze price page",
+          "availability": {
+            "url": "https://www.reamaze.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/pricing",
+            "checked_at": "2026-12-31T06:25:36.713Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/",
+          "label": "Gorgias",
+          "availability": {
+            "url": "https://www.gorgias.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/",
+            "checked_at": "2026-12-31T06:25:36.741Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/blog/gorgias-plan",
+          "label": "plan guide",
+          "availability": {
+            "url": "https://www.gorgias.com/blog/gorgias-plan",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/blog/gorgias-plan",
+            "checked_at": "2026-12-31T06:25:36.740Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/",
+          "label": "Reamaze",
+          "availability": {
+            "url": "https://www.reamaze.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/",
+            "checked_at": "2026-12-31T06:25:36.751Z"
+          }
+        },
+        {
+          "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+          "label": "volume-based structure",
+          "availability": {
+            "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "checked_at": "2026-12-31T06:25:37.040Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For an illustrative month with 800 conversations, assume 500 simple requests take two minutes each and 300 complicated ones take ten.",
+      "evidence_links": [
+        {
+          "url": "https://apps.shopify.com/helpdesk",
+          "label": "Gorgias Shopify listing",
+          "availability": {
+            "url": "https://apps.shopify.com/helpdesk",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://apps.shopify.com/helpdesk",
+            "checked_at": "2026-12-31T06:25:36.913Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/pricing",
+          "label": "Re:amaze price page",
+          "availability": {
+            "url": "https://www.reamaze.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/pricing",
+            "checked_at": "2026-12-31T06:25:36.713Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/",
+          "label": "Gorgias",
+          "availability": {
+            "url": "https://www.gorgias.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/",
+            "checked_at": "2026-12-31T06:25:36.741Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/blog/gorgias-plan",
+          "label": "plan guide",
+          "availability": {
+            "url": "https://www.gorgias.com/blog/gorgias-plan",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/blog/gorgias-plan",
+            "checked_at": "2026-12-31T06:25:36.740Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/",
+          "label": "Reamaze",
+          "availability": {
+            "url": "https://www.reamaze.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/",
+            "checked_at": "2026-12-31T06:25:36.751Z"
+          }
+        },
+        {
+          "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+          "label": "volume-based structure",
+          "availability": {
+            "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "checked_at": "2026-12-31T06:25:37.040Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "That's 4,000 minutes or approximately 66.7 agent hours, excluding escalations.",
+      "evidence_links": [
+        {
+          "url": "https://apps.shopify.com/helpdesk",
+          "label": "Gorgias Shopify listing",
+          "availability": {
+            "url": "https://apps.shopify.com/helpdesk",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://apps.shopify.com/helpdesk",
+            "checked_at": "2026-12-31T06:25:36.913Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/pricing",
+          "label": "Re:amaze price page",
+          "availability": {
+            "url": "https://www.reamaze.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/pricing",
+            "checked_at": "2026-12-31T06:25:36.713Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/",
+          "label": "Gorgias",
+          "availability": {
+            "url": "https://www.gorgias.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/",
+            "checked_at": "2026-12-31T06:25:36.741Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/blog/gorgias-plan",
+          "label": "plan guide",
+          "availability": {
+            "url": "https://www.gorgias.com/blog/gorgias-plan",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/blog/gorgias-plan",
+            "checked_at": "2026-12-31T06:25:36.740Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/",
+          "label": "Reamaze",
+          "availability": {
+            "url": "https://www.reamaze.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/",
+            "checked_at": "2026-12-31T06:25:36.751Z"
+          }
+        },
+        {
+          "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+          "label": "volume-based structure",
+          "availability": {
+            "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "checked_at": "2026-12-31T06:25:37.040Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The theoretical saving is 500 minutes, or 8.3 hours.",
+      "evidence_links": [
+        {
+          "url": "https://apps.shopify.com/helpdesk",
+          "label": "Gorgias Shopify listing",
+          "availability": {
+            "url": "https://apps.shopify.com/helpdesk",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://apps.shopify.com/helpdesk",
+            "checked_at": "2026-12-31T06:25:36.913Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/pricing",
+          "label": "Re:amaze price page",
+          "availability": {
+            "url": "https://www.reamaze.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/pricing",
+            "checked_at": "2026-12-31T06:25:36.713Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/",
+          "label": "Gorgias",
+          "availability": {
+            "url": "https://www.gorgias.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/",
+            "checked_at": "2026-12-31T06:25:36.741Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/blog/gorgias-plan",
+          "label": "plan guide",
+          "availability": {
+            "url": "https://www.gorgias.com/blog/gorgias-plan",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/blog/gorgias-plan",
+            "checked_at": "2026-12-31T06:25:36.740Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/",
+          "label": "Reamaze",
+          "availability": {
+            "url": "https://www.reamaze.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/",
+            "checked_at": "2026-12-31T06:25:36.751Z"
+          }
+        },
+        {
+          "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+          "label": "volume-based structure",
+          "availability": {
+            "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "checked_at": "2026-12-31T06:25:37.040Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "At $24 per hour the time value is $200 monthly.",
+      "evidence_links": [
+        {
+          "url": "https://apps.shopify.com/helpdesk",
+          "label": "Gorgias Shopify listing",
+          "availability": {
+            "url": "https://apps.shopify.com/helpdesk",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://apps.shopify.com/helpdesk",
+            "checked_at": "2026-12-31T06:25:36.913Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/pricing",
+          "label": "Re:amaze price page",
+          "availability": {
+            "url": "https://www.reamaze.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/pricing",
+            "checked_at": "2026-12-31T06:25:36.713Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/",
+          "label": "Gorgias",
+          "availability": {
+            "url": "https://www.gorgias.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/",
+            "checked_at": "2026-12-31T06:25:36.741Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/blog/gorgias-plan",
+          "label": "plan guide",
+          "availability": {
+            "url": "https://www.gorgias.com/blog/gorgias-plan",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/blog/gorgias-plan",
+            "checked_at": "2026-12-31T06:25:36.740Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/",
+          "label": "Reamaze",
+          "availability": {
+            "url": "https://www.reamaze.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/",
+            "checked_at": "2026-12-31T06:25:36.751Z"
+          }
+        },
+        {
+          "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+          "label": "volume-based structure",
+          "availability": {
+            "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "checked_at": "2026-12-31T06:25:37.040Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare that estimate against the complete pricing difference.",
+      "evidence_links": [
+        {
+          "url": "https://apps.shopify.com/helpdesk",
+          "label": "Gorgias Shopify listing",
+          "availability": {
+            "url": "https://apps.shopify.com/helpdesk",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://apps.shopify.com/helpdesk",
+            "checked_at": "2026-12-31T06:25:36.913Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/pricing",
+          "label": "Re:amaze price page",
+          "availability": {
+            "url": "https://www.reamaze.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/pricing",
+            "checked_at": "2026-12-31T06:25:36.713Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/",
+          "label": "Gorgias",
+          "availability": {
+            "url": "https://www.gorgias.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/",
+            "checked_at": "2026-12-31T06:25:36.741Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/blog/gorgias-plan",
+          "label": "plan guide",
+          "availability": {
+            "url": "https://www.gorgias.com/blog/gorgias-plan",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/blog/gorgias-plan",
+            "checked_at": "2026-12-31T06:25:36.740Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/",
+          "label": "Reamaze",
+          "availability": {
+            "url": "https://www.reamaze.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/",
+            "checked_at": "2026-12-31T06:25:36.751Z"
+          }
+        },
+        {
+          "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+          "label": "volume-based structure",
+          "availability": {
+            "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "checked_at": "2026-12-31T06:25:37.040Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Choose Re:amaze when simple seat-based economics and a shared cross-channel inbox suit the support team.",
+      "evidence_links": [
+        {
+          "url": "https://apps.shopify.com/helpdesk",
+          "label": "Gorgias Shopify listing",
+          "availability": {
+            "url": "https://apps.shopify.com/helpdesk",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://apps.shopify.com/helpdesk",
+            "checked_at": "2026-12-31T06:25:36.913Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/pricing",
+          "label": "Re:amaze price page",
+          "availability": {
+            "url": "https://www.reamaze.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/pricing",
+            "checked_at": "2026-12-31T06:25:36.713Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/",
+          "label": "Gorgias",
+          "availability": {
+            "url": "https://www.gorgias.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/",
+            "checked_at": "2026-12-31T06:25:36.741Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/blog/gorgias-plan",
+          "label": "plan guide",
+          "availability": {
+            "url": "https://www.gorgias.com/blog/gorgias-plan",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/blog/gorgias-plan",
+            "checked_at": "2026-12-31T06:25:36.740Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/",
+          "label": "Reamaze",
+          "availability": {
+            "url": "https://www.reamaze.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/",
+            "checked_at": "2026-12-31T06:25:36.751Z"
+          }
+        },
+        {
+          "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+          "label": "volume-based structure",
+          "availability": {
+            "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "checked_at": "2026-12-31T06:25:37.040Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Review a month of actual support before accepting an annual commitment.",
+      "evidence_links": [
+        {
+          "url": "https://apps.shopify.com/helpdesk",
+          "label": "Gorgias Shopify listing",
+          "availability": {
+            "url": "https://apps.shopify.com/helpdesk",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://apps.shopify.com/helpdesk",
+            "checked_at": "2026-12-31T06:25:36.913Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/pricing",
+          "label": "Re:amaze price page",
+          "availability": {
+            "url": "https://www.reamaze.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/pricing",
+            "checked_at": "2026-12-31T06:25:36.713Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/",
+          "label": "Gorgias",
+          "availability": {
+            "url": "https://www.gorgias.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/",
+            "checked_at": "2026-12-31T06:25:36.741Z"
+          }
+        },
+        {
+          "url": "https://www.gorgias.com/blog/gorgias-plan",
+          "label": "plan guide",
+          "availability": {
+            "url": "https://www.gorgias.com/blog/gorgias-plan",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.gorgias.com/blog/gorgias-plan",
+            "checked_at": "2026-12-31T06:25:36.740Z"
+          }
+        },
+        {
+          "url": "https://www.reamaze.com/",
+          "label": "Reamaze",
+          "availability": {
+            "url": "https://www.reamaze.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.reamaze.com/",
+            "checked_at": "2026-12-31T06:25:36.751Z"
+          }
+        },
+        {
+          "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+          "label": "volume-based structure",
+          "availability": {
+            "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+            "checked_at": "2026-12-31T06:25:37.040Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://apps.shopify.com/helpdesk",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://apps.shopify.com/helpdesk",
+      "checked_at": "2026-12-31T06:25:36.913Z"
+    },
+    {
+      "url": "https://www.reamaze.com/pricing",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.reamaze.com/pricing",
+      "checked_at": "2026-12-31T06:25:36.713Z"
+    },
+    {
+      "url": "https://www.gorgias.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.gorgias.com/",
+      "checked_at": "2026-12-31T06:25:36.741Z"
+    },
+    {
+      "url": "https://www.gorgias.com/blog/gorgias-plan",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.gorgias.com/blog/gorgias-plan",
+      "checked_at": "2026-12-31T06:25:36.740Z"
+    },
+    {
+      "url": "https://www.reamaze.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.reamaze.com/",
+      "checked_at": "2026-12-31T06:25:36.751Z"
+    },
+    {
+      "url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://support.reamaze.com/kb/plan-settings/managing-your-subscription-and-payment-method?_brand=reamaze",
+      "checked_at": "2026-12-31T06:25:37.040Z"
+    }
+  ]
+}

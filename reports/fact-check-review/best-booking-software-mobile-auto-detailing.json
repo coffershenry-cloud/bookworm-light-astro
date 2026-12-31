@@ -1,0 +1,2314 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best Scheduling & Booking Software for Mobile Auto Detailing Businesses",
+    "slug": "best-booking-software-mobile-auto-detailing",
+    "source_file": "src/content/posts/best-booking-software-mobile-auto-detailing.md"
+  },
+  "generated_at": "2026-12-31T06:24:17.532Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 27,
+    "claims_with_source_links": 27,
+    "claims_needing_sources": 0,
+    "source_links_tested": 7,
+    "accessible_source_links": 7,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "Compare the booking models Software Entry pricing Best fit Square Appointments Free $0; Plus $49 and Premium $149 monthly per location on listed US plans Online booking, reminders and integrated collection Jobber Core from $29/month equivalent billed annually for one user Mobile service quoting, scheduling and invoicing Urable Choose plan using current quote and location-specific pricing Detailing-oriented workflows and service packages Confirm the current Square Appointments plans , Jobber pricing and Urable plan comparison .",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/appointments/pricing",
+          "label": "Square Appointments plans",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments/pricing",
+            "checked_at": "2026-12-31T06:24:17.231Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber pricing",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.532Z"
+          }
+        },
+        {
+          "url": "https://urable.com/pricing/",
+          "label": "Urable plan comparison",
+          "availability": {
+            "url": "https://urable.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.338Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en/appointments",
+          "label": "Square Appointments",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments",
+            "checked_at": "2026-12-31T06:24:17.353Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:17.443Z"
+          }
+        },
+        {
+          "url": "https://urable.com/",
+          "label": "Urable",
+          "availability": {
+            "url": "https://urable.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/",
+            "checked_at": "2026-12-31T06:24:17.439Z"
+          }
+        },
+        {
+          "url": "https://urable.com/3d-visualizer/",
+          "label": "vehicle visualization product",
+          "availability": {
+            "url": "https://urable.com/3d-visualizer/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/3d-visualizer/",
+            "checked_at": "2026-12-31T06:24:17.432Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Software prices exclude applicable payment costs and optional services.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/appointments/pricing",
+          "label": "Square Appointments plans",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments/pricing",
+            "checked_at": "2026-12-31T06:24:17.231Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber pricing",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.532Z"
+          }
+        },
+        {
+          "url": "https://urable.com/pricing/",
+          "label": "Urable plan comparison",
+          "availability": {
+            "url": "https://urable.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.338Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en/appointments",
+          "label": "Square Appointments",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments",
+            "checked_at": "2026-12-31T06:24:17.353Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:17.443Z"
+          }
+        },
+        {
+          "url": "https://urable.com/",
+          "label": "Urable",
+          "availability": {
+            "url": "https://urable.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/",
+            "checked_at": "2026-12-31T06:24:17.439Z"
+          }
+        },
+        {
+          "url": "https://urable.com/3d-visualizer/",
+          "label": "vehicle visualization product",
+          "availability": {
+            "url": "https://urable.com/3d-visualizer/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/3d-visualizer/",
+            "checked_at": "2026-12-31T06:24:17.432Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Urable offers an optional specialist visualizer for vehicle protection packages, but small operators should assess whether they actually need those features.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/appointments/pricing",
+          "label": "Square Appointments plans",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments/pricing",
+            "checked_at": "2026-12-31T06:24:17.231Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber pricing",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.532Z"
+          }
+        },
+        {
+          "url": "https://urable.com/pricing/",
+          "label": "Urable plan comparison",
+          "availability": {
+            "url": "https://urable.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.338Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en/appointments",
+          "label": "Square Appointments",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments",
+            "checked_at": "2026-12-31T06:24:17.353Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:17.443Z"
+          }
+        },
+        {
+          "url": "https://urable.com/",
+          "label": "Urable",
+          "availability": {
+            "url": "https://urable.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/",
+            "checked_at": "2026-12-31T06:24:17.439Z"
+          }
+        },
+        {
+          "url": "https://urable.com/3d-visualizer/",
+          "label": "vehicle visualization product",
+          "availability": {
+            "url": "https://urable.com/3d-visualizer/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/3d-visualizer/",
+            "checked_at": "2026-12-31T06:24:17.432Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If you charge a deposit, verify the actual transaction fees and whether partial refunds are handled clearly.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/appointments/pricing",
+          "label": "Square Appointments plans",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments/pricing",
+            "checked_at": "2026-12-31T06:24:17.231Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber pricing",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.532Z"
+          }
+        },
+        {
+          "url": "https://urable.com/pricing/",
+          "label": "Urable plan comparison",
+          "availability": {
+            "url": "https://urable.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.338Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en/appointments",
+          "label": "Square Appointments",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments",
+            "checked_at": "2026-12-31T06:24:17.353Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:17.443Z"
+          }
+        },
+        {
+          "url": "https://urable.com/",
+          "label": "Urable",
+          "availability": {
+            "url": "https://urable.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/",
+            "checked_at": "2026-12-31T06:24:17.439Z"
+          }
+        },
+        {
+          "url": "https://urable.com/3d-visualizer/",
+          "label": "vehicle visualization product",
+          "availability": {
+            "url": "https://urable.com/3d-visualizer/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/3d-visualizer/",
+            "checked_at": "2026-12-31T06:24:17.432Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If you offer a compact-car interior detail that lasts 90 minutes, allocate additional time for arrival, setup, inspection and packing.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/appointments/pricing",
+          "label": "Square Appointments plans",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments/pricing",
+            "checked_at": "2026-12-31T06:24:17.231Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber pricing",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.532Z"
+          }
+        },
+        {
+          "url": "https://urable.com/pricing/",
+          "label": "Urable plan comparison",
+          "availability": {
+            "url": "https://urable.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.338Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en/appointments",
+          "label": "Square Appointments",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments",
+            "checked_at": "2026-12-31T06:24:17.353Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:17.443Z"
+          }
+        },
+        {
+          "url": "https://urable.com/",
+          "label": "Urable",
+          "availability": {
+            "url": "https://urable.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/",
+            "checked_at": "2026-12-31T06:24:17.439Z"
+          }
+        },
+        {
+          "url": "https://urable.com/3d-visualizer/",
+          "label": "vehicle visualization product",
+          "availability": {
+            "url": "https://urable.com/3d-visualizer/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/3d-visualizer/",
+            "checked_at": "2026-12-31T06:24:17.432Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Jobber: suitable for quotes and route-based field work Source · Jobber A detailer serving fleets, offices or residential customers may not know the final price until the vehicle type, condition and package have been confirmed.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/appointments/pricing",
+          "label": "Square Appointments plans",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments/pricing",
+            "checked_at": "2026-12-31T06:24:17.231Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber pricing",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.532Z"
+          }
+        },
+        {
+          "url": "https://urable.com/pricing/",
+          "label": "Urable plan comparison",
+          "availability": {
+            "url": "https://urable.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.338Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en/appointments",
+          "label": "Square Appointments",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments",
+            "checked_at": "2026-12-31T06:24:17.353Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:17.443Z"
+          }
+        },
+        {
+          "url": "https://urable.com/",
+          "label": "Urable",
+          "availability": {
+            "url": "https://urable.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/",
+            "checked_at": "2026-12-31T06:24:17.439Z"
+          }
+        },
+        {
+          "url": "https://urable.com/3d-visualizer/",
+          "label": "vehicle visualization product",
+          "availability": {
+            "url": "https://urable.com/3d-visualizer/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/3d-visualizer/",
+            "checked_at": "2026-12-31T06:24:17.432Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If the job requires water or electricity, make this requirement explicit before accepting it.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/appointments/pricing",
+          "label": "Square Appointments plans",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments/pricing",
+            "checked_at": "2026-12-31T06:24:17.231Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber pricing",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.532Z"
+          }
+        },
+        {
+          "url": "https://urable.com/pricing/",
+          "label": "Urable plan comparison",
+          "availability": {
+            "url": "https://urable.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.338Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en/appointments",
+          "label": "Square Appointments",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments",
+            "checked_at": "2026-12-31T06:24:17.353Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:17.443Z"
+          }
+        },
+        {
+          "url": "https://urable.com/",
+          "label": "Urable",
+          "availability": {
+            "url": "https://urable.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/",
+            "checked_at": "2026-12-31T06:24:17.439Z"
+          }
+        },
+        {
+          "url": "https://urable.com/3d-visualizer/",
+          "label": "vehicle visualization product",
+          "availability": {
+            "url": "https://urable.com/3d-visualizer/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/3d-visualizer/",
+            "checked_at": "2026-12-31T06:24:17.432Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Urable: for detailing-specific workflows Source · Urable Evaluate Urable if the business offers staged detailing packages, ceramic coating, paint correction or paint-protection services requiring detailed intake and estimates.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/appointments/pricing",
+          "label": "Square Appointments plans",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments/pricing",
+            "checked_at": "2026-12-31T06:24:17.231Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber pricing",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.532Z"
+          }
+        },
+        {
+          "url": "https://urable.com/pricing/",
+          "label": "Urable plan comparison",
+          "availability": {
+            "url": "https://urable.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.338Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en/appointments",
+          "label": "Square Appointments",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments",
+            "checked_at": "2026-12-31T06:24:17.353Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:17.443Z"
+          }
+        },
+        {
+          "url": "https://urable.com/",
+          "label": "Urable",
+          "availability": {
+            "url": "https://urable.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/",
+            "checked_at": "2026-12-31T06:24:17.439Z"
+          }
+        },
+        {
+          "url": "https://urable.com/3d-visualizer/",
+          "label": "vehicle visualization product",
+          "availability": {
+            "url": "https://urable.com/3d-visualizer/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/3d-visualizer/",
+            "checked_at": "2026-12-31T06:24:17.432Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its vehicle visualization product is an optional tool for certain businesses, currently advertised separately at $150 a month.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/appointments/pricing",
+          "label": "Square Appointments plans",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments/pricing",
+            "checked_at": "2026-12-31T06:24:17.231Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber pricing",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.532Z"
+          }
+        },
+        {
+          "url": "https://urable.com/pricing/",
+          "label": "Urable plan comparison",
+          "availability": {
+            "url": "https://urable.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.338Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en/appointments",
+          "label": "Square Appointments",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments",
+            "checked_at": "2026-12-31T06:24:17.353Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:17.443Z"
+          }
+        },
+        {
+          "url": "https://urable.com/",
+          "label": "Urable",
+          "availability": {
+            "url": "https://urable.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/",
+            "checked_at": "2026-12-31T06:24:17.439Z"
+          }
+        },
+        {
+          "url": "https://urable.com/3d-visualizer/",
+          "label": "vehicle visualization product",
+          "availability": {
+            "url": "https://urable.com/3d-visualizer/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/3d-visualizer/",
+            "checked_at": "2026-12-31T06:24:17.432Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Confirm the address rather than expecting customers to describe it on the day.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/appointments/pricing",
+          "label": "Square Appointments plans",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments/pricing",
+            "checked_at": "2026-12-31T06:24:17.231Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber pricing",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.532Z"
+          }
+        },
+        {
+          "url": "https://urable.com/pricing/",
+          "label": "Urable plan comparison",
+          "availability": {
+            "url": "https://urable.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.338Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en/appointments",
+          "label": "Square Appointments",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments",
+            "checked_at": "2026-12-31T06:24:17.353Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:17.443Z"
+          }
+        },
+        {
+          "url": "https://urable.com/",
+          "label": "Urable",
+          "availability": {
+            "url": "https://urable.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/",
+            "checked_at": "2026-12-31T06:24:17.439Z"
+          }
+        },
+        {
+          "url": "https://urable.com/3d-visualizer/",
+          "label": "vehicle visualization product",
+          "availability": {
+            "url": "https://urable.com/3d-visualizer/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/3d-visualizer/",
+            "checked_at": "2026-12-31T06:24:17.432Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Calculate the economics of fewer missed jobs Suppose a solo detailer has two unfilled last-minute cancellation slots per month.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/appointments/pricing",
+          "label": "Square Appointments plans",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments/pricing",
+            "checked_at": "2026-12-31T06:24:17.231Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber pricing",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.532Z"
+          }
+        },
+        {
+          "url": "https://urable.com/pricing/",
+          "label": "Urable plan comparison",
+          "availability": {
+            "url": "https://urable.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.338Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en/appointments",
+          "label": "Square Appointments",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments",
+            "checked_at": "2026-12-31T06:24:17.353Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:17.443Z"
+          }
+        },
+        {
+          "url": "https://urable.com/",
+          "label": "Urable",
+          "availability": {
+            "url": "https://urable.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/",
+            "checked_at": "2026-12-31T06:24:17.439Z"
+          }
+        },
+        {
+          "url": "https://urable.com/3d-visualizer/",
+          "label": "vehicle visualization product",
+          "availability": {
+            "url": "https://urable.com/3d-visualizer/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/3d-visualizer/",
+            "checked_at": "2026-12-31T06:24:17.432Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Each appointment would contribute an illustrative $80 after consumables and travel, so filling even one slot could be worth $80 in contribution.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/appointments/pricing",
+          "label": "Square Appointments plans",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments/pricing",
+            "checked_at": "2026-12-31T06:24:17.231Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber pricing",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.532Z"
+          }
+        },
+        {
+          "url": "https://urable.com/pricing/",
+          "label": "Urable plan comparison",
+          "availability": {
+            "url": "https://urable.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.338Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en/appointments",
+          "label": "Square Appointments",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments",
+            "checked_at": "2026-12-31T06:24:17.353Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:17.443Z"
+          }
+        },
+        {
+          "url": "https://urable.com/",
+          "label": "Urable",
+          "availability": {
+            "url": "https://urable.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/",
+            "checked_at": "2026-12-31T06:24:17.439Z"
+          }
+        },
+        {
+          "url": "https://urable.com/3d-visualizer/",
+          "label": "vehicle visualization product",
+          "availability": {
+            "url": "https://urable.com/3d-visualizer/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/3d-visualizer/",
+            "checked_at": "2026-12-31T06:24:17.432Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A $49 subscription could make financial sense if it demonstrably saves that time, but not if stronger cancellation settings conflict with how clients book.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/appointments/pricing",
+          "label": "Square Appointments plans",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments/pricing",
+            "checked_at": "2026-12-31T06:24:17.231Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber pricing",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.532Z"
+          }
+        },
+        {
+          "url": "https://urable.com/pricing/",
+          "label": "Urable plan comparison",
+          "availability": {
+            "url": "https://urable.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.338Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en/appointments",
+          "label": "Square Appointments",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments",
+            "checked_at": "2026-12-31T06:24:17.353Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:17.443Z"
+          }
+        },
+        {
+          "url": "https://urable.com/",
+          "label": "Urable",
+          "availability": {
+            "url": "https://urable.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/",
+            "checked_at": "2026-12-31T06:24:17.439Z"
+          }
+        },
+        {
+          "url": "https://urable.com/3d-visualizer/",
+          "label": "vehicle visualization product",
+          "availability": {
+            "url": "https://urable.com/3d-visualizer/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/3d-visualizer/",
+            "checked_at": "2026-12-31T06:24:17.432Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare booking conversion, cancellation rate, drive time, average job duration and repeat appointments for one month.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/appointments/pricing",
+          "label": "Square Appointments plans",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments/pricing",
+            "checked_at": "2026-12-31T06:24:17.231Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber pricing",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.532Z"
+          }
+        },
+        {
+          "url": "https://urable.com/pricing/",
+          "label": "Urable plan comparison",
+          "availability": {
+            "url": "https://urable.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.338Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en/appointments",
+          "label": "Square Appointments",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments",
+            "checked_at": "2026-12-31T06:24:17.353Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:17.443Z"
+          }
+        },
+        {
+          "url": "https://urable.com/",
+          "label": "Urable",
+          "availability": {
+            "url": "https://urable.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/",
+            "checked_at": "2026-12-31T06:24:17.439Z"
+          }
+        },
+        {
+          "url": "https://urable.com/3d-visualizer/",
+          "label": "vehicle visualization product",
+          "availability": {
+            "url": "https://urable.com/3d-visualizer/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/3d-visualizer/",
+            "checked_at": "2026-12-31T06:24:17.432Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Calculate the route before exposing the booking slots Suppose one mobile operator runs an eight-hour day, or 480 minutes, with three bookings.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/appointments/pricing",
+          "label": "Square Appointments plans",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments/pricing",
+            "checked_at": "2026-12-31T06:24:17.231Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber pricing",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.532Z"
+          }
+        },
+        {
+          "url": "https://urable.com/pricing/",
+          "label": "Urable plan comparison",
+          "availability": {
+            "url": "https://urable.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.338Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en/appointments",
+          "label": "Square Appointments",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments",
+            "checked_at": "2026-12-31T06:24:17.353Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:17.443Z"
+          }
+        },
+        {
+          "url": "https://urable.com/",
+          "label": "Urable",
+          "availability": {
+            "url": "https://urable.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/",
+            "checked_at": "2026-12-31T06:24:17.439Z"
+          }
+        },
+        {
+          "url": "https://urable.com/3d-visualizer/",
+          "label": "vehicle visualization product",
+          "availability": {
+            "url": "https://urable.com/3d-visualizer/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/3d-visualizer/",
+            "checked_at": "2026-12-31T06:24:17.432Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The scheduled work includes a 90-minute interior package, a 120-minute full detail and a 90-minute exterior package.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/appointments/pricing",
+          "label": "Square Appointments plans",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments/pricing",
+            "checked_at": "2026-12-31T06:24:17.231Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber pricing",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.532Z"
+          }
+        },
+        {
+          "url": "https://urable.com/pricing/",
+          "label": "Urable plan comparison",
+          "availability": {
+            "url": "https://urable.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.338Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en/appointments",
+          "label": "Square Appointments",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments",
+            "checked_at": "2026-12-31T06:24:17.353Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:17.443Z"
+          }
+        },
+        {
+          "url": "https://urable.com/",
+          "label": "Urable",
+          "availability": {
+            "url": "https://urable.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/",
+            "checked_at": "2026-12-31T06:24:17.439Z"
+          }
+        },
+        {
+          "url": "https://urable.com/3d-visualizer/",
+          "label": "vehicle visualization product",
+          "availability": {
+            "url": "https://urable.com/3d-visualizer/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/3d-visualizer/",
+            "checked_at": "2026-12-31T06:24:17.432Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Add three setup and pack-down intervals of 20 minutes each, three travel segments of 35 minutes each, and a 30-minute break.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/appointments/pricing",
+          "label": "Square Appointments plans",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments/pricing",
+            "checked_at": "2026-12-31T06:24:17.231Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber pricing",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.532Z"
+          }
+        },
+        {
+          "url": "https://urable.com/pricing/",
+          "label": "Urable plan comparison",
+          "availability": {
+            "url": "https://urable.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.338Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en/appointments",
+          "label": "Square Appointments",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments",
+            "checked_at": "2026-12-31T06:24:17.353Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:17.443Z"
+          }
+        },
+        {
+          "url": "https://urable.com/",
+          "label": "Urable",
+          "availability": {
+            "url": "https://urable.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/",
+            "checked_at": "2026-12-31T06:24:17.439Z"
+          }
+        },
+        {
+          "url": "https://urable.com/3d-visualizer/",
+          "label": "vehicle visualization product",
+          "availability": {
+            "url": "https://urable.com/3d-visualizer/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/3d-visualizer/",
+            "checked_at": "2026-12-31T06:24:17.432Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The total planned time is now 495 minutes, which exceeds the eight-hour day by 15 minutes before a single job runs over.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/appointments/pricing",
+          "label": "Square Appointments plans",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments/pricing",
+            "checked_at": "2026-12-31T06:24:17.231Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber pricing",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.532Z"
+          }
+        },
+        {
+          "url": "https://urable.com/pricing/",
+          "label": "Urable plan comparison",
+          "availability": {
+            "url": "https://urable.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.338Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en/appointments",
+          "label": "Square Appointments",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments",
+            "checked_at": "2026-12-31T06:24:17.353Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:17.443Z"
+          }
+        },
+        {
+          "url": "https://urable.com/",
+          "label": "Urable",
+          "availability": {
+            "url": "https://urable.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/",
+            "checked_at": "2026-12-31T06:24:17.439Z"
+          }
+        },
+        {
+          "url": "https://urable.com/3d-visualizer/",
+          "label": "vehicle visualization product",
+          "availability": {
+            "url": "https://urable.com/3d-visualizer/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/3d-visualizer/",
+            "checked_at": "2026-12-31T06:24:17.432Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A calendar that offers three appointments solely by service duration hides the shortfall.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/appointments/pricing",
+          "label": "Square Appointments plans",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments/pricing",
+            "checked_at": "2026-12-31T06:24:17.231Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber pricing",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.532Z"
+          }
+        },
+        {
+          "url": "https://urable.com/pricing/",
+          "label": "Urable plan comparison",
+          "availability": {
+            "url": "https://urable.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.338Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en/appointments",
+          "label": "Square Appointments",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments",
+            "checked_at": "2026-12-31T06:24:17.353Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:17.443Z"
+          }
+        },
+        {
+          "url": "https://urable.com/",
+          "label": "Urable",
+          "availability": {
+            "url": "https://urable.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/",
+            "checked_at": "2026-12-31T06:24:17.439Z"
+          }
+        },
+        {
+          "url": "https://urable.com/3d-visualizer/",
+          "label": "vehicle visualization product",
+          "availability": {
+            "url": "https://urable.com/3d-visualizer/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/3d-visualizer/",
+            "checked_at": "2026-12-31T06:24:17.432Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "In contrast, if the same appointments are clustered so that three travel segments take 20 minutes each, the planned day takes 450 minutes.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/appointments/pricing",
+          "label": "Square Appointments plans",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments/pricing",
+            "checked_at": "2026-12-31T06:24:17.231Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber pricing",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.532Z"
+          }
+        },
+        {
+          "url": "https://urable.com/pricing/",
+          "label": "Urable plan comparison",
+          "availability": {
+            "url": "https://urable.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.338Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en/appointments",
+          "label": "Square Appointments",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments",
+            "checked_at": "2026-12-31T06:24:17.353Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:17.443Z"
+          }
+        },
+        {
+          "url": "https://urable.com/",
+          "label": "Urable",
+          "availability": {
+            "url": "https://urable.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/",
+            "checked_at": "2026-12-31T06:24:17.439Z"
+          }
+        },
+        {
+          "url": "https://urable.com/3d-visualizer/",
+          "label": "vehicle visualization product",
+          "availability": {
+            "url": "https://urable.com/3d-visualizer/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/3d-visualizer/",
+            "checked_at": "2026-12-31T06:24:17.432Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "That leaves 30 minutes of contingency for inspection, weather or an access delay.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/appointments/pricing",
+          "label": "Square Appointments plans",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments/pricing",
+            "checked_at": "2026-12-31T06:24:17.231Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber pricing",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.532Z"
+          }
+        },
+        {
+          "url": "https://urable.com/pricing/",
+          "label": "Urable plan comparison",
+          "availability": {
+            "url": "https://urable.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.338Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en/appointments",
+          "label": "Square Appointments",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments",
+            "checked_at": "2026-12-31T06:24:17.353Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:17.443Z"
+          }
+        },
+        {
+          "url": "https://urable.com/",
+          "label": "Urable",
+          "availability": {
+            "url": "https://urable.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/",
+            "checked_at": "2026-12-31T06:24:17.439Z"
+          }
+        },
+        {
+          "url": "https://urable.com/3d-visualizer/",
+          "label": "vehicle visualization product",
+          "availability": {
+            "url": "https://urable.com/3d-visualizer/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/3d-visualizer/",
+            "checked_at": "2026-12-31T06:24:17.432Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Convert service intake into an accurate pricing conversation Consider an advertised interior detail starting at $120.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/appointments/pricing",
+          "label": "Square Appointments plans",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments/pricing",
+            "checked_at": "2026-12-31T06:24:17.231Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber pricing",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.532Z"
+          }
+        },
+        {
+          "url": "https://urable.com/pricing/",
+          "label": "Urable plan comparison",
+          "availability": {
+            "url": "https://urable.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.338Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en/appointments",
+          "label": "Square Appointments",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments",
+            "checked_at": "2026-12-31T06:24:17.353Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:17.443Z"
+          }
+        },
+        {
+          "url": "https://urable.com/",
+          "label": "Urable",
+          "availability": {
+            "url": "https://urable.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/",
+            "checked_at": "2026-12-31T06:24:17.439Z"
+          }
+        },
+        {
+          "url": "https://urable.com/3d-visualizer/",
+          "label": "vehicle visualization product",
+          "availability": {
+            "url": "https://urable.com/3d-visualizer/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/3d-visualizer/",
+            "checked_at": "2026-12-31T06:24:17.432Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If a customer selects an approved $35 add-on before booking, their expected total becomes $155 on this illustrative pricing.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/appointments/pricing",
+          "label": "Square Appointments plans",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments/pricing",
+            "checked_at": "2026-12-31T06:24:17.231Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber pricing",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.532Z"
+          }
+        },
+        {
+          "url": "https://urable.com/pricing/",
+          "label": "Urable plan comparison",
+          "availability": {
+            "url": "https://urable.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.338Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en/appointments",
+          "label": "Square Appointments",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments",
+            "checked_at": "2026-12-31T06:24:17.353Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:17.443Z"
+          }
+        },
+        {
+          "url": "https://urable.com/",
+          "label": "Urable",
+          "availability": {
+            "url": "https://urable.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/",
+            "checked_at": "2026-12-31T06:24:17.439Z"
+          }
+        },
+        {
+          "url": "https://urable.com/3d-visualizer/",
+          "label": "vehicle visualization product",
+          "availability": {
+            "url": "https://urable.com/3d-visualizer/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/3d-visualizer/",
+            "checked_at": "2026-12-31T06:24:17.432Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Clearly distinguish a confirmed price from a starting estimate that requires an inspection.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/appointments/pricing",
+          "label": "Square Appointments plans",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments/pricing",
+            "checked_at": "2026-12-31T06:24:17.231Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber pricing",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.532Z"
+          }
+        },
+        {
+          "url": "https://urable.com/pricing/",
+          "label": "Urable plan comparison",
+          "availability": {
+            "url": "https://urable.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.338Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en/appointments",
+          "label": "Square Appointments",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments",
+            "checked_at": "2026-12-31T06:24:17.353Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:17.443Z"
+          }
+        },
+        {
+          "url": "https://urable.com/",
+          "label": "Urable",
+          "availability": {
+            "url": "https://urable.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/",
+            "checked_at": "2026-12-31T06:24:17.439Z"
+          }
+        },
+        {
+          "url": "https://urable.com/3d-visualizer/",
+          "label": "vehicle visualization product",
+          "availability": {
+            "url": "https://urable.com/3d-visualizer/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/3d-visualizer/",
+            "checked_at": "2026-12-31T06:24:17.432Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Show any travel surcharge and applicable taxes or fees before collecting payment, and avoid charging a different amount without the customer's prior agreement.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/appointments/pricing",
+          "label": "Square Appointments plans",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments/pricing",
+            "checked_at": "2026-12-31T06:24:17.231Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber pricing",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.532Z"
+          }
+        },
+        {
+          "url": "https://urable.com/pricing/",
+          "label": "Urable plan comparison",
+          "availability": {
+            "url": "https://urable.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.338Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en/appointments",
+          "label": "Square Appointments",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments",
+            "checked_at": "2026-12-31T06:24:17.353Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:17.443Z"
+          }
+        },
+        {
+          "url": "https://urable.com/",
+          "label": "Urable",
+          "availability": {
+            "url": "https://urable.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/",
+            "checked_at": "2026-12-31T06:24:17.439Z"
+          }
+        },
+        {
+          "url": "https://urable.com/3d-visualizer/",
+          "label": "vehicle visualization product",
+          "availability": {
+            "url": "https://urable.com/3d-visualizer/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/3d-visualizer/",
+            "checked_at": "2026-12-31T06:24:17.432Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Use the booking form for operational information, including where to park, whether work is permitted at that location and whether utilities are accessible if required.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/appointments/pricing",
+          "label": "Square Appointments plans",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments/pricing",
+            "checked_at": "2026-12-31T06:24:17.231Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber pricing",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.532Z"
+          }
+        },
+        {
+          "url": "https://urable.com/pricing/",
+          "label": "Urable plan comparison",
+          "availability": {
+            "url": "https://urable.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.338Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en/appointments",
+          "label": "Square Appointments",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments",
+            "checked_at": "2026-12-31T06:24:17.353Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:17.443Z"
+          }
+        },
+        {
+          "url": "https://urable.com/",
+          "label": "Urable",
+          "availability": {
+            "url": "https://urable.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/",
+            "checked_at": "2026-12-31T06:24:17.439Z"
+          }
+        },
+        {
+          "url": "https://urable.com/3d-visualizer/",
+          "label": "vehicle visualization product",
+          "availability": {
+            "url": "https://urable.com/3d-visualizer/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/3d-visualizer/",
+            "checked_at": "2026-12-31T06:24:17.432Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Do not record card numbers in a notes field or circulate customers' addresses, keys, photos or vehicle identifiers in unsecured lead lists.",
+      "evidence_links": [
+        {
+          "url": "https://squareup.com/us/en/appointments/pricing",
+          "label": "Square Appointments plans",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments/pricing",
+            "checked_at": "2026-12-31T06:24:17.231Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/pricing/",
+          "label": "Jobber pricing",
+          "availability": {
+            "url": "https://www.getjobber.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.532Z"
+          }
+        },
+        {
+          "url": "https://urable.com/pricing/",
+          "label": "Urable plan comparison",
+          "availability": {
+            "url": "https://urable.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/pricing/",
+            "checked_at": "2026-12-31T06:24:17.338Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en/appointments",
+          "label": "Square Appointments",
+          "availability": {
+            "url": "https://squareup.com/us/en/appointments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en/appointments",
+            "checked_at": "2026-12-31T06:24:17.353Z"
+          }
+        },
+        {
+          "url": "https://www.getjobber.com/",
+          "label": "Jobber",
+          "availability": {
+            "url": "https://www.getjobber.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.getjobber.com/",
+            "checked_at": "2026-12-31T06:24:17.443Z"
+          }
+        },
+        {
+          "url": "https://urable.com/",
+          "label": "Urable",
+          "availability": {
+            "url": "https://urable.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/",
+            "checked_at": "2026-12-31T06:24:17.439Z"
+          }
+        },
+        {
+          "url": "https://urable.com/3d-visualizer/",
+          "label": "vehicle visualization product",
+          "availability": {
+            "url": "https://urable.com/3d-visualizer/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://urable.com/3d-visualizer/",
+            "checked_at": "2026-12-31T06:24:17.432Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://squareup.com/us/en/appointments/pricing",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://squareup.com/us/en/appointments/pricing",
+      "checked_at": "2026-12-31T06:24:17.231Z"
+    },
+    {
+      "url": "https://www.getjobber.com/pricing/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.getjobber.com/pricing/",
+      "checked_at": "2026-12-31T06:24:17.532Z"
+    },
+    {
+      "url": "https://urable.com/pricing/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://urable.com/pricing/",
+      "checked_at": "2026-12-31T06:24:17.338Z"
+    },
+    {
+      "url": "https://squareup.com/us/en/appointments",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://squareup.com/us/en/appointments",
+      "checked_at": "2026-12-31T06:24:17.353Z"
+    },
+    {
+      "url": "https://www.getjobber.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.getjobber.com/",
+      "checked_at": "2026-12-31T06:24:17.443Z"
+    },
+    {
+      "url": "https://urable.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://urable.com/",
+      "checked_at": "2026-12-31T06:24:17.439Z"
+    },
+    {
+      "url": "https://urable.com/3d-visualizer/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://urable.com/3d-visualizer/",
+      "checked_at": "2026-12-31T06:24:17.432Z"
+    }
+  ]
+}

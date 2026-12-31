@@ -1,0 +1,4419 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Bluevine vs. Novo: Real APY, ACH Speeds & Sub-Account Limits Tested",
+    "slug": "bluevine-vs-novo-business-checking-apy-ach-reserves",
+    "source_file": "src/content/posts/bluevine-vs-novo-business-checking-apy-ach-reserves.md"
+  },
+  "generated_at": "2026-12-31T06:25:09.069Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 34,
+    "claims_with_source_links": 34,
+    "claims_needing_sources": 0,
+    "source_links_tested": 11,
+    "accessible_source_links": 11,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "Bluevine offers interest-bearing business checking on several plans, with eligibility rules and plan-dependent sub-account counts.",
+      "evidence_links": [
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:25:08.773Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:25:08.748Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine pricing page",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:25:08.780Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking",
+          "label": "Novo product documentation",
+          "availability": {
+            "url": "https://www.novo.co/business-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking",
+            "checked_at": "2026-12-31T06:25:08.948Z"
+          }
+        },
+        {
+          "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+          "label": "interest documentation",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "checked_at": "2026-12-31T06:25:08.977Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-savings-account",
+          "label": "separate savings product",
+          "availability": {
+            "url": "https://www.novo.co/business-savings-account",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-savings-account",
+            "checked_at": "2026-12-31T06:25:08.958Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+          "label": "Bluevine's bill-pay guidance",
+          "availability": {
+            "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "checked_at": "2026-12-31T06:25:08.860Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+          "label": "Novo's timing guidance",
+          "availability": {
+            "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "checked_at": "2026-12-31T06:25:09.046Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/what-is-express-ach",
+          "label": "Novo Express ACH",
+          "availability": {
+            "url": "https://www.novo.co/help/what-is-express-ach",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/what-is-express-ach",
+            "checked_at": "2026-12-31T06:25:09.069Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/sub-accounts",
+          "label": "Bluevine's sub-account documentation",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "checked_at": "2026-12-31T06:25:09.050Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:25:09.053Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Novo emphasizes a no-monthly-fee checking experience, a flexible internal budgeting tool and a separate savings product.",
+      "evidence_links": [
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:25:08.773Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:25:08.748Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine pricing page",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:25:08.780Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking",
+          "label": "Novo product documentation",
+          "availability": {
+            "url": "https://www.novo.co/business-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking",
+            "checked_at": "2026-12-31T06:25:08.948Z"
+          }
+        },
+        {
+          "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+          "label": "interest documentation",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "checked_at": "2026-12-31T06:25:08.977Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-savings-account",
+          "label": "separate savings product",
+          "availability": {
+            "url": "https://www.novo.co/business-savings-account",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-savings-account",
+            "checked_at": "2026-12-31T06:25:08.958Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+          "label": "Bluevine's bill-pay guidance",
+          "availability": {
+            "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "checked_at": "2026-12-31T06:25:08.860Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+          "label": "Novo's timing guidance",
+          "availability": {
+            "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "checked_at": "2026-12-31T06:25:09.046Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/what-is-express-ach",
+          "label": "Novo Express ACH",
+          "availability": {
+            "url": "https://www.novo.co/help/what-is-express-ach",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/what-is-express-ach",
+            "checked_at": "2026-12-31T06:25:09.069Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/sub-accounts",
+          "label": "Bluevine's sub-account documentation",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "checked_at": "2026-12-31T06:25:09.050Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:25:09.053Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Actual processing times, account eligibility and rates may differ.",
+      "evidence_links": [
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:25:08.773Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:25:08.748Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine pricing page",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:25:08.780Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking",
+          "label": "Novo product documentation",
+          "availability": {
+            "url": "https://www.novo.co/business-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking",
+            "checked_at": "2026-12-31T06:25:08.948Z"
+          }
+        },
+        {
+          "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+          "label": "interest documentation",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "checked_at": "2026-12-31T06:25:08.977Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-savings-account",
+          "label": "separate savings product",
+          "availability": {
+            "url": "https://www.novo.co/business-savings-account",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-savings-account",
+            "checked_at": "2026-12-31T06:25:08.958Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+          "label": "Bluevine's bill-pay guidance",
+          "availability": {
+            "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "checked_at": "2026-12-31T06:25:08.860Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+          "label": "Novo's timing guidance",
+          "availability": {
+            "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "checked_at": "2026-12-31T06:25:09.046Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/what-is-express-ach",
+          "label": "Novo Express ACH",
+          "availability": {
+            "url": "https://www.novo.co/help/what-is-express-ach",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/what-is-express-ach",
+            "checked_at": "2026-12-31T06:25:09.069Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/sub-accounts",
+          "label": "Bluevine's sub-account documentation",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "checked_at": "2026-12-31T06:25:09.050Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:25:09.053Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Direct comparison of published terms Feature Bluevine Standard Novo Business Checking Monthly checking fee $0 $0 Checking interest 1.30% APY on eligible balances up to $250,000, subject to monthly activity Non-interest-bearing checking; separate savings advertised at 2% APY with qualifying balance Budget segmentation Up to five additional checking sub-accounts Up to 20 internal Reserves Standard outgoing ACH timing Published 1–2 business days Published 1–3 business days Expedited ACH fee $10 per same-day transfer on Standard 1.5% of transfer, $0.50 minimum and $20 maximum Paid account options Plus $30/month; Premier $95/month, with waiver criteria No required monthly checking fee Source · Bluevine Source · Novo See the current Bluevine pricing page and Novo product documentation .",
+      "evidence_links": [
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:25:08.773Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:25:08.748Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine pricing page",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:25:08.780Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking",
+          "label": "Novo product documentation",
+          "availability": {
+            "url": "https://www.novo.co/business-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking",
+            "checked_at": "2026-12-31T06:25:08.948Z"
+          }
+        },
+        {
+          "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+          "label": "interest documentation",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "checked_at": "2026-12-31T06:25:08.977Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-savings-account",
+          "label": "separate savings product",
+          "availability": {
+            "url": "https://www.novo.co/business-savings-account",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-savings-account",
+            "checked_at": "2026-12-31T06:25:08.958Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+          "label": "Bluevine's bill-pay guidance",
+          "availability": {
+            "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "checked_at": "2026-12-31T06:25:08.860Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+          "label": "Novo's timing guidance",
+          "availability": {
+            "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "checked_at": "2026-12-31T06:25:09.046Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/what-is-express-ach",
+          "label": "Novo Express ACH",
+          "availability": {
+            "url": "https://www.novo.co/help/what-is-express-ach",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/what-is-express-ach",
+            "checked_at": "2026-12-31T06:25:09.069Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/sub-accounts",
+          "label": "Bluevine's sub-account documentation",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "checked_at": "2026-12-31T06:25:09.050Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:25:09.053Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "APY: what the headline rate means for your actual cash Bluevine's interest documentation lists Standard at 1.30% APY on eligible balances up to $250,000, Plus at 1.75% APY up to $250,000 and Premier at 3.30% APY on eligible total balances.",
+      "evidence_links": [
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:25:08.773Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:25:08.748Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine pricing page",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:25:08.780Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking",
+          "label": "Novo product documentation",
+          "availability": {
+            "url": "https://www.novo.co/business-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking",
+            "checked_at": "2026-12-31T06:25:08.948Z"
+          }
+        },
+        {
+          "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+          "label": "interest documentation",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "checked_at": "2026-12-31T06:25:08.977Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-savings-account",
+          "label": "separate savings product",
+          "availability": {
+            "url": "https://www.novo.co/business-savings-account",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-savings-account",
+            "checked_at": "2026-12-31T06:25:08.958Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+          "label": "Bluevine's bill-pay guidance",
+          "availability": {
+            "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "checked_at": "2026-12-31T06:25:08.860Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+          "label": "Novo's timing guidance",
+          "availability": {
+            "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "checked_at": "2026-12-31T06:25:09.046Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/what-is-express-ach",
+          "label": "Novo Express ACH",
+          "availability": {
+            "url": "https://www.novo.co/help/what-is-express-ach",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/what-is-express-ach",
+            "checked_at": "2026-12-31T06:25:09.069Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/sub-accounts",
+          "label": "Bluevine's sub-account documentation",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "checked_at": "2026-12-31T06:25:09.050Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:25:09.053Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Standard requires either a qualifying $500 card-spend activity goal or $2,500 in eligible customer payments during the monthly period.",
+      "evidence_links": [
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:25:08.773Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:25:08.748Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine pricing page",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:25:08.780Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking",
+          "label": "Novo product documentation",
+          "availability": {
+            "url": "https://www.novo.co/business-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking",
+            "checked_at": "2026-12-31T06:25:08.948Z"
+          }
+        },
+        {
+          "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+          "label": "interest documentation",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "checked_at": "2026-12-31T06:25:08.977Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-savings-account",
+          "label": "separate savings product",
+          "availability": {
+            "url": "https://www.novo.co/business-savings-account",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-savings-account",
+            "checked_at": "2026-12-31T06:25:08.958Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+          "label": "Bluevine's bill-pay guidance",
+          "availability": {
+            "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "checked_at": "2026-12-31T06:25:08.860Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+          "label": "Novo's timing guidance",
+          "availability": {
+            "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "checked_at": "2026-12-31T06:25:09.046Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/what-is-express-ach",
+          "label": "Novo Express ACH",
+          "availability": {
+            "url": "https://www.novo.co/help/what-is-express-ach",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/what-is-express-ach",
+            "checked_at": "2026-12-31T06:25:09.069Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/sub-accounts",
+          "label": "Bluevine's sub-account documentation",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "checked_at": "2026-12-31T06:25:09.050Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:25:09.053Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If Standard's conditions are not met in a month, interest for that month is not earned.",
+      "evidence_links": [
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:25:08.773Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:25:08.748Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine pricing page",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:25:08.780Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking",
+          "label": "Novo product documentation",
+          "availability": {
+            "url": "https://www.novo.co/business-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking",
+            "checked_at": "2026-12-31T06:25:08.948Z"
+          }
+        },
+        {
+          "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+          "label": "interest documentation",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "checked_at": "2026-12-31T06:25:08.977Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-savings-account",
+          "label": "separate savings product",
+          "availability": {
+            "url": "https://www.novo.co/business-savings-account",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-savings-account",
+            "checked_at": "2026-12-31T06:25:08.958Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+          "label": "Bluevine's bill-pay guidance",
+          "availability": {
+            "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "checked_at": "2026-12-31T06:25:08.860Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+          "label": "Novo's timing guidance",
+          "availability": {
+            "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "checked_at": "2026-12-31T06:25:09.046Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/what-is-express-ach",
+          "label": "Novo Express ACH",
+          "availability": {
+            "url": "https://www.novo.co/help/what-is-express-ach",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/what-is-express-ach",
+            "checked_at": "2026-12-31T06:25:09.069Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/sub-accounts",
+          "label": "Bluevine's sub-account documentation",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "checked_at": "2026-12-31T06:25:09.050Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:25:09.053Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Plus and Premier remove the monthly activity requirement for earning their respective rates, but they charge membership fees unless customers meet balance and debit card spending thresholds.",
+      "evidence_links": [
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:25:08.773Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:25:08.748Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine pricing page",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:25:08.780Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking",
+          "label": "Novo product documentation",
+          "availability": {
+            "url": "https://www.novo.co/business-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking",
+            "checked_at": "2026-12-31T06:25:08.948Z"
+          }
+        },
+        {
+          "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+          "label": "interest documentation",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "checked_at": "2026-12-31T06:25:08.977Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-savings-account",
+          "label": "separate savings product",
+          "availability": {
+            "url": "https://www.novo.co/business-savings-account",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-savings-account",
+            "checked_at": "2026-12-31T06:25:08.958Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+          "label": "Bluevine's bill-pay guidance",
+          "availability": {
+            "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "checked_at": "2026-12-31T06:25:08.860Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+          "label": "Novo's timing guidance",
+          "availability": {
+            "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "checked_at": "2026-12-31T06:25:09.046Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/what-is-express-ach",
+          "label": "Novo Express ACH",
+          "availability": {
+            "url": "https://www.novo.co/help/what-is-express-ach",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/what-is-express-ach",
+            "checked_at": "2026-12-31T06:25:09.069Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/sub-accounts",
+          "label": "Bluevine's sub-account documentation",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "checked_at": "2026-12-31T06:25:09.050Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:25:09.053Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The current published Plus waiver needs a $20,000 average daily balance and at least $2,000 qualifying debit spending in the billing period.",
+      "evidence_links": [
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:25:08.773Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:25:08.748Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine pricing page",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:25:08.780Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking",
+          "label": "Novo product documentation",
+          "availability": {
+            "url": "https://www.novo.co/business-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking",
+            "checked_at": "2026-12-31T06:25:08.948Z"
+          }
+        },
+        {
+          "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+          "label": "interest documentation",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "checked_at": "2026-12-31T06:25:08.977Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-savings-account",
+          "label": "separate savings product",
+          "availability": {
+            "url": "https://www.novo.co/business-savings-account",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-savings-account",
+            "checked_at": "2026-12-31T06:25:08.958Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+          "label": "Bluevine's bill-pay guidance",
+          "availability": {
+            "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "checked_at": "2026-12-31T06:25:08.860Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+          "label": "Novo's timing guidance",
+          "availability": {
+            "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "checked_at": "2026-12-31T06:25:09.046Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/what-is-express-ach",
+          "label": "Novo Express ACH",
+          "availability": {
+            "url": "https://www.novo.co/help/what-is-express-ach",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/what-is-express-ach",
+            "checked_at": "2026-12-31T06:25:09.069Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/sub-accounts",
+          "label": "Bluevine's sub-account documentation",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "checked_at": "2026-12-31T06:25:09.050Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:25:09.053Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Premier requires $100,000 and $5,000 respectively.",
+      "evidence_links": [
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:25:08.773Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:25:08.748Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine pricing page",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:25:08.780Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking",
+          "label": "Novo product documentation",
+          "availability": {
+            "url": "https://www.novo.co/business-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking",
+            "checked_at": "2026-12-31T06:25:08.948Z"
+          }
+        },
+        {
+          "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+          "label": "interest documentation",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "checked_at": "2026-12-31T06:25:08.977Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-savings-account",
+          "label": "separate savings product",
+          "availability": {
+            "url": "https://www.novo.co/business-savings-account",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-savings-account",
+            "checked_at": "2026-12-31T06:25:08.958Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+          "label": "Bluevine's bill-pay guidance",
+          "availability": {
+            "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "checked_at": "2026-12-31T06:25:08.860Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+          "label": "Novo's timing guidance",
+          "availability": {
+            "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "checked_at": "2026-12-31T06:25:09.046Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/what-is-express-ach",
+          "label": "Novo Express ACH",
+          "availability": {
+            "url": "https://www.novo.co/help/what-is-express-ach",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/what-is-express-ach",
+            "checked_at": "2026-12-31T06:25:09.069Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/sub-accounts",
+          "label": "Bluevine's sub-account documentation",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "checked_at": "2026-12-31T06:25:09.050Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:25:09.053Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Novo states that its checking account does not earn interest.",
+      "evidence_links": [
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:25:08.773Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:25:08.748Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine pricing page",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:25:08.780Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking",
+          "label": "Novo product documentation",
+          "availability": {
+            "url": "https://www.novo.co/business-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking",
+            "checked_at": "2026-12-31T06:25:08.948Z"
+          }
+        },
+        {
+          "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+          "label": "interest documentation",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "checked_at": "2026-12-31T06:25:08.977Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-savings-account",
+          "label": "separate savings product",
+          "availability": {
+            "url": "https://www.novo.co/business-savings-account",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-savings-account",
+            "checked_at": "2026-12-31T06:25:08.958Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+          "label": "Bluevine's bill-pay guidance",
+          "availability": {
+            "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "checked_at": "2026-12-31T06:25:08.860Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+          "label": "Novo's timing guidance",
+          "availability": {
+            "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "checked_at": "2026-12-31T06:25:09.046Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/what-is-express-ach",
+          "label": "Novo Express ACH",
+          "availability": {
+            "url": "https://www.novo.co/help/what-is-express-ach",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/what-is-express-ach",
+            "checked_at": "2026-12-31T06:25:09.069Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/sub-accounts",
+          "label": "Bluevine's sub-account documentation",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "checked_at": "2026-12-31T06:25:09.050Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:25:09.053Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its separate savings product advertises 2% APY on days the end-of-day balance reaches at least $50,000.",
+      "evidence_links": [
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:25:08.773Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:25:08.748Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine pricing page",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:25:08.780Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking",
+          "label": "Novo product documentation",
+          "availability": {
+            "url": "https://www.novo.co/business-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking",
+            "checked_at": "2026-12-31T06:25:08.948Z"
+          }
+        },
+        {
+          "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+          "label": "interest documentation",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "checked_at": "2026-12-31T06:25:08.977Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-savings-account",
+          "label": "separate savings product",
+          "availability": {
+            "url": "https://www.novo.co/business-savings-account",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-savings-account",
+            "checked_at": "2026-12-31T06:25:08.958Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+          "label": "Bluevine's bill-pay guidance",
+          "availability": {
+            "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "checked_at": "2026-12-31T06:25:08.860Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+          "label": "Novo's timing guidance",
+          "availability": {
+            "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "checked_at": "2026-12-31T06:25:09.046Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/what-is-express-ach",
+          "label": "Novo Express ACH",
+          "availability": {
+            "url": "https://www.novo.co/help/what-is-express-ach",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/what-is-express-ach",
+            "checked_at": "2026-12-31T06:25:09.069Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/sub-accounts",
+          "label": "Bluevine's sub-account documentation",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "checked_at": "2026-12-31T06:25:09.050Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:25:09.053Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The product page states a $50,000 opening requirement and says funds are not automatically swept into checking to cover a low balance.",
+      "evidence_links": [
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:25:08.773Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:25:08.748Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine pricing page",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:25:08.780Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking",
+          "label": "Novo product documentation",
+          "availability": {
+            "url": "https://www.novo.co/business-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking",
+            "checked_at": "2026-12-31T06:25:08.948Z"
+          }
+        },
+        {
+          "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+          "label": "interest documentation",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "checked_at": "2026-12-31T06:25:08.977Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-savings-account",
+          "label": "separate savings product",
+          "availability": {
+            "url": "https://www.novo.co/business-savings-account",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-savings-account",
+            "checked_at": "2026-12-31T06:25:08.958Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+          "label": "Bluevine's bill-pay guidance",
+          "availability": {
+            "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "checked_at": "2026-12-31T06:25:08.860Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+          "label": "Novo's timing guidance",
+          "availability": {
+            "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "checked_at": "2026-12-31T06:25:09.046Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/what-is-express-ach",
+          "label": "Novo Express ACH",
+          "availability": {
+            "url": "https://www.novo.co/help/what-is-express-ach",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/what-is-express-ach",
+            "checked_at": "2026-12-31T06:25:09.069Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/sub-accounts",
+          "label": "Bluevine's sub-account documentation",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "checked_at": "2026-12-31T06:25:09.050Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:25:09.053Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Illustrative annual interest comparison Assume an eligible business maintains a stable $50,000 balance for a full year and all advertised APYs remain unchanged.",
+      "evidence_links": [
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:25:08.773Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:25:08.748Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine pricing page",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:25:08.780Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking",
+          "label": "Novo product documentation",
+          "availability": {
+            "url": "https://www.novo.co/business-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking",
+            "checked_at": "2026-12-31T06:25:08.948Z"
+          }
+        },
+        {
+          "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+          "label": "interest documentation",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "checked_at": "2026-12-31T06:25:08.977Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-savings-account",
+          "label": "separate savings product",
+          "availability": {
+            "url": "https://www.novo.co/business-savings-account",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-savings-account",
+            "checked_at": "2026-12-31T06:25:08.958Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+          "label": "Bluevine's bill-pay guidance",
+          "availability": {
+            "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "checked_at": "2026-12-31T06:25:08.860Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+          "label": "Novo's timing guidance",
+          "availability": {
+            "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "checked_at": "2026-12-31T06:25:09.046Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/what-is-express-ach",
+          "label": "Novo Express ACH",
+          "availability": {
+            "url": "https://www.novo.co/help/what-is-express-ach",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/what-is-express-ach",
+            "checked_at": "2026-12-31T06:25:09.069Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/sub-accounts",
+          "label": "Bluevine's sub-account documentation",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "checked_at": "2026-12-31T06:25:09.050Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:25:09.053Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "It qualifies for Bluevine Standard every month and has access to the Novo Savings product.",
+      "evidence_links": [
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:25:08.773Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:25:08.748Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine pricing page",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:25:08.780Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking",
+          "label": "Novo product documentation",
+          "availability": {
+            "url": "https://www.novo.co/business-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking",
+            "checked_at": "2026-12-31T06:25:08.948Z"
+          }
+        },
+        {
+          "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+          "label": "interest documentation",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "checked_at": "2026-12-31T06:25:08.977Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-savings-account",
+          "label": "separate savings product",
+          "availability": {
+            "url": "https://www.novo.co/business-savings-account",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-savings-account",
+            "checked_at": "2026-12-31T06:25:08.958Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+          "label": "Bluevine's bill-pay guidance",
+          "availability": {
+            "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "checked_at": "2026-12-31T06:25:08.860Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+          "label": "Novo's timing guidance",
+          "availability": {
+            "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "checked_at": "2026-12-31T06:25:09.046Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/what-is-express-ach",
+          "label": "Novo Express ACH",
+          "availability": {
+            "url": "https://www.novo.co/help/what-is-express-ach",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/what-is-express-ach",
+            "checked_at": "2026-12-31T06:25:09.069Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/sub-accounts",
+          "label": "Bluevine's sub-account documentation",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "checked_at": "2026-12-31T06:25:09.050Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:25:09.053Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Before taxes, the rough results are: Arrangement Gross illustrative annual earnings Without paid-plan fee waiver Bluevine Standard 1.30% $650 $650 Bluevine Plus 1.75% $875 $515 after $360 annual fee Bluevine Premier 3.30% $1,650 $510 after $1,140 annual fee Novo Checking $0 $0 Novo Savings 2% $1,000 $1,000 assuming qualifying stable savings balance The illustration treats the advertised APY as a one-year yield on the starting principal and deducts fees separately.",
+      "evidence_links": [
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:25:08.773Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:25:08.748Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine pricing page",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:25:08.780Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking",
+          "label": "Novo product documentation",
+          "availability": {
+            "url": "https://www.novo.co/business-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking",
+            "checked_at": "2026-12-31T06:25:08.948Z"
+          }
+        },
+        {
+          "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+          "label": "interest documentation",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "checked_at": "2026-12-31T06:25:08.977Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-savings-account",
+          "label": "separate savings product",
+          "availability": {
+            "url": "https://www.novo.co/business-savings-account",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-savings-account",
+            "checked_at": "2026-12-31T06:25:08.958Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+          "label": "Bluevine's bill-pay guidance",
+          "availability": {
+            "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "checked_at": "2026-12-31T06:25:08.860Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+          "label": "Novo's timing guidance",
+          "availability": {
+            "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "checked_at": "2026-12-31T06:25:09.046Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/what-is-express-ach",
+          "label": "Novo Express ACH",
+          "availability": {
+            "url": "https://www.novo.co/help/what-is-express-ach",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/what-is-express-ach",
+            "checked_at": "2026-12-31T06:25:09.069Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/sub-accounts",
+          "label": "Bluevine's sub-account documentation",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "checked_at": "2026-12-31T06:25:09.050Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:25:09.053Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Actual balances, compounding, withdrawals, eligibility, rate changes and timing affect outcomes.",
+      "evidence_links": [
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:25:08.773Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:25:08.748Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine pricing page",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:25:08.780Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking",
+          "label": "Novo product documentation",
+          "availability": {
+            "url": "https://www.novo.co/business-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking",
+            "checked_at": "2026-12-31T06:25:08.948Z"
+          }
+        },
+        {
+          "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+          "label": "interest documentation",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "checked_at": "2026-12-31T06:25:08.977Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-savings-account",
+          "label": "separate savings product",
+          "availability": {
+            "url": "https://www.novo.co/business-savings-account",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-savings-account",
+            "checked_at": "2026-12-31T06:25:08.958Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+          "label": "Bluevine's bill-pay guidance",
+          "availability": {
+            "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "checked_at": "2026-12-31T06:25:08.860Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+          "label": "Novo's timing guidance",
+          "availability": {
+            "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "checked_at": "2026-12-31T06:25:09.046Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/what-is-express-ach",
+          "label": "Novo Express ACH",
+          "availability": {
+            "url": "https://www.novo.co/help/what-is-express-ach",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/what-is-express-ach",
+            "checked_at": "2026-12-31T06:25:09.069Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/sub-accounts",
+          "label": "Bluevine's sub-account documentation",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "checked_at": "2026-12-31T06:25:09.050Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:25:09.053Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Importantly, holding $50,000 in Novo Savings is not equivalent to having $50,000 immediately in checking: if the savings balance falls below the qualifying threshold, it may lose interest on affected days.",
+      "evidence_links": [
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:25:08.773Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:25:08.748Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine pricing page",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:25:08.780Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking",
+          "label": "Novo product documentation",
+          "availability": {
+            "url": "https://www.novo.co/business-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking",
+            "checked_at": "2026-12-31T06:25:08.948Z"
+          }
+        },
+        {
+          "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+          "label": "interest documentation",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "checked_at": "2026-12-31T06:25:08.977Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-savings-account",
+          "label": "separate savings product",
+          "availability": {
+            "url": "https://www.novo.co/business-savings-account",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-savings-account",
+            "checked_at": "2026-12-31T06:25:08.958Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+          "label": "Bluevine's bill-pay guidance",
+          "availability": {
+            "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "checked_at": "2026-12-31T06:25:08.860Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+          "label": "Novo's timing guidance",
+          "availability": {
+            "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "checked_at": "2026-12-31T06:25:09.046Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/what-is-express-ach",
+          "label": "Novo Express ACH",
+          "availability": {
+            "url": "https://www.novo.co/help/what-is-express-ach",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/what-is-express-ach",
+            "checked_at": "2026-12-31T06:25:09.069Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/sub-accounts",
+          "label": "Bluevine's sub-account documentation",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "checked_at": "2026-12-31T06:25:09.050Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:25:09.053Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "On Bluevine, a customer receiving $1,000 a month in qualifying payments and spending only $200 on eligible cards would not satisfy Standard's activity condition merely because they maintain a large balance.",
+      "evidence_links": [
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:25:08.773Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:25:08.748Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine pricing page",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:25:08.780Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking",
+          "label": "Novo product documentation",
+          "availability": {
+            "url": "https://www.novo.co/business-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking",
+            "checked_at": "2026-12-31T06:25:08.948Z"
+          }
+        },
+        {
+          "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+          "label": "interest documentation",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "checked_at": "2026-12-31T06:25:08.977Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-savings-account",
+          "label": "separate savings product",
+          "availability": {
+            "url": "https://www.novo.co/business-savings-account",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-savings-account",
+            "checked_at": "2026-12-31T06:25:08.958Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+          "label": "Bluevine's bill-pay guidance",
+          "availability": {
+            "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "checked_at": "2026-12-31T06:25:08.860Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+          "label": "Novo's timing guidance",
+          "availability": {
+            "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "checked_at": "2026-12-31T06:25:09.046Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/what-is-express-ach",
+          "label": "Novo Express ACH",
+          "availability": {
+            "url": "https://www.novo.co/help/what-is-express-ach",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/what-is-express-ach",
+            "checked_at": "2026-12-31T06:25:09.069Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/sub-accounts",
+          "label": "Bluevine's sub-account documentation",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "checked_at": "2026-12-31T06:25:09.050Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:25:09.053Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "ACH speed: avoid treating an advertised interval as a guarantee Bluevine's bill-pay guidance lists standard outgoing ACH as 1–2 business days, with a same-day option available for a fee if sent by the relevant cutoff.",
+      "evidence_links": [
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:25:08.773Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:25:08.748Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine pricing page",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:25:08.780Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking",
+          "label": "Novo product documentation",
+          "availability": {
+            "url": "https://www.novo.co/business-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking",
+            "checked_at": "2026-12-31T06:25:08.948Z"
+          }
+        },
+        {
+          "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+          "label": "interest documentation",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "checked_at": "2026-12-31T06:25:08.977Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-savings-account",
+          "label": "separate savings product",
+          "availability": {
+            "url": "https://www.novo.co/business-savings-account",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-savings-account",
+            "checked_at": "2026-12-31T06:25:08.958Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+          "label": "Bluevine's bill-pay guidance",
+          "availability": {
+            "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "checked_at": "2026-12-31T06:25:08.860Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+          "label": "Novo's timing guidance",
+          "availability": {
+            "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "checked_at": "2026-12-31T06:25:09.046Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/what-is-express-ach",
+          "label": "Novo Express ACH",
+          "availability": {
+            "url": "https://www.novo.co/help/what-is-express-ach",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/what-is-express-ach",
+            "checked_at": "2026-12-31T06:25:09.069Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/sub-accounts",
+          "label": "Bluevine's sub-account documentation",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "checked_at": "2026-12-31T06:25:09.050Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:25:09.053Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its payment terms list $10 for Standard, $8 for Plus and $5 for Premier.",
+      "evidence_links": [
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:25:08.773Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:25:08.748Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine pricing page",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:25:08.780Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking",
+          "label": "Novo product documentation",
+          "availability": {
+            "url": "https://www.novo.co/business-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking",
+            "checked_at": "2026-12-31T06:25:08.948Z"
+          }
+        },
+        {
+          "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+          "label": "interest documentation",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "checked_at": "2026-12-31T06:25:08.977Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-savings-account",
+          "label": "separate savings product",
+          "availability": {
+            "url": "https://www.novo.co/business-savings-account",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-savings-account",
+            "checked_at": "2026-12-31T06:25:08.958Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+          "label": "Bluevine's bill-pay guidance",
+          "availability": {
+            "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "checked_at": "2026-12-31T06:25:08.860Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+          "label": "Novo's timing guidance",
+          "availability": {
+            "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "checked_at": "2026-12-31T06:25:09.046Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/what-is-express-ach",
+          "label": "Novo Express ACH",
+          "availability": {
+            "url": "https://www.novo.co/help/what-is-express-ach",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/what-is-express-ach",
+            "checked_at": "2026-12-31T06:25:09.069Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/sub-accounts",
+          "label": "Bluevine's sub-account documentation",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "checked_at": "2026-12-31T06:25:09.050Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:25:09.053Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Novo's timing guidance distinguishes ordinary outgoing ACH pushes, which typically arrive in 1–3 business days, from self-initiated linked-account deposits, which may take up to five business days to show, sometimes with additional holds.",
+      "evidence_links": [
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:25:08.773Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:25:08.748Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine pricing page",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:25:08.780Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking",
+          "label": "Novo product documentation",
+          "availability": {
+            "url": "https://www.novo.co/business-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking",
+            "checked_at": "2026-12-31T06:25:08.948Z"
+          }
+        },
+        {
+          "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+          "label": "interest documentation",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "checked_at": "2026-12-31T06:25:08.977Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-savings-account",
+          "label": "separate savings product",
+          "availability": {
+            "url": "https://www.novo.co/business-savings-account",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-savings-account",
+            "checked_at": "2026-12-31T06:25:08.958Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+          "label": "Bluevine's bill-pay guidance",
+          "availability": {
+            "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "checked_at": "2026-12-31T06:25:08.860Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+          "label": "Novo's timing guidance",
+          "availability": {
+            "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "checked_at": "2026-12-31T06:25:09.046Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/what-is-express-ach",
+          "label": "Novo Express ACH",
+          "availability": {
+            "url": "https://www.novo.co/help/what-is-express-ach",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/what-is-express-ach",
+            "checked_at": "2026-12-31T06:25:09.069Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/sub-accounts",
+          "label": "Bluevine's sub-account documentation",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "checked_at": "2026-12-31T06:25:09.050Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:25:09.053Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Novo Express ACH is priced at 1.5% of the transfer value, with a $0.50 minimum and $20 maximum, and depends on submission windows.",
+      "evidence_links": [
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:25:08.773Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:25:08.748Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine pricing page",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:25:08.780Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking",
+          "label": "Novo product documentation",
+          "availability": {
+            "url": "https://www.novo.co/business-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking",
+            "checked_at": "2026-12-31T06:25:08.948Z"
+          }
+        },
+        {
+          "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+          "label": "interest documentation",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "checked_at": "2026-12-31T06:25:08.977Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-savings-account",
+          "label": "separate savings product",
+          "availability": {
+            "url": "https://www.novo.co/business-savings-account",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-savings-account",
+            "checked_at": "2026-12-31T06:25:08.958Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+          "label": "Bluevine's bill-pay guidance",
+          "availability": {
+            "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "checked_at": "2026-12-31T06:25:08.860Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+          "label": "Novo's timing guidance",
+          "availability": {
+            "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "checked_at": "2026-12-31T06:25:09.046Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/what-is-express-ach",
+          "label": "Novo Express ACH",
+          "availability": {
+            "url": "https://www.novo.co/help/what-is-express-ach",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/what-is-express-ach",
+            "checked_at": "2026-12-31T06:25:09.069Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/sub-accounts",
+          "label": "Bluevine's sub-account documentation",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "checked_at": "2026-12-31T06:25:09.050Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:25:09.053Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For a $200 expedited payment, Novo's published percentage yields a $3 charge compared with Bluevine Standard's $10 flat fee.",
+      "evidence_links": [
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:25:08.773Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:25:08.748Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine pricing page",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:25:08.780Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking",
+          "label": "Novo product documentation",
+          "availability": {
+            "url": "https://www.novo.co/business-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking",
+            "checked_at": "2026-12-31T06:25:08.948Z"
+          }
+        },
+        {
+          "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+          "label": "interest documentation",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "checked_at": "2026-12-31T06:25:08.977Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-savings-account",
+          "label": "separate savings product",
+          "availability": {
+            "url": "https://www.novo.co/business-savings-account",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-savings-account",
+            "checked_at": "2026-12-31T06:25:08.958Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+          "label": "Bluevine's bill-pay guidance",
+          "availability": {
+            "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "checked_at": "2026-12-31T06:25:08.860Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+          "label": "Novo's timing guidance",
+          "availability": {
+            "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "checked_at": "2026-12-31T06:25:09.046Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/what-is-express-ach",
+          "label": "Novo Express ACH",
+          "availability": {
+            "url": "https://www.novo.co/help/what-is-express-ach",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/what-is-express-ach",
+            "checked_at": "2026-12-31T06:25:09.069Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/sub-accounts",
+          "label": "Bluevine's sub-account documentation",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "checked_at": "2026-12-31T06:25:09.050Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:25:09.053Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For a $2,000 payment, Novo hits its $20 maximum while Bluevine Standard remains $10, assuming both transactions are eligible.",
+      "evidence_links": [
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:25:08.773Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:25:08.748Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine pricing page",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:25:08.780Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking",
+          "label": "Novo product documentation",
+          "availability": {
+            "url": "https://www.novo.co/business-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking",
+            "checked_at": "2026-12-31T06:25:08.948Z"
+          }
+        },
+        {
+          "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+          "label": "interest documentation",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "checked_at": "2026-12-31T06:25:08.977Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-savings-account",
+          "label": "separate savings product",
+          "availability": {
+            "url": "https://www.novo.co/business-savings-account",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-savings-account",
+            "checked_at": "2026-12-31T06:25:08.958Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+          "label": "Bluevine's bill-pay guidance",
+          "availability": {
+            "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "checked_at": "2026-12-31T06:25:08.860Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+          "label": "Novo's timing guidance",
+          "availability": {
+            "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "checked_at": "2026-12-31T06:25:09.046Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/what-is-express-ach",
+          "label": "Novo Express ACH",
+          "availability": {
+            "url": "https://www.novo.co/help/what-is-express-ach",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/what-is-express-ach",
+            "checked_at": "2026-12-31T06:25:09.069Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/sub-accounts",
+          "label": "Bluevine's sub-account documentation",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "checked_at": "2026-12-31T06:25:09.050Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:25:09.053Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The arithmetic break-even for the Standard fee versus Novo's percentage is approximately $666.67 before rounding.",
+      "evidence_links": [
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:25:08.773Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:25:08.748Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine pricing page",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:25:08.780Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking",
+          "label": "Novo product documentation",
+          "availability": {
+            "url": "https://www.novo.co/business-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking",
+            "checked_at": "2026-12-31T06:25:08.948Z"
+          }
+        },
+        {
+          "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+          "label": "interest documentation",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "checked_at": "2026-12-31T06:25:08.977Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-savings-account",
+          "label": "separate savings product",
+          "availability": {
+            "url": "https://www.novo.co/business-savings-account",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-savings-account",
+            "checked_at": "2026-12-31T06:25:08.958Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+          "label": "Bluevine's bill-pay guidance",
+          "availability": {
+            "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "checked_at": "2026-12-31T06:25:08.860Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+          "label": "Novo's timing guidance",
+          "availability": {
+            "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "checked_at": "2026-12-31T06:25:09.046Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/what-is-express-ach",
+          "label": "Novo Express ACH",
+          "availability": {
+            "url": "https://www.novo.co/help/what-is-express-ach",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/what-is-express-ach",
+            "checked_at": "2026-12-31T06:25:09.069Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/sub-accounts",
+          "label": "Bluevine's sub-account documentation",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "checked_at": "2026-12-31T06:25:09.050Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:25:09.053Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Other plan fees, account limits and recipient bank timing can shift which option is better.",
+      "evidence_links": [
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:25:08.773Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:25:08.748Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine pricing page",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:25:08.780Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking",
+          "label": "Novo product documentation",
+          "availability": {
+            "url": "https://www.novo.co/business-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking",
+            "checked_at": "2026-12-31T06:25:08.948Z"
+          }
+        },
+        {
+          "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+          "label": "interest documentation",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "checked_at": "2026-12-31T06:25:08.977Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-savings-account",
+          "label": "separate savings product",
+          "availability": {
+            "url": "https://www.novo.co/business-savings-account",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-savings-account",
+            "checked_at": "2026-12-31T06:25:08.958Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+          "label": "Bluevine's bill-pay guidance",
+          "availability": {
+            "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "checked_at": "2026-12-31T06:25:08.860Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+          "label": "Novo's timing guidance",
+          "availability": {
+            "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "checked_at": "2026-12-31T06:25:09.046Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/what-is-express-ach",
+          "label": "Novo Express ACH",
+          "availability": {
+            "url": "https://www.novo.co/help/what-is-express-ach",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/what-is-express-ach",
+            "checked_at": "2026-12-31T06:25:09.069Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/sub-accounts",
+          "label": "Bluevine's sub-account documentation",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "checked_at": "2026-12-31T06:25:09.050Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:25:09.053Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Sub-accounts versus Reserves Bluevine's sub-account documentation lists separate account options and cards tied to individual sub-accounts, with five, ten and 50 sub-accounts available on Standard, Plus and Premier respectively.",
+      "evidence_links": [
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:25:08.773Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:25:08.748Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine pricing page",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:25:08.780Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking",
+          "label": "Novo product documentation",
+          "availability": {
+            "url": "https://www.novo.co/business-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking",
+            "checked_at": "2026-12-31T06:25:08.948Z"
+          }
+        },
+        {
+          "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+          "label": "interest documentation",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "checked_at": "2026-12-31T06:25:08.977Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-savings-account",
+          "label": "separate savings product",
+          "availability": {
+            "url": "https://www.novo.co/business-savings-account",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-savings-account",
+            "checked_at": "2026-12-31T06:25:08.958Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+          "label": "Bluevine's bill-pay guidance",
+          "availability": {
+            "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "checked_at": "2026-12-31T06:25:08.860Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+          "label": "Novo's timing guidance",
+          "availability": {
+            "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "checked_at": "2026-12-31T06:25:09.046Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/what-is-express-ach",
+          "label": "Novo Express ACH",
+          "availability": {
+            "url": "https://www.novo.co/help/what-is-express-ach",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/what-is-express-ach",
+            "checked_at": "2026-12-31T06:25:09.069Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/sub-accounts",
+          "label": "Bluevine's sub-account documentation",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "checked_at": "2026-12-31T06:25:09.050Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:25:09.053Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The interest cap and eligibility apply under the terms of the entire plan rather than multiplying the advertised balance cap by the number of sub-accounts.",
+      "evidence_links": [
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:25:08.773Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:25:08.748Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine pricing page",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:25:08.780Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking",
+          "label": "Novo product documentation",
+          "availability": {
+            "url": "https://www.novo.co/business-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking",
+            "checked_at": "2026-12-31T06:25:08.948Z"
+          }
+        },
+        {
+          "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+          "label": "interest documentation",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "checked_at": "2026-12-31T06:25:08.977Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-savings-account",
+          "label": "separate savings product",
+          "availability": {
+            "url": "https://www.novo.co/business-savings-account",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-savings-account",
+            "checked_at": "2026-12-31T06:25:08.958Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+          "label": "Bluevine's bill-pay guidance",
+          "availability": {
+            "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "checked_at": "2026-12-31T06:25:08.860Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+          "label": "Novo's timing guidance",
+          "availability": {
+            "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "checked_at": "2026-12-31T06:25:09.046Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/what-is-express-ach",
+          "label": "Novo Express ACH",
+          "availability": {
+            "url": "https://www.novo.co/help/what-is-express-ach",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/what-is-express-ach",
+            "checked_at": "2026-12-31T06:25:09.069Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/sub-accounts",
+          "label": "Bluevine's sub-account documentation",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "checked_at": "2026-12-31T06:25:09.050Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:25:09.053Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Novo Reserves gives owners up to 20 internal budget buckets, with automatic allocations based on incoming funds, manual transfers and supported payments from individual Reserves.",
+      "evidence_links": [
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:25:08.773Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:25:08.748Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine pricing page",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:25:08.780Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking",
+          "label": "Novo product documentation",
+          "availability": {
+            "url": "https://www.novo.co/business-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking",
+            "checked_at": "2026-12-31T06:25:08.948Z"
+          }
+        },
+        {
+          "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+          "label": "interest documentation",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "checked_at": "2026-12-31T06:25:08.977Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-savings-account",
+          "label": "separate savings product",
+          "availability": {
+            "url": "https://www.novo.co/business-savings-account",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-savings-account",
+            "checked_at": "2026-12-31T06:25:08.958Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+          "label": "Bluevine's bill-pay guidance",
+          "availability": {
+            "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "checked_at": "2026-12-31T06:25:08.860Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+          "label": "Novo's timing guidance",
+          "availability": {
+            "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "checked_at": "2026-12-31T06:25:09.046Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/what-is-express-ach",
+          "label": "Novo Express ACH",
+          "availability": {
+            "url": "https://www.novo.co/help/what-is-express-ach",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/what-is-express-ach",
+            "checked_at": "2026-12-31T06:25:09.069Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/sub-accounts",
+          "label": "Bluevine's sub-account documentation",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "checked_at": "2026-12-31T06:25:09.050Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:25:09.053Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If performing a real comparison, record transfer initiation date and local cutoff, amount, type (push or pull), fees, settlement status and when funds are actually available to the recipient.",
+      "evidence_links": [
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:25:08.773Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:25:08.748Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine pricing page",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:25:08.780Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking",
+          "label": "Novo product documentation",
+          "availability": {
+            "url": "https://www.novo.co/business-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking",
+            "checked_at": "2026-12-31T06:25:08.948Z"
+          }
+        },
+        {
+          "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+          "label": "interest documentation",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "checked_at": "2026-12-31T06:25:08.977Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-savings-account",
+          "label": "separate savings product",
+          "availability": {
+            "url": "https://www.novo.co/business-savings-account",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-savings-account",
+            "checked_at": "2026-12-31T06:25:08.958Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+          "label": "Bluevine's bill-pay guidance",
+          "availability": {
+            "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "checked_at": "2026-12-31T06:25:08.860Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+          "label": "Novo's timing guidance",
+          "availability": {
+            "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "checked_at": "2026-12-31T06:25:09.046Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/what-is-express-ach",
+          "label": "Novo Express ACH",
+          "availability": {
+            "url": "https://www.novo.co/help/what-is-express-ach",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/what-is-express-ach",
+            "checked_at": "2026-12-31T06:25:09.069Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/sub-accounts",
+          "label": "Bluevine's sub-account documentation",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "checked_at": "2026-12-31T06:25:09.050Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:25:09.053Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare the ownership and deposit arrangements, access limits, security features and the quality of the support process.",
+      "evidence_links": [
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:25:08.773Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:25:08.748Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine pricing page",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:25:08.780Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking",
+          "label": "Novo product documentation",
+          "availability": {
+            "url": "https://www.novo.co/business-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking",
+            "checked_at": "2026-12-31T06:25:08.948Z"
+          }
+        },
+        {
+          "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+          "label": "interest documentation",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "checked_at": "2026-12-31T06:25:08.977Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-savings-account",
+          "label": "separate savings product",
+          "availability": {
+            "url": "https://www.novo.co/business-savings-account",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-savings-account",
+            "checked_at": "2026-12-31T06:25:08.958Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+          "label": "Bluevine's bill-pay guidance",
+          "availability": {
+            "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "checked_at": "2026-12-31T06:25:08.860Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+          "label": "Novo's timing guidance",
+          "availability": {
+            "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "checked_at": "2026-12-31T06:25:09.046Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/what-is-express-ach",
+          "label": "Novo Express ACH",
+          "availability": {
+            "url": "https://www.novo.co/help/what-is-express-ach",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/what-is-express-ach",
+            "checked_at": "2026-12-31T06:25:09.069Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/sub-accounts",
+          "label": "Bluevine's sub-account documentation",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "checked_at": "2026-12-31T06:25:09.050Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:25:09.053Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Novo works well where flexible internal reserves and routine free checking are more important, and its separate savings offer merits examination for customers maintaining its required balance.",
+      "evidence_links": [
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:25:08.773Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:25:08.748Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine pricing page",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:25:08.780Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking",
+          "label": "Novo product documentation",
+          "availability": {
+            "url": "https://www.novo.co/business-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking",
+            "checked_at": "2026-12-31T06:25:08.948Z"
+          }
+        },
+        {
+          "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+          "label": "interest documentation",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "checked_at": "2026-12-31T06:25:08.977Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-savings-account",
+          "label": "separate savings product",
+          "availability": {
+            "url": "https://www.novo.co/business-savings-account",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-savings-account",
+            "checked_at": "2026-12-31T06:25:08.958Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+          "label": "Bluevine's bill-pay guidance",
+          "availability": {
+            "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "checked_at": "2026-12-31T06:25:08.860Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+          "label": "Novo's timing guidance",
+          "availability": {
+            "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "checked_at": "2026-12-31T06:25:09.046Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/what-is-express-ach",
+          "label": "Novo Express ACH",
+          "availability": {
+            "url": "https://www.novo.co/help/what-is-express-ach",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/what-is-express-ach",
+            "checked_at": "2026-12-31T06:25:09.069Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/sub-accounts",
+          "label": "Bluevine's sub-account documentation",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "checked_at": "2026-12-31T06:25:09.050Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:25:09.053Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Consider the total annual value of interest, subscription and expedited-payment fees before deciding; compare actual contract terms rather than treating documented speeds as performance test results.",
+      "evidence_links": [
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:25:08.773Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:25:08.748Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine pricing page",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:25:08.780Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking",
+          "label": "Novo product documentation",
+          "availability": {
+            "url": "https://www.novo.co/business-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking",
+            "checked_at": "2026-12-31T06:25:08.948Z"
+          }
+        },
+        {
+          "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+          "label": "interest documentation",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+            "checked_at": "2026-12-31T06:25:08.977Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-savings-account",
+          "label": "separate savings product",
+          "availability": {
+            "url": "https://www.novo.co/business-savings-account",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-savings-account",
+            "checked_at": "2026-12-31T06:25:08.958Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+          "label": "Bluevine's bill-pay guidance",
+          "availability": {
+            "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+            "checked_at": "2026-12-31T06:25:08.860Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+          "label": "Novo's timing guidance",
+          "availability": {
+            "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+            "checked_at": "2026-12-31T06:25:09.046Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/help/what-is-express-ach",
+          "label": "Novo Express ACH",
+          "availability": {
+            "url": "https://www.novo.co/help/what-is-express-ach",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/help/what-is-express-ach",
+            "checked_at": "2026-12-31T06:25:09.069Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/sub-accounts",
+          "label": "Bluevine's sub-account documentation",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+            "checked_at": "2026-12-31T06:25:09.050Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:25:09.053Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.bluevine.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.bluevine.com/",
+      "checked_at": "2026-12-31T06:25:08.773Z"
+    },
+    {
+      "url": "https://www.novo.co/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.novo.co/",
+      "checked_at": "2026-12-31T06:25:08.748Z"
+    },
+    {
+      "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+      "checked_at": "2026-12-31T06:25:08.780Z"
+    },
+    {
+      "url": "https://www.novo.co/business-checking",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.novo.co/business-checking",
+      "checked_at": "2026-12-31T06:25:08.948Z"
+    },
+    {
+      "url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://support.bluevine.com/s/article/How-do-I-earn-interest",
+      "checked_at": "2026-12-31T06:25:08.977Z"
+    },
+    {
+      "url": "https://www.novo.co/business-savings-account",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.novo.co/business-savings-account",
+      "checked_at": "2026-12-31T06:25:08.958Z"
+    },
+    {
+      "url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.bluevine.com/help-center/sending-payments/bill-pay",
+      "checked_at": "2026-12-31T06:25:08.860Z"
+    },
+    {
+      "url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.novo.co/help/how-long-do-ach-transfers-take",
+      "checked_at": "2026-12-31T06:25:09.046Z"
+    },
+    {
+      "url": "https://www.novo.co/help/what-is-express-ach",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.novo.co/help/what-is-express-ach",
+      "checked_at": "2026-12-31T06:25:09.069Z"
+    },
+    {
+      "url": "https://www.bluevine.com/business-checking/sub-accounts",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.bluevine.com/business-checking/sub-accounts",
+      "checked_at": "2026-12-31T06:25:09.050Z"
+    },
+    {
+      "url": "https://www.novo.co/business-checking/reserves",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.novo.co/business-checking/reserves",
+      "checked_at": "2026-12-31T06:25:09.053Z"
+    }
+  ]
+}

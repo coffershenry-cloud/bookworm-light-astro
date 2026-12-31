@@ -1,0 +1,1960 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best Project Management Tool for 5–15 Person Creative Agencies",
+    "slug": "best-project-management-small-creative-agencies",
+    "source_file": "src/content/posts/best-project-management-small-creative-agencies.md"
+  },
+  "generated_at": "2026-12-31T06:25:01.016Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 20,
+    "claims_with_source_links": 20,
+    "claims_needing_sources": 0,
+    "source_links_tested": 8,
+    "accessible_source_links": 7,
+    "inaccessible_source_links": 1
+  },
+  "candidates": [
+    {
+      "claim": "Compare project management tools for creative teams Platform Published annual-billing price or model Best fit Asana Starter / Advanced $10.99 / $24.99 per user per month Clear briefs, dependencies, milestones and higher-tier approvals and proofing ClickUp Core / Business Current offer lists $9 / $17 per user per month, billed yearly; verify ongoing rates Configurable workflows, time tracking and interconnected project information Teamwork.com Tiered pricing; request the actual configuration for client projects, budgeting and resource planning Client-service delivery, time and project profitability See the official Asana plan comparison , ClickUp pricing and Teamwork.com pricing .",
+      "evidence_links": [
+        {
+          "url": "https://asana.com/pricing",
+          "label": "Asana plan comparison",
+          "availability": {
+            "url": "https://asana.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.877Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/pricing",
+          "label": "ClickUp pricing",
+          "availability": {
+            "url": "https://clickup.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.694Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/pricing/",
+          "label": "Teamwork.com pricing",
+          "availability": {
+            "url": "https://www.teamwork.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/pricing/",
+            "checked_at": "2026-12-31T06:25:00.969Z"
+          }
+        },
+        {
+          "url": "https://asana.com/",
+          "label": "Asana",
+          "availability": {
+            "url": "https://asana.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/",
+            "checked_at": "2026-12-31T06:25:00.955Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/",
+          "label": "ClickUp",
+          "availability": {
+            "url": "https://clickup.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/",
+            "checked_at": "2026-12-31T06:25:00.773Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/faqs",
+          "label": "ClickUp plan details",
+          "availability": {
+            "url": "https://clickup.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/faqs",
+            "checked_at": "2026-12-31T06:25:00.776Z"
+          }
+        },
+        {
+          "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+          "label": "time tracking feature documentation",
+          "availability": {
+            "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "checked_at": "2026-12-31T06:25:00.962Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/",
+          "label": "Teamwork",
+          "availability": {
+            "url": "https://www.teamwork.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/",
+            "checked_at": "2026-12-31T06:25:01.016Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Review the costs of guest permissions, workload views, time reporting, subscriptions versus add-ons, and renewal terms.",
+      "evidence_links": [
+        {
+          "url": "https://asana.com/pricing",
+          "label": "Asana plan comparison",
+          "availability": {
+            "url": "https://asana.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.877Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/pricing",
+          "label": "ClickUp pricing",
+          "availability": {
+            "url": "https://clickup.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.694Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/pricing/",
+          "label": "Teamwork.com pricing",
+          "availability": {
+            "url": "https://www.teamwork.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/pricing/",
+            "checked_at": "2026-12-31T06:25:00.969Z"
+          }
+        },
+        {
+          "url": "https://asana.com/",
+          "label": "Asana",
+          "availability": {
+            "url": "https://asana.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/",
+            "checked_at": "2026-12-31T06:25:00.955Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/",
+          "label": "ClickUp",
+          "availability": {
+            "url": "https://clickup.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/",
+            "checked_at": "2026-12-31T06:25:00.773Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/faqs",
+          "label": "ClickUp plan details",
+          "availability": {
+            "url": "https://clickup.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/faqs",
+            "checked_at": "2026-12-31T06:25:00.776Z"
+          }
+        },
+        {
+          "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+          "label": "time tracking feature documentation",
+          "availability": {
+            "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "checked_at": "2026-12-31T06:25:00.962Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/",
+          "label": "Teamwork",
+          "availability": {
+            "url": "https://www.teamwork.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/",
+            "checked_at": "2026-12-31T06:25:01.016Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "ClickUp's published plan names and pricing have changed, so avoid relying on older comparisons using different tier names or promotional rates.",
+      "evidence_links": [
+        {
+          "url": "https://asana.com/pricing",
+          "label": "Asana plan comparison",
+          "availability": {
+            "url": "https://asana.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.877Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/pricing",
+          "label": "ClickUp pricing",
+          "availability": {
+            "url": "https://clickup.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.694Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/pricing/",
+          "label": "Teamwork.com pricing",
+          "availability": {
+            "url": "https://www.teamwork.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/pricing/",
+            "checked_at": "2026-12-31T06:25:00.969Z"
+          }
+        },
+        {
+          "url": "https://asana.com/",
+          "label": "Asana",
+          "availability": {
+            "url": "https://asana.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/",
+            "checked_at": "2026-12-31T06:25:00.955Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/",
+          "label": "ClickUp",
+          "availability": {
+            "url": "https://clickup.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/",
+            "checked_at": "2026-12-31T06:25:00.773Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/faqs",
+          "label": "ClickUp plan details",
+          "availability": {
+            "url": "https://clickup.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/faqs",
+            "checked_at": "2026-12-31T06:25:00.776Z"
+          }
+        },
+        {
+          "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+          "label": "time tracking feature documentation",
+          "availability": {
+            "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "checked_at": "2026-12-31T06:25:00.962Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/",
+          "label": "Teamwork",
+          "availability": {
+            "url": "https://www.teamwork.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/",
+            "checked_at": "2026-12-31T06:25:01.016Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The Starter plan includes structured project views, rules, forms and reporting.",
+      "evidence_links": [
+        {
+          "url": "https://asana.com/pricing",
+          "label": "Asana plan comparison",
+          "availability": {
+            "url": "https://asana.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.877Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/pricing",
+          "label": "ClickUp pricing",
+          "availability": {
+            "url": "https://clickup.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.694Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/pricing/",
+          "label": "Teamwork.com pricing",
+          "availability": {
+            "url": "https://www.teamwork.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/pricing/",
+            "checked_at": "2026-12-31T06:25:00.969Z"
+          }
+        },
+        {
+          "url": "https://asana.com/",
+          "label": "Asana",
+          "availability": {
+            "url": "https://asana.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/",
+            "checked_at": "2026-12-31T06:25:00.955Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/",
+          "label": "ClickUp",
+          "availability": {
+            "url": "https://clickup.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/",
+            "checked_at": "2026-12-31T06:25:00.773Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/faqs",
+          "label": "ClickUp plan details",
+          "availability": {
+            "url": "https://clickup.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/faqs",
+            "checked_at": "2026-12-31T06:25:00.776Z"
+          }
+        },
+        {
+          "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+          "label": "time tracking feature documentation",
+          "availability": {
+            "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "checked_at": "2026-12-31T06:25:00.962Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/",
+          "label": "Teamwork",
+          "availability": {
+            "url": "https://www.teamwork.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/",
+            "checked_at": "2026-12-31T06:25:01.016Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Plan pricing matters if a small company wants access to a feature on a higher tier.",
+      "evidence_links": [
+        {
+          "url": "https://asana.com/pricing",
+          "label": "Asana plan comparison",
+          "availability": {
+            "url": "https://asana.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.877Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/pricing",
+          "label": "ClickUp pricing",
+          "availability": {
+            "url": "https://clickup.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.694Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/pricing/",
+          "label": "Teamwork.com pricing",
+          "availability": {
+            "url": "https://www.teamwork.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/pricing/",
+            "checked_at": "2026-12-31T06:25:00.969Z"
+          }
+        },
+        {
+          "url": "https://asana.com/",
+          "label": "Asana",
+          "availability": {
+            "url": "https://asana.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/",
+            "checked_at": "2026-12-31T06:25:00.955Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/",
+          "label": "ClickUp",
+          "availability": {
+            "url": "https://clickup.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/",
+            "checked_at": "2026-12-31T06:25:00.773Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/faqs",
+          "label": "ClickUp plan details",
+          "availability": {
+            "url": "https://clickup.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/faqs",
+            "checked_at": "2026-12-31T06:25:00.776Z"
+          }
+        },
+        {
+          "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+          "label": "time tracking feature documentation",
+          "availability": {
+            "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "checked_at": "2026-12-31T06:25:00.962Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/",
+          "label": "Teamwork",
+          "availability": {
+            "url": "https://www.teamwork.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/",
+            "checked_at": "2026-12-31T06:25:01.016Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Twelve licenses at Asana Advanced's listed $24.99 annual-billing equivalent total $299.88 monthly or $3,598.56 annually before tax, assuming exactly twelve billable seats.",
+      "evidence_links": [
+        {
+          "url": "https://asana.com/pricing",
+          "label": "Asana plan comparison",
+          "availability": {
+            "url": "https://asana.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.877Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/pricing",
+          "label": "ClickUp pricing",
+          "availability": {
+            "url": "https://clickup.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.694Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/pricing/",
+          "label": "Teamwork.com pricing",
+          "availability": {
+            "url": "https://www.teamwork.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/pricing/",
+            "checked_at": "2026-12-31T06:25:00.969Z"
+          }
+        },
+        {
+          "url": "https://asana.com/",
+          "label": "Asana",
+          "availability": {
+            "url": "https://asana.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/",
+            "checked_at": "2026-12-31T06:25:00.955Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/",
+          "label": "ClickUp",
+          "availability": {
+            "url": "https://clickup.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/",
+            "checked_at": "2026-12-31T06:25:00.773Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/faqs",
+          "label": "ClickUp plan details",
+          "availability": {
+            "url": "https://clickup.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/faqs",
+            "checked_at": "2026-12-31T06:25:00.776Z"
+          }
+        },
+        {
+          "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+          "label": "time tracking feature documentation",
+          "availability": {
+            "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "checked_at": "2026-12-31T06:25:00.962Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/",
+          "label": "Teamwork",
+          "availability": {
+            "url": "https://www.teamwork.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/",
+            "checked_at": "2026-12-31T06:25:01.016Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Starter at $10.99 for the same number totals $131.88 monthly or $1,582.56 annually.",
+      "evidence_links": [
+        {
+          "url": "https://asana.com/pricing",
+          "label": "Asana plan comparison",
+          "availability": {
+            "url": "https://asana.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.877Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/pricing",
+          "label": "ClickUp pricing",
+          "availability": {
+            "url": "https://clickup.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.694Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/pricing/",
+          "label": "Teamwork.com pricing",
+          "availability": {
+            "url": "https://www.teamwork.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/pricing/",
+            "checked_at": "2026-12-31T06:25:00.969Z"
+          }
+        },
+        {
+          "url": "https://asana.com/",
+          "label": "Asana",
+          "availability": {
+            "url": "https://asana.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/",
+            "checked_at": "2026-12-31T06:25:00.955Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/",
+          "label": "ClickUp",
+          "availability": {
+            "url": "https://clickup.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/",
+            "checked_at": "2026-12-31T06:25:00.773Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/faqs",
+          "label": "ClickUp plan details",
+          "availability": {
+            "url": "https://clickup.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/faqs",
+            "checked_at": "2026-12-31T06:25:00.776Z"
+          }
+        },
+        {
+          "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+          "label": "time tracking feature documentation",
+          "availability": {
+            "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "checked_at": "2026-12-31T06:25:00.962Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/",
+          "label": "Teamwork",
+          "availability": {
+            "url": "https://www.teamwork.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/",
+            "checked_at": "2026-12-31T06:25:01.016Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Confirm seat increments and guest treatment at checkout rather than assuming the bill always equals the exact number of employees.",
+      "evidence_links": [
+        {
+          "url": "https://asana.com/pricing",
+          "label": "Asana plan comparison",
+          "availability": {
+            "url": "https://asana.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.877Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/pricing",
+          "label": "ClickUp pricing",
+          "availability": {
+            "url": "https://clickup.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.694Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/pricing/",
+          "label": "Teamwork.com pricing",
+          "availability": {
+            "url": "https://www.teamwork.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/pricing/",
+            "checked_at": "2026-12-31T06:25:00.969Z"
+          }
+        },
+        {
+          "url": "https://asana.com/",
+          "label": "Asana",
+          "availability": {
+            "url": "https://asana.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/",
+            "checked_at": "2026-12-31T06:25:00.955Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/",
+          "label": "ClickUp",
+          "availability": {
+            "url": "https://clickup.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/",
+            "checked_at": "2026-12-31T06:25:00.773Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/faqs",
+          "label": "ClickUp plan details",
+          "availability": {
+            "url": "https://clickup.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/faqs",
+            "checked_at": "2026-12-31T06:25:00.776Z"
+          }
+        },
+        {
+          "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+          "label": "time tracking feature documentation",
+          "availability": {
+            "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "checked_at": "2026-12-31T06:25:00.962Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/",
+          "label": "Teamwork",
+          "availability": {
+            "url": "https://www.teamwork.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/",
+            "checked_at": "2026-12-31T06:25:01.016Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Current published ClickUp plan details list Core and Business, with yearly-billing prices of $9 and $17 per user per month at the time of review.",
+      "evidence_links": [
+        {
+          "url": "https://asana.com/pricing",
+          "label": "Asana plan comparison",
+          "availability": {
+            "url": "https://asana.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.877Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/pricing",
+          "label": "ClickUp pricing",
+          "availability": {
+            "url": "https://clickup.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.694Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/pricing/",
+          "label": "Teamwork.com pricing",
+          "availability": {
+            "url": "https://www.teamwork.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/pricing/",
+            "checked_at": "2026-12-31T06:25:00.969Z"
+          }
+        },
+        {
+          "url": "https://asana.com/",
+          "label": "Asana",
+          "availability": {
+            "url": "https://asana.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/",
+            "checked_at": "2026-12-31T06:25:00.955Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/",
+          "label": "ClickUp",
+          "availability": {
+            "url": "https://clickup.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/",
+            "checked_at": "2026-12-31T06:25:00.773Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/faqs",
+          "label": "ClickUp plan details",
+          "availability": {
+            "url": "https://clickup.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/faqs",
+            "checked_at": "2026-12-31T06:25:00.776Z"
+          }
+        },
+        {
+          "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+          "label": "time tracking feature documentation",
+          "availability": {
+            "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "checked_at": "2026-12-31T06:25:00.962Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/",
+          "label": "Teamwork",
+          "availability": {
+            "url": "https://www.teamwork.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/",
+            "checked_at": "2026-12-31T06:25:01.016Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "That emphasis makes it relevant to creative agencies with fixed fees, hourly retainers, estimates and multiple simultaneous clients.",
+      "evidence_links": [
+        {
+          "url": "https://asana.com/pricing",
+          "label": "Asana plan comparison",
+          "availability": {
+            "url": "https://asana.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.877Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/pricing",
+          "label": "ClickUp pricing",
+          "availability": {
+            "url": "https://clickup.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.694Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/pricing/",
+          "label": "Teamwork.com pricing",
+          "availability": {
+            "url": "https://www.teamwork.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/pricing/",
+            "checked_at": "2026-12-31T06:25:00.969Z"
+          }
+        },
+        {
+          "url": "https://asana.com/",
+          "label": "Asana",
+          "availability": {
+            "url": "https://asana.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/",
+            "checked_at": "2026-12-31T06:25:00.955Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/",
+          "label": "ClickUp",
+          "availability": {
+            "url": "https://clickup.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/",
+            "checked_at": "2026-12-31T06:25:00.773Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/faqs",
+          "label": "ClickUp plan details",
+          "availability": {
+            "url": "https://clickup.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/faqs",
+            "checked_at": "2026-12-31T06:25:00.776Z"
+          }
+        },
+        {
+          "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+          "label": "time tracking feature documentation",
+          "availability": {
+            "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "checked_at": "2026-12-31T06:25:00.962Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/",
+          "label": "Teamwork",
+          "availability": {
+            "url": "https://www.teamwork.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/",
+            "checked_at": "2026-12-31T06:25:01.016Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For an agency working with outside freelancers, contractor hours and costs can change project profitability considerably.",
+      "evidence_links": [
+        {
+          "url": "https://asana.com/pricing",
+          "label": "Asana plan comparison",
+          "availability": {
+            "url": "https://asana.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.877Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/pricing",
+          "label": "ClickUp pricing",
+          "availability": {
+            "url": "https://clickup.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.694Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/pricing/",
+          "label": "Teamwork.com pricing",
+          "availability": {
+            "url": "https://www.teamwork.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/pricing/",
+            "checked_at": "2026-12-31T06:25:00.969Z"
+          }
+        },
+        {
+          "url": "https://asana.com/",
+          "label": "Asana",
+          "availability": {
+            "url": "https://asana.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/",
+            "checked_at": "2026-12-31T06:25:00.955Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/",
+          "label": "ClickUp",
+          "availability": {
+            "url": "https://clickup.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/",
+            "checked_at": "2026-12-31T06:25:00.773Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/faqs",
+          "label": "ClickUp plan details",
+          "availability": {
+            "url": "https://clickup.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/faqs",
+            "checked_at": "2026-12-31T06:25:00.776Z"
+          }
+        },
+        {
+          "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+          "label": "time tracking feature documentation",
+          "availability": {
+            "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "checked_at": "2026-12-31T06:25:00.962Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/",
+          "label": "Teamwork",
+          "availability": {
+            "url": "https://www.teamwork.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/",
+            "checked_at": "2026-12-31T06:25:01.016Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Measure profit and workload using a real project example Suppose a design agency agrees to deliver a brand refresh for $12,000, estimating 120 hours of design, 40 hours of account and project management, and 20 hours of copywriting.",
+      "evidence_links": [
+        {
+          "url": "https://asana.com/pricing",
+          "label": "Asana plan comparison",
+          "availability": {
+            "url": "https://asana.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.877Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/pricing",
+          "label": "ClickUp pricing",
+          "availability": {
+            "url": "https://clickup.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.694Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/pricing/",
+          "label": "Teamwork.com pricing",
+          "availability": {
+            "url": "https://www.teamwork.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/pricing/",
+            "checked_at": "2026-12-31T06:25:00.969Z"
+          }
+        },
+        {
+          "url": "https://asana.com/",
+          "label": "Asana",
+          "availability": {
+            "url": "https://asana.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/",
+            "checked_at": "2026-12-31T06:25:00.955Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/",
+          "label": "ClickUp",
+          "availability": {
+            "url": "https://clickup.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/",
+            "checked_at": "2026-12-31T06:25:00.773Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/faqs",
+          "label": "ClickUp plan details",
+          "availability": {
+            "url": "https://clickup.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/faqs",
+            "checked_at": "2026-12-31T06:25:00.776Z"
+          }
+        },
+        {
+          "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+          "label": "time tracking feature documentation",
+          "availability": {
+            "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "checked_at": "2026-12-31T06:25:00.962Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/",
+          "label": "Teamwork",
+          "availability": {
+            "url": "https://www.teamwork.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/",
+            "checked_at": "2026-12-31T06:25:01.016Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "At an illustrative fully loaded internal delivery cost of $45 per hour, the estimated direct labor cost is $8,100.",
+      "evidence_links": [
+        {
+          "url": "https://asana.com/pricing",
+          "label": "Asana plan comparison",
+          "availability": {
+            "url": "https://asana.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.877Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/pricing",
+          "label": "ClickUp pricing",
+          "availability": {
+            "url": "https://clickup.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.694Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/pricing/",
+          "label": "Teamwork.com pricing",
+          "availability": {
+            "url": "https://www.teamwork.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/pricing/",
+            "checked_at": "2026-12-31T06:25:00.969Z"
+          }
+        },
+        {
+          "url": "https://asana.com/",
+          "label": "Asana",
+          "availability": {
+            "url": "https://asana.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/",
+            "checked_at": "2026-12-31T06:25:00.955Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/",
+          "label": "ClickUp",
+          "availability": {
+            "url": "https://clickup.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/",
+            "checked_at": "2026-12-31T06:25:00.773Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/faqs",
+          "label": "ClickUp plan details",
+          "availability": {
+            "url": "https://clickup.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/faqs",
+            "checked_at": "2026-12-31T06:25:00.776Z"
+          }
+        },
+        {
+          "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+          "label": "time tracking feature documentation",
+          "availability": {
+            "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "checked_at": "2026-12-31T06:25:00.962Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/",
+          "label": "Teamwork",
+          "availability": {
+            "url": "https://www.teamwork.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/",
+            "checked_at": "2026-12-31T06:25:01.016Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "That leaves $3,900 of contribution before other direct costs, overhead and taxes.",
+      "evidence_links": [
+        {
+          "url": "https://asana.com/pricing",
+          "label": "Asana plan comparison",
+          "availability": {
+            "url": "https://asana.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.877Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/pricing",
+          "label": "ClickUp pricing",
+          "availability": {
+            "url": "https://clickup.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.694Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/pricing/",
+          "label": "Teamwork.com pricing",
+          "availability": {
+            "url": "https://www.teamwork.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/pricing/",
+            "checked_at": "2026-12-31T06:25:00.969Z"
+          }
+        },
+        {
+          "url": "https://asana.com/",
+          "label": "Asana",
+          "availability": {
+            "url": "https://asana.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/",
+            "checked_at": "2026-12-31T06:25:00.955Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/",
+          "label": "ClickUp",
+          "availability": {
+            "url": "https://clickup.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/",
+            "checked_at": "2026-12-31T06:25:00.773Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/faqs",
+          "label": "ClickUp plan details",
+          "availability": {
+            "url": "https://clickup.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/faqs",
+            "checked_at": "2026-12-31T06:25:00.776Z"
+          }
+        },
+        {
+          "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+          "label": "time tracking feature documentation",
+          "availability": {
+            "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "checked_at": "2026-12-31T06:25:00.962Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/",
+          "label": "Teamwork",
+          "availability": {
+            "url": "https://www.teamwork.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/",
+            "checked_at": "2026-12-31T06:25:01.016Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If poorly managed feedback generates another 32 hours of work, it creates $1,440 in additional labor cost, reducing that contribution to $2,460.",
+      "evidence_links": [
+        {
+          "url": "https://asana.com/pricing",
+          "label": "Asana plan comparison",
+          "availability": {
+            "url": "https://asana.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.877Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/pricing",
+          "label": "ClickUp pricing",
+          "availability": {
+            "url": "https://clickup.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.694Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/pricing/",
+          "label": "Teamwork.com pricing",
+          "availability": {
+            "url": "https://www.teamwork.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/pricing/",
+            "checked_at": "2026-12-31T06:25:00.969Z"
+          }
+        },
+        {
+          "url": "https://asana.com/",
+          "label": "Asana",
+          "availability": {
+            "url": "https://asana.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/",
+            "checked_at": "2026-12-31T06:25:00.955Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/",
+          "label": "ClickUp",
+          "availability": {
+            "url": "https://clickup.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/",
+            "checked_at": "2026-12-31T06:25:00.773Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/faqs",
+          "label": "ClickUp plan details",
+          "availability": {
+            "url": "https://clickup.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/faqs",
+            "checked_at": "2026-12-31T06:25:00.776Z"
+          }
+        },
+        {
+          "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+          "label": "time tracking feature documentation",
+          "availability": {
+            "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "checked_at": "2026-12-31T06:25:00.962Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/",
+          "label": "Teamwork",
+          "availability": {
+            "url": "https://www.teamwork.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/",
+            "checked_at": "2026-12-31T06:25:01.016Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Set a budget or time alert when the project reaches a meaningful milestone, for instance 75% of estimated hours before final production begins.",
+      "evidence_links": [
+        {
+          "url": "https://asana.com/pricing",
+          "label": "Asana plan comparison",
+          "availability": {
+            "url": "https://asana.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.877Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/pricing",
+          "label": "ClickUp pricing",
+          "availability": {
+            "url": "https://clickup.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.694Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/pricing/",
+          "label": "Teamwork.com pricing",
+          "availability": {
+            "url": "https://www.teamwork.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/pricing/",
+            "checked_at": "2026-12-31T06:25:00.969Z"
+          }
+        },
+        {
+          "url": "https://asana.com/",
+          "label": "Asana",
+          "availability": {
+            "url": "https://asana.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/",
+            "checked_at": "2026-12-31T06:25:00.955Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/",
+          "label": "ClickUp",
+          "availability": {
+            "url": "https://clickup.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/",
+            "checked_at": "2026-12-31T06:25:00.773Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/faqs",
+          "label": "ClickUp plan details",
+          "availability": {
+            "url": "https://clickup.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/faqs",
+            "checked_at": "2026-12-31T06:25:00.776Z"
+          }
+        },
+        {
+          "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+          "label": "time tracking feature documentation",
+          "availability": {
+            "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "checked_at": "2026-12-31T06:25:00.962Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/",
+          "label": "Teamwork",
+          "availability": {
+            "url": "https://www.teamwork.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/",
+            "checked_at": "2026-12-31T06:25:01.016Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Review the variance with the account manager and agree with the client whether any scope change affects fees or deadlines.",
+      "evidence_links": [
+        {
+          "url": "https://asana.com/pricing",
+          "label": "Asana plan comparison",
+          "availability": {
+            "url": "https://asana.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.877Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/pricing",
+          "label": "ClickUp pricing",
+          "availability": {
+            "url": "https://clickup.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.694Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/pricing/",
+          "label": "Teamwork.com pricing",
+          "availability": {
+            "url": "https://www.teamwork.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/pricing/",
+            "checked_at": "2026-12-31T06:25:00.969Z"
+          }
+        },
+        {
+          "url": "https://asana.com/",
+          "label": "Asana",
+          "availability": {
+            "url": "https://asana.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/",
+            "checked_at": "2026-12-31T06:25:00.955Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/",
+          "label": "ClickUp",
+          "availability": {
+            "url": "https://clickup.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/",
+            "checked_at": "2026-12-31T06:25:00.773Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/faqs",
+          "label": "ClickUp plan details",
+          "availability": {
+            "url": "https://clickup.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/faqs",
+            "checked_at": "2026-12-31T06:25:00.776Z"
+          }
+        },
+        {
+          "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+          "label": "time tracking feature documentation",
+          "availability": {
+            "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "checked_at": "2026-12-31T06:25:00.962Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/",
+          "label": "Teamwork",
+          "availability": {
+            "url": "https://www.teamwork.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/",
+            "checked_at": "2026-12-31T06:25:01.016Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Create a lightweight workflow that the team can actually follow Make the project brief authoritative: include scope, objectives, owner, deliverable format, acceptance criteria, milestone dates and the number of agreed revision rounds.",
+      "evidence_links": [
+        {
+          "url": "https://asana.com/pricing",
+          "label": "Asana plan comparison",
+          "availability": {
+            "url": "https://asana.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.877Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/pricing",
+          "label": "ClickUp pricing",
+          "availability": {
+            "url": "https://clickup.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.694Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/pricing/",
+          "label": "Teamwork.com pricing",
+          "availability": {
+            "url": "https://www.teamwork.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/pricing/",
+            "checked_at": "2026-12-31T06:25:00.969Z"
+          }
+        },
+        {
+          "url": "https://asana.com/",
+          "label": "Asana",
+          "availability": {
+            "url": "https://asana.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/",
+            "checked_at": "2026-12-31T06:25:00.955Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/",
+          "label": "ClickUp",
+          "availability": {
+            "url": "https://clickup.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/",
+            "checked_at": "2026-12-31T06:25:00.773Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/faqs",
+          "label": "ClickUp plan details",
+          "availability": {
+            "url": "https://clickup.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/faqs",
+            "checked_at": "2026-12-31T06:25:00.776Z"
+          }
+        },
+        {
+          "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+          "label": "time tracking feature documentation",
+          "availability": {
+            "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "checked_at": "2026-12-31T06:25:00.962Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/",
+          "label": "Teamwork",
+          "availability": {
+            "url": "https://www.teamwork.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/",
+            "checked_at": "2026-12-31T06:25:01.016Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Choose from a two-week pilot, not a feature checklist Trial one established retainer and one fixed-fee project.",
+      "evidence_links": [
+        {
+          "url": "https://asana.com/pricing",
+          "label": "Asana plan comparison",
+          "availability": {
+            "url": "https://asana.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.877Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/pricing",
+          "label": "ClickUp pricing",
+          "availability": {
+            "url": "https://clickup.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.694Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/pricing/",
+          "label": "Teamwork.com pricing",
+          "availability": {
+            "url": "https://www.teamwork.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/pricing/",
+            "checked_at": "2026-12-31T06:25:00.969Z"
+          }
+        },
+        {
+          "url": "https://asana.com/",
+          "label": "Asana",
+          "availability": {
+            "url": "https://asana.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/",
+            "checked_at": "2026-12-31T06:25:00.955Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/",
+          "label": "ClickUp",
+          "availability": {
+            "url": "https://clickup.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/",
+            "checked_at": "2026-12-31T06:25:00.773Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/faqs",
+          "label": "ClickUp plan details",
+          "availability": {
+            "url": "https://clickup.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/faqs",
+            "checked_at": "2026-12-31T06:25:00.776Z"
+          }
+        },
+        {
+          "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+          "label": "time tracking feature documentation",
+          "availability": {
+            "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "checked_at": "2026-12-31T06:25:00.962Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/",
+          "label": "Teamwork",
+          "availability": {
+            "url": "https://www.teamwork.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/",
+            "checked_at": "2026-12-31T06:25:01.016Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For a 5–15 person agency, success is a reliable operational rhythm where employees spend less time tracking work and more time creating useful deliverables.",
+      "evidence_links": [
+        {
+          "url": "https://asana.com/pricing",
+          "label": "Asana plan comparison",
+          "availability": {
+            "url": "https://asana.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.877Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/pricing",
+          "label": "ClickUp pricing",
+          "availability": {
+            "url": "https://clickup.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/pricing",
+            "checked_at": "2026-12-31T06:25:00.694Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/pricing/",
+          "label": "Teamwork.com pricing",
+          "availability": {
+            "url": "https://www.teamwork.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/pricing/",
+            "checked_at": "2026-12-31T06:25:00.969Z"
+          }
+        },
+        {
+          "url": "https://asana.com/",
+          "label": "Asana",
+          "availability": {
+            "url": "https://asana.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://asana.com/",
+            "checked_at": "2026-12-31T06:25:00.955Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/",
+          "label": "ClickUp",
+          "availability": {
+            "url": "https://clickup.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/",
+            "checked_at": "2026-12-31T06:25:00.773Z"
+          }
+        },
+        {
+          "url": "https://clickup.com/faqs",
+          "label": "ClickUp plan details",
+          "availability": {
+            "url": "https://clickup.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://clickup.com/faqs",
+            "checked_at": "2026-12-31T06:25:00.776Z"
+          }
+        },
+        {
+          "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+          "label": "time tracking feature documentation",
+          "availability": {
+            "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+            "checked_at": "2026-12-31T06:25:00.962Z"
+          }
+        },
+        {
+          "url": "https://www.teamwork.com/",
+          "label": "Teamwork",
+          "availability": {
+            "url": "https://www.teamwork.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.teamwork.com/",
+            "checked_at": "2026-12-31T06:25:01.016Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://asana.com/pricing",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://asana.com/pricing",
+      "checked_at": "2026-12-31T06:25:00.877Z"
+    },
+    {
+      "url": "https://clickup.com/pricing",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://clickup.com/pricing",
+      "checked_at": "2026-12-31T06:25:00.694Z"
+    },
+    {
+      "url": "https://www.teamwork.com/pricing/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.teamwork.com/pricing/",
+      "checked_at": "2026-12-31T06:25:00.969Z"
+    },
+    {
+      "url": "https://asana.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://asana.com/",
+      "checked_at": "2026-12-31T06:25:00.955Z"
+    },
+    {
+      "url": "https://clickup.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://clickup.com/",
+      "checked_at": "2026-12-31T06:25:00.773Z"
+    },
+    {
+      "url": "https://clickup.com/faqs",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://clickup.com/faqs",
+      "checked_at": "2026-12-31T06:25:00.776Z"
+    },
+    {
+      "url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://help.clickup.com/hc/en-us/articles/29754533547415-Time-Tracking-feature-availability-and-limits",
+      "checked_at": "2026-12-31T06:25:00.962Z"
+    },
+    {
+      "url": "https://www.teamwork.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.teamwork.com/",
+      "checked_at": "2026-12-31T06:25:01.016Z"
+    }
+  ]
+}

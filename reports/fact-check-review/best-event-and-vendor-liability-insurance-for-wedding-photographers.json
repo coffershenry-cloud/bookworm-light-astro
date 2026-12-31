@@ -1,0 +1,1152 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best Event & Vendor Liability Insurance for Wedding Photographers",
+    "slug": "best-event-and-vendor-liability-insurance-for-wedding-photographers",
+    "source_file": "src/content/posts/best-event-and-vendor-liability-insurance-for-wedding-photographers.md"
+  },
+  "generated_at": "2026-12-31T06:24:33.484Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 22,
+    "claims_with_source_links": 22,
+    "claims_needing_sources": 0,
+    "source_links_tested": 4,
+    "accessible_source_links": 3,
+    "inaccessible_source_links": 1
+  },
+  "candidates": [
+    {
+      "claim": "Thimble's photographer insurance program emphasizes flexible coverage and certificate access, including for photographers hired at short notice.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+          "label": "Thimble's photographer insurance program",
+          "availability": {
+            "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "checked_at": "2026-12-31T06:24:33.164Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options",
+          "label": "Professional Photographers of America (PPA)",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options",
+            "checked_at": "2026-12-31T06:24:33.483Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+          "label": "general liability page",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "checked_at": "2026-12-31T06:24:33.467Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T06:24:33.120Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For an occasional wedding, investigate an eligible event policy or another short-term offering, if available.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+          "label": "Thimble's photographer insurance program",
+          "availability": {
+            "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "checked_at": "2026-12-31T06:24:33.164Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options",
+          "label": "Professional Photographers of America (PPA)",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options",
+            "checked_at": "2026-12-31T06:24:33.483Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+          "label": "general liability page",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "checked_at": "2026-12-31T06:24:33.467Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T06:24:33.120Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask about location, overtime, travel, assistant photographers, business activities and any required additional insured wording.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+          "label": "Thimble's photographer insurance program",
+          "availability": {
+            "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "checked_at": "2026-12-31T06:24:33.164Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options",
+          "label": "Professional Photographers of America (PPA)",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options",
+            "checked_at": "2026-12-31T06:24:33.483Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+          "label": "general liability page",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "checked_at": "2026-12-31T06:24:33.467Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T06:24:33.120Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A photographer with many bookings should compare an annual policy rather than repeatedly purchasing short-term coverage.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+          "label": "Thimble's photographer insurance program",
+          "availability": {
+            "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "checked_at": "2026-12-31T06:24:33.164Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options",
+          "label": "Professional Photographers of America (PPA)",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options",
+            "checked_at": "2026-12-31T06:24:33.483Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+          "label": "general liability page",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "checked_at": "2026-12-31T06:24:33.467Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T06:24:33.120Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its general liability page describes coverage included with its Full Plus membership.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+          "label": "Thimble's photographer insurance program",
+          "availability": {
+            "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "checked_at": "2026-12-31T06:24:33.164Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options",
+          "label": "Professional Photographers of America (PPA)",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options",
+            "checked_at": "2026-12-31T06:24:33.483Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+          "label": "general liability page",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "checked_at": "2026-12-31T06:24:33.467Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T06:24:33.120Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask about assistants and second shooters, real cash value versus replacement-cost terms, storage in vehicles and travel coverage.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+          "label": "Thimble's photographer insurance program",
+          "availability": {
+            "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "checked_at": "2026-12-31T06:24:33.164Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options",
+          "label": "Professional Photographers of America (PPA)",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options",
+            "checked_at": "2026-12-31T06:24:33.483Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+          "label": "general liability page",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "checked_at": "2026-12-31T06:24:33.467Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T06:24:33.120Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Exposure Coverage to explore Guest trips over a light stand General liability Camera stolen between ceremony and reception Equipment or inland marine policy Customer alleges critical images were not delivered Photographer professional liability or E&amp;O Assistant injured while employed Workers' compensation as required Drone accident over event property Specialist aviation/drone coverage Consider actual replacement values.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+          "label": "Thimble's photographer insurance program",
+          "availability": {
+            "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "checked_at": "2026-12-31T06:24:33.164Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options",
+          "label": "Professional Photographers of America (PPA)",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options",
+            "checked_at": "2026-12-31T06:24:33.483Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+          "label": "general liability page",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "checked_at": "2026-12-31T06:24:33.467Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T06:24:33.120Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A photographer carrying two camera bodies worth $3,000 each, $4,000 of lenses and $2,000 of lighting and accessories has $12,000 of equipment exposure before rental gear or computers.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+          "label": "Thimble's photographer insurance program",
+          "availability": {
+            "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "checked_at": "2026-12-31T06:24:33.164Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options",
+          "label": "Professional Photographers of America (PPA)",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options",
+            "checked_at": "2026-12-31T06:24:33.483Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+          "label": "general liability page",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "checked_at": "2026-12-31T06:24:33.467Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T06:24:33.120Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Separately review E&amp;O coverage or association-provided business protection for covered claims involving service errors.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+          "label": "Thimble's photographer insurance program",
+          "availability": {
+            "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "checked_at": "2026-12-31T06:24:33.164Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options",
+          "label": "Professional Photographers of America (PPA)",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options",
+            "checked_at": "2026-12-31T06:24:33.483Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+          "label": "general liability page",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "checked_at": "2026-12-31T06:24:33.467Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T06:24:33.120Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Should a photographer buy individual event policies or annual coverage?",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+          "label": "Thimble's photographer insurance program",
+          "availability": {
+            "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "checked_at": "2026-12-31T06:24:33.164Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options",
+          "label": "Professional Photographers of America (PPA)",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options",
+            "checked_at": "2026-12-31T06:24:33.483Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+          "label": "general liability page",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "checked_at": "2026-12-31T06:24:33.467Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T06:24:33.120Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Use your booking calendar and actual offers.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+          "label": "Thimble's photographer insurance program",
+          "availability": {
+            "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "checked_at": "2026-12-31T06:24:33.164Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options",
+          "label": "Professional Photographers of America (PPA)",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options",
+            "checked_at": "2026-12-31T06:24:33.483Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+          "label": "general liability page",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "checked_at": "2026-12-31T06:24:33.467Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T06:24:33.120Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For a hypothetical photographer, individual eligible events cost $45 each and an otherwise comparable annual policy costs $300.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+          "label": "Thimble's photographer insurance program",
+          "availability": {
+            "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "checked_at": "2026-12-31T06:24:33.164Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options",
+          "label": "Professional Photographers of America (PPA)",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options",
+            "checked_at": "2026-12-31T06:24:33.483Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+          "label": "general liability page",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "checked_at": "2026-12-31T06:24:33.467Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T06:24:33.120Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The break-even point for premium alone would be about seven events at the assumed price: six events cost $270; seven cost $315.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+          "label": "Thimble's photographer insurance program",
+          "availability": {
+            "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "checked_at": "2026-12-31T06:24:33.164Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options",
+          "label": "Professional Photographers of America (PPA)",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options",
+            "checked_at": "2026-12-31T06:24:33.483Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+          "label": "general liability page",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "checked_at": "2026-12-31T06:24:33.467Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T06:24:33.120Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "At twelve events, the hypothetical event price totals $540.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+          "label": "Thimble's photographer insurance program",
+          "availability": {
+            "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "checked_at": "2026-12-31T06:24:33.164Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options",
+          "label": "Professional Photographers of America (PPA)",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options",
+            "checked_at": "2026-12-31T06:24:33.483Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+          "label": "general liability page",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "checked_at": "2026-12-31T06:24:33.467Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T06:24:33.120Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "They also omit membership costs, taxes, endorsement charges and possible differences in coverage period and limits.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+          "label": "Thimble's photographer insurance program",
+          "availability": {
+            "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "checked_at": "2026-12-31T06:24:33.164Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options",
+          "label": "Professional Photographers of America (PPA)",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options",
+            "checked_at": "2026-12-31T06:24:33.483Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+          "label": "general liability page",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "checked_at": "2026-12-31T06:24:33.467Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T06:24:33.120Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "An annual policy may also apply to eligible preparatory meetings or setup activities outside the event times.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+          "label": "Thimble's photographer insurance program",
+          "availability": {
+            "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "checked_at": "2026-12-31T06:24:33.164Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options",
+          "label": "Professional Photographers of America (PPA)",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options",
+            "checked_at": "2026-12-31T06:24:33.483Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+          "label": "general liability page",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "checked_at": "2026-12-31T06:24:33.467Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T06:24:33.120Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Before choosing, check coverage for the actual number of weddings, other commercial shoots, second shooters and any travel.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+          "label": "Thimble's photographer insurance program",
+          "availability": {
+            "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "checked_at": "2026-12-31T06:24:33.164Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options",
+          "label": "Professional Photographers of America (PPA)",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options",
+            "checked_at": "2026-12-31T06:24:33.483Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+          "label": "general liability page",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "checked_at": "2026-12-31T06:24:33.467Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T06:24:33.120Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Make sure the venue receives the correct proof Gather the exact legal name and address of the venue or management company, the date of the wedding and the wording of its required endorsement.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+          "label": "Thimble's photographer insurance program",
+          "availability": {
+            "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "checked_at": "2026-12-31T06:24:33.164Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options",
+          "label": "Professional Photographers of America (PPA)",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options",
+            "checked_at": "2026-12-31T06:24:33.483Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+          "label": "general liability page",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "checked_at": "2026-12-31T06:24:33.467Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T06:24:33.120Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Obtain the additional insured endorsement, not just the named certificate holder, if required under the contract.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+          "label": "Thimble's photographer insurance program",
+          "availability": {
+            "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "checked_at": "2026-12-31T06:24:33.164Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options",
+          "label": "Professional Photographers of America (PPA)",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options",
+            "checked_at": "2026-12-31T06:24:33.483Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+          "label": "general liability page",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "checked_at": "2026-12-31T06:24:33.467Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T06:24:33.120Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If a wedding has multiple venues, check submission requirements and coverage for each.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+          "label": "Thimble's photographer insurance program",
+          "availability": {
+            "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "checked_at": "2026-12-31T06:24:33.164Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options",
+          "label": "Professional Photographers of America (PPA)",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options",
+            "checked_at": "2026-12-31T06:24:33.483Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+          "label": "general liability page",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "checked_at": "2026-12-31T06:24:33.467Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T06:24:33.120Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare Thimble for infrequent eligible events and PPA's options for a recurring photography business.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+          "label": "Thimble's photographer insurance program",
+          "availability": {
+            "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "checked_at": "2026-12-31T06:24:33.164Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options",
+          "label": "Professional Photographers of America (PPA)",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options",
+            "checked_at": "2026-12-31T06:24:33.483Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+          "label": "general liability page",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "checked_at": "2026-12-31T06:24:33.467Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T06:24:33.120Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If you regularly hire workers, rent gear, shoot abroad or use drones, consult a specialist photography insurance broker to coordinate coverage.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+          "label": "Thimble's photographer insurance program",
+          "availability": {
+            "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+            "checked_at": "2026-12-31T06:24:33.164Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options",
+          "label": "Professional Photographers of America (PPA)",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options",
+            "checked_at": "2026-12-31T06:24:33.483Z"
+          }
+        },
+        {
+          "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+          "label": "general liability page",
+          "availability": {
+            "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+            "checked_at": "2026-12-31T06:24:33.467Z"
+          }
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "label": "FAA's commercial drone guidance",
+          "availability": {
+            "url": "https://www.faa.gov/uas/commercial_operators",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.faa.gov/uas/commercial_operators",
+            "checked_at": "2026-12-31T06:24:33.120Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://www.thimble.com/industry/photo-video-business-insurance/photographer",
+      "checked_at": "2026-12-31T06:24:33.164Z"
+    },
+    {
+      "url": "https://www.ppa.com/benefits/insurance-options",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.ppa.com/benefits/insurance-options",
+      "checked_at": "2026-12-31T06:24:33.483Z"
+    },
+    {
+      "url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.ppa.com/benefits/insurance-options/general-liability-insurance",
+      "checked_at": "2026-12-31T06:24:33.467Z"
+    },
+    {
+      "url": "https://www.faa.gov/uas/commercial_operators",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.faa.gov/uas/commercial_operators",
+      "checked_at": "2026-12-31T06:24:33.120Z"
+    }
+  ]
+}

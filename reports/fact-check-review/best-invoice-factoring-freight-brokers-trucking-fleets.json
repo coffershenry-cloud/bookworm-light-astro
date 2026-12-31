@@ -1,0 +1,1226 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best Invoice Factoring Companies for Freight Brokers & Small Trucking Fleets",
+    "slug": "best-invoice-factoring-freight-brokers-trucking-fleets",
+    "source_file": "src/content/posts/best-invoice-factoring-freight-brokers-trucking-fleets.md"
+  },
+  "generated_at": "2026-12-31T06:24:40.353Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 24,
+    "claims_with_source_links": 24,
+    "claims_needing_sources": 0,
+    "source_links_tested": 5,
+    "accessible_source_links": 5,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "A carrier that delivers $8,000 worth of freight cannot use that receivable to buy diesel until it is collected or converted into working capital.",
+      "evidence_links": [
+        {
+          "url": "https://otrsolutions.com/",
+          "label": "OTR Solutions",
+          "availability": {
+            "url": "https://otrsolutions.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://otrsolutions.com/",
+            "checked_at": "2026-12-31T06:24:39.900Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/trucking-services/freight-factoring",
+          "label": "RTS Financial",
+          "availability": {
+            "url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "checked_at": "2026-12-31T06:24:40.353Z"
+          }
+        },
+        {
+          "url": "https://triumph.io/solutions/factoring/",
+          "label": "Triumph",
+          "availability": {
+            "url": "https://triumph.io/solutions/factoring/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://triumph.io/solutions/factoring/",
+            "checked_at": "2026-12-31T06:24:40.041Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Invoice factoring lets eligible businesses sell receivables and receive an advance.",
+      "evidence_links": [
+        {
+          "url": "https://otrsolutions.com/",
+          "label": "OTR Solutions",
+          "availability": {
+            "url": "https://otrsolutions.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://otrsolutions.com/",
+            "checked_at": "2026-12-31T06:24:39.900Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/trucking-services/freight-factoring",
+          "label": "RTS Financial",
+          "availability": {
+            "url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "checked_at": "2026-12-31T06:24:40.353Z"
+          }
+        },
+        {
+          "url": "https://triumph.io/solutions/factoring/",
+          "label": "Triumph",
+          "availability": {
+            "url": "https://triumph.io/solutions/factoring/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://triumph.io/solutions/factoring/",
+            "checked_at": "2026-12-31T06:24:40.041Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "RTS Financial Transport factoring and advances reportedly exceeding 90% under its FAQ; customized pricing calculator How much is held back, when is it released and what fees apply?",
+      "evidence_links": [
+        {
+          "url": "https://otrsolutions.com/",
+          "label": "OTR Solutions",
+          "availability": {
+            "url": "https://otrsolutions.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://otrsolutions.com/",
+            "checked_at": "2026-12-31T06:24:39.900Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/trucking-services/freight-factoring",
+          "label": "RTS Financial",
+          "availability": {
+            "url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "checked_at": "2026-12-31T06:24:40.353Z"
+          }
+        },
+        {
+          "url": "https://triumph.io/solutions/factoring/",
+          "label": "Triumph",
+          "availability": {
+            "url": "https://triumph.io/solutions/factoring/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://triumph.io/solutions/factoring/",
+            "checked_at": "2026-12-31T06:24:40.041Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "RTS offers estimated pricing based on volume and number of trucks, subject to underwriting.",
+      "evidence_links": [
+        {
+          "url": "https://otrsolutions.com/faqs",
+          "label": "OTR Solutions' FAQ",
+          "availability": {
+            "url": "https://otrsolutions.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://otrsolutions.com/faqs",
+            "checked_at": "2026-12-31T06:24:39.979Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/trucking-services/freight-factoring",
+          "label": "RTS",
+          "availability": {
+            "url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "checked_at": "2026-12-31T06:24:40.353Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/resources/faqs",
+          "label": "FAQ",
+          "availability": {
+            "url": "https://rtsinc.com/resources/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/resources/faqs",
+            "checked_at": "2026-12-31T06:24:39.963Z"
+          }
+        },
+        {
+          "url": "https://triumph.io/solutions/factoring/",
+          "label": "Triumph's factoring page",
+          "availability": {
+            "url": "https://triumph.io/solutions/factoring/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://triumph.io/solutions/factoring/",
+            "checked_at": "2026-12-31T06:24:40.041Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its FAQ describes advancing over 90% and paying the remainder after collection, less charges.",
+      "evidence_links": [
+        {
+          "url": "https://otrsolutions.com/faqs",
+          "label": "OTR Solutions' FAQ",
+          "availability": {
+            "url": "https://otrsolutions.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://otrsolutions.com/faqs",
+            "checked_at": "2026-12-31T06:24:39.979Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/trucking-services/freight-factoring",
+          "label": "RTS",
+          "availability": {
+            "url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "checked_at": "2026-12-31T06:24:40.353Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/resources/faqs",
+          "label": "FAQ",
+          "availability": {
+            "url": "https://rtsinc.com/resources/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/resources/faqs",
+            "checked_at": "2026-12-31T06:24:39.963Z"
+          }
+        },
+        {
+          "url": "https://triumph.io/solutions/factoring/",
+          "label": "Triumph's factoring page",
+          "availability": {
+            "url": "https://triumph.io/solutions/factoring/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://triumph.io/solutions/factoring/",
+            "checked_at": "2026-12-31T06:24:40.041Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Triumph's factoring page references 24-hour availability, non-recourse programs and broker solutions.",
+      "evidence_links": [
+        {
+          "url": "https://otrsolutions.com/faqs",
+          "label": "OTR Solutions' FAQ",
+          "availability": {
+            "url": "https://otrsolutions.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://otrsolutions.com/faqs",
+            "checked_at": "2026-12-31T06:24:39.979Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/trucking-services/freight-factoring",
+          "label": "RTS",
+          "availability": {
+            "url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "checked_at": "2026-12-31T06:24:40.353Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/resources/faqs",
+          "label": "FAQ",
+          "availability": {
+            "url": "https://rtsinc.com/resources/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/resources/faqs",
+            "checked_at": "2026-12-31T06:24:39.963Z"
+          }
+        },
+        {
+          "url": "https://triumph.io/solutions/factoring/",
+          "label": "Triumph's factoring page",
+          "availability": {
+            "url": "https://triumph.io/solutions/factoring/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://triumph.io/solutions/factoring/",
+            "checked_at": "2026-12-31T06:24:40.041Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "What a factoring advance really costs Assume a carrier factors a $10,000 approved invoice under hypothetical terms that provide a 95% advance and charge 2.5% of face value.",
+      "evidence_links": [
+        {
+          "url": "https://otrsolutions.com/faqs",
+          "label": "OTR Solutions' FAQ",
+          "availability": {
+            "url": "https://otrsolutions.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://otrsolutions.com/faqs",
+            "checked_at": "2026-12-31T06:24:39.979Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/trucking-services/freight-factoring",
+          "label": "RTS",
+          "availability": {
+            "url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "checked_at": "2026-12-31T06:24:40.353Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/resources/faqs",
+          "label": "FAQ",
+          "availability": {
+            "url": "https://rtsinc.com/resources/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/resources/faqs",
+            "checked_at": "2026-12-31T06:24:39.963Z"
+          }
+        },
+        {
+          "url": "https://triumph.io/solutions/factoring/",
+          "label": "Triumph's factoring page",
+          "availability": {
+            "url": "https://triumph.io/solutions/factoring/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://triumph.io/solutions/factoring/",
+            "checked_at": "2026-12-31T06:24:40.041Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "When the customer pays, the remaining $500 reserve minus the $250 fee yields another $250, for total proceeds of $9,750 before additional charges.",
+      "evidence_links": [
+        {
+          "url": "https://otrsolutions.com/faqs",
+          "label": "OTR Solutions' FAQ",
+          "availability": {
+            "url": "https://otrsolutions.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://otrsolutions.com/faqs",
+            "checked_at": "2026-12-31T06:24:39.979Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/trucking-services/freight-factoring",
+          "label": "RTS",
+          "availability": {
+            "url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "checked_at": "2026-12-31T06:24:40.353Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/resources/faqs",
+          "label": "FAQ",
+          "availability": {
+            "url": "https://rtsinc.com/resources/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/resources/faqs",
+            "checked_at": "2026-12-31T06:24:39.963Z"
+          }
+        },
+        {
+          "url": "https://triumph.io/solutions/factoring/",
+          "label": "Triumph's factoring page",
+          "availability": {
+            "url": "https://triumph.io/solutions/factoring/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://triumph.io/solutions/factoring/",
+            "checked_at": "2026-12-31T06:24:40.041Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A 2.5% invoice fee does not mean a 2.5% annual financing rate.",
+      "evidence_links": [
+        {
+          "url": "https://otrsolutions.com/faqs",
+          "label": "OTR Solutions' FAQ",
+          "availability": {
+            "url": "https://otrsolutions.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://otrsolutions.com/faqs",
+            "checked_at": "2026-12-31T06:24:39.979Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/trucking-services/freight-factoring",
+          "label": "RTS",
+          "availability": {
+            "url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "checked_at": "2026-12-31T06:24:40.353Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/resources/faqs",
+          "label": "FAQ",
+          "availability": {
+            "url": "https://rtsinc.com/resources/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/resources/faqs",
+            "checked_at": "2026-12-31T06:24:39.963Z"
+          }
+        },
+        {
+          "url": "https://triumph.io/solutions/factoring/",
+          "label": "Triumph's factoring page",
+          "availability": {
+            "url": "https://triumph.io/solutions/factoring/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://triumph.io/solutions/factoring/",
+            "checked_at": "2026-12-31T06:24:40.041Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Conversely, even a low fee becomes expensive if the contract requires every invoice to be factored regardless of actual need.",
+      "evidence_links": [
+        {
+          "url": "https://otrsolutions.com/faqs",
+          "label": "OTR Solutions' FAQ",
+          "availability": {
+            "url": "https://otrsolutions.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://otrsolutions.com/faqs",
+            "checked_at": "2026-12-31T06:24:39.979Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/trucking-services/freight-factoring",
+          "label": "RTS",
+          "availability": {
+            "url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "checked_at": "2026-12-31T06:24:40.353Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/resources/faqs",
+          "label": "FAQ",
+          "availability": {
+            "url": "https://rtsinc.com/resources/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/resources/faqs",
+            "checked_at": "2026-12-31T06:24:39.963Z"
+          }
+        },
+        {
+          "url": "https://triumph.io/solutions/factoring/",
+          "label": "Triumph's factoring page",
+          "availability": {
+            "url": "https://triumph.io/solutions/factoring/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://triumph.io/solutions/factoring/",
+            "checked_at": "2026-12-31T06:24:40.041Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask specifically whether the factor supports broker receivables, carrier settlement schedules, credit verification and reconciliation of fees or detention adjustments.",
+      "evidence_links": [
+        {
+          "url": "https://otrsolutions.com/faqs",
+          "label": "OTR Solutions' FAQ",
+          "availability": {
+            "url": "https://otrsolutions.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://otrsolutions.com/faqs",
+            "checked_at": "2026-12-31T06:24:39.979Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/trucking-services/freight-factoring",
+          "label": "RTS",
+          "availability": {
+            "url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "checked_at": "2026-12-31T06:24:40.353Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/resources/faqs",
+          "label": "FAQ",
+          "availability": {
+            "url": "https://rtsinc.com/resources/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/resources/faqs",
+            "checked_at": "2026-12-31T06:24:39.963Z"
+          }
+        },
+        {
+          "url": "https://triumph.io/solutions/factoring/",
+          "label": "Triumph's factoring page",
+          "availability": {
+            "url": "https://triumph.io/solutions/factoring/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://triumph.io/solutions/factoring/",
+            "checked_at": "2026-12-31T06:24:40.041Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "That documentation helps establish which invoices are eligible and reduces delays.",
+      "evidence_links": [
+        {
+          "url": "https://otrsolutions.com/faqs",
+          "label": "OTR Solutions' FAQ",
+          "availability": {
+            "url": "https://otrsolutions.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://otrsolutions.com/faqs",
+            "checked_at": "2026-12-31T06:24:39.979Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/trucking-services/freight-factoring",
+          "label": "RTS",
+          "availability": {
+            "url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "checked_at": "2026-12-31T06:24:40.353Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/resources/faqs",
+          "label": "FAQ",
+          "availability": {
+            "url": "https://rtsinc.com/resources/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/resources/faqs",
+            "checked_at": "2026-12-31T06:24:39.963Z"
+          }
+        },
+        {
+          "url": "https://triumph.io/solutions/factoring/",
+          "label": "Triumph's factoring page",
+          "availability": {
+            "url": "https://triumph.io/solutions/factoring/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://triumph.io/solutions/factoring/",
+            "checked_at": "2026-12-31T06:24:40.041Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A factor may exclude overdue, unverified, disputed or ineligible customers, and may impose exposure limits on a customer.",
+      "evidence_links": [
+        {
+          "url": "https://otrsolutions.com/faqs",
+          "label": "OTR Solutions' FAQ",
+          "availability": {
+            "url": "https://otrsolutions.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://otrsolutions.com/faqs",
+            "checked_at": "2026-12-31T06:24:39.979Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/trucking-services/freight-factoring",
+          "label": "RTS",
+          "availability": {
+            "url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "checked_at": "2026-12-31T06:24:40.353Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/resources/faqs",
+          "label": "FAQ",
+          "availability": {
+            "url": "https://rtsinc.com/resources/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/resources/faqs",
+            "checked_at": "2026-12-31T06:24:39.963Z"
+          }
+        },
+        {
+          "url": "https://triumph.io/solutions/factoring/",
+          "label": "Triumph's factoring page",
+          "availability": {
+            "url": "https://triumph.io/solutions/factoring/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://triumph.io/solutions/factoring/",
+            "checked_at": "2026-12-31T06:24:40.041Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A fleet billing one large shipper has a different concentration risk from a broker with several unrelated customers.",
+      "evidence_links": [
+        {
+          "url": "https://otrsolutions.com/faqs",
+          "label": "OTR Solutions' FAQ",
+          "availability": {
+            "url": "https://otrsolutions.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://otrsolutions.com/faqs",
+            "checked_at": "2026-12-31T06:24:39.979Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/trucking-services/freight-factoring",
+          "label": "RTS",
+          "availability": {
+            "url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "checked_at": "2026-12-31T06:24:40.353Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/resources/faqs",
+          "label": "FAQ",
+          "availability": {
+            "url": "https://rtsinc.com/resources/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/resources/faqs",
+            "checked_at": "2026-12-31T06:24:39.963Z"
+          }
+        },
+        {
+          "url": "https://triumph.io/solutions/factoring/",
+          "label": "Triumph's factoring page",
+          "availability": {
+            "url": "https://triumph.io/solutions/factoring/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://triumph.io/solutions/factoring/",
+            "checked_at": "2026-12-31T06:24:40.041Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For example, assume a carrier has $80,000 in outstanding invoices. $15,000 is awaiting missing proof-of-delivery documents and $10,000 is subject to a customer deduction dispute.",
+      "evidence_links": [
+        {
+          "url": "https://otrsolutions.com/faqs",
+          "label": "OTR Solutions' FAQ",
+          "availability": {
+            "url": "https://otrsolutions.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://otrsolutions.com/faqs",
+            "checked_at": "2026-12-31T06:24:39.979Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/trucking-services/freight-factoring",
+          "label": "RTS",
+          "availability": {
+            "url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "checked_at": "2026-12-31T06:24:40.353Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/resources/faqs",
+          "label": "FAQ",
+          "availability": {
+            "url": "https://rtsinc.com/resources/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/resources/faqs",
+            "checked_at": "2026-12-31T06:24:39.963Z"
+          }
+        },
+        {
+          "url": "https://triumph.io/solutions/factoring/",
+          "label": "Triumph's factoring page",
+          "availability": {
+            "url": "https://triumph.io/solutions/factoring/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://triumph.io/solutions/factoring/",
+            "checked_at": "2026-12-31T06:24:40.041Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If those balances are ineligible, $55,000 remains for consideration.",
+      "evidence_links": [
+        {
+          "url": "https://otrsolutions.com/faqs",
+          "label": "OTR Solutions' FAQ",
+          "availability": {
+            "url": "https://otrsolutions.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://otrsolutions.com/faqs",
+            "checked_at": "2026-12-31T06:24:39.979Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/trucking-services/freight-factoring",
+          "label": "RTS",
+          "availability": {
+            "url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "checked_at": "2026-12-31T06:24:40.353Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/resources/faqs",
+          "label": "FAQ",
+          "availability": {
+            "url": "https://rtsinc.com/resources/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/resources/faqs",
+            "checked_at": "2026-12-31T06:24:39.963Z"
+          }
+        },
+        {
+          "url": "https://triumph.io/solutions/factoring/",
+          "label": "Triumph's factoring page",
+          "availability": {
+            "url": "https://triumph.io/solutions/factoring/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://triumph.io/solutions/factoring/",
+            "checked_at": "2026-12-31T06:24:40.041Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A hypothetical 90% advance on that balance supplies $49,500, not the $72,000 suggested by treating all receivables as eligible.",
+      "evidence_links": [
+        {
+          "url": "https://otrsolutions.com/faqs",
+          "label": "OTR Solutions' FAQ",
+          "availability": {
+            "url": "https://otrsolutions.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://otrsolutions.com/faqs",
+            "checked_at": "2026-12-31T06:24:39.979Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/trucking-services/freight-factoring",
+          "label": "RTS",
+          "availability": {
+            "url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "checked_at": "2026-12-31T06:24:40.353Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/resources/faqs",
+          "label": "FAQ",
+          "availability": {
+            "url": "https://rtsinc.com/resources/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/resources/faqs",
+            "checked_at": "2026-12-31T06:24:39.963Z"
+          }
+        },
+        {
+          "url": "https://triumph.io/solutions/factoring/",
+          "label": "Triumph's factoring page",
+          "availability": {
+            "url": "https://triumph.io/solutions/factoring/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://triumph.io/solutions/factoring/",
+            "checked_at": "2026-12-31T06:24:40.041Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "An outstanding reserve and the eventual fee should still be recorded separately.",
+      "evidence_links": [
+        {
+          "url": "https://otrsolutions.com/faqs",
+          "label": "OTR Solutions' FAQ",
+          "availability": {
+            "url": "https://otrsolutions.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://otrsolutions.com/faqs",
+            "checked_at": "2026-12-31T06:24:39.979Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/trucking-services/freight-factoring",
+          "label": "RTS",
+          "availability": {
+            "url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "checked_at": "2026-12-31T06:24:40.353Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/resources/faqs",
+          "label": "FAQ",
+          "availability": {
+            "url": "https://rtsinc.com/resources/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/resources/faqs",
+            "checked_at": "2026-12-31T06:24:39.963Z"
+          }
+        },
+        {
+          "url": "https://triumph.io/solutions/factoring/",
+          "label": "Triumph's factoring page",
+          "availability": {
+            "url": "https://triumph.io/solutions/factoring/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://triumph.io/solutions/factoring/",
+            "checked_at": "2026-12-31T06:24:40.041Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "It can be tempting to assume that factoring only one troublesome customer will always reduce cost.",
+      "evidence_links": [
+        {
+          "url": "https://otrsolutions.com/faqs",
+          "label": "OTR Solutions' FAQ",
+          "availability": {
+            "url": "https://otrsolutions.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://otrsolutions.com/faqs",
+            "checked_at": "2026-12-31T06:24:39.979Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/trucking-services/freight-factoring",
+          "label": "RTS",
+          "availability": {
+            "url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "checked_at": "2026-12-31T06:24:40.353Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/resources/faqs",
+          "label": "FAQ",
+          "availability": {
+            "url": "https://rtsinc.com/resources/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/resources/faqs",
+            "checked_at": "2026-12-31T06:24:39.963Z"
+          }
+        },
+        {
+          "url": "https://triumph.io/solutions/factoring/",
+          "label": "Triumph's factoring page",
+          "availability": {
+            "url": "https://triumph.io/solutions/factoring/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://triumph.io/solutions/factoring/",
+            "checked_at": "2026-12-31T06:24:40.041Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask for a cash comparison of your actual desired invoices versus the complete portfolio, not an isolated illustration of one fee.",
+      "evidence_links": [
+        {
+          "url": "https://otrsolutions.com/faqs",
+          "label": "OTR Solutions' FAQ",
+          "availability": {
+            "url": "https://otrsolutions.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://otrsolutions.com/faqs",
+            "checked_at": "2026-12-31T06:24:39.979Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/trucking-services/freight-factoring",
+          "label": "RTS",
+          "availability": {
+            "url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "checked_at": "2026-12-31T06:24:40.353Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/resources/faqs",
+          "label": "FAQ",
+          "availability": {
+            "url": "https://rtsinc.com/resources/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/resources/faqs",
+            "checked_at": "2026-12-31T06:24:39.963Z"
+          }
+        },
+        {
+          "url": "https://triumph.io/solutions/factoring/",
+          "label": "Triumph's factoring page",
+          "availability": {
+            "url": "https://triumph.io/solutions/factoring/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://triumph.io/solutions/factoring/",
+            "checked_at": "2026-12-31T06:24:40.041Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For an established carrier with reliable payment history, ordinary collection improvements or a revolving credit facility may be worthwhile alternatives if the factor would charge for invoices that normally pay promptly.",
+      "evidence_links": [
+        {
+          "url": "https://otrsolutions.com/faqs",
+          "label": "OTR Solutions' FAQ",
+          "availability": {
+            "url": "https://otrsolutions.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://otrsolutions.com/faqs",
+            "checked_at": "2026-12-31T06:24:39.979Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/trucking-services/freight-factoring",
+          "label": "RTS",
+          "availability": {
+            "url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "checked_at": "2026-12-31T06:24:40.353Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/resources/faqs",
+          "label": "FAQ",
+          "availability": {
+            "url": "https://rtsinc.com/resources/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/resources/faqs",
+            "checked_at": "2026-12-31T06:24:39.963Z"
+          }
+        },
+        {
+          "url": "https://triumph.io/solutions/factoring/",
+          "label": "Triumph's factoring page",
+          "availability": {
+            "url": "https://triumph.io/solutions/factoring/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://triumph.io/solutions/factoring/",
+            "checked_at": "2026-12-31T06:24:40.041Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Notice of assignment: which customers must redirect payments, and how are misdirected funds handled?",
+      "evidence_links": [
+        {
+          "url": "https://otrsolutions.com/faqs",
+          "label": "OTR Solutions' FAQ",
+          "availability": {
+            "url": "https://otrsolutions.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://otrsolutions.com/faqs",
+            "checked_at": "2026-12-31T06:24:39.979Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/trucking-services/freight-factoring",
+          "label": "RTS",
+          "availability": {
+            "url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "checked_at": "2026-12-31T06:24:40.353Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/resources/faqs",
+          "label": "FAQ",
+          "availability": {
+            "url": "https://rtsinc.com/resources/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/resources/faqs",
+            "checked_at": "2026-12-31T06:24:39.963Z"
+          }
+        },
+        {
+          "url": "https://triumph.io/solutions/factoring/",
+          "label": "Triumph's factoring page",
+          "availability": {
+            "url": "https://triumph.io/solutions/factoring/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://triumph.io/solutions/factoring/",
+            "checked_at": "2026-12-31T06:24:40.041Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Other fees: instant payout, ACH, wire, processing, verification and aging charges.",
+      "evidence_links": [
+        {
+          "url": "https://otrsolutions.com/faqs",
+          "label": "OTR Solutions' FAQ",
+          "availability": {
+            "url": "https://otrsolutions.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://otrsolutions.com/faqs",
+            "checked_at": "2026-12-31T06:24:39.979Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/trucking-services/freight-factoring",
+          "label": "RTS",
+          "availability": {
+            "url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "checked_at": "2026-12-31T06:24:40.353Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/resources/faqs",
+          "label": "FAQ",
+          "availability": {
+            "url": "https://rtsinc.com/resources/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/resources/faqs",
+            "checked_at": "2026-12-31T06:24:39.963Z"
+          }
+        },
+        {
+          "url": "https://triumph.io/solutions/factoring/",
+          "label": "Triumph's factoring page",
+          "availability": {
+            "url": "https://triumph.io/solutions/factoring/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://triumph.io/solutions/factoring/",
+            "checked_at": "2026-12-31T06:24:40.041Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "OTR is a logical candidate when non-payment protection is central; RTS is useful to compare when funding and fuel operations overlap, and Triumph offers a carrier-to-broker payment ecosystem.",
+      "evidence_links": [
+        {
+          "url": "https://otrsolutions.com/faqs",
+          "label": "OTR Solutions' FAQ",
+          "availability": {
+            "url": "https://otrsolutions.com/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://otrsolutions.com/faqs",
+            "checked_at": "2026-12-31T06:24:39.979Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/trucking-services/freight-factoring",
+          "label": "RTS",
+          "availability": {
+            "url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/trucking-services/freight-factoring",
+            "checked_at": "2026-12-31T06:24:40.353Z"
+          }
+        },
+        {
+          "url": "https://rtsinc.com/resources/faqs",
+          "label": "FAQ",
+          "availability": {
+            "url": "https://rtsinc.com/resources/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rtsinc.com/resources/faqs",
+            "checked_at": "2026-12-31T06:24:39.963Z"
+          }
+        },
+        {
+          "url": "https://triumph.io/solutions/factoring/",
+          "label": "Triumph's factoring page",
+          "availability": {
+            "url": "https://triumph.io/solutions/factoring/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://triumph.io/solutions/factoring/",
+            "checked_at": "2026-12-31T06:24:40.041Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://otrsolutions.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://otrsolutions.com/",
+      "checked_at": "2026-12-31T06:24:39.900Z"
+    },
+    {
+      "url": "https://rtsinc.com/trucking-services/freight-factoring",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://rtsinc.com/trucking-services/freight-factoring",
+      "checked_at": "2026-12-31T06:24:40.353Z"
+    },
+    {
+      "url": "https://triumph.io/solutions/factoring/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://triumph.io/solutions/factoring/",
+      "checked_at": "2026-12-31T06:24:40.041Z"
+    },
+    {
+      "url": "https://otrsolutions.com/faqs",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://otrsolutions.com/faqs",
+      "checked_at": "2026-12-31T06:24:39.979Z"
+    },
+    {
+      "url": "https://rtsinc.com/resources/faqs",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://rtsinc.com/resources/faqs",
+      "checked_at": "2026-12-31T06:24:39.963Z"
+    }
+  ]
+}

@@ -1,0 +1,3652 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "How Small Businesses Can Simplify Vendor Payments",
+    "slug": "how-small-businesses-can-simplify-vendor-payments",
+    "source_file": "src/content/posts/how-small-businesses-can-simplify-vendor-payments.md"
+  },
+  "generated_at": "2026-12-31T06:25:28.414Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 72,
+    "claims_with_source_links": 72,
+    "claims_needing_sources": 0,
+    "source_links_tested": 4,
+    "accessible_source_links": 4,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "Every incoming invoice needs to be reviewed, recorded and paid according to its terms.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "When the same business also needs to collect payments from customers, the administrative workload grows considerably.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Consider a small business that purchases inventory from several suppliers, hires independent contractors and pays for equipment and business services throughout the month.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Business owners can also monitor payment activity and maintain records that support their bookkeeping processes.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The platform also supports different payment methods, including ACH transfers, checks and card payments, subject to eligibility and applicable fees.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Without a defined process, employees may approve expenses through informal messages or send invoices directly to whoever handles the company's banking.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "These controls are particularly useful for businesses that want to maintain oversight as responsibilities become distributed among employees.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The owner can remain involved in important financial decisions while routine administrative tasks follow an established process.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A company also needs to collect money from customers, record incoming transactions and follow up on outstanding invoices.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For example, a consulting firm may complete a project and issue an invoice with payment terms of 15 or 30 days.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Customers can pay eligible invoices through supported methods such as ACH and credit cards.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Bringing accounts payable and accounts receivable activities into the same financial workflow gives business owners a more complete picture of their obligations and incoming revenue.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "They can review what the company owes suppliers alongside what customers still owe the business.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "When employees manually transfer information between separate applications, they spend additional time checking entries and reconciling transactions.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "BILL supports integrations with accounting platforms such as QuickBooks and Xero.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Applicable processing fees and eligibility requirements depend on the transaction.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The platform also supports international vendor payments, recurring bills and payment tracking.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its accounting integrations include QuickBooks and Xero, helping businesses keep their payment information connected to their financial records.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A small professional services company, for example, could use it to organize contractor invoices, schedule recurring expenses and collect payments from customers.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ramp: Combining Bill Payments with Business Spending Controls Ramp approaches business payment management through a broader financial operations platform that includes accounts payable automation, corporate cards, expense management and spending controls.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its automation features can extract information from invoices and help organize the details required for payment processing.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Businesses can also establish user permissions and approval rules, allowing financial responsibilities to be assigned according to individual roles.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "This helps owners maintain oversight of company spending while employees handle approved purchasing activities.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ramp supports several vendor payment methods, including ACH, checks, card payments and domestic or international wire transfers, subject to the applicable product terms.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For example, a company with several employees purchasing materials for different projects can establish spending rules and review transactions through a centralized platform.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its capabilities should be compared with BILL according to the company's actual financial workflow.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Depending on the available plan and eligibility, businesses can pay vendors through ACH transfers and mailed checks.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Eligible plans include additional approval and payment controls that help businesses establish more structured financial workflows.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Platform Main focus Vendor payments Accounts receivable Additional capabilities BILL Financial operations and payment automation Yes Yes Approval workflows, accounting integrations and payment tracking Melio Small business payment management Yes Yes Flexible payments, recurring bills and accounting synchronization Ramp Financial operations and expense management Yes Not its primary focus Corporate cards, spending controls and expense tracking QuickBooks Accounting and bookkeeping Yes, through Bill Pay Yes, through its invoicing and payment products Financial reporting, bookkeeping and accounting records For businesses that want a combination of outgoing supplier payments, customer invoicing and approval workflows, BILL offers a particularly relevant combination of capabilities.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Business owners should examine how the software fits their existing operations, the types of payments they make and the level of financial oversight required.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Automated invoice capture can reduce repetitive data entry and help employees process incoming documents more efficiently.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A platform that supports several payment methods gives businesses greater flexibility when arranging supplier payments.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Owners should also examine transaction fees, processing times, transfer limits and the availability of each method in their location.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "When a payment platform connects with the accounting software already used by a business, employees can spend less time entering the same information into multiple systems.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Before selecting a platform, check whether it supports your accounting software and whether synchronization is automatic or requires manual exports.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Transparent pricing Software subscriptions are only one part of the total cost of a payment platform.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Transaction fees, expedited transfers, international payments and additional user accounts can affect the overall expense.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Business owners should calculate the likely monthly cost using their actual transaction volume.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A platform with a lower subscription price may become more expensive when frequent payment processing fees are included.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Step 1: Create a central record of suppliers Start by organizing the information associated with every active supplier.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "This should include the supplier's legal or trading name, contact information, payment details, agreed payment terms and relevant supporting documents.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "It also helps employees identify existing suppliers before creating duplicate vendor accounts.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Step 2: Establish a consistent invoice submission process Decide how supplier invoices should enter the business.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Step 3: Review invoices before approving payment Invoice verification helps businesses confirm that the requested payment corresponds with an actual purchase or service.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Employees should compare invoice details against purchase orders, delivery records or the agreed service terms whenever applicable.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Step 4: Assign payment approval responsibilities Establish who can enter invoices, who reviews them and who authorizes payments.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Even a business with only a few employees can benefit from clear approval responsibilities.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Step 5: Schedule payments according to their due dates Once invoices have been approved, arrange payments according to the agreed supplier terms and the company's available cash.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Step 6: Reconcile transactions with accounting records After payments are completed, confirm that the corresponding transactions have been recorded accurately in the accounting system.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Step 7: Review vendor payment activity regularly A monthly review gives business owners an opportunity to examine outstanding invoices, recurring expenses, payment delays and supplier costs.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Consider a small distribution company that receives inventory from suppliers throughout the month.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Some suppliers require payment within 15 days, while others offer 30 day terms.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The company also sells products to customers who may settle their invoices several weeks after delivery.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A structured accounts payable system helps the business identify outstanding invoices, monitor due dates and plan payments according to available funds.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Platforms such as BILL support this approach by bringing accounts payable and accounts receivable activities into a connected financial environment.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Duplicate payments Duplicate invoices may enter a business through different employees or communication channels.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "When a supplier requests a change to its banking information, employees should verify the request using an independently confirmed telephone number or another trusted communication channel.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Accounts receivable refers to money customers owe the business for products or services already provided.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Managing both helps owners understand their financial obligations and expected incoming revenue.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Some systems also support recurring payments and accounting integrations.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Does BILL support both accounts payable and accounts receivable?",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "BILL offers accounts payable tools for managing supplier invoices, approvals and outgoing payments, alongside accounts receivable features for creating customer invoices, tracking payment status and accepting supported payment methods.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Some business payment platforms allow users to pay eligible vendor bills with a credit card, even when the vendor receives the funds through another payment method.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Fees, card eligibility and transaction limits should be reviewed before using this option.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Is accounts payable software useful for a business with only a few employees?",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The value becomes particularly noticeable when the business works with several suppliers or processes recurring invoices every month.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Important considerations include payment methods, transaction fees, invoice management, approval workflows, accounting integrations, security controls, reporting and the availability of customer support.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Businesses should also check whether the platform supports their location and banking arrangements.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Choosing a Payment Platform That Supports Your Business Managing supplier payments is an essential part of running a financially organized business.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Melio, Ramp and QuickBooks also offer useful capabilities for businesses with different payment and accounting requirements.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Comparing their features, costs and integration options against actual business needs will help owners make a more informed decision.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ultimately, a well organized vendor payment process gives small business owners better visibility into their financial obligations, helps maintain reliable supplier relationships and creates more time to focus on customers, operations and business growth.",
+      "evidence_links": [
+        {
+          "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+          "label": "BILL",
+          "availability": {
+            "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+            "checked_at": "2026-12-31T06:25:28.414Z"
+          }
+        },
+        {
+          "url": "https://melio.com/",
+          "label": "Melio",
+          "availability": {
+            "url": "https://melio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://melio.com/",
+            "checked_at": "2026-12-31T06:25:28.123Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:28.338Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/",
+          "label": "QuickBooks",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/",
+            "checked_at": "2026-12-31T06:25:28.173Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://bill.sjv.io/c/7674055/1257723/15471",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.bill.com/?irclickid=SuAw-30juxyeU7Iz1-ReM0pLUkrTc21sgyrqS00&irgwc=1&afsrc=1&utm_source=Emmanuel%20Yeboah&utm_medium=affiliate&utm_content=1257723&utm_campaign=7674055",
+      "checked_at": "2026-12-31T06:25:28.414Z"
+    },
+    {
+      "url": "https://melio.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://melio.com/",
+      "checked_at": "2026-12-31T06:25:28.123Z"
+    },
+    {
+      "url": "https://ramp.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://ramp.com/",
+      "checked_at": "2026-12-31T06:25:28.338Z"
+    },
+    {
+      "url": "https://quickbooks.intuit.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://quickbooks.intuit.com/",
+      "checked_at": "2026-12-31T06:25:28.173Z"
+    }
+  ]
+}

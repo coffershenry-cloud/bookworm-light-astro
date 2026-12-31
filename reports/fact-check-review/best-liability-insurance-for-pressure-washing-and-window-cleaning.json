@@ -1,0 +1,437 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best General Liability Insurance for Pressure Washing & Window Cleaning Pros",
+    "slug": "best-liability-insurance-for-pressure-washing-and-window-cleaning",
+    "source_file": "src/content/posts/best-liability-insurance-for-pressure-washing-and-window-cleaning.md"
+  },
+  "generated_at": "2026-12-31T06:24:41.359Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 22,
+    "claims_with_source_links": 22,
+    "claims_needing_sources": 0,
+    "source_links_tested": 4,
+    "accessible_source_links": 2,
+    "inaccessible_source_links": 2
+  },
+  "candidates": [
+    {
+      "claim": "Pressure washing and window cleaning businesses work directly on property their customers care about.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/",
+          "label": "ERGO NEXT",
+          "availability": {
+            "url": "https://www.nextinsurance.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/",
+            "checked_at": "2026-12-31T06:24:41.359Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "State the maximum working height, equipment used and types of cleaning chemicals.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/",
+          "label": "ERGO NEXT",
+          "availability": {
+            "url": "https://www.nextinsurance.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/",
+            "checked_at": "2026-12-31T06:24:41.359Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Third-party injury could include a homeowner tripping over a hose or a falling object injuring someone below.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/",
+          "label": "ERGO NEXT",
+          "availability": {
+            "url": "https://www.nextinsurance.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/",
+            "checked_at": "2026-12-31T06:24:41.359Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Property damage may include a spray hitting a neighboring vehicle.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/",
+          "label": "ERGO NEXT",
+          "availability": {
+            "url": "https://www.nextinsurance.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/",
+            "checked_at": "2026-12-31T06:24:41.359Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "ERGO NEXT: an eligible cleaning-class option Source · ERGO NEXT",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/",
+          "label": "ERGO NEXT",
+          "availability": {
+            "url": "https://www.nextinsurance.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/",
+            "checked_at": "2026-12-31T06:24:41.359Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "ERGO NEXT's cleaning and janitorial coverage guide names pressure washing and window cleaning among its targeted professions.",
+      "evidence_links": [
+        {
+          "url": "https://assets-prod.nextinsurance.com/resources/cleaning-and-janitorial-coverage-guide",
+          "label": "ERGO NEXT's cleaning and janitorial coverage guide",
+          "availability": {
+            "url": "https://assets-prod.nextinsurance.com/resources/cleaning-and-janitorial-coverage-guide",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://assets-prod.nextinsurance.com/resources/cleaning-and-janitorial-coverage-guide",
+            "checked_at": "2026-12-31T06:24:41.181Z"
+          }
+        },
+        {
+          "url": "https://www.hiscox.com/",
+          "label": "Hiscox",
+          "availability": {
+            "url": "https://www.hiscox.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/",
+            "checked_at": "2026-12-31T06:24:41.156Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A broker's role should include reviewing specimen forms and comparing exclusions, not simply forwarding the cheapest price.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+          "label": "Hiscox's window cleaning insurance page",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+            "checked_at": "2026-12-31T06:24:41.167Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Owned tools Pump or water-fed pole stolen from the vehicle Do you need portable equipment coverage?",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+          "label": "Hiscox's window cleaning insurance page",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+            "checked_at": "2026-12-31T06:24:41.167Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If your service van is used to carry equipment and crews, confirm business vehicle coverage.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+          "label": "Hiscox's window cleaning insurance page",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+            "checked_at": "2026-12-31T06:24:41.167Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Check state employee injury rules even if workers are described as independent contractors, because classification can depend on more than the title in the agreement.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+          "label": "Hiscox's window cleaning insurance page",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+            "checked_at": "2026-12-31T06:24:41.167Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A $300 job could lead to a claim alleging several thousand dollars of corrective and repair work.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+          "label": "Hiscox's window cleaning insurance page",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+            "checked_at": "2026-12-31T06:24:41.167Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask your insurer to assess the scenario against the actual form and endorsements rather than assume a standard $1 million limit means any water damage is protected.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+          "label": "Hiscox's window cleaning insurance page",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+            "checked_at": "2026-12-31T06:24:41.167Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A bond or certificate proving general liability coverage does not describe those distinctions.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+          "label": "Hiscox's window cleaning insurance page",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+            "checked_at": "2026-12-31T06:24:41.167Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "What to do when business operations include higher sites or chemical runoff Write down whether all operations are performed from the ground, ladders, lifts or other elevated access methods, and whether commercial contracts include rooftop work.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+          "label": "Hiscox's window cleaning insurance page",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+            "checked_at": "2026-12-31T06:24:41.167Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Safety training, appropriate equipment and legally required procedures remain essential and are not replaced by insurance.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+          "label": "Hiscox's window cleaning insurance page",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+            "checked_at": "2026-12-31T06:24:41.167Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If you are hired to remove hazardous material or remediate an environmental condition, that may require a specialized class of coverage rather than regular washing insurance.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+          "label": "Hiscox's window cleaning insurance page",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+            "checked_at": "2026-12-31T06:24:41.167Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Set up a quote matrix for an expanding crew Imagine a contractor whose first year consists of residential sidewalks and patios, while the second year adds a two-person crew cleaning commercial glass.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+          "label": "Hiscox's window cleaning insurance page",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+            "checked_at": "2026-12-31T06:24:41.167Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Notify the insurer as its terms require and review whether all service classes remain eligible.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+          "label": "Hiscox's window cleaning insurance page",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+            "checked_at": "2026-12-31T06:24:41.167Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If a policy omits a commercial contract's ongoing or completed operations additional insured endorsement, ask whether it can be added; do not promise insurance coverage you have not confirmed.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+          "label": "Hiscox's window cleaning insurance page",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+            "checked_at": "2026-12-31T06:24:41.167Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "How to compare the right quote Prepare a complete job list, maximum height, photos of equipment and business revenue, payroll and claims history.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+          "label": "Hiscox's window cleaning insurance page",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+            "checked_at": "2026-12-31T06:24:41.167Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Confirm how subcontracted jobs are treated and whether certificates and additional insured endorsements meet commercial customers' requirements.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+          "label": "Hiscox's window cleaning insurance page",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+            "checked_at": "2026-12-31T06:24:41.167Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Start by comparing ERGO NEXT for eligible ground-level cleaning and Hiscox for window cleaning.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+          "label": "Hiscox's window cleaning insurance page",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+            "checked_at": "2026-12-31T06:24:41.167Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.nextinsurance.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.nextinsurance.com/",
+      "checked_at": "2026-12-31T06:24:41.359Z"
+    },
+    {
+      "url": "https://assets-prod.nextinsurance.com/resources/cleaning-and-janitorial-coverage-guide",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://assets-prod.nextinsurance.com/resources/cleaning-and-janitorial-coverage-guide",
+      "checked_at": "2026-12-31T06:24:41.181Z"
+    },
+    {
+      "url": "https://www.hiscox.com/",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://www.hiscox.com/",
+      "checked_at": "2026-12-31T06:24:41.156Z"
+    },
+    {
+      "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/window-cleaning--insurance",
+      "checked_at": "2026-12-31T06:24:41.167Z"
+    }
+  ]
+}

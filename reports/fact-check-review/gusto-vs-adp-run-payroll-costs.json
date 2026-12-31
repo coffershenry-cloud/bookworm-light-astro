@@ -1,0 +1,2900 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Gusto vs. ADP Run: True Cost of Payroll Tax Filing & Direct Deposit Fees",
+    "slug": "gusto-vs-adp-run-payroll-costs",
+    "source_file": "src/content/posts/gusto-vs-adp-run-payroll-costs.md"
+  },
+  "generated_at": "2026-12-31T06:25:23.588Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 30,
+    "claims_with_source_links": 30,
+    "claims_needing_sources": 0,
+    "source_links_tested": 8,
+    "accessible_source_links": 5,
+    "inaccessible_source_links": 3
+  },
+  "candidates": [
+    {
+      "claim": "The provider must calculate gross-to-net wages, withhold the appropriate taxes, file required returns and transmit tax deposits on time.",
+      "evidence_links": [
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:25:23.450Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+          "label": "ADP RUN",
+          "availability": {
+            "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp",
+            "checked_at": "2026-12-31T06:25:23.558Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+          "label": "Gusto's current plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "checked_at": "2026-12-31T06:25:23.446Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+          "label": "ADP's payroll selection guidance",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "checked_at": "2026-12-31T06:25:23.472Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+          "label": "pricing explanation",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "checked_at": "2026-12-31T06:25:23.588Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+          "label": "Gusto's plan guide",
+          "availability": {
+            "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "checked_at": "2026-12-31T06:25:23.507Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+          "label": "ADP's RUN description",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "checked_at": "2026-12-31T06:25:23.490Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:23.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A small business evaluating Gusto against RUN Powered by ADP needs to know the recurring bill for its expected payroll frequency and headcount, plus charges incurred at year-end or when adding workers in another state.",
+      "evidence_links": [
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:25:23.450Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+          "label": "ADP RUN",
+          "availability": {
+            "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp",
+            "checked_at": "2026-12-31T06:25:23.558Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+          "label": "Gusto's current plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "checked_at": "2026-12-31T06:25:23.446Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+          "label": "ADP's payroll selection guidance",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "checked_at": "2026-12-31T06:25:23.472Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+          "label": "pricing explanation",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "checked_at": "2026-12-31T06:25:23.588Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+          "label": "Gusto's plan guide",
+          "availability": {
+            "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "checked_at": "2026-12-31T06:25:23.507Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+          "label": "ADP's RUN description",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "checked_at": "2026-12-31T06:25:23.490Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:23.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Published payroll pricing versus custom quotes Plan Price basis Relevant difference Gusto Simple $49/month plus $6/person Basic single-state payroll and tax filing Gusto Plus $80/month plus $12/person Multi-state payroll, time tracking and next-day payment features under plan terms Gusto Premium $180/month plus $22/person Expanded support, HR and payment features ADP RUN Custom quote Payroll, tax-related services and payment methods with plan or contract-specific costs Source · Gusto Source · ADP RUN See Gusto's current plan comparison and ADP's payroll selection guidance .",
+      "evidence_links": [
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:25:23.450Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+          "label": "ADP RUN",
+          "availability": {
+            "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp",
+            "checked_at": "2026-12-31T06:25:23.558Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+          "label": "Gusto's current plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "checked_at": "2026-12-31T06:25:23.446Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+          "label": "ADP's payroll selection guidance",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "checked_at": "2026-12-31T06:25:23.472Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+          "label": "pricing explanation",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "checked_at": "2026-12-31T06:25:23.588Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+          "label": "Gusto's plan guide",
+          "availability": {
+            "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "checked_at": "2026-12-31T06:25:23.507Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+          "label": "ADP's RUN description",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "checked_at": "2026-12-31T06:25:23.490Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:23.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its pricing explanation notes factors such as pay frequency, workers, payment methods and the level of support.",
+      "evidence_links": [
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:25:23.450Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+          "label": "ADP RUN",
+          "availability": {
+            "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp",
+            "checked_at": "2026-12-31T06:25:23.558Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+          "label": "Gusto's current plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "checked_at": "2026-12-31T06:25:23.446Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+          "label": "ADP's payroll selection guidance",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "checked_at": "2026-12-31T06:25:23.472Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+          "label": "pricing explanation",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "checked_at": "2026-12-31T06:25:23.588Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+          "label": "Gusto's plan guide",
+          "availability": {
+            "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "checked_at": "2026-12-31T06:25:23.507Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+          "label": "ADP's RUN description",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "checked_at": "2026-12-31T06:25:23.490Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:23.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "What does payroll cost for ten employees?",
+      "evidence_links": [
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:25:23.450Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+          "label": "ADP RUN",
+          "availability": {
+            "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp",
+            "checked_at": "2026-12-31T06:25:23.558Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+          "label": "Gusto's current plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "checked_at": "2026-12-31T06:25:23.446Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+          "label": "ADP's payroll selection guidance",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "checked_at": "2026-12-31T06:25:23.472Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+          "label": "pricing explanation",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "checked_at": "2026-12-31T06:25:23.588Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+          "label": "Gusto's plan guide",
+          "availability": {
+            "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "checked_at": "2026-12-31T06:25:23.507Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+          "label": "ADP's RUN description",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "checked_at": "2026-12-31T06:25:23.490Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:23.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A local firm with ten workers on Gusto Simple would pay an illustrative $109 per month, or $1,308 for twelve months, at the listed subscription price.",
+      "evidence_links": [
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:25:23.450Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+          "label": "ADP RUN",
+          "availability": {
+            "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp",
+            "checked_at": "2026-12-31T06:25:23.558Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+          "label": "Gusto's current plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "checked_at": "2026-12-31T06:25:23.446Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+          "label": "ADP's payroll selection guidance",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "checked_at": "2026-12-31T06:25:23.472Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+          "label": "pricing explanation",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "checked_at": "2026-12-31T06:25:23.588Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+          "label": "Gusto's plan guide",
+          "availability": {
+            "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "checked_at": "2026-12-31T06:25:23.507Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+          "label": "ADP's RUN description",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "checked_at": "2026-12-31T06:25:23.490Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:23.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If it grows to multiple states and needs Plus, the base and person fees would total $200 monthly, or $2,400 annually.",
+      "evidence_links": [
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:25:23.450Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+          "label": "ADP RUN",
+          "availability": {
+            "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp",
+            "checked_at": "2026-12-31T06:25:23.558Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+          "label": "Gusto's current plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "checked_at": "2026-12-31T06:25:23.446Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+          "label": "ADP's payroll selection guidance",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "checked_at": "2026-12-31T06:25:23.472Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+          "label": "pricing explanation",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "checked_at": "2026-12-31T06:25:23.588Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+          "label": "Gusto's plan guide",
+          "availability": {
+            "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "checked_at": "2026-12-31T06:25:23.507Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+          "label": "ADP's RUN description",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "checked_at": "2026-12-31T06:25:23.490Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:23.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "These calculations do not include benefits premiums, wages or employment taxes.",
+      "evidence_links": [
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:25:23.450Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+          "label": "ADP RUN",
+          "availability": {
+            "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp",
+            "checked_at": "2026-12-31T06:25:23.558Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+          "label": "Gusto's current plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "checked_at": "2026-12-31T06:25:23.446Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+          "label": "ADP's payroll selection guidance",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "checked_at": "2026-12-31T06:25:23.472Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+          "label": "pricing explanation",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "checked_at": "2026-12-31T06:25:23.588Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+          "label": "Gusto's plan guide",
+          "availability": {
+            "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "checked_at": "2026-12-31T06:25:23.507Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+          "label": "ADP's RUN description",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "checked_at": "2026-12-31T06:25:23.490Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:23.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "To compare ADP RUN, ask the sales representative for a twelve-month total based on exactly ten employees, 26 scheduled biweekly payroll runs, direct deposit, federal and state tax filings and year-end wage statements.",
+      "evidence_links": [
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:25:23.450Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+          "label": "ADP RUN",
+          "availability": {
+            "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp",
+            "checked_at": "2026-12-31T06:25:23.558Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+          "label": "Gusto's current plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "checked_at": "2026-12-31T06:25:23.446Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+          "label": "ADP's payroll selection guidance",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "checked_at": "2026-12-31T06:25:23.472Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+          "label": "pricing explanation",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "checked_at": "2026-12-31T06:25:23.588Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+          "label": "Gusto's plan guide",
+          "availability": {
+            "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "checked_at": "2026-12-31T06:25:23.507Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+          "label": "ADP's RUN description",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "checked_at": "2026-12-31T06:25:23.490Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:23.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A quote that assumes 24 semimonthly runs instead of 26 biweekly runs may look cheaper even when the underlying rates are higher.",
+      "evidence_links": [
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:25:23.450Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+          "label": "ADP RUN",
+          "availability": {
+            "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp",
+            "checked_at": "2026-12-31T06:25:23.558Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+          "label": "Gusto's current plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "checked_at": "2026-12-31T06:25:23.446Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+          "label": "ADP's payroll selection guidance",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "checked_at": "2026-12-31T06:25:23.472Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+          "label": "pricing explanation",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "checked_at": "2026-12-31T06:25:23.588Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+          "label": "Gusto's plan guide",
+          "availability": {
+            "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "checked_at": "2026-12-31T06:25:23.507Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+          "label": "ADP's RUN description",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "checked_at": "2026-12-31T06:25:23.490Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:23.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Pay attention to when payroll must be submitted for the selected direct-deposit speed and whether faster funding requires an upgraded plan or other qualification.",
+      "evidence_links": [
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:25:23.450Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+          "label": "ADP RUN",
+          "availability": {
+            "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp",
+            "checked_at": "2026-12-31T06:25:23.558Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+          "label": "Gusto's current plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "checked_at": "2026-12-31T06:25:23.446Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+          "label": "ADP's payroll selection guidance",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "checked_at": "2026-12-31T06:25:23.472Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+          "label": "pricing explanation",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "checked_at": "2026-12-31T06:25:23.588Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+          "label": "Gusto's plan guide",
+          "availability": {
+            "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "checked_at": "2026-12-31T06:25:23.507Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+          "label": "ADP's RUN description",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "checked_at": "2026-12-31T06:25:23.490Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:23.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask whether the preferred funding speed, number of runs and year-end forms are included in the particular quote.",
+      "evidence_links": [
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:25:23.450Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+          "label": "ADP RUN",
+          "availability": {
+            "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp",
+            "checked_at": "2026-12-31T06:25:23.558Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+          "label": "Gusto's current plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "checked_at": "2026-12-31T06:25:23.446Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+          "label": "ADP's payroll selection guidance",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "checked_at": "2026-12-31T06:25:23.472Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+          "label": "pricing explanation",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "checked_at": "2026-12-31T06:25:23.588Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+          "label": "Gusto's plan guide",
+          "availability": {
+            "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "checked_at": "2026-12-31T06:25:23.507Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+          "label": "ADP's RUN description",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "checked_at": "2026-12-31T06:25:23.490Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:23.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Never assume a sales promotion includes recurring extra services after the promotional period ends.",
+      "evidence_links": [
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:25:23.450Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+          "label": "ADP RUN",
+          "availability": {
+            "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp",
+            "checked_at": "2026-12-31T06:25:23.558Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+          "label": "Gusto's current plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "checked_at": "2026-12-31T06:25:23.446Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+          "label": "ADP's payroll selection guidance",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "checked_at": "2026-12-31T06:25:23.472Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+          "label": "pricing explanation",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "checked_at": "2026-12-31T06:25:23.588Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+          "label": "Gusto's plan guide",
+          "availability": {
+            "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "checked_at": "2026-12-31T06:25:23.507Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+          "label": "ADP's RUN description",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "checked_at": "2026-12-31T06:25:23.490Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:23.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Registration and filing requirements in state or local jurisdictions still need attention.",
+      "evidence_links": [
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:25:23.450Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+          "label": "ADP RUN",
+          "availability": {
+            "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp",
+            "checked_at": "2026-12-31T06:25:23.558Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+          "label": "Gusto's current plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "checked_at": "2026-12-31T06:25:23.446Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+          "label": "ADP's payroll selection guidance",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "checked_at": "2026-12-31T06:25:23.472Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+          "label": "pricing explanation",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "checked_at": "2026-12-31T06:25:23.588Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+          "label": "Gusto's plan guide",
+          "availability": {
+            "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "checked_at": "2026-12-31T06:25:23.507Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+          "label": "ADP's RUN description",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "checked_at": "2026-12-31T06:25:23.490Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:23.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Make the transition observable For either provider, import the employee roster, wage history, year-to-date deductions and existing tax liabilities carefully.",
+      "evidence_links": [
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:25:23.450Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+          "label": "ADP RUN",
+          "availability": {
+            "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp",
+            "checked_at": "2026-12-31T06:25:23.558Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+          "label": "Gusto's current plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "checked_at": "2026-12-31T06:25:23.446Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+          "label": "ADP's payroll selection guidance",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "checked_at": "2026-12-31T06:25:23.472Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+          "label": "pricing explanation",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "checked_at": "2026-12-31T06:25:23.588Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+          "label": "Gusto's plan guide",
+          "availability": {
+            "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "checked_at": "2026-12-31T06:25:23.507Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+          "label": "ADP's RUN description",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "checked_at": "2026-12-31T06:25:23.490Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:23.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Translate a per-payroll quote into a yearly expense Some quoted payroll arrangements combine a regular base charge, per-employee charges, payroll-run charges and separate year-end services.",
+      "evidence_links": [
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:25:23.450Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+          "label": "ADP RUN",
+          "availability": {
+            "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp",
+            "checked_at": "2026-12-31T06:25:23.558Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+          "label": "Gusto's current plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "checked_at": "2026-12-31T06:25:23.446Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+          "label": "ADP's payroll selection guidance",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "checked_at": "2026-12-31T06:25:23.472Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+          "label": "pricing explanation",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "checked_at": "2026-12-31T06:25:23.588Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+          "label": "Gusto's plan guide",
+          "availability": {
+            "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "checked_at": "2026-12-31T06:25:23.507Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+          "label": "ADP's RUN description",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "checked_at": "2026-12-31T06:25:23.490Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:23.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Suppose a vendor offers a $50 monthly base charge, $6 per employee per month and a $12 processing fee for each scheduled payroll run.",
+      "evidence_links": [
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:25:23.450Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+          "label": "ADP RUN",
+          "availability": {
+            "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp",
+            "checked_at": "2026-12-31T06:25:23.558Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+          "label": "Gusto's current plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "checked_at": "2026-12-31T06:25:23.446Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+          "label": "ADP's payroll selection guidance",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "checked_at": "2026-12-31T06:25:23.472Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+          "label": "pricing explanation",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "checked_at": "2026-12-31T06:25:23.588Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+          "label": "Gusto's plan guide",
+          "availability": {
+            "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "checked_at": "2026-12-31T06:25:23.507Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+          "label": "ADP's RUN description",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "checked_at": "2026-12-31T06:25:23.490Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:23.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ten employees and 26 biweekly runs would cost $600 in base charges, $720 in employee charges and $312 in run charges, totaling $1,632 over twelve months.",
+      "evidence_links": [
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:25:23.450Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+          "label": "ADP RUN",
+          "availability": {
+            "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp",
+            "checked_at": "2026-12-31T06:25:23.558Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+          "label": "Gusto's current plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "checked_at": "2026-12-31T06:25:23.446Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+          "label": "ADP's payroll selection guidance",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "checked_at": "2026-12-31T06:25:23.472Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+          "label": "pricing explanation",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "checked_at": "2026-12-31T06:25:23.588Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+          "label": "Gusto's plan guide",
+          "availability": {
+            "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "checked_at": "2026-12-31T06:25:23.507Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+          "label": "ADP's RUN description",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "checked_at": "2026-12-31T06:25:23.490Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:23.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If year-end reporting or setup adds $200, first-year modeled payroll software cost becomes $1,832, while subsequent years may not include that same setup charge.",
+      "evidence_links": [
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:25:23.450Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+          "label": "ADP RUN",
+          "availability": {
+            "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp",
+            "checked_at": "2026-12-31T06:25:23.558Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+          "label": "Gusto's current plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "checked_at": "2026-12-31T06:25:23.446Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+          "label": "ADP's payroll selection guidance",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "checked_at": "2026-12-31T06:25:23.472Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+          "label": "pricing explanation",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "checked_at": "2026-12-31T06:25:23.588Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+          "label": "Gusto's plan guide",
+          "availability": {
+            "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "checked_at": "2026-12-31T06:25:23.507Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+          "label": "ADP's RUN description",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "checked_at": "2026-12-31T06:25:23.490Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:23.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "At Gusto's listed Simple rate, the earlier $1,308 estimate is lower than that hypothetical quote with the same headcount.",
+      "evidence_links": [
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:25:23.450Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+          "label": "ADP RUN",
+          "availability": {
+            "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp",
+            "checked_at": "2026-12-31T06:25:23.558Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+          "label": "Gusto's current plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "checked_at": "2026-12-31T06:25:23.446Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+          "label": "ADP's payroll selection guidance",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "checked_at": "2026-12-31T06:25:23.472Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+          "label": "pricing explanation",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "checked_at": "2026-12-31T06:25:23.588Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+          "label": "Gusto's plan guide",
+          "availability": {
+            "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "checked_at": "2026-12-31T06:25:23.507Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+          "label": "ADP's RUN description",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "checked_at": "2026-12-31T06:25:23.490Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:23.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "However, a tailored ADP RUN quote could be lower, differently structured or include services absent from the Simple subscription.",
+      "evidence_links": [
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:25:23.450Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+          "label": "ADP RUN",
+          "availability": {
+            "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp",
+            "checked_at": "2026-12-31T06:25:23.558Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+          "label": "Gusto's current plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "checked_at": "2026-12-31T06:25:23.446Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+          "label": "ADP's payroll selection guidance",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "checked_at": "2026-12-31T06:25:23.472Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+          "label": "pricing explanation",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "checked_at": "2026-12-31T06:25:23.588Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+          "label": "Gusto's plan guide",
+          "availability": {
+            "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "checked_at": "2026-12-31T06:25:23.507Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+          "label": "ADP's RUN description",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "checked_at": "2026-12-31T06:25:23.490Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:23.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Obtain genuine prices for the same capabilities and ask the sales team to identify promotional pricing and its expiration date.",
+      "evidence_links": [
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:25:23.450Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+          "label": "ADP RUN",
+          "availability": {
+            "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp",
+            "checked_at": "2026-12-31T06:25:23.558Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+          "label": "Gusto's current plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "checked_at": "2026-12-31T06:25:23.446Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+          "label": "ADP's payroll selection guidance",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "checked_at": "2026-12-31T06:25:23.472Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+          "label": "pricing explanation",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "checked_at": "2026-12-31T06:25:23.588Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+          "label": "Gusto's plan guide",
+          "availability": {
+            "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "checked_at": "2026-12-31T06:25:23.507Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+          "label": "ADP's RUN description",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "checked_at": "2026-12-31T06:25:23.490Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:23.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A firm with fluctuating seasonal worker counts should also model payroll costs month by month.",
+      "evidence_links": [
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:25:23.450Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+          "label": "ADP RUN",
+          "availability": {
+            "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp",
+            "checked_at": "2026-12-31T06:25:23.558Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+          "label": "Gusto's current plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "checked_at": "2026-12-31T06:25:23.446Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+          "label": "ADP's payroll selection guidance",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "checked_at": "2026-12-31T06:25:23.472Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+          "label": "pricing explanation",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "checked_at": "2026-12-31T06:25:23.588Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+          "label": "Gusto's plan guide",
+          "availability": {
+            "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "checked_at": "2026-12-31T06:25:23.507Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+          "label": "ADP's RUN description",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "checked_at": "2026-12-31T06:25:23.490Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:23.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Determine responsibility for employee state withholding, unemployment registrations, local payroll taxes, quarterly filing, annual reporting, corrected returns and responses to tax notices.",
+      "evidence_links": [
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:25:23.450Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+          "label": "ADP RUN",
+          "availability": {
+            "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp",
+            "checked_at": "2026-12-31T06:25:23.558Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+          "label": "Gusto's current plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "checked_at": "2026-12-31T06:25:23.446Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+          "label": "ADP's payroll selection guidance",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "checked_at": "2026-12-31T06:25:23.472Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+          "label": "pricing explanation",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "checked_at": "2026-12-31T06:25:23.588Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+          "label": "Gusto's plan guide",
+          "availability": {
+            "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "checked_at": "2026-12-31T06:25:23.507Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+          "label": "ADP's RUN description",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "checked_at": "2026-12-31T06:25:23.490Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:23.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Registration work and filing obligations are related but not identical, and employers should not assume that buying payroll software establishes every required tax account automatically.",
+      "evidence_links": [
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:25:23.450Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+          "label": "ADP RUN",
+          "availability": {
+            "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp",
+            "checked_at": "2026-12-31T06:25:23.558Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+          "label": "Gusto's current plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "checked_at": "2026-12-31T06:25:23.446Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+          "label": "ADP's payroll selection guidance",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "checked_at": "2026-12-31T06:25:23.472Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+          "label": "pricing explanation",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "checked_at": "2026-12-31T06:25:23.588Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+          "label": "Gusto's plan guide",
+          "availability": {
+            "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "checked_at": "2026-12-31T06:25:23.507Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+          "label": "ADP's RUN description",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "checked_at": "2026-12-31T06:25:23.490Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:23.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If you normally pay employees every other Friday, establish exactly when payroll should be submitted, when funds are withdrawn and which holidays affect processing.",
+      "evidence_links": [
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:25:23.450Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+          "label": "ADP RUN",
+          "availability": {
+            "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp",
+            "checked_at": "2026-12-31T06:25:23.558Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+          "label": "Gusto's current plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "checked_at": "2026-12-31T06:25:23.446Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+          "label": "ADP's payroll selection guidance",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "checked_at": "2026-12-31T06:25:23.472Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+          "label": "pricing explanation",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "checked_at": "2026-12-31T06:25:23.588Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+          "label": "Gusto's plan guide",
+          "availability": {
+            "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "checked_at": "2026-12-31T06:25:23.507Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+          "label": "ADP's RUN description",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "checked_at": "2026-12-31T06:25:23.490Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:23.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Confirm whether faster direct deposit, off-cycle pay runs or paper checks result in additional costs.",
+      "evidence_links": [
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:25:23.450Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+          "label": "ADP RUN",
+          "availability": {
+            "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp",
+            "checked_at": "2026-12-31T06:25:23.558Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+          "label": "Gusto's current plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "checked_at": "2026-12-31T06:25:23.446Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+          "label": "ADP's payroll selection guidance",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "checked_at": "2026-12-31T06:25:23.472Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+          "label": "pricing explanation",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "checked_at": "2026-12-31T06:25:23.588Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+          "label": "Gusto's plan guide",
+          "availability": {
+            "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "checked_at": "2026-12-31T06:25:23.507Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+          "label": "ADP's RUN description",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "checked_at": "2026-12-31T06:25:23.490Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:23.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Gusto is the straightforward starting option when published monthly prices match the exact state and payment needs of a small team.",
+      "evidence_links": [
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:25:23.450Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+          "label": "ADP RUN",
+          "availability": {
+            "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp",
+            "checked_at": "2026-12-31T06:25:23.558Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+          "label": "Gusto's current plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "checked_at": "2026-12-31T06:25:23.446Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+          "label": "ADP's payroll selection guidance",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "checked_at": "2026-12-31T06:25:23.472Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+          "label": "pricing explanation",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "checked_at": "2026-12-31T06:25:23.588Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+          "label": "Gusto's plan guide",
+          "availability": {
+            "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "checked_at": "2026-12-31T06:25:23.507Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+          "label": "ADP's RUN description",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "checked_at": "2026-12-31T06:25:23.490Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:23.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "ADP RUN merits a quote where the company values customized service, a specific payroll workflow or HR support and is willing to negotiate an inclusive proposal.",
+      "evidence_links": [
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:25:23.450Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+          "label": "ADP RUN",
+          "availability": {
+            "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp",
+            "checked_at": "2026-12-31T06:25:23.558Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+          "label": "Gusto's current plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "checked_at": "2026-12-31T06:25:23.446Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+          "label": "ADP's payroll selection guidance",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "checked_at": "2026-12-31T06:25:23.472Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+          "label": "pricing explanation",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "checked_at": "2026-12-31T06:25:23.588Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+          "label": "Gusto's plan guide",
+          "availability": {
+            "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "checked_at": "2026-12-31T06:25:23.507Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+          "label": "ADP's RUN description",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "checked_at": "2026-12-31T06:25:23.490Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:23.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare the written annual cost after promotions, and choose a provider that enables employees to be paid correctly on time.",
+      "evidence_links": [
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:25:23.450Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+          "label": "ADP RUN",
+          "availability": {
+            "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp",
+            "checked_at": "2026-12-31T06:25:23.558Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+          "label": "Gusto's current plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+            "checked_at": "2026-12-31T06:25:23.446Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+          "label": "ADP's payroll selection guidance",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+            "checked_at": "2026-12-31T06:25:23.472Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+          "label": "pricing explanation",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+            "checked_at": "2026-12-31T06:25:23.588Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+          "label": "Gusto's plan guide",
+          "availability": {
+            "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+            "checked_at": "2026-12-31T06:25:23.507Z"
+          }
+        },
+        {
+          "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+          "label": "ADP's RUN description",
+          "availability": {
+            "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+            "checked_at": "2026-12-31T06:25:23.490Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:23.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://gusto.com/",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://gusto.com/",
+      "checked_at": "2026-12-31T06:25:23.450Z"
+    },
+    {
+      "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp",
+      "checked_at": "2026-12-31T06:25:23.558Z"
+    },
+    {
+      "url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://gusto.com/product/pricing?mode=detailed&amp;zone=38",
+      "checked_at": "2026-12-31T06:25:23.446Z"
+    },
+    {
+      "url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.adp.com/knowledge/payroll/small-business/evaluation/choosing-the-right-payroll-provider-for-your-business",
+      "checked_at": "2026-12-31T06:25:23.472Z"
+    },
+    {
+      "url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.adp.com/knowledge/solutions/small-business/pricing-cost/small-business-payroll-and-hr-platform-pricing-transparency",
+      "checked_at": "2026-12-31T06:25:23.588Z"
+    },
+    {
+      "url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://support.gusto.com/article/178093167290313/understanding-gusto-plans",
+      "checked_at": "2026-12-31T06:25:23.507Z"
+    },
+    {
+      "url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.adp.com/knowledge/products/run/about/whats-included",
+      "checked_at": "2026-12-31T06:25:23.490Z"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+      "checked_at": "2026-12-31T06:25:23.583Z"
+    }
+  ]
+}

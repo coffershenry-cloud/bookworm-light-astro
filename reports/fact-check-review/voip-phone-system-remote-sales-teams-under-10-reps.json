@@ -1,0 +1,1506 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best VoIP Phone System for Remote Sales Teams Under 10 Reps",
+    "slug": "voip-phone-system-remote-sales-teams-under-10-reps",
+    "source_file": "src/content/posts/voip-phone-system-remote-sales-teams-under-10-reps.md"
+  },
+  "generated_at": "2026-12-31T06:25:44.902Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 20,
+    "claims_with_source_links": 20,
+    "claims_needing_sources": 0,
+    "source_links_tested": 6,
+    "accessible_source_links": 6,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "Platform Current published price Main consideration Quo Starter From $15/user/month billed annually Collaborative calling, shared follow-ups and local or toll-free business numbers Zoom Phone US/CA Unlimited $15/user/month on the published monthly option Domestic unlimited calling and centralized administration RingEX Core From $20/user/month annually or $30 monthly in published display Unified calling, meetings, messaging and recording tools See Quo pricing , Zoom Phone plan information and RingCentral pricing .",
+      "evidence_links": [
+        {
+          "url": "https://www.quo.com/pricing",
+          "label": "Quo pricing",
+          "availability": {
+            "url": "https://www.quo.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/pricing",
+            "checked_at": "2026-12-31T06:25:43.489Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+          "label": "Zoom Phone plan information",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.295Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/pricing/business-phone",
+          "label": "RingCentral pricing",
+          "availability": {
+            "url": "https://www.ringcentral.com/pricing/business-phone",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/pricing/business-phone",
+            "checked_at": "2026-12-31T06:25:43.518Z"
+          }
+        },
+        {
+          "url": "https://www.quo.com/",
+          "label": "Quo",
+          "availability": {
+            "url": "https://www.quo.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/",
+            "checked_at": "2026-12-31T06:25:43.517Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/",
+          "label": "Zoom Phone",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.902Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/",
+          "label": "RingCentral",
+          "availability": {
+            "url": "https://www.ringcentral.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/",
+            "checked_at": "2026-12-31T06:25:43.544Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Some rates depend on user count, annual commitments, international destinations, required integrations and optional services.",
+      "evidence_links": [
+        {
+          "url": "https://www.quo.com/pricing",
+          "label": "Quo pricing",
+          "availability": {
+            "url": "https://www.quo.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/pricing",
+            "checked_at": "2026-12-31T06:25:43.489Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+          "label": "Zoom Phone plan information",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.295Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/pricing/business-phone",
+          "label": "RingCentral pricing",
+          "availability": {
+            "url": "https://www.ringcentral.com/pricing/business-phone",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/pricing/business-phone",
+            "checked_at": "2026-12-31T06:25:43.518Z"
+          }
+        },
+        {
+          "url": "https://www.quo.com/",
+          "label": "Quo",
+          "availability": {
+            "url": "https://www.quo.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/",
+            "checked_at": "2026-12-31T06:25:43.517Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/",
+          "label": "Zoom Phone",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.902Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/",
+          "label": "RingCentral",
+          "availability": {
+            "url": "https://www.ringcentral.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/",
+            "checked_at": "2026-12-31T06:25:43.544Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Quo: simplest starting point for a shared number Source · Quo Quo's official pricing information includes a new or ported local or toll-free number for each user under the listed plan terms.",
+      "evidence_links": [
+        {
+          "url": "https://www.quo.com/pricing",
+          "label": "Quo pricing",
+          "availability": {
+            "url": "https://www.quo.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/pricing",
+            "checked_at": "2026-12-31T06:25:43.489Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+          "label": "Zoom Phone plan information",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.295Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/pricing/business-phone",
+          "label": "RingCentral pricing",
+          "availability": {
+            "url": "https://www.ringcentral.com/pricing/business-phone",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/pricing/business-phone",
+            "checked_at": "2026-12-31T06:25:43.518Z"
+          }
+        },
+        {
+          "url": "https://www.quo.com/",
+          "label": "Quo",
+          "availability": {
+            "url": "https://www.quo.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/",
+            "checked_at": "2026-12-31T06:25:43.517Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/",
+          "label": "Zoom Phone",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.902Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/",
+          "label": "RingCentral",
+          "availability": {
+            "url": "https://www.ringcentral.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/",
+            "checked_at": "2026-12-31T06:25:43.544Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If a CRM integration requires a higher tier, include that upgrade for each relevant user.",
+      "evidence_links": [
+        {
+          "url": "https://www.quo.com/pricing",
+          "label": "Quo pricing",
+          "availability": {
+            "url": "https://www.quo.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/pricing",
+            "checked_at": "2026-12-31T06:25:43.489Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+          "label": "Zoom Phone plan information",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.295Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/pricing/business-phone",
+          "label": "RingCentral pricing",
+          "availability": {
+            "url": "https://www.ringcentral.com/pricing/business-phone",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/pricing/business-phone",
+            "checked_at": "2026-12-31T06:25:43.518Z"
+          }
+        },
+        {
+          "url": "https://www.quo.com/",
+          "label": "Quo",
+          "availability": {
+            "url": "https://www.quo.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/",
+            "checked_at": "2026-12-31T06:25:43.517Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/",
+          "label": "Zoom Phone",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.902Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/",
+          "label": "RingCentral",
+          "availability": {
+            "url": "https://www.ringcentral.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/",
+            "checked_at": "2026-12-31T06:25:43.544Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Zoom Phone: a good fit when the team already has Zoom Source · Zoom Phone Zoom Phone's US/Canada Unlimited plan includes domestic calling and a management portal, plus metered international calls and other features.",
+      "evidence_links": [
+        {
+          "url": "https://www.quo.com/pricing",
+          "label": "Quo pricing",
+          "availability": {
+            "url": "https://www.quo.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/pricing",
+            "checked_at": "2026-12-31T06:25:43.489Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+          "label": "Zoom Phone plan information",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.295Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/pricing/business-phone",
+          "label": "RingCentral pricing",
+          "availability": {
+            "url": "https://www.ringcentral.com/pricing/business-phone",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/pricing/business-phone",
+            "checked_at": "2026-12-31T06:25:43.518Z"
+          }
+        },
+        {
+          "url": "https://www.quo.com/",
+          "label": "Quo",
+          "availability": {
+            "url": "https://www.quo.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/",
+            "checked_at": "2026-12-31T06:25:43.517Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/",
+          "label": "Zoom Phone",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.902Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/",
+          "label": "RingCentral",
+          "availability": {
+            "url": "https://www.ringcentral.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/",
+            "checked_at": "2026-12-31T06:25:43.544Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Confirm whether it supports your existing CRM and the precise workflow of sales calls, incoming call queues and call activity associations.",
+      "evidence_links": [
+        {
+          "url": "https://www.quo.com/pricing",
+          "label": "Quo pricing",
+          "availability": {
+            "url": "https://www.quo.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/pricing",
+            "checked_at": "2026-12-31T06:25:43.489Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+          "label": "Zoom Phone plan information",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.295Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/pricing/business-phone",
+          "label": "RingCentral pricing",
+          "availability": {
+            "url": "https://www.ringcentral.com/pricing/business-phone",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/pricing/business-phone",
+            "checked_at": "2026-12-31T06:25:43.518Z"
+          }
+        },
+        {
+          "url": "https://www.quo.com/",
+          "label": "Quo",
+          "availability": {
+            "url": "https://www.quo.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/",
+            "checked_at": "2026-12-31T06:25:43.517Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/",
+          "label": "Zoom Phone",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.902Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/",
+          "label": "RingCentral",
+          "availability": {
+            "url": "https://www.ringcentral.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/",
+            "checked_at": "2026-12-31T06:25:43.544Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A tool optimized for company communications does not automatically include outbound sales cadences or power dialers.",
+      "evidence_links": [
+        {
+          "url": "https://www.quo.com/pricing",
+          "label": "Quo pricing",
+          "availability": {
+            "url": "https://www.quo.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/pricing",
+            "checked_at": "2026-12-31T06:25:43.489Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+          "label": "Zoom Phone plan information",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.295Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/pricing/business-phone",
+          "label": "RingCentral pricing",
+          "availability": {
+            "url": "https://www.ringcentral.com/pricing/business-phone",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/pricing/business-phone",
+            "checked_at": "2026-12-31T06:25:43.518Z"
+          }
+        },
+        {
+          "url": "https://www.quo.com/",
+          "label": "Quo",
+          "availability": {
+            "url": "https://www.quo.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/",
+            "checked_at": "2026-12-31T06:25:43.517Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/",
+          "label": "Zoom Phone",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.902Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/",
+          "label": "RingCentral",
+          "availability": {
+            "url": "https://www.ringcentral.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/",
+            "checked_at": "2026-12-31T06:25:43.544Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For a team using one shared sales number, support line and separate employee extensions, a full telephone system can make number assignment, handling incoming calls and user administration more organized.",
+      "evidence_links": [
+        {
+          "url": "https://www.quo.com/pricing",
+          "label": "Quo pricing",
+          "availability": {
+            "url": "https://www.quo.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/pricing",
+            "checked_at": "2026-12-31T06:25:43.489Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+          "label": "Zoom Phone plan information",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.295Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/pricing/business-phone",
+          "label": "RingCentral pricing",
+          "availability": {
+            "url": "https://www.ringcentral.com/pricing/business-phone",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/pricing/business-phone",
+            "checked_at": "2026-12-31T06:25:43.518Z"
+          }
+        },
+        {
+          "url": "https://www.quo.com/",
+          "label": "Quo",
+          "availability": {
+            "url": "https://www.quo.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/",
+            "checked_at": "2026-12-31T06:25:43.517Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/",
+          "label": "Zoom Phone",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.902Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/",
+          "label": "RingCentral",
+          "availability": {
+            "url": "https://www.ringcentral.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/",
+            "checked_at": "2026-12-31T06:25:43.544Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask which plans support the call analytics, CRM connection and coaching features you need.",
+      "evidence_links": [
+        {
+          "url": "https://www.quo.com/pricing",
+          "label": "Quo pricing",
+          "availability": {
+            "url": "https://www.quo.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/pricing",
+            "checked_at": "2026-12-31T06:25:43.489Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+          "label": "Zoom Phone plan information",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.295Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/pricing/business-phone",
+          "label": "RingCentral pricing",
+          "availability": {
+            "url": "https://www.ringcentral.com/pricing/business-phone",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/pricing/business-phone",
+            "checked_at": "2026-12-31T06:25:43.518Z"
+          }
+        },
+        {
+          "url": "https://www.quo.com/",
+          "label": "Quo",
+          "availability": {
+            "url": "https://www.quo.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/",
+            "checked_at": "2026-12-31T06:25:43.517Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/",
+          "label": "Zoom Phone",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.902Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/",
+          "label": "RingCentral",
+          "availability": {
+            "url": "https://www.ringcentral.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/",
+            "checked_at": "2026-12-31T06:25:43.544Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Cost comparison for eight remote reps At published entry pricing, Quo's annual $15 per-seat equivalent gives $120/month for eight users.",
+      "evidence_links": [
+        {
+          "url": "https://www.quo.com/pricing",
+          "label": "Quo pricing",
+          "availability": {
+            "url": "https://www.quo.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/pricing",
+            "checked_at": "2026-12-31T06:25:43.489Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+          "label": "Zoom Phone plan information",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.295Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/pricing/business-phone",
+          "label": "RingCentral pricing",
+          "availability": {
+            "url": "https://www.ringcentral.com/pricing/business-phone",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/pricing/business-phone",
+            "checked_at": "2026-12-31T06:25:43.518Z"
+          }
+        },
+        {
+          "url": "https://www.quo.com/",
+          "label": "Quo",
+          "availability": {
+            "url": "https://www.quo.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/",
+            "checked_at": "2026-12-31T06:25:43.517Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/",
+          "label": "Zoom Phone",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.902Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/",
+          "label": "RingCentral",
+          "availability": {
+            "url": "https://www.ringcentral.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/",
+            "checked_at": "2026-12-31T06:25:43.544Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Zoom's $15 monthly option would also be $120/month, and RingEX Core's published annual $20 rate yields $160/month.",
+      "evidence_links": [
+        {
+          "url": "https://www.quo.com/pricing",
+          "label": "Quo pricing",
+          "availability": {
+            "url": "https://www.quo.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/pricing",
+            "checked_at": "2026-12-31T06:25:43.489Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+          "label": "Zoom Phone plan information",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.295Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/pricing/business-phone",
+          "label": "RingCentral pricing",
+          "availability": {
+            "url": "https://www.ringcentral.com/pricing/business-phone",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/pricing/business-phone",
+            "checked_at": "2026-12-31T06:25:43.518Z"
+          }
+        },
+        {
+          "url": "https://www.quo.com/",
+          "label": "Quo",
+          "availability": {
+            "url": "https://www.quo.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/",
+            "checked_at": "2026-12-31T06:25:43.517Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/",
+          "label": "Zoom Phone",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.902Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/",
+          "label": "RingCentral",
+          "availability": {
+            "url": "https://www.ringcentral.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/",
+            "checked_at": "2026-12-31T06:25:43.544Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Required CRM integrations, international calls, business-message registration and any supervisor reporting could change the totals significantly.",
+      "evidence_links": [
+        {
+          "url": "https://www.quo.com/pricing",
+          "label": "Quo pricing",
+          "availability": {
+            "url": "https://www.quo.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/pricing",
+            "checked_at": "2026-12-31T06:25:43.489Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+          "label": "Zoom Phone plan information",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.295Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/pricing/business-phone",
+          "label": "RingCentral pricing",
+          "availability": {
+            "url": "https://www.ringcentral.com/pricing/business-phone",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/pricing/business-phone",
+            "checked_at": "2026-12-31T06:25:43.518Z"
+          }
+        },
+        {
+          "url": "https://www.quo.com/",
+          "label": "Quo",
+          "availability": {
+            "url": "https://www.quo.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/",
+            "checked_at": "2026-12-31T06:25:43.517Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/",
+          "label": "Zoom Phone",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.902Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/",
+          "label": "RingCentral",
+          "availability": {
+            "url": "https://www.ringcentral.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/",
+            "checked_at": "2026-12-31T06:25:43.544Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If a new system eliminates five minutes of manual CRM logging per rep each day, eight reps over 20 working days save roughly 13 hours and 20 minutes of team time each month.",
+      "evidence_links": [
+        {
+          "url": "https://www.quo.com/pricing",
+          "label": "Quo pricing",
+          "availability": {
+            "url": "https://www.quo.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/pricing",
+            "checked_at": "2026-12-31T06:25:43.489Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+          "label": "Zoom Phone plan information",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.295Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/pricing/business-phone",
+          "label": "RingCentral pricing",
+          "availability": {
+            "url": "https://www.ringcentral.com/pricing/business-phone",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/pricing/business-phone",
+            "checked_at": "2026-12-31T06:25:43.518Z"
+          }
+        },
+        {
+          "url": "https://www.quo.com/",
+          "label": "Quo",
+          "availability": {
+            "url": "https://www.quo.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/",
+            "checked_at": "2026-12-31T06:25:43.517Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/",
+          "label": "Zoom Phone",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.902Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/",
+          "label": "RingCentral",
+          "availability": {
+            "url": "https://www.ringcentral.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/",
+            "checked_at": "2026-12-31T06:25:43.544Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For illustration, suppose an eight-rep team handles 60 incoming service or sales inquiries weekly on a shared line.",
+      "evidence_links": [
+        {
+          "url": "https://www.quo.com/pricing",
+          "label": "Quo pricing",
+          "availability": {
+            "url": "https://www.quo.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/pricing",
+            "checked_at": "2026-12-31T06:25:43.489Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+          "label": "Zoom Phone plan information",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.295Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/pricing/business-phone",
+          "label": "RingCentral pricing",
+          "availability": {
+            "url": "https://www.ringcentral.com/pricing/business-phone",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/pricing/business-phone",
+            "checked_at": "2026-12-31T06:25:43.518Z"
+          }
+        },
+        {
+          "url": "https://www.quo.com/",
+          "label": "Quo",
+          "availability": {
+            "url": "https://www.quo.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/",
+            "checked_at": "2026-12-31T06:25:43.517Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/",
+          "label": "Zoom Phone",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.902Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/",
+          "label": "RingCentral",
+          "availability": {
+            "url": "https://www.ringcentral.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/",
+            "checked_at": "2026-12-31T06:25:43.544Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Assign a shared coverage schedule, establish a backup assignee and test re-routing when the primary rep is unavailable.",
+      "evidence_links": [
+        {
+          "url": "https://www.quo.com/pricing",
+          "label": "Quo pricing",
+          "availability": {
+            "url": "https://www.quo.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/pricing",
+            "checked_at": "2026-12-31T06:25:43.489Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+          "label": "Zoom Phone plan information",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.295Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/pricing/business-phone",
+          "label": "RingCentral pricing",
+          "availability": {
+            "url": "https://www.ringcentral.com/pricing/business-phone",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/pricing/business-phone",
+            "checked_at": "2026-12-31T06:25:43.518Z"
+          }
+        },
+        {
+          "url": "https://www.quo.com/",
+          "label": "Quo",
+          "availability": {
+            "url": "https://www.quo.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/",
+            "checked_at": "2026-12-31T06:25:43.517Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/",
+          "label": "Zoom Phone",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.902Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/",
+          "label": "RingCentral",
+          "availability": {
+            "url": "https://www.ringcentral.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/",
+            "checked_at": "2026-12-31T06:25:43.544Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare how each product exposes the unanswered calls and supports a responsible follow-up process.",
+      "evidence_links": [
+        {
+          "url": "https://www.quo.com/pricing",
+          "label": "Quo pricing",
+          "availability": {
+            "url": "https://www.quo.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/pricing",
+            "checked_at": "2026-12-31T06:25:43.489Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+          "label": "Zoom Phone plan information",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.295Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/pricing/business-phone",
+          "label": "RingCentral pricing",
+          "availability": {
+            "url": "https://www.ringcentral.com/pricing/business-phone",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/pricing/business-phone",
+            "checked_at": "2026-12-31T06:25:43.518Z"
+          }
+        },
+        {
+          "url": "https://www.quo.com/",
+          "label": "Quo",
+          "availability": {
+            "url": "https://www.quo.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/",
+            "checked_at": "2026-12-31T06:25:43.517Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/",
+          "label": "Zoom Phone",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.902Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/",
+          "label": "RingCentral",
+          "availability": {
+            "url": "https://www.ringcentral.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/",
+            "checked_at": "2026-12-31T06:25:43.544Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Confirm emergency-calling configuration and address requirements for the jurisdictions where employees work.",
+      "evidence_links": [
+        {
+          "url": "https://www.quo.com/pricing",
+          "label": "Quo pricing",
+          "availability": {
+            "url": "https://www.quo.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/pricing",
+            "checked_at": "2026-12-31T06:25:43.489Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+          "label": "Zoom Phone plan information",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.295Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/pricing/business-phone",
+          "label": "RingCentral pricing",
+          "availability": {
+            "url": "https://www.ringcentral.com/pricing/business-phone",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/pricing/business-phone",
+            "checked_at": "2026-12-31T06:25:43.518Z"
+          }
+        },
+        {
+          "url": "https://www.quo.com/",
+          "label": "Quo",
+          "availability": {
+            "url": "https://www.quo.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/",
+            "checked_at": "2026-12-31T06:25:43.517Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/",
+          "label": "Zoom Phone",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.902Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/",
+          "label": "RingCentral",
+          "availability": {
+            "url": "https://www.ringcentral.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/",
+            "checked_at": "2026-12-31T06:25:43.544Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Track telecom usage, software costs and necessary add-ons separately so you can revisit plan choice as the team grows.",
+      "evidence_links": [
+        {
+          "url": "https://www.quo.com/pricing",
+          "label": "Quo pricing",
+          "availability": {
+            "url": "https://www.quo.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/pricing",
+            "checked_at": "2026-12-31T06:25:43.489Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+          "label": "Zoom Phone plan information",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.295Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/pricing/business-phone",
+          "label": "RingCentral pricing",
+          "availability": {
+            "url": "https://www.ringcentral.com/pricing/business-phone",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/pricing/business-phone",
+            "checked_at": "2026-12-31T06:25:43.518Z"
+          }
+        },
+        {
+          "url": "https://www.quo.com/",
+          "label": "Quo",
+          "availability": {
+            "url": "https://www.quo.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/",
+            "checked_at": "2026-12-31T06:25:43.517Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/",
+          "label": "Zoom Phone",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.902Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/",
+          "label": "RingCentral",
+          "availability": {
+            "url": "https://www.ringcentral.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/",
+            "checked_at": "2026-12-31T06:25:43.544Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Buying a better phone workflow should reduce missed responsibilities, not encourage unwanted calling or unrealistic monitoring of employees.",
+      "evidence_links": [
+        {
+          "url": "https://www.quo.com/pricing",
+          "label": "Quo pricing",
+          "availability": {
+            "url": "https://www.quo.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/pricing",
+            "checked_at": "2026-12-31T06:25:43.489Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+          "label": "Zoom Phone plan information",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.295Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/pricing/business-phone",
+          "label": "RingCentral pricing",
+          "availability": {
+            "url": "https://www.ringcentral.com/pricing/business-phone",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/pricing/business-phone",
+            "checked_at": "2026-12-31T06:25:43.518Z"
+          }
+        },
+        {
+          "url": "https://www.quo.com/",
+          "label": "Quo",
+          "availability": {
+            "url": "https://www.quo.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/",
+            "checked_at": "2026-12-31T06:25:43.517Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/",
+          "label": "Zoom Phone",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.902Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/",
+          "label": "RingCentral",
+          "availability": {
+            "url": "https://www.ringcentral.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/",
+            "checked_at": "2026-12-31T06:25:43.544Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Document how consent, recording notices, opt-outs and communications are handled according to the rules applicable to your destinations and business practices.",
+      "evidence_links": [
+        {
+          "url": "https://www.quo.com/pricing",
+          "label": "Quo pricing",
+          "availability": {
+            "url": "https://www.quo.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/pricing",
+            "checked_at": "2026-12-31T06:25:43.489Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+          "label": "Zoom Phone plan information",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.295Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/pricing/business-phone",
+          "label": "RingCentral pricing",
+          "availability": {
+            "url": "https://www.ringcentral.com/pricing/business-phone",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/pricing/business-phone",
+            "checked_at": "2026-12-31T06:25:43.518Z"
+          }
+        },
+        {
+          "url": "https://www.quo.com/",
+          "label": "Quo",
+          "availability": {
+            "url": "https://www.quo.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.quo.com/",
+            "checked_at": "2026-12-31T06:25:43.517Z"
+          }
+        },
+        {
+          "url": "https://www.zoom.com/en/products/voip-phone/",
+          "label": "Zoom Phone",
+          "availability": {
+            "url": "https://www.zoom.com/en/products/voip-phone/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoom.com/en/products/voip-phone/?cms_guid=false",
+            "checked_at": "2026-12-31T06:25:44.902Z"
+          }
+        },
+        {
+          "url": "https://www.ringcentral.com/",
+          "label": "RingCentral",
+          "availability": {
+            "url": "https://www.ringcentral.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ringcentral.com/",
+            "checked_at": "2026-12-31T06:25:43.544Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.quo.com/pricing",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.quo.com/pricing",
+      "checked_at": "2026-12-31T06:25:43.489Z"
+    },
+    {
+      "url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.zoom.com/en/products/voip-phone/features/online-fax/?cms_guid=false",
+      "checked_at": "2026-12-31T06:25:44.295Z"
+    },
+    {
+      "url": "https://www.ringcentral.com/pricing/business-phone",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.ringcentral.com/pricing/business-phone",
+      "checked_at": "2026-12-31T06:25:43.518Z"
+    },
+    {
+      "url": "https://www.quo.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.quo.com/",
+      "checked_at": "2026-12-31T06:25:43.517Z"
+    },
+    {
+      "url": "https://www.zoom.com/en/products/voip-phone/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.zoom.com/en/products/voip-phone/?cms_guid=false",
+      "checked_at": "2026-12-31T06:25:44.902Z"
+    },
+    {
+      "url": "https://www.ringcentral.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.ringcentral.com/",
+      "checked_at": "2026-12-31T06:25:43.544Z"
+    }
+  ]
+}

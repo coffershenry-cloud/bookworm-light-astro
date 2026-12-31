@@ -1,0 +1,1159 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best Automated Accounts Receivable & Invoicing Tool for B2B Wholesalers",
+    "slug": "best-accounts-receivable-invoicing-b2b-wholesalers",
+    "source_file": "src/content/posts/best-accounts-receivable-invoicing-b2b-wholesalers.md"
+  },
+  "generated_at": "2026-12-31T06:24:14.289Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 19,
+    "claims_with_source_links": 19,
+    "claims_needing_sources": 0,
+    "source_links_tested": 6,
+    "accessible_source_links": 5,
+    "inaccessible_source_links": 1
+  },
+  "candidates": [
+    {
+      "claim": "A wholesale business can ship $100,000 in goods in a month without receiving $100,000 in cash.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/product/accounts-receivable",
+          "label": "BILL Receivables",
+          "availability": {
+            "url": "https://www.bill.com/product/accounts-receivable",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/accounts-receivable",
+            "checked_at": "2026-12-31T06:24:14.047Z"
+          }
+        },
+        {
+          "url": "https://www.chaserhq.com/",
+          "label": "Chaser",
+          "availability": {
+            "url": "https://www.chaserhq.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chaserhq.com/",
+            "checked_at": "2026-12-31T06:24:14.178Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+          "label": "QuickBooks Invoicing",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "checked_at": "2026-12-31T06:24:14.288Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Retail customers may buy on net-30 or net-60 terms, return merchandise, dispute shortages, or pay several invoices in one transfer.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/product/accounts-receivable",
+          "label": "BILL Receivables",
+          "availability": {
+            "url": "https://www.bill.com/product/accounts-receivable",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/accounts-receivable",
+            "checked_at": "2026-12-31T06:24:14.047Z"
+          }
+        },
+        {
+          "url": "https://www.chaserhq.com/",
+          "label": "Chaser",
+          "availability": {
+            "url": "https://www.chaserhq.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chaserhq.com/",
+            "checked_at": "2026-12-31T06:24:14.178Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+          "label": "QuickBooks Invoicing",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "checked_at": "2026-12-31T06:24:14.288Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Choose invoicing plus collection workflow, not just a payment button Tool Public monthly pricing reference Best fit BILL Essentials $49/user; Team $65/user; Corporate $89/user; Enterprise custom Businesses combining payables, receivables and accounting automation Chaser Compact $259, up to $5 million in annual revenue; Core $779, up to $13 million Existing accounting system needing structured receivables follow-up QuickBooks Online Simple Start regular $38/month for one user, promotional pricing may apply Small wholesalers wanting accounting and core invoice collection together Source · BILL Receivables Source · Chaser Source · QuickBooks Invoicing",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/product/accounts-receivable",
+          "label": "BILL Receivables",
+          "availability": {
+            "url": "https://www.bill.com/product/accounts-receivable",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/accounts-receivable",
+            "checked_at": "2026-12-31T06:24:14.047Z"
+          }
+        },
+        {
+          "url": "https://www.chaserhq.com/",
+          "label": "Chaser",
+          "availability": {
+            "url": "https://www.chaserhq.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chaserhq.com/",
+            "checked_at": "2026-12-31T06:24:14.178Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+          "label": "QuickBooks Invoicing",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "checked_at": "2026-12-31T06:24:14.288Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its accounts receivable product offers invoice templates, scheduled or recurring invoices, payment reminders, ACH and card collection and accounting sync.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/product/pricing",
+          "label": "BILL's plan matrix",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:14.113Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/accounts-receivable",
+          "label": "accounts receivable product",
+          "availability": {
+            "url": "https://www.bill.com/product/accounts-receivable",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/accounts-receivable",
+            "checked_at": "2026-12-31T06:24:14.047Z"
+          }
+        },
+        {
+          "url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+          "label": "Chaser's pricing",
+          "availability": {
+            "url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+            "checked_at": "2026-12-31T06:24:14.178Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+          "label": "QuickBooks integration description",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+            "status": 502,
+            "accessible": false,
+            "final_url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+            "checked_at": "2026-12-31T06:24:14.262Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+          "label": "QuickBooks invoicing",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "checked_at": "2026-12-31T06:24:14.288Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Confirm which sync, controls, payment fees and invoice capabilities the selected plan supports.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/product/pricing",
+          "label": "BILL's plan matrix",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:14.113Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/accounts-receivable",
+          "label": "accounts receivable product",
+          "availability": {
+            "url": "https://www.bill.com/product/accounts-receivable",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/accounts-receivable",
+            "checked_at": "2026-12-31T06:24:14.047Z"
+          }
+        },
+        {
+          "url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+          "label": "Chaser's pricing",
+          "availability": {
+            "url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+            "checked_at": "2026-12-31T06:24:14.178Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+          "label": "QuickBooks integration description",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+            "status": 502,
+            "accessible": false,
+            "final_url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+            "checked_at": "2026-12-31T06:24:14.262Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+          "label": "QuickBooks invoicing",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "checked_at": "2026-12-31T06:24:14.288Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Chaser's pricing is based partly on annual revenue, with different workflows and user limits.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/product/pricing",
+          "label": "BILL's plan matrix",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:14.113Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/accounts-receivable",
+          "label": "accounts receivable product",
+          "availability": {
+            "url": "https://www.bill.com/product/accounts-receivable",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/accounts-receivable",
+            "checked_at": "2026-12-31T06:24:14.047Z"
+          }
+        },
+        {
+          "url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+          "label": "Chaser's pricing",
+          "availability": {
+            "url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+            "checked_at": "2026-12-31T06:24:14.178Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+          "label": "QuickBooks integration description",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+            "status": 502,
+            "accessible": false,
+            "final_url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+            "checked_at": "2026-12-31T06:24:14.262Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+          "label": "QuickBooks invoicing",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "checked_at": "2026-12-31T06:24:14.288Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The invoicing system must support the transaction identifiers necessary to match those payments.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/product/pricing",
+          "label": "BILL's plan matrix",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:14.113Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/accounts-receivable",
+          "label": "accounts receivable product",
+          "availability": {
+            "url": "https://www.bill.com/product/accounts-receivable",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/accounts-receivable",
+            "checked_at": "2026-12-31T06:24:14.047Z"
+          }
+        },
+        {
+          "url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+          "label": "Chaser's pricing",
+          "availability": {
+            "url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+            "checked_at": "2026-12-31T06:24:14.178Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+          "label": "QuickBooks integration description",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+            "status": 502,
+            "accessible": false,
+            "final_url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+            "checked_at": "2026-12-31T06:24:14.262Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+          "label": "QuickBooks invoicing",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "checked_at": "2026-12-31T06:24:14.288Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Quantify the return from faster collections Suppose monthly net credit sales are $150,000 in a 30-day month.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/product/pricing",
+          "label": "BILL's plan matrix",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:14.113Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/accounts-receivable",
+          "label": "accounts receivable product",
+          "availability": {
+            "url": "https://www.bill.com/product/accounts-receivable",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/accounts-receivable",
+            "checked_at": "2026-12-31T06:24:14.047Z"
+          }
+        },
+        {
+          "url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+          "label": "Chaser's pricing",
+          "availability": {
+            "url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+            "checked_at": "2026-12-31T06:24:14.178Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+          "label": "QuickBooks integration description",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+            "status": 502,
+            "accessible": false,
+            "final_url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+            "checked_at": "2026-12-31T06:24:14.262Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+          "label": "QuickBooks invoicing",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "checked_at": "2026-12-31T06:24:14.288Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A simplified days-sales-outstanding estimate of $250,000 in receivables divided by $150,000 in credit sales times 30 gives 50 days.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/product/pricing",
+          "label": "BILL's plan matrix",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:14.113Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/accounts-receivable",
+          "label": "accounts receivable product",
+          "availability": {
+            "url": "https://www.bill.com/product/accounts-receivable",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/accounts-receivable",
+            "checked_at": "2026-12-31T06:24:14.047Z"
+          }
+        },
+        {
+          "url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+          "label": "Chaser's pricing",
+          "availability": {
+            "url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+            "checked_at": "2026-12-31T06:24:14.178Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+          "label": "QuickBooks integration description",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+            "status": 502,
+            "accessible": false,
+            "final_url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+            "checked_at": "2026-12-31T06:24:14.262Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+          "label": "QuickBooks invoicing",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "checked_at": "2026-12-31T06:24:14.288Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If the same business reduces its receivables to $200,000 with sales unchanged, the measure falls to 40 days and approximately $50,000 less cash is tied up in invoices.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/product/pricing",
+          "label": "BILL's plan matrix",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:14.113Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/accounts-receivable",
+          "label": "accounts receivable product",
+          "availability": {
+            "url": "https://www.bill.com/product/accounts-receivable",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/accounts-receivable",
+            "checked_at": "2026-12-31T06:24:14.047Z"
+          }
+        },
+        {
+          "url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+          "label": "Chaser's pricing",
+          "availability": {
+            "url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+            "checked_at": "2026-12-31T06:24:14.178Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+          "label": "QuickBooks integration description",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+            "status": 502,
+            "accessible": false,
+            "final_url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+            "checked_at": "2026-12-31T06:24:14.262Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+          "label": "QuickBooks invoicing",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "checked_at": "2026-12-31T06:24:14.288Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Two BILL Team users at the published $65 each produce a base software charge of $130/month before transaction and other fees.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/product/pricing",
+          "label": "BILL's plan matrix",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:14.113Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/accounts-receivable",
+          "label": "accounts receivable product",
+          "availability": {
+            "url": "https://www.bill.com/product/accounts-receivable",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/accounts-receivable",
+            "checked_at": "2026-12-31T06:24:14.047Z"
+          }
+        },
+        {
+          "url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+          "label": "Chaser's pricing",
+          "availability": {
+            "url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+            "checked_at": "2026-12-31T06:24:14.178Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+          "label": "QuickBooks integration description",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+            "status": 502,
+            "accessible": false,
+            "final_url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+            "checked_at": "2026-12-31T06:24:14.262Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+          "label": "QuickBooks invoicing",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "checked_at": "2026-12-31T06:24:14.288Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Chaser Compact's published $259/month is higher, but the comparison changes if it reduces expensive manual follow-up or prevents an additional software migration.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/product/pricing",
+          "label": "BILL's plan matrix",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:14.113Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/accounts-receivable",
+          "label": "accounts receivable product",
+          "availability": {
+            "url": "https://www.bill.com/product/accounts-receivable",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/accounts-receivable",
+            "checked_at": "2026-12-31T06:24:14.047Z"
+          }
+        },
+        {
+          "url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+          "label": "Chaser's pricing",
+          "availability": {
+            "url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+            "checked_at": "2026-12-31T06:24:14.178Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+          "label": "QuickBooks integration description",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+            "status": 502,
+            "accessible": false,
+            "final_url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+            "checked_at": "2026-12-31T06:24:14.262Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+          "label": "QuickBooks invoicing",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "checked_at": "2026-12-31T06:24:14.288Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Test how the system handles real wholesale payment exceptions Rather than piloting automation on perfectly clean invoices, include a few ordinary complications.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/product/pricing",
+          "label": "BILL's plan matrix",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:14.113Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/accounts-receivable",
+          "label": "accounts receivable product",
+          "availability": {
+            "url": "https://www.bill.com/product/accounts-receivable",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/accounts-receivable",
+            "checked_at": "2026-12-31T06:24:14.047Z"
+          }
+        },
+        {
+          "url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+          "label": "Chaser's pricing",
+          "availability": {
+            "url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+            "checked_at": "2026-12-31T06:24:14.178Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+          "label": "QuickBooks integration description",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+            "status": 502,
+            "accessible": false,
+            "final_url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+            "checked_at": "2026-12-31T06:24:14.262Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+          "label": "QuickBooks invoicing",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "checked_at": "2026-12-31T06:24:14.288Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Imagine a retailer receives three invoices for $3,000, $5,000 and $2,000.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/product/pricing",
+          "label": "BILL's plan matrix",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:14.113Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/accounts-receivable",
+          "label": "accounts receivable product",
+          "availability": {
+            "url": "https://www.bill.com/product/accounts-receivable",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/accounts-receivable",
+            "checked_at": "2026-12-31T06:24:14.047Z"
+          }
+        },
+        {
+          "url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+          "label": "Chaser's pricing",
+          "availability": {
+            "url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+            "checked_at": "2026-12-31T06:24:14.178Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+          "label": "QuickBooks integration description",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+            "status": 502,
+            "accessible": false,
+            "final_url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+            "checked_at": "2026-12-31T06:24:14.262Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+          "label": "QuickBooks invoicing",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "checked_at": "2026-12-31T06:24:14.288Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "It sends one $9,500 payment and includes remittance advice stating that $500 of damaged goods must be credited against the second invoice.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/product/pricing",
+          "label": "BILL's plan matrix",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:14.113Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/accounts-receivable",
+          "label": "accounts receivable product",
+          "availability": {
+            "url": "https://www.bill.com/product/accounts-receivable",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/accounts-receivable",
+            "checked_at": "2026-12-31T06:24:14.047Z"
+          }
+        },
+        {
+          "url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+          "label": "Chaser's pricing",
+          "availability": {
+            "url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+            "checked_at": "2026-12-31T06:24:14.178Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+          "label": "QuickBooks integration description",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+            "status": 502,
+            "accessible": false,
+            "final_url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+            "checked_at": "2026-12-31T06:24:14.262Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+          "label": "QuickBooks invoicing",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "checked_at": "2026-12-31T06:24:14.288Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The ideal workflow identifies the two fully paid invoices, attaches the remittance, flags the outstanding $500 and routes the deduction for review.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/product/pricing",
+          "label": "BILL's plan matrix",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:14.113Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/accounts-receivable",
+          "label": "accounts receivable product",
+          "availability": {
+            "url": "https://www.bill.com/product/accounts-receivable",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/accounts-receivable",
+            "checked_at": "2026-12-31T06:24:14.047Z"
+          }
+        },
+        {
+          "url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+          "label": "Chaser's pricing",
+          "availability": {
+            "url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+            "checked_at": "2026-12-31T06:24:14.178Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+          "label": "QuickBooks integration description",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+            "status": 502,
+            "accessible": false,
+            "final_url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+            "checked_at": "2026-12-31T06:24:14.262Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+          "label": "QuickBooks invoicing",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "checked_at": "2026-12-31T06:24:14.288Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Without this workflow an automated overdue reminder might immediately chase the customer for $500.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/product/pricing",
+          "label": "BILL's plan matrix",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:14.113Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/accounts-receivable",
+          "label": "accounts receivable product",
+          "availability": {
+            "url": "https://www.bill.com/product/accounts-receivable",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/accounts-receivable",
+            "checked_at": "2026-12-31T06:24:14.047Z"
+          }
+        },
+        {
+          "url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+          "label": "Chaser's pricing",
+          "availability": {
+            "url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+            "checked_at": "2026-12-31T06:24:14.178Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+          "label": "QuickBooks integration description",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+            "status": 502,
+            "accessible": false,
+            "final_url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+            "checked_at": "2026-12-31T06:24:14.262Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+          "label": "QuickBooks invoicing",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "checked_at": "2026-12-31T06:24:14.288Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Run the two systems in parallel for a small set of customers initially, and do not allow both to send overdue messages for the same invoice.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/product/pricing",
+          "label": "BILL's plan matrix",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:14.113Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/accounts-receivable",
+          "label": "accounts receivable product",
+          "availability": {
+            "url": "https://www.bill.com/product/accounts-receivable",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/accounts-receivable",
+            "checked_at": "2026-12-31T06:24:14.047Z"
+          }
+        },
+        {
+          "url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+          "label": "Chaser's pricing",
+          "availability": {
+            "url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+            "checked_at": "2026-12-31T06:24:14.178Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+          "label": "QuickBooks integration description",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+            "status": 502,
+            "accessible": false,
+            "final_url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+            "checked_at": "2026-12-31T06:24:14.262Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+          "label": "QuickBooks invoicing",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "checked_at": "2026-12-31T06:24:14.288Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Reconcile gross receipts, processing costs and net bank deposit.",
+      "evidence_links": [
+        {
+          "url": "https://www.bill.com/product/pricing",
+          "label": "BILL's plan matrix",
+          "availability": {
+            "url": "https://www.bill.com/product/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:14.113Z"
+          }
+        },
+        {
+          "url": "https://www.bill.com/product/accounts-receivable",
+          "label": "accounts receivable product",
+          "availability": {
+            "url": "https://www.bill.com/product/accounts-receivable",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bill.com/product/accounts-receivable",
+            "checked_at": "2026-12-31T06:24:14.047Z"
+          }
+        },
+        {
+          "url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+          "label": "Chaser's pricing",
+          "availability": {
+            "url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+            "checked_at": "2026-12-31T06:24:14.178Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+          "label": "QuickBooks integration description",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+            "status": 502,
+            "accessible": false,
+            "final_url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+            "checked_at": "2026-12-31T06:24:14.262Z"
+          }
+        },
+        {
+          "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+          "label": "QuickBooks invoicing",
+          "availability": {
+            "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://quickbooks.intuit.com/accounting/invoicing/",
+            "checked_at": "2026-12-31T06:24:14.288Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.bill.com/product/accounts-receivable",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.bill.com/product/accounts-receivable",
+      "checked_at": "2026-12-31T06:24:14.047Z"
+    },
+    {
+      "url": "https://www.chaserhq.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.chaserhq.com/",
+      "checked_at": "2026-12-31T06:24:14.178Z"
+    },
+    {
+      "url": "https://quickbooks.intuit.com/accounting/invoicing/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://quickbooks.intuit.com/accounting/invoicing/",
+      "checked_at": "2026-12-31T06:24:14.288Z"
+    },
+    {
+      "url": "https://www.bill.com/product/pricing",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.bill.com/product/pricing",
+      "checked_at": "2026-12-31T06:24:14.113Z"
+    },
+    {
+      "url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.chaserhq.com/chaser-detailed-pricing-breakdown",
+      "checked_at": "2026-12-31T06:24:14.178Z"
+    },
+    {
+      "url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+      "status": 502,
+      "accessible": false,
+      "final_url": "https://quickbooks.intuit.com/app/apps/appdetails/chaser/",
+      "checked_at": "2026-12-31T06:24:14.262Z"
+    }
+  ]
+}

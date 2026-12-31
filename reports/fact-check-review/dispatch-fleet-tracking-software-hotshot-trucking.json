@@ -1,0 +1,1816 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best Dispatch & Fleet Tracking Software for Hotshot Trucking",
+    "slug": "dispatch-fleet-tracking-software-hotshot-trucking",
+    "source_file": "src/content/posts/dispatch-fleet-tracking-software-hotshot-trucking.md"
+  },
+  "generated_at": "2026-12-31T06:25:16.601Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 21,
+    "claims_with_source_links": 21,
+    "claims_needing_sources": 0,
+    "source_links_tested": 7,
+    "accessible_source_links": 7,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "Match the software to the actual task Product Pricing approach Core use case TruckLogics Owner-operator plan $39.95/month, or $35.96 equivalent annually Dispatch records, load billing and trucking financial details Truckbase Current minimum $290/month billed annually Structured carrier dispatch and business workflows Motive Request actual equipment/service quote GPS fleet tracking and ELD capabilities when applicable Sources: TruckLogics pricing , Truckbase pricing and Motive fleet tracking .",
+      "evidence_links": [
+        {
+          "url": "https://www.trucklogics.com/tms-pricing",
+          "label": "TruckLogics pricing",
+          "availability": {
+            "url": "https://www.trucklogics.com/tms-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.trucklogics.com/tms-pricing",
+            "checked_at": "2026-12-31T06:25:16.499Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-software-pricing",
+          "label": "Truckbase pricing",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-software-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-software-pricing",
+            "checked_at": "2026-12-31T06:25:16.425Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+          "label": "Motive fleet tracking",
+          "availability": {
+            "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "checked_at": "2026-12-31T06:25:16.489Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/",
+          "label": "Truckbase",
+          "availability": {
+            "url": "https://www.truckbase.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/",
+            "checked_at": "2026-12-31T06:25:16.488Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-dispatch-software",
+          "label": "dispatch product information",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-dispatch-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-dispatch-software",
+            "checked_at": "2026-12-31T06:25:16.434Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/",
+          "label": "Motive",
+          "availability": {
+            "url": "https://gomotive.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/",
+            "checked_at": "2026-12-31T06:25:16.526Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+          "label": "FMCSA ELD guidance",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "checked_at": "2026-12-31T06:25:16.601Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Hardware, service plans and required integrations can add cost.",
+      "evidence_links": [
+        {
+          "url": "https://www.trucklogics.com/tms-pricing",
+          "label": "TruckLogics pricing",
+          "availability": {
+            "url": "https://www.trucklogics.com/tms-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.trucklogics.com/tms-pricing",
+            "checked_at": "2026-12-31T06:25:16.499Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-software-pricing",
+          "label": "Truckbase pricing",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-software-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-software-pricing",
+            "checked_at": "2026-12-31T06:25:16.425Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+          "label": "Motive fleet tracking",
+          "availability": {
+            "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "checked_at": "2026-12-31T06:25:16.489Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/",
+          "label": "Truckbase",
+          "availability": {
+            "url": "https://www.truckbase.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/",
+            "checked_at": "2026-12-31T06:25:16.488Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-dispatch-software",
+          "label": "dispatch product information",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-dispatch-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-dispatch-software",
+            "checked_at": "2026-12-31T06:25:16.434Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/",
+          "label": "Motive",
+          "availability": {
+            "url": "https://gomotive.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/",
+            "checked_at": "2026-12-31T06:25:16.526Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+          "label": "FMCSA ELD guidance",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "checked_at": "2026-12-31T06:25:16.601Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "TruckLogics: a cost-effective path from dispatch to invoice TruckLogics describes dispatch, invoicing, equipment maintenance and trucking financial workflows for operators.",
+      "evidence_links": [
+        {
+          "url": "https://www.trucklogics.com/tms-pricing",
+          "label": "TruckLogics pricing",
+          "availability": {
+            "url": "https://www.trucklogics.com/tms-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.trucklogics.com/tms-pricing",
+            "checked_at": "2026-12-31T06:25:16.499Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-software-pricing",
+          "label": "Truckbase pricing",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-software-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-software-pricing",
+            "checked_at": "2026-12-31T06:25:16.425Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+          "label": "Motive fleet tracking",
+          "availability": {
+            "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "checked_at": "2026-12-31T06:25:16.489Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/",
+          "label": "Truckbase",
+          "availability": {
+            "url": "https://www.truckbase.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/",
+            "checked_at": "2026-12-31T06:25:16.488Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-dispatch-software",
+          "label": "dispatch product information",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-dispatch-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-dispatch-software",
+            "checked_at": "2026-12-31T06:25:16.434Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/",
+          "label": "Motive",
+          "availability": {
+            "url": "https://gomotive.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/",
+            "checked_at": "2026-12-31T06:25:16.526Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+          "label": "FMCSA ELD guidance",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "checked_at": "2026-12-31T06:25:16.601Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Confirm that your exact plan includes every necessary load, driver, reporting and status feature; not all items in the company's product suite are necessarily included in every plan.",
+      "evidence_links": [
+        {
+          "url": "https://www.trucklogics.com/tms-pricing",
+          "label": "TruckLogics pricing",
+          "availability": {
+            "url": "https://www.trucklogics.com/tms-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.trucklogics.com/tms-pricing",
+            "checked_at": "2026-12-31T06:25:16.499Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-software-pricing",
+          "label": "Truckbase pricing",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-software-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-software-pricing",
+            "checked_at": "2026-12-31T06:25:16.425Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+          "label": "Motive fleet tracking",
+          "availability": {
+            "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "checked_at": "2026-12-31T06:25:16.489Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/",
+          "label": "Truckbase",
+          "availability": {
+            "url": "https://www.truckbase.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/",
+            "checked_at": "2026-12-31T06:25:16.488Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-dispatch-software",
+          "label": "dispatch product information",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-dispatch-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-dispatch-software",
+            "checked_at": "2026-12-31T06:25:16.434Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/",
+          "label": "Motive",
+          "availability": {
+            "url": "https://gomotive.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/",
+            "checked_at": "2026-12-31T06:25:16.526Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+          "label": "FMCSA ELD guidance",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "checked_at": "2026-12-31T06:25:16.601Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Do not use educational pricing examples from a vendor's guide as an actual binding product rate.",
+      "evidence_links": [
+        {
+          "url": "https://www.trucklogics.com/tms-pricing",
+          "label": "TruckLogics pricing",
+          "availability": {
+            "url": "https://www.trucklogics.com/tms-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.trucklogics.com/tms-pricing",
+            "checked_at": "2026-12-31T06:25:16.499Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-software-pricing",
+          "label": "Truckbase pricing",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-software-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-software-pricing",
+            "checked_at": "2026-12-31T06:25:16.425Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+          "label": "Motive fleet tracking",
+          "availability": {
+            "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "checked_at": "2026-12-31T06:25:16.489Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/",
+          "label": "Truckbase",
+          "availability": {
+            "url": "https://www.truckbase.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/",
+            "checked_at": "2026-12-31T06:25:16.488Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-dispatch-software",
+          "label": "dispatch product information",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-dispatch-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-dispatch-software",
+            "checked_at": "2026-12-31T06:25:16.434Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/",
+          "label": "Motive",
+          "availability": {
+            "url": "https://gomotive.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/",
+            "checked_at": "2026-12-31T06:25:16.526Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+          "label": "FMCSA ELD guidance",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "checked_at": "2026-12-31T06:25:16.601Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Establish whether your particular operation and vehicle must meet federal or state rules, how hours are recorded, and whether the chosen equipment is appropriate for those requirements.",
+      "evidence_links": [
+        {
+          "url": "https://www.trucklogics.com/tms-pricing",
+          "label": "TruckLogics pricing",
+          "availability": {
+            "url": "https://www.trucklogics.com/tms-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.trucklogics.com/tms-pricing",
+            "checked_at": "2026-12-31T06:25:16.499Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-software-pricing",
+          "label": "Truckbase pricing",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-software-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-software-pricing",
+            "checked_at": "2026-12-31T06:25:16.425Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+          "label": "Motive fleet tracking",
+          "availability": {
+            "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "checked_at": "2026-12-31T06:25:16.489Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/",
+          "label": "Truckbase",
+          "availability": {
+            "url": "https://www.truckbase.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/",
+            "checked_at": "2026-12-31T06:25:16.488Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-dispatch-software",
+          "label": "dispatch product information",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-dispatch-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-dispatch-software",
+            "checked_at": "2026-12-31T06:25:16.434Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/",
+          "label": "Motive",
+          "availability": {
+            "url": "https://gomotive.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/",
+            "checked_at": "2026-12-31T06:25:16.526Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+          "label": "FMCSA ELD guidance",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "checked_at": "2026-12-31T06:25:16.601Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Use a cost-per-load model, not a truck count alone Assume an independent carrier completes 35 dispatches in a month.",
+      "evidence_links": [
+        {
+          "url": "https://www.trucklogics.com/tms-pricing",
+          "label": "TruckLogics pricing",
+          "availability": {
+            "url": "https://www.trucklogics.com/tms-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.trucklogics.com/tms-pricing",
+            "checked_at": "2026-12-31T06:25:16.499Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-software-pricing",
+          "label": "Truckbase pricing",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-software-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-software-pricing",
+            "checked_at": "2026-12-31T06:25:16.425Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+          "label": "Motive fleet tracking",
+          "availability": {
+            "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "checked_at": "2026-12-31T06:25:16.489Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/",
+          "label": "Truckbase",
+          "availability": {
+            "url": "https://www.truckbase.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/",
+            "checked_at": "2026-12-31T06:25:16.488Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-dispatch-software",
+          "label": "dispatch product information",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-dispatch-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-dispatch-software",
+            "checked_at": "2026-12-31T06:25:16.434Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/",
+          "label": "Motive",
+          "availability": {
+            "url": "https://gomotive.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/",
+            "checked_at": "2026-12-31T06:25:16.526Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+          "label": "FMCSA ELD guidance",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "checked_at": "2026-12-31T06:25:16.601Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A $39.95 TruckLogics subscription works out to about $1.14 per dispatch.",
+      "evidence_links": [
+        {
+          "url": "https://www.trucklogics.com/tms-pricing",
+          "label": "TruckLogics pricing",
+          "availability": {
+            "url": "https://www.trucklogics.com/tms-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.trucklogics.com/tms-pricing",
+            "checked_at": "2026-12-31T06:25:16.499Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-software-pricing",
+          "label": "Truckbase pricing",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-software-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-software-pricing",
+            "checked_at": "2026-12-31T06:25:16.425Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+          "label": "Motive fleet tracking",
+          "availability": {
+            "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "checked_at": "2026-12-31T06:25:16.489Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/",
+          "label": "Truckbase",
+          "availability": {
+            "url": "https://www.truckbase.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/",
+            "checked_at": "2026-12-31T06:25:16.488Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-dispatch-software",
+          "label": "dispatch product information",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-dispatch-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-dispatch-software",
+            "checked_at": "2026-12-31T06:25:16.434Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/",
+          "label": "Motive",
+          "availability": {
+            "url": "https://gomotive.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/",
+            "checked_at": "2026-12-31T06:25:16.526Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+          "label": "FMCSA ELD guidance",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "checked_at": "2026-12-31T06:25:16.601Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A $290 minimum Truckbase subscription divided across the same loads is $8.29 per dispatch.",
+      "evidence_links": [
+        {
+          "url": "https://www.trucklogics.com/tms-pricing",
+          "label": "TruckLogics pricing",
+          "availability": {
+            "url": "https://www.trucklogics.com/tms-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.trucklogics.com/tms-pricing",
+            "checked_at": "2026-12-31T06:25:16.499Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-software-pricing",
+          "label": "Truckbase pricing",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-software-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-software-pricing",
+            "checked_at": "2026-12-31T06:25:16.425Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+          "label": "Motive fleet tracking",
+          "availability": {
+            "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "checked_at": "2026-12-31T06:25:16.489Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/",
+          "label": "Truckbase",
+          "availability": {
+            "url": "https://www.truckbase.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/",
+            "checked_at": "2026-12-31T06:25:16.488Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-dispatch-software",
+          "label": "dispatch product information",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-dispatch-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-dispatch-software",
+            "checked_at": "2026-12-31T06:25:16.434Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/",
+          "label": "Motive",
+          "availability": {
+            "url": "https://gomotive.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/",
+            "checked_at": "2026-12-31T06:25:16.526Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+          "label": "FMCSA ELD guidance",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "checked_at": "2026-12-31T06:25:16.601Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If a growing carrier instead completes 200 dispatches monthly and its Truckbase quote still equals the minimum, the equivalent drops to $1.45 per load.",
+      "evidence_links": [
+        {
+          "url": "https://www.trucklogics.com/tms-pricing",
+          "label": "TruckLogics pricing",
+          "availability": {
+            "url": "https://www.trucklogics.com/tms-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.trucklogics.com/tms-pricing",
+            "checked_at": "2026-12-31T06:25:16.499Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-software-pricing",
+          "label": "Truckbase pricing",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-software-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-software-pricing",
+            "checked_at": "2026-12-31T06:25:16.425Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+          "label": "Motive fleet tracking",
+          "availability": {
+            "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "checked_at": "2026-12-31T06:25:16.489Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/",
+          "label": "Truckbase",
+          "availability": {
+            "url": "https://www.truckbase.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/",
+            "checked_at": "2026-12-31T06:25:16.488Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-dispatch-software",
+          "label": "dispatch product information",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-dispatch-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-dispatch-software",
+            "checked_at": "2026-12-31T06:25:16.434Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/",
+          "label": "Motive",
+          "availability": {
+            "url": "https://gomotive.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/",
+            "checked_at": "2026-12-31T06:25:16.526Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+          "label": "FMCSA ELD guidance",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "checked_at": "2026-12-31T06:25:16.601Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Faster paperwork does not guarantee customers will pay sooner under their actual contractual payment terms.",
+      "evidence_links": [
+        {
+          "url": "https://www.trucklogics.com/tms-pricing",
+          "label": "TruckLogics pricing",
+          "availability": {
+            "url": "https://www.trucklogics.com/tms-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.trucklogics.com/tms-pricing",
+            "checked_at": "2026-12-31T06:25:16.499Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-software-pricing",
+          "label": "Truckbase pricing",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-software-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-software-pricing",
+            "checked_at": "2026-12-31T06:25:16.425Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+          "label": "Motive fleet tracking",
+          "availability": {
+            "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "checked_at": "2026-12-31T06:25:16.489Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/",
+          "label": "Truckbase",
+          "availability": {
+            "url": "https://www.truckbase.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/",
+            "checked_at": "2026-12-31T06:25:16.488Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-dispatch-software",
+          "label": "dispatch product information",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-dispatch-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-dispatch-software",
+            "checked_at": "2026-12-31T06:25:16.434Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/",
+          "label": "Motive",
+          "availability": {
+            "url": "https://gomotive.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/",
+            "checked_at": "2026-12-31T06:25:16.526Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+          "label": "FMCSA ELD guidance",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "checked_at": "2026-12-31T06:25:16.601Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For an illustrative hotshot load quoted at $1,850, a customer might request a second delivery stop after dispatch.",
+      "evidence_links": [
+        {
+          "url": "https://www.trucklogics.com/tms-pricing",
+          "label": "TruckLogics pricing",
+          "availability": {
+            "url": "https://www.trucklogics.com/tms-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.trucklogics.com/tms-pricing",
+            "checked_at": "2026-12-31T06:25:16.499Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-software-pricing",
+          "label": "Truckbase pricing",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-software-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-software-pricing",
+            "checked_at": "2026-12-31T06:25:16.425Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+          "label": "Motive fleet tracking",
+          "availability": {
+            "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "checked_at": "2026-12-31T06:25:16.489Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/",
+          "label": "Truckbase",
+          "availability": {
+            "url": "https://www.truckbase.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/",
+            "checked_at": "2026-12-31T06:25:16.488Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-dispatch-software",
+          "label": "dispatch product information",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-dispatch-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-dispatch-software",
+            "checked_at": "2026-12-31T06:25:16.434Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/",
+          "label": "Motive",
+          "availability": {
+            "url": "https://gomotive.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/",
+            "checked_at": "2026-12-31T06:25:16.526Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+          "label": "FMCSA ELD guidance",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "checked_at": "2026-12-31T06:25:16.601Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Assume the carrier and customer approve an additional $150 in writing.",
+      "evidence_links": [
+        {
+          "url": "https://www.trucklogics.com/tms-pricing",
+          "label": "TruckLogics pricing",
+          "availability": {
+            "url": "https://www.trucklogics.com/tms-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.trucklogics.com/tms-pricing",
+            "checked_at": "2026-12-31T06:25:16.499Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-software-pricing",
+          "label": "Truckbase pricing",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-software-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-software-pricing",
+            "checked_at": "2026-12-31T06:25:16.425Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+          "label": "Motive fleet tracking",
+          "availability": {
+            "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "checked_at": "2026-12-31T06:25:16.489Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/",
+          "label": "Truckbase",
+          "availability": {
+            "url": "https://www.truckbase.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/",
+            "checked_at": "2026-12-31T06:25:16.488Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-dispatch-software",
+          "label": "dispatch product information",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-dispatch-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-dispatch-software",
+            "checked_at": "2026-12-31T06:25:16.434Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/",
+          "label": "Motive",
+          "availability": {
+            "url": "https://gomotive.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/",
+            "checked_at": "2026-12-31T06:25:16.526Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+          "label": "FMCSA ELD guidance",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "checked_at": "2026-12-31T06:25:16.601Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A complete invoice records $2,000 before other relevant charges, and attaches the agreed variation and delivery proof.",
+      "evidence_links": [
+        {
+          "url": "https://www.trucklogics.com/tms-pricing",
+          "label": "TruckLogics pricing",
+          "availability": {
+            "url": "https://www.trucklogics.com/tms-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.trucklogics.com/tms-pricing",
+            "checked_at": "2026-12-31T06:25:16.499Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-software-pricing",
+          "label": "Truckbase pricing",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-software-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-software-pricing",
+            "checked_at": "2026-12-31T06:25:16.425Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+          "label": "Motive fleet tracking",
+          "availability": {
+            "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "checked_at": "2026-12-31T06:25:16.489Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/",
+          "label": "Truckbase",
+          "availability": {
+            "url": "https://www.truckbase.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/",
+            "checked_at": "2026-12-31T06:25:16.488Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-dispatch-software",
+          "label": "dispatch product information",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-dispatch-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-dispatch-software",
+            "checked_at": "2026-12-31T06:25:16.434Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/",
+          "label": "Motive",
+          "availability": {
+            "url": "https://gomotive.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/",
+            "checked_at": "2026-12-31T06:25:16.526Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+          "label": "FMCSA ELD guidance",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "checked_at": "2026-12-31T06:25:16.601Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Do not treat unapproved extra costs as collectible simply because they appear in an operational log.",
+      "evidence_links": [
+        {
+          "url": "https://www.trucklogics.com/tms-pricing",
+          "label": "TruckLogics pricing",
+          "availability": {
+            "url": "https://www.trucklogics.com/tms-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.trucklogics.com/tms-pricing",
+            "checked_at": "2026-12-31T06:25:16.499Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-software-pricing",
+          "label": "Truckbase pricing",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-software-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-software-pricing",
+            "checked_at": "2026-12-31T06:25:16.425Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+          "label": "Motive fleet tracking",
+          "availability": {
+            "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "checked_at": "2026-12-31T06:25:16.489Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/",
+          "label": "Truckbase",
+          "availability": {
+            "url": "https://www.truckbase.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/",
+            "checked_at": "2026-12-31T06:25:16.488Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-dispatch-software",
+          "label": "dispatch product information",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-dispatch-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-dispatch-software",
+            "checked_at": "2026-12-31T06:25:16.434Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/",
+          "label": "Motive",
+          "availability": {
+            "url": "https://gomotive.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/",
+            "checked_at": "2026-12-31T06:25:16.526Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+          "label": "FMCSA ELD guidance",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "checked_at": "2026-12-31T06:25:16.601Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Suppose a truck moves 600 loaded miles and 120 empty miles for $2,000 of revenue.",
+      "evidence_links": [
+        {
+          "url": "https://www.trucklogics.com/tms-pricing",
+          "label": "TruckLogics pricing",
+          "availability": {
+            "url": "https://www.trucklogics.com/tms-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.trucklogics.com/tms-pricing",
+            "checked_at": "2026-12-31T06:25:16.499Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-software-pricing",
+          "label": "Truckbase pricing",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-software-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-software-pricing",
+            "checked_at": "2026-12-31T06:25:16.425Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+          "label": "Motive fleet tracking",
+          "availability": {
+            "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "checked_at": "2026-12-31T06:25:16.489Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/",
+          "label": "Truckbase",
+          "availability": {
+            "url": "https://www.truckbase.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/",
+            "checked_at": "2026-12-31T06:25:16.488Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-dispatch-software",
+          "label": "dispatch product information",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-dispatch-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-dispatch-software",
+            "checked_at": "2026-12-31T06:25:16.434Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/",
+          "label": "Motive",
+          "availability": {
+            "url": "https://gomotive.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/",
+            "checked_at": "2026-12-31T06:25:16.526Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+          "label": "FMCSA ELD guidance",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "checked_at": "2026-12-31T06:25:16.601Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Gross revenue per loaded mile is about $3.33, while gross revenue per total mile is approximately $2.78 before all costs.",
+      "evidence_links": [
+        {
+          "url": "https://www.trucklogics.com/tms-pricing",
+          "label": "TruckLogics pricing",
+          "availability": {
+            "url": "https://www.trucklogics.com/tms-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.trucklogics.com/tms-pricing",
+            "checked_at": "2026-12-31T06:25:16.499Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-software-pricing",
+          "label": "Truckbase pricing",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-software-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-software-pricing",
+            "checked_at": "2026-12-31T06:25:16.425Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+          "label": "Motive fleet tracking",
+          "availability": {
+            "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "checked_at": "2026-12-31T06:25:16.489Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/",
+          "label": "Truckbase",
+          "availability": {
+            "url": "https://www.truckbase.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/",
+            "checked_at": "2026-12-31T06:25:16.488Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-dispatch-software",
+          "label": "dispatch product information",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-dispatch-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-dispatch-software",
+            "checked_at": "2026-12-31T06:25:16.434Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/",
+          "label": "Motive",
+          "availability": {
+            "url": "https://gomotive.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/",
+            "checked_at": "2026-12-31T06:25:16.526Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+          "label": "FMCSA ELD guidance",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "checked_at": "2026-12-31T06:25:16.601Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ensure employees receive only the details they need and that the company handles location information consistently with legal obligations and informed workplace policies.",
+      "evidence_links": [
+        {
+          "url": "https://www.trucklogics.com/tms-pricing",
+          "label": "TruckLogics pricing",
+          "availability": {
+            "url": "https://www.trucklogics.com/tms-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.trucklogics.com/tms-pricing",
+            "checked_at": "2026-12-31T06:25:16.499Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-software-pricing",
+          "label": "Truckbase pricing",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-software-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-software-pricing",
+            "checked_at": "2026-12-31T06:25:16.425Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+          "label": "Motive fleet tracking",
+          "availability": {
+            "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "checked_at": "2026-12-31T06:25:16.489Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/",
+          "label": "Truckbase",
+          "availability": {
+            "url": "https://www.truckbase.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/",
+            "checked_at": "2026-12-31T06:25:16.488Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-dispatch-software",
+          "label": "dispatch product information",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-dispatch-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-dispatch-software",
+            "checked_at": "2026-12-31T06:25:16.434Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/",
+          "label": "Motive",
+          "availability": {
+            "url": "https://gomotive.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/",
+            "checked_at": "2026-12-31T06:25:16.526Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+          "label": "FMCSA ELD guidance",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "checked_at": "2026-12-31T06:25:16.601Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Finally, ask exactly which records can be exported and whether you can reconcile trips against your separate accounting records and legally required driver records.",
+      "evidence_links": [
+        {
+          "url": "https://www.trucklogics.com/tms-pricing",
+          "label": "TruckLogics pricing",
+          "availability": {
+            "url": "https://www.trucklogics.com/tms-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.trucklogics.com/tms-pricing",
+            "checked_at": "2026-12-31T06:25:16.499Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-software-pricing",
+          "label": "Truckbase pricing",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-software-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-software-pricing",
+            "checked_at": "2026-12-31T06:25:16.425Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+          "label": "Motive fleet tracking",
+          "availability": {
+            "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "checked_at": "2026-12-31T06:25:16.489Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/",
+          "label": "Truckbase",
+          "availability": {
+            "url": "https://www.truckbase.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/",
+            "checked_at": "2026-12-31T06:25:16.488Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-dispatch-software",
+          "label": "dispatch product information",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-dispatch-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-dispatch-software",
+            "checked_at": "2026-12-31T06:25:16.434Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/",
+          "label": "Motive",
+          "availability": {
+            "url": "https://gomotive.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/",
+            "checked_at": "2026-12-31T06:25:16.526Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+          "label": "FMCSA ELD guidance",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "checked_at": "2026-12-31T06:25:16.601Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Confirm that required operating records and device data remain accessible if the subscription is canceled.",
+      "evidence_links": [
+        {
+          "url": "https://www.trucklogics.com/tms-pricing",
+          "label": "TruckLogics pricing",
+          "availability": {
+            "url": "https://www.trucklogics.com/tms-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.trucklogics.com/tms-pricing",
+            "checked_at": "2026-12-31T06:25:16.499Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-software-pricing",
+          "label": "Truckbase pricing",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-software-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-software-pricing",
+            "checked_at": "2026-12-31T06:25:16.425Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+          "label": "Motive fleet tracking",
+          "availability": {
+            "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "checked_at": "2026-12-31T06:25:16.489Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/",
+          "label": "Truckbase",
+          "availability": {
+            "url": "https://www.truckbase.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/",
+            "checked_at": "2026-12-31T06:25:16.488Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-dispatch-software",
+          "label": "dispatch product information",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-dispatch-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-dispatch-software",
+            "checked_at": "2026-12-31T06:25:16.434Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/",
+          "label": "Motive",
+          "availability": {
+            "url": "https://gomotive.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/",
+            "checked_at": "2026-12-31T06:25:16.526Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+          "label": "FMCSA ELD guidance",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "checked_at": "2026-12-31T06:25:16.601Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Motive can address tracking and logging separately where required.",
+      "evidence_links": [
+        {
+          "url": "https://www.trucklogics.com/tms-pricing",
+          "label": "TruckLogics pricing",
+          "availability": {
+            "url": "https://www.trucklogics.com/tms-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.trucklogics.com/tms-pricing",
+            "checked_at": "2026-12-31T06:25:16.499Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-software-pricing",
+          "label": "Truckbase pricing",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-software-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-software-pricing",
+            "checked_at": "2026-12-31T06:25:16.425Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+          "label": "Motive fleet tracking",
+          "availability": {
+            "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+            "checked_at": "2026-12-31T06:25:16.489Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/",
+          "label": "Truckbase",
+          "availability": {
+            "url": "https://www.truckbase.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/",
+            "checked_at": "2026-12-31T06:25:16.488Z"
+          }
+        },
+        {
+          "url": "https://www.truckbase.com/trucking-dispatch-software",
+          "label": "dispatch product information",
+          "availability": {
+            "url": "https://www.truckbase.com/trucking-dispatch-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.truckbase.com/trucking-dispatch-software",
+            "checked_at": "2026-12-31T06:25:16.434Z"
+          }
+        },
+        {
+          "url": "https://gomotive.com/",
+          "label": "Motive",
+          "availability": {
+            "url": "https://gomotive.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://gomotive.com/",
+            "checked_at": "2026-12-31T06:25:16.526Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+          "label": "FMCSA ELD guidance",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+            "checked_at": "2026-12-31T06:25:16.601Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.trucklogics.com/tms-pricing",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.trucklogics.com/tms-pricing",
+      "checked_at": "2026-12-31T06:25:16.499Z"
+    },
+    {
+      "url": "https://www.truckbase.com/trucking-software-pricing",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.truckbase.com/trucking-software-pricing",
+      "checked_at": "2026-12-31T06:25:16.425Z"
+    },
+    {
+      "url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://gomotive.com/products/features/gps-fleet-tracking/",
+      "checked_at": "2026-12-31T06:25:16.489Z"
+    },
+    {
+      "url": "https://www.truckbase.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.truckbase.com/",
+      "checked_at": "2026-12-31T06:25:16.488Z"
+    },
+    {
+      "url": "https://www.truckbase.com/trucking-dispatch-software",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.truckbase.com/trucking-dispatch-software",
+      "checked_at": "2026-12-31T06:25:16.434Z"
+    },
+    {
+      "url": "https://gomotive.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://gomotive.com/",
+      "checked_at": "2026-12-31T06:25:16.526Z"
+    },
+    {
+      "url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.fmcsa.dot.gov/hours-service/elds/eld-faq3-electronic-logging-devices-and-hours-service",
+      "checked_at": "2026-12-31T06:25:16.601Z"
+    }
+  ]
+}

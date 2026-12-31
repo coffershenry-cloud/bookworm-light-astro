@@ -1,0 +1,1752 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "How Much Does a $50,000 Business Line of Credit Actually Cost? (Real APR Math)",
+    "slug": "50000-business-line-of-credit-cost",
+    "source_file": "src/content/posts/50000-business-line-of-credit-cost.md"
+  },
+  "generated_at": "2026-12-31T06:24:12.309Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 34,
+    "claims_with_source_links": 34,
+    "claims_needing_sources": 0,
+    "source_links_tested": 4,
+    "accessible_source_links": 4,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "A $50,000 business line of credit does not necessarily cost interest on $50,000.",
+      "evidence_links": [
+        {
+          "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+          "label": "Bluevine's current pricing guidance",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "checked_at": "2026-12-31T06:24:12.309Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/line-of-credit",
+          "label": "Bluevine Credit",
+          "availability": {
+            "url": "https://www.bluevine.com/line-of-credit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+            "checked_at": "2026-12-31T06:24:12.071Z"
+          }
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+          "label": "Regulation Z business-purpose exemption",
+          "availability": {
+            "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+            "checked_at": "2026-12-31T06:24:11.798Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:24:11.826Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The approved limit is the maximum borrowing capacity, and many lines charge borrowing costs only on funds drawn.",
+      "evidence_links": [
+        {
+          "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+          "label": "Bluevine's current pricing guidance",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "checked_at": "2026-12-31T06:24:12.309Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/line-of-credit",
+          "label": "Bluevine Credit",
+          "availability": {
+            "url": "https://www.bluevine.com/line-of-credit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+            "checked_at": "2026-12-31T06:24:12.071Z"
+          }
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+          "label": "Regulation Z business-purpose exemption",
+          "availability": {
+            "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+            "checked_at": "2026-12-31T06:24:11.798Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:24:11.826Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The lender may also assess periodic fees, draw fees, origination costs or expenses that differ from normal interest.",
+      "evidence_links": [
+        {
+          "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+          "label": "Bluevine's current pricing guidance",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "checked_at": "2026-12-31T06:24:12.309Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/line-of-credit",
+          "label": "Bluevine Credit",
+          "availability": {
+            "url": "https://www.bluevine.com/line-of-credit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+            "checked_at": "2026-12-31T06:24:12.071Z"
+          }
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+          "label": "Regulation Z business-purpose exemption",
+          "availability": {
+            "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+            "checked_at": "2026-12-31T06:24:11.798Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:24:11.826Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Start with your borrowing pattern Imagine a distributor needs $15,000 for stock, expects payment from customers in 90 days and retains the remainder of a $50,000 line for emergencies.",
+      "evidence_links": [
+        {
+          "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+          "label": "Bluevine's current pricing guidance",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "checked_at": "2026-12-31T06:24:12.309Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/line-of-credit",
+          "label": "Bluevine Credit",
+          "availability": {
+            "url": "https://www.bluevine.com/line-of-credit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+            "checked_at": "2026-12-31T06:24:12.071Z"
+          }
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+          "label": "Regulation Z business-purpose exemption",
+          "availability": {
+            "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+            "checked_at": "2026-12-31T06:24:11.798Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:24:11.826Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For a simple interest example at an assumed 18% annual rate, using a 365-day year and a constant $15,000 outstanding balance, the cost is approximately $15,000 × 0.18 × 90 ÷ 365 = $665.75.",
+      "evidence_links": [
+        {
+          "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+          "label": "Bluevine's current pricing guidance",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "checked_at": "2026-12-31T06:24:12.309Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/line-of-credit",
+          "label": "Bluevine Credit",
+          "availability": {
+            "url": "https://www.bluevine.com/line-of-credit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+            "checked_at": "2026-12-31T06:24:12.071Z"
+          }
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+          "label": "Regulation Z business-purpose exemption",
+          "availability": {
+            "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+            "checked_at": "2026-12-31T06:24:11.798Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:24:11.826Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If instead it drew the full $50,000 for the same period at the assumed rate, interest would be approximately $2,219.18.",
+      "evidence_links": [
+        {
+          "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+          "label": "Bluevine's current pricing guidance",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "checked_at": "2026-12-31T06:24:12.309Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/line-of-credit",
+          "label": "Bluevine Credit",
+          "availability": {
+            "url": "https://www.bluevine.com/line-of-credit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+            "checked_at": "2026-12-31T06:24:12.071Z"
+          }
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+          "label": "Regulation Z business-purpose exemption",
+          "availability": {
+            "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+            "checked_at": "2026-12-31T06:24:11.798Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:24:11.826Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "This illustrates why the line limit alone is insufficient for a cost estimate.",
+      "evidence_links": [
+        {
+          "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+          "label": "Bluevine's current pricing guidance",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "checked_at": "2026-12-31T06:24:12.309Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/line-of-credit",
+          "label": "Bluevine Credit",
+          "availability": {
+            "url": "https://www.bluevine.com/line-of-credit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+            "checked_at": "2026-12-31T06:24:12.071Z"
+          }
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+          "label": "Regulation Z business-purpose exemption",
+          "availability": {
+            "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+            "checked_at": "2026-12-31T06:24:11.798Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:24:11.826Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Draw at illustrative 18% simple annual rate Days outstanding Estimated interest $15,000 30 $221.92 $15,000 90 $665.75 $50,000 30 $739.73 $50,000 90 $2,219.18 All examples assume a constant balance and no additional fees or compounding; your actual lender may use a different convention.",
+      "evidence_links": [
+        {
+          "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+          "label": "Bluevine's current pricing guidance",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "checked_at": "2026-12-31T06:24:12.309Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/line-of-credit",
+          "label": "Bluevine Credit",
+          "availability": {
+            "url": "https://www.bluevine.com/line-of-credit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+            "checked_at": "2026-12-31T06:24:12.071Z"
+          }
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+          "label": "Regulation Z business-purpose exemption",
+          "availability": {
+            "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+            "checked_at": "2026-12-31T06:24:11.798Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:24:11.826Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Annualized cost versus flat fees Suppose a $50,000 draw is repaid over 12 equal monthly payments, using an illustrative 18% annual nominal interest rate or 1.5% monthly.",
+      "evidence_links": [
+        {
+          "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+          "label": "Bluevine's current pricing guidance",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "checked_at": "2026-12-31T06:24:12.309Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/line-of-credit",
+          "label": "Bluevine Credit",
+          "availability": {
+            "url": "https://www.bluevine.com/line-of-credit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+            "checked_at": "2026-12-31T06:24:12.071Z"
+          }
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+          "label": "Regulation Z business-purpose exemption",
+          "availability": {
+            "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+            "checked_at": "2026-12-31T06:24:11.798Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:24:11.826Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The ordinary amortizing-payment formula produces a monthly payment of about $4,584, or approximately $55,008 over the term.",
+      "evidence_links": [
+        {
+          "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+          "label": "Bluevine's current pricing guidance",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "checked_at": "2026-12-31T06:24:12.309Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/line-of-credit",
+          "label": "Bluevine Credit",
+          "availability": {
+            "url": "https://www.bluevine.com/line-of-credit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+            "checked_at": "2026-12-31T06:24:12.071Z"
+          }
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+          "label": "Regulation Z business-purpose exemption",
+          "availability": {
+            "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+            "checked_at": "2026-12-31T06:24:11.798Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:24:11.826Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If the lender also withholds a $500 origination fee at disbursement, the business actually receives $49,500 but still owes those same payments.",
+      "evidence_links": [
+        {
+          "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+          "label": "Bluevine's current pricing guidance",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "checked_at": "2026-12-31T06:24:12.309Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/line-of-credit",
+          "label": "Bluevine Credit",
+          "availability": {
+            "url": "https://www.bluevine.com/line-of-credit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+            "checked_at": "2026-12-31T06:24:12.071Z"
+          }
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+          "label": "Regulation Z business-purpose exemption",
+          "availability": {
+            "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+            "checked_at": "2026-12-31T06:24:11.798Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:24:11.826Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Solving for the monthly rate that equates the $49,500 net proceeds to the 12 scheduled payments and multiplying by 12 yields an annualized financing-cost estimate of around 19.94%.",
+      "evidence_links": [
+        {
+          "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+          "label": "Bluevine's current pricing guidance",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "checked_at": "2026-12-31T06:24:12.309Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/line-of-credit",
+          "label": "Bluevine Credit",
+          "availability": {
+            "url": "https://www.bluevine.com/line-of-credit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+            "checked_at": "2026-12-31T06:24:12.071Z"
+          }
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+          "label": "Regulation Z business-purpose exemption",
+          "availability": {
+            "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+            "checked_at": "2026-12-31T06:24:11.798Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:24:11.826Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Understand the charges that affect standby credit Ask whether the lender imposes a one-time draw charge, annual maintenance fee, unused credit fee, expedited funding fee or early repayment expense.",
+      "evidence_links": [
+        {
+          "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+          "label": "Bluevine's current pricing guidance",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "checked_at": "2026-12-31T06:24:12.309Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/line-of-credit",
+          "label": "Bluevine Credit",
+          "availability": {
+            "url": "https://www.bluevine.com/line-of-credit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+            "checked_at": "2026-12-31T06:24:12.071Z"
+          }
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+          "label": "Regulation Z business-purpose exemption",
+          "availability": {
+            "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+            "checked_at": "2026-12-31T06:24:11.798Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:24:11.826Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Some lenders disclose fee-free account maintenance and price each draw individually.",
+      "evidence_links": [
+        {
+          "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+          "label": "Bluevine's current pricing guidance",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "checked_at": "2026-12-31T06:24:12.309Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/line-of-credit",
+          "label": "Bluevine Credit",
+          "availability": {
+            "url": "https://www.bluevine.com/line-of-credit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+            "checked_at": "2026-12-31T06:24:12.071Z"
+          }
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+          "label": "Regulation Z business-purpose exemption",
+          "availability": {
+            "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+            "checked_at": "2026-12-31T06:24:11.798Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:24:11.826Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For example, Bluevine's current pricing guidance describes no setup, recurring subscription or unused funds fees and notes an early-repayment exception for a fixed-fee 12-week product.",
+      "evidence_links": [
+        {
+          "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+          "label": "Bluevine's current pricing guidance",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "checked_at": "2026-12-31T06:24:12.309Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/line-of-credit",
+          "label": "Bluevine Credit",
+          "availability": {
+            "url": "https://www.bluevine.com/line-of-credit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+            "checked_at": "2026-12-31T06:24:12.071Z"
+          }
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+          "label": "Regulation Z business-purpose exemption",
+          "availability": {
+            "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+            "checked_at": "2026-12-31T06:24:11.798Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:24:11.826Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "That does not establish an approved interest rate for every customer.",
+      "evidence_links": [
+        {
+          "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+          "label": "Bluevine's current pricing guidance",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "checked_at": "2026-12-31T06:24:12.309Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/line-of-credit",
+          "label": "Bluevine Credit",
+          "availability": {
+            "url": "https://www.bluevine.com/line-of-credit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+            "checked_at": "2026-12-31T06:24:12.071Z"
+          }
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+          "label": "Regulation Z business-purpose exemption",
+          "availability": {
+            "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+            "checked_at": "2026-12-31T06:24:11.798Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:24:11.826Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Source · Bluevine Credit Compare a traditional interest-bearing draw with a fixed-fee draw by recording the same net funds, total repayment, payment frequency and anticipated payoff date.",
+      "evidence_links": [
+        {
+          "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+          "label": "Bluevine's current pricing guidance",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "checked_at": "2026-12-31T06:24:12.309Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/line-of-credit",
+          "label": "Bluevine Credit",
+          "availability": {
+            "url": "https://www.bluevine.com/line-of-credit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+            "checked_at": "2026-12-31T06:24:12.071Z"
+          }
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+          "label": "Regulation Z business-purpose exemption",
+          "availability": {
+            "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+            "checked_at": "2026-12-31T06:24:11.798Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:24:11.826Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A fee-based lender could charge a lower dollar amount while collecting the balance very rapidly; its annualized cost may then be higher.",
+      "evidence_links": [
+        {
+          "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+          "label": "Bluevine's current pricing guidance",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "checked_at": "2026-12-31T06:24:12.309Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/line-of-credit",
+          "label": "Bluevine Credit",
+          "availability": {
+            "url": "https://www.bluevine.com/line-of-credit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+            "checked_at": "2026-12-31T06:24:12.071Z"
+          }
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+          "label": "Regulation Z business-purpose exemption",
+          "availability": {
+            "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+            "checked_at": "2026-12-31T06:24:11.798Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:24:11.826Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Use a declining balance rather than treating every draw as constant The $15,000 constant-balance example above assumes that none of the money is repaid before the end of the 90-day period.",
+      "evidence_links": [
+        {
+          "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+          "label": "Bluevine's current pricing guidance",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "checked_at": "2026-12-31T06:24:12.309Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/line-of-credit",
+          "label": "Bluevine Credit",
+          "availability": {
+            "url": "https://www.bluevine.com/line-of-credit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+            "checked_at": "2026-12-31T06:24:12.071Z"
+          }
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+          "label": "Regulation Z business-purpose exemption",
+          "availability": {
+            "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+            "checked_at": "2026-12-31T06:24:11.798Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:24:11.826Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Suppose instead a business draws $15,000 at an illustrative 18% simple annual rate and pays back $5,000 of principal after 30 days and a further $5,000 after another 30 days.",
+      "evidence_links": [
+        {
+          "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+          "label": "Bluevine's current pricing guidance",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "checked_at": "2026-12-31T06:24:12.309Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/line-of-credit",
+          "label": "Bluevine Credit",
+          "availability": {
+            "url": "https://www.bluevine.com/line-of-credit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+            "checked_at": "2026-12-31T06:24:12.071Z"
+          }
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+          "label": "Regulation Z business-purpose exemption",
+          "availability": {
+            "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+            "checked_at": "2026-12-31T06:24:11.798Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:24:11.826Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Assuming interest accrues daily, the three 30-day interest amounts are approximately $221.92 on $15,000, $147.95 on $10,000 and $73.97 on $5,000.",
+      "evidence_links": [
+        {
+          "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+          "label": "Bluevine's current pricing guidance",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "checked_at": "2026-12-31T06:24:12.309Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/line-of-credit",
+          "label": "Bluevine Credit",
+          "availability": {
+            "url": "https://www.bluevine.com/line-of-credit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+            "checked_at": "2026-12-31T06:24:12.071Z"
+          }
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+          "label": "Regulation Z business-purpose exemption",
+          "availability": {
+            "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+            "checked_at": "2026-12-31T06:24:11.798Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:24:11.826Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Total modeled interest becomes about $443.84, compared with $665.75 if the full draw remained outstanding for the 90 days.",
+      "evidence_links": [
+        {
+          "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+          "label": "Bluevine's current pricing guidance",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "checked_at": "2026-12-31T06:24:12.309Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/line-of-credit",
+          "label": "Bluevine Credit",
+          "availability": {
+            "url": "https://www.bluevine.com/line-of-credit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+            "checked_at": "2026-12-31T06:24:12.071Z"
+          }
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+          "label": "Regulation Z business-purpose exemption",
+          "availability": {
+            "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+            "checked_at": "2026-12-31T06:24:11.798Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:24:11.826Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If a fixed-fee arrangement charges the full fee regardless of when you repay, the same early payments might not reduce the total cost.",
+      "evidence_links": [
+        {
+          "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+          "label": "Bluevine's current pricing guidance",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "checked_at": "2026-12-31T06:24:12.309Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/line-of-credit",
+          "label": "Bluevine Credit",
+          "availability": {
+            "url": "https://www.bluevine.com/line-of-credit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+            "checked_at": "2026-12-31T06:24:12.071Z"
+          }
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+          "label": "Regulation Z business-purpose exemption",
+          "availability": {
+            "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+            "checked_at": "2026-12-31T06:24:11.798Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:24:11.826Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare a variable-rate line and all-in fee arrangements On a conventional variable-rate credit facility, the stated rate may be a benchmark plus a contractual margin.",
+      "evidence_links": [
+        {
+          "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+          "label": "Bluevine's current pricing guidance",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "checked_at": "2026-12-31T06:24:12.309Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/line-of-credit",
+          "label": "Bluevine Credit",
+          "availability": {
+            "url": "https://www.bluevine.com/line-of-credit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+            "checked_at": "2026-12-31T06:24:12.071Z"
+          }
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+          "label": "Regulation Z business-purpose exemption",
+          "availability": {
+            "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+            "checked_at": "2026-12-31T06:24:11.798Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:24:11.826Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If a hypothetical rate rises from 12% to 15% while a $50,000 draw is outstanding for 30 days, constant-balance simple interest changes from about $493.15 to $616.44, or an additional $123.29 that month.",
+      "evidence_links": [
+        {
+          "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+          "label": "Bluevine's current pricing guidance",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "checked_at": "2026-12-31T06:24:12.309Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/line-of-credit",
+          "label": "Bluevine Credit",
+          "availability": {
+            "url": "https://www.bluevine.com/line-of-credit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+            "checked_at": "2026-12-31T06:24:12.071Z"
+          }
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+          "label": "Regulation Z business-purpose exemption",
+          "availability": {
+            "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+            "checked_at": "2026-12-31T06:24:11.798Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:24:11.826Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "In contrast, an agreed fixed-rate or fixed-fee draw may have different protections and limitations.",
+      "evidence_links": [
+        {
+          "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+          "label": "Bluevine's current pricing guidance",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "checked_at": "2026-12-31T06:24:12.309Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/line-of-credit",
+          "label": "Bluevine Credit",
+          "availability": {
+            "url": "https://www.bluevine.com/line-of-credit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+            "checked_at": "2026-12-31T06:24:12.071Z"
+          }
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+          "label": "Regulation Z business-purpose exemption",
+          "availability": {
+            "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+            "checked_at": "2026-12-31T06:24:11.798Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:24:11.826Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Commercial credit is generally outside the ordinary consumer-credit disclosure requirements under the CFPB's Regulation Z business-purpose exemption ; certain state-specific requirements may also apply.",
+      "evidence_links": [
+        {
+          "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+          "label": "Bluevine's current pricing guidance",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "checked_at": "2026-12-31T06:24:12.309Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/line-of-credit",
+          "label": "Bluevine Credit",
+          "availability": {
+            "url": "https://www.bluevine.com/line-of-credit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+            "checked_at": "2026-12-31T06:24:12.071Z"
+          }
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+          "label": "Regulation Z business-purpose exemption",
+          "availability": {
+            "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+            "checked_at": "2026-12-31T06:24:11.798Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:24:11.826Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask for all required and available disclosures, but independently compare the total funds received, date and amounts of payments and other charges.",
+      "evidence_links": [
+        {
+          "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+          "label": "Bluevine's current pricing guidance",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "checked_at": "2026-12-31T06:24:12.309Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/line-of-credit",
+          "label": "Bluevine Credit",
+          "availability": {
+            "url": "https://www.bluevine.com/line-of-credit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+            "checked_at": "2026-12-31T06:24:12.071Z"
+          }
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+          "label": "Regulation Z business-purpose exemption",
+          "availability": {
+            "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+            "checked_at": "2026-12-31T06:24:11.798Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:24:11.826Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The SBA 7(a) program describes working-capital financing options for eligible businesses with different documentation and fee structures.",
+      "evidence_links": [
+        {
+          "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+          "label": "Bluevine's current pricing guidance",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "checked_at": "2026-12-31T06:24:12.309Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/line-of-credit",
+          "label": "Bluevine Credit",
+          "availability": {
+            "url": "https://www.bluevine.com/line-of-credit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+            "checked_at": "2026-12-31T06:24:12.071Z"
+          }
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+          "label": "Regulation Z business-purpose exemption",
+          "availability": {
+            "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+            "checked_at": "2026-12-31T06:24:11.798Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:24:11.826Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For budgeting, keep the loan limit, undrawn capacity, balance, fees and accrued interest separate.",
+      "evidence_links": [
+        {
+          "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+          "label": "Bluevine's current pricing guidance",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "checked_at": "2026-12-31T06:24:12.309Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/line-of-credit",
+          "label": "Bluevine Credit",
+          "availability": {
+            "url": "https://www.bluevine.com/line-of-credit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+            "checked_at": "2026-12-31T06:24:12.071Z"
+          }
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+          "label": "Regulation Z business-purpose exemption",
+          "availability": {
+            "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+            "checked_at": "2026-12-31T06:24:11.798Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:24:11.826Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Record the next required payment and stress-test the effect of a lower customer collection amount or higher borrowing rate.",
+      "evidence_links": [
+        {
+          "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+          "label": "Bluevine's current pricing guidance",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "checked_at": "2026-12-31T06:24:12.309Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/line-of-credit",
+          "label": "Bluevine Credit",
+          "availability": {
+            "url": "https://www.bluevine.com/line-of-credit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+            "checked_at": "2026-12-31T06:24:12.071Z"
+          }
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+          "label": "Regulation Z business-purpose exemption",
+          "availability": {
+            "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+            "checked_at": "2026-12-31T06:24:11.798Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:24:11.826Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Take a 12-week cash forecast and add the actual required loan payments on their due dates.",
+      "evidence_links": [
+        {
+          "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+          "label": "Bluevine's current pricing guidance",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "checked_at": "2026-12-31T06:24:12.309Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/line-of-credit",
+          "label": "Bluevine Credit",
+          "availability": {
+            "url": "https://www.bluevine.com/line-of-credit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+            "checked_at": "2026-12-31T06:24:12.071Z"
+          }
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+          "label": "Regulation Z business-purpose exemption",
+          "availability": {
+            "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+            "checked_at": "2026-12-31T06:24:11.798Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:24:11.826Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Use the line for a specific working-capital purpose, reserve funds for payments, and compare costs over the real planned draw period.",
+      "evidence_links": [
+        {
+          "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+          "label": "Bluevine's current pricing guidance",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "checked_at": "2026-12-31T06:24:12.309Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/line-of-credit",
+          "label": "Bluevine Credit",
+          "availability": {
+            "url": "https://www.bluevine.com/line-of-credit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+            "checked_at": "2026-12-31T06:24:12.071Z"
+          }
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+          "label": "Regulation Z business-purpose exemption",
+          "availability": {
+            "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+            "checked_at": "2026-12-31T06:24:11.798Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:24:11.826Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The lowest headline rate is not necessarily the lowest cost once fees and repayment timing enter the calculation.",
+      "evidence_links": [
+        {
+          "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+          "label": "Bluevine's current pricing guidance",
+          "availability": {
+            "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+            "checked_at": "2026-12-31T06:24:12.309Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/line-of-credit",
+          "label": "Bluevine Credit",
+          "availability": {
+            "url": "https://www.bluevine.com/line-of-credit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+            "checked_at": "2026-12-31T06:24:12.071Z"
+          }
+        },
+        {
+          "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+          "label": "Regulation Z business-purpose exemption",
+          "availability": {
+            "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+            "checked_at": "2026-12-31T06:24:11.798Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/loans/7a-loans/",
+          "label": "SBA 7(a) program",
+          "availability": {
+            "url": "https://www.sba.gov/loans/7a-loans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/loans/7a-loans/",
+            "checked_at": "2026-12-31T06:24:11.826Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://support.bluevine.com/s/article/What-are-some-of-the-pricing-and-terms-for-a-credit-line",
+      "checked_at": "2026-12-31T06:24:12.309Z"
+    },
+    {
+      "url": "https://www.bluevine.com/line-of-credit",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.bluevine.com/business-loans/line-of-credit",
+      "checked_at": "2026-12-31T06:24:12.071Z"
+    },
+    {
+      "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/3/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.consumerfinance.gov/rules-policy/final-rules/code-federal-regulations/",
+      "checked_at": "2026-12-31T06:24:11.798Z"
+    },
+    {
+      "url": "https://www.sba.gov/loans/7a-loans/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.sba.gov/loans/7a-loans/",
+      "checked_at": "2026-12-31T06:24:11.826Z"
+    }
+  ]
+}

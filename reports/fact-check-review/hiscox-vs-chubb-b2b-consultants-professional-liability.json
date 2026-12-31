@@ -1,0 +1,487 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Hiscox vs. Chubb: Best Professional Liability Coverage for B2B Consultants",
+    "slug": "hiscox-vs-chubb-b2b-consultants-professional-liability",
+    "source_file": "src/content/posts/hiscox-vs-chubb-b2b-consultants-professional-liability.md"
+  },
+  "generated_at": "2026-12-31T06:25:24.651Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 20,
+    "claims_with_source_links": 20,
+    "claims_needing_sources": 0,
+    "source_links_tested": 5,
+    "accessible_source_links": 2,
+    "inaccessible_source_links": 3
+  },
+  "candidates": [
+    {
+      "claim": "Hiscox offers insurance tailored to small business consultants, and Chubb publishes miscellaneous professional liability (MPL) coverage for service providers, including consultants.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/",
+          "label": "Hiscox",
+          "availability": {
+            "url": "https://www.hiscox.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/",
+            "checked_at": "2026-12-31T06:25:24.492Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A one-person advisory practice should obtain both suitable proposals if eligible, but the scope of the consulting engagement and the claim triggers are more important than the carrier's name.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/",
+          "label": "Hiscox",
+          "availability": {
+            "url": "https://www.hiscox.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/",
+            "checked_at": "2026-12-31T06:25:24.492Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Management consultants might prepare cost-cutting strategies, hiring recommendations and operational reports; marketing consultants might advise on campaigns, branding and growth.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/",
+          "label": "Hiscox",
+          "availability": {
+            "url": "https://www.hiscox.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/",
+            "checked_at": "2026-12-31T06:25:24.492Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The Hiscox business consultant insurance offering identifies professional liability alongside general liability and cyber coverage.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/business-consultant-insurance",
+          "label": "Hiscox business consultant insurance offering",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/business-consultant-insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/business-consultant-insurance",
+            "checked_at": "2026-12-31T06:25:24.497Z"
+          }
+        },
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/management-consultants-insurance",
+          "label": "management consultant insurance information",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/management-consultants-insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/management-consultants-insurance",
+            "checked_at": "2026-12-31T06:25:24.517Z"
+          }
+        },
+        {
+          "url": "https://www.chubb.com/us-en/",
+          "label": "Chubb",
+          "availability": {
+            "url": "https://www.chubb.com/us-en/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chubb.com/us-en/",
+            "checked_at": "2026-12-31T06:25:24.472Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its management consultant insurance information describes examples of negligence, defense costs and claims concerning past services.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/business-consultant-insurance",
+          "label": "Hiscox business consultant insurance offering",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/business-consultant-insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/business-consultant-insurance",
+            "checked_at": "2026-12-31T06:25:24.497Z"
+          }
+        },
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/management-consultants-insurance",
+          "label": "management consultant insurance information",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/management-consultants-insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/management-consultants-insurance",
+            "checked_at": "2026-12-31T06:25:24.517Z"
+          }
+        },
+        {
+          "url": "https://www.chubb.com/us-en/",
+          "label": "Chubb",
+          "availability": {
+            "url": "https://www.chubb.com/us-en/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chubb.com/us-en/",
+            "checked_at": "2026-12-31T06:25:24.472Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask specifically how the proposal treats work performed by associates, temporary staff or subcontractors, prior engagements, and claims arising outside the United States if you advise international clients.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/business-consultant-insurance",
+          "label": "Hiscox business consultant insurance offering",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/business-consultant-insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/business-consultant-insurance",
+            "checked_at": "2026-12-31T06:25:24.497Z"
+          }
+        },
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/management-consultants-insurance",
+          "label": "management consultant insurance information",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/management-consultants-insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/management-consultants-insurance",
+            "checked_at": "2026-12-31T06:25:24.517Z"
+          }
+        },
+        {
+          "url": "https://www.chubb.com/us-en/",
+          "label": "Chubb",
+          "availability": {
+            "url": "https://www.chubb.com/us-en/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chubb.com/us-en/",
+            "checked_at": "2026-12-31T06:25:24.472Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Do not interpret an insurer's broad marketing reference to worldwide coverage as a promise that litigation in any jurisdiction is covered.",
+      "evidence_links": [
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/business-consultant-insurance",
+          "label": "Hiscox business consultant insurance offering",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/business-consultant-insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/business-consultant-insurance",
+            "checked_at": "2026-12-31T06:25:24.497Z"
+          }
+        },
+        {
+          "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/management-consultants-insurance",
+          "label": "management consultant insurance information",
+          "availability": {
+            "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/management-consultants-insurance",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/management-consultants-insurance",
+            "checked_at": "2026-12-31T06:25:24.517Z"
+          }
+        },
+        {
+          "url": "https://www.chubb.com/us-en/",
+          "label": "Chubb",
+          "availability": {
+            "url": "https://www.chubb.com/us-en/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chubb.com/us-en/",
+            "checked_at": "2026-12-31T06:25:24.472Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its published maximum capacity is $20 million, not a limit automatically available to all buyers.",
+      "evidence_links": [
+        {
+          "url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+          "label": "Chubb's miscellaneous professional liability page",
+          "availability": {
+            "url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+            "checked_at": "2026-12-31T06:25:24.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare the policy's claim mechanics Term Why a consultant should examine it Retroactive date May determine whether a past project can generate a covered claim Claims-made/reporting window Timing of the claim and reporting can determine whether it qualifies Defense costs Could reduce the amount available for a settlement if included in limits Retention or deductible Amount the consulting firm bears for a covered claim Contractual liability Some enhanced obligations may fall outside coverage For example, a consultancy gives cost recommendations in June, changes insurers in September and receives a demand letter in December.",
+      "evidence_links": [
+        {
+          "url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+          "label": "Chubb's miscellaneous professional liability page",
+          "availability": {
+            "url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+            "checked_at": "2026-12-31T06:25:24.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Quote against the client's actual contract Gather the firm's exact service description, revenue by practice, project size, geography, client industries, subcontractor arrangements, past claims and existing coverage dates.",
+      "evidence_links": [
+        {
+          "url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+          "label": "Chubb's miscellaneous professional liability page",
+          "availability": {
+            "url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+            "checked_at": "2026-12-31T06:25:24.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask for the same per-claim and aggregate limits where applicable, and clarify whether defense costs reduce them.",
+      "evidence_links": [
+        {
+          "url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+          "label": "Chubb's miscellaneous professional liability page",
+          "availability": {
+            "url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+            "checked_at": "2026-12-31T06:25:24.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Also ask about separate cyber coverage if you store client data, or technology E&amp;O if you implement software.",
+      "evidence_links": [
+        {
+          "url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+          "label": "Chubb's miscellaneous professional liability page",
+          "availability": {
+            "url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+            "checked_at": "2026-12-31T06:25:24.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The distributor later alleges that the consultancy overlooked a critical integration requirement and incurred $250,000 in extra costs.",
+      "evidence_links": [
+        {
+          "url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+          "label": "Chubb's miscellaneous professional liability page",
+          "availability": {
+            "url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+            "checked_at": "2026-12-31T06:25:24.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "It also claims consequential losses and requests the return of a $40,000 consulting fee.",
+      "evidence_links": [
+        {
+          "url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+          "label": "Chubb's miscellaneous professional liability page",
+          "availability": {
+            "url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+            "checked_at": "2026-12-31T06:25:24.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask how the policy addresses alleged negligence in the declared professional services, whether defense costs erode the limit, how the retention operates and whether contractual assumptions of liability or claims for return of fees are excluded.",
+      "evidence_links": [
+        {
+          "url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+          "label": "Chubb's miscellaneous professional liability page",
+          "availability": {
+            "url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+            "checked_at": "2026-12-31T06:25:24.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "An insurer's general description of professional liability should not be read as promising that the full $290,000 or any subsequent consequential damage will be covered.",
+      "evidence_links": [
+        {
+          "url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+          "label": "Chubb's miscellaneous professional liability page",
+          "availability": {
+            "url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+            "checked_at": "2026-12-31T06:25:24.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For example, an entirely hypothetical policy with a $1 million limit and $250,000 of covered defense expense inside that limit would have only $750,000 remaining for covered damages, subject to its terms and any applicable retention.",
+      "evidence_links": [
+        {
+          "url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+          "label": "Chubb's miscellaneous professional liability page",
+          "availability": {
+            "url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+            "checked_at": "2026-12-31T06:25:24.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Finally, preserve the benefit of continuous claims-made coverage when reviewing proposals.",
+      "evidence_links": [
+        {
+          "url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+          "label": "Chubb's miscellaneous professional liability page",
+          "availability": {
+            "url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+            "checked_at": "2026-12-31T06:25:24.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Include a schedule of previous insurers and retroactive dates, disclose known disputes or circumstances as required, and ask the replacement insurer to identify any continuity change before the old contract expires.",
+      "evidence_links": [
+        {
+          "url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+          "label": "Chubb's miscellaneous professional liability page",
+          "availability": {
+            "url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+            "checked_at": "2026-12-31T06:25:24.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A policy that excludes the core service or fails to recognize an important prior project can leave the consultancy exposed exactly when coverage is most needed.",
+      "evidence_links": [
+        {
+          "url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+          "label": "Chubb's miscellaneous professional liability page",
+          "availability": {
+            "url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+            "checked_at": "2026-12-31T06:25:24.651Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.hiscox.com/",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://www.hiscox.com/",
+      "checked_at": "2026-12-31T06:25:24.492Z"
+    },
+    {
+      "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/business-consultant-insurance",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/business-consultant-insurance",
+      "checked_at": "2026-12-31T06:25:24.497Z"
+    },
+    {
+      "url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/management-consultants-insurance",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://www.hiscox.com/small-business-insurance/professional-business-insurance/management-consultants-insurance",
+      "checked_at": "2026-12-31T06:25:24.517Z"
+    },
+    {
+      "url": "https://www.chubb.com/us-en/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.chubb.com/us-en/",
+      "checked_at": "2026-12-31T06:25:24.472Z"
+    },
+    {
+      "url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.chubb.com/us-en/business-insurance/miscellaneous-professional-liability.html",
+      "checked_at": "2026-12-31T06:25:24.651Z"
+    }
+  ]
+}

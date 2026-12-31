@@ -1,0 +1,1678 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best Construction Project Management Software for Custom Home Builders",
+    "slug": "construction-project-management-custom-home-builders",
+    "source_file": "src/content/posts/construction-project-management-custom-home-builders.md"
+  },
+  "generated_at": "2026-12-31T06:25:16.305Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 17,
+    "claims_with_source_links": 17,
+    "claims_needing_sources": 0,
+    "source_links_tested": 8,
+    "accessible_source_links": 8,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "JobTread is our first choice for a small builder wanting estimating and job costing with transparent internal-user pricing.",
+      "evidence_links": [
+        {
+          "url": "https://www.jobtread.com/pricing",
+          "label": "JobTread pricing",
+          "availability": {
+            "url": "https://www.jobtread.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/pricing",
+            "checked_at": "2026-12-31T06:25:16.005Z"
+          }
+        },
+        {
+          "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+          "label": "user pricing details",
+          "availability": {
+            "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+            "checked_at": "2026-12-31T06:25:16.000Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/pricing/",
+          "label": "Buildertrend custom pricing",
+          "availability": {
+            "url": "https://buildertrend.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/pricing/",
+            "checked_at": "2026-12-31T06:25:16.165Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact rates",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:16.305Z"
+          }
+        },
+        {
+          "url": "https://www.jobtread.com/",
+          "label": "JobTread",
+          "availability": {
+            "url": "https://www.jobtread.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/",
+            "checked_at": "2026-12-31T06:25:16.051Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/",
+          "label": "Buildertrend",
+          "availability": {
+            "url": "https://buildertrend.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/",
+            "checked_at": "2026-12-31T06:25:16.121Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+          "label": "selection workflow documentation",
+          "availability": {
+            "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+            "checked_at": "2026-12-31T06:25:16.203Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:16.295Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Pricing and the business comparison Software Pricing approach Main reason to consider it JobTread $199/month including first internal user; $20/month per additional internal user for users 2–10 Integrated financial and construction workflows Buildertrend Custom quote based on business needs Broad coordination, client experience and selections Buildxact Pro $399 monthly; $4,070 for annual billing Unlimited-user estimating and scheduling workflow Check JobTread pricing with its user pricing details , Buildertrend custom pricing and Buildxact rates .",
+      "evidence_links": [
+        {
+          "url": "https://www.jobtread.com/pricing",
+          "label": "JobTread pricing",
+          "availability": {
+            "url": "https://www.jobtread.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/pricing",
+            "checked_at": "2026-12-31T06:25:16.005Z"
+          }
+        },
+        {
+          "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+          "label": "user pricing details",
+          "availability": {
+            "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+            "checked_at": "2026-12-31T06:25:16.000Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/pricing/",
+          "label": "Buildertrend custom pricing",
+          "availability": {
+            "url": "https://buildertrend.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/pricing/",
+            "checked_at": "2026-12-31T06:25:16.165Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact rates",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:16.305Z"
+          }
+        },
+        {
+          "url": "https://www.jobtread.com/",
+          "label": "JobTread",
+          "availability": {
+            "url": "https://www.jobtread.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/",
+            "checked_at": "2026-12-31T06:25:16.051Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/",
+          "label": "Buildertrend",
+          "availability": {
+            "url": "https://buildertrend.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/",
+            "checked_at": "2026-12-31T06:25:16.121Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+          "label": "selection workflow documentation",
+          "availability": {
+            "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+            "checked_at": "2026-12-31T06:25:16.203Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:16.295Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "JobTread: transparent pricing and job financial control Source · JobTread JobTread publishes a base price and per-user increments.",
+      "evidence_links": [
+        {
+          "url": "https://www.jobtread.com/pricing",
+          "label": "JobTread pricing",
+          "availability": {
+            "url": "https://www.jobtread.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/pricing",
+            "checked_at": "2026-12-31T06:25:16.005Z"
+          }
+        },
+        {
+          "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+          "label": "user pricing details",
+          "availability": {
+            "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+            "checked_at": "2026-12-31T06:25:16.000Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/pricing/",
+          "label": "Buildertrend custom pricing",
+          "availability": {
+            "url": "https://buildertrend.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/pricing/",
+            "checked_at": "2026-12-31T06:25:16.165Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact rates",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:16.305Z"
+          }
+        },
+        {
+          "url": "https://www.jobtread.com/",
+          "label": "JobTread",
+          "availability": {
+            "url": "https://www.jobtread.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/",
+            "checked_at": "2026-12-31T06:25:16.051Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/",
+          "label": "Buildertrend",
+          "availability": {
+            "url": "https://buildertrend.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/",
+            "checked_at": "2026-12-31T06:25:16.121Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+          "label": "selection workflow documentation",
+          "availability": {
+            "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+            "checked_at": "2026-12-31T06:25:16.203Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:16.295Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "It says vendors, subcontractors and customers who qualify as external users are not charged as paid internal users.",
+      "evidence_links": [
+        {
+          "url": "https://www.jobtread.com/pricing",
+          "label": "JobTread pricing",
+          "availability": {
+            "url": "https://www.jobtread.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/pricing",
+            "checked_at": "2026-12-31T06:25:16.005Z"
+          }
+        },
+        {
+          "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+          "label": "user pricing details",
+          "availability": {
+            "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+            "checked_at": "2026-12-31T06:25:16.000Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/pricing/",
+          "label": "Buildertrend custom pricing",
+          "availability": {
+            "url": "https://buildertrend.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/pricing/",
+            "checked_at": "2026-12-31T06:25:16.165Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact rates",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:16.305Z"
+          }
+        },
+        {
+          "url": "https://www.jobtread.com/",
+          "label": "JobTread",
+          "availability": {
+            "url": "https://www.jobtread.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/",
+            "checked_at": "2026-12-31T06:25:16.051Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/",
+          "label": "Buildertrend",
+          "availability": {
+            "url": "https://buildertrend.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/",
+            "checked_at": "2026-12-31T06:25:16.121Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+          "label": "selection workflow documentation",
+          "availability": {
+            "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+            "checked_at": "2026-12-31T06:25:16.203Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:16.295Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The published monthly rate would be $199 plus four times $20, totaling $279.",
+      "evidence_links": [
+        {
+          "url": "https://www.jobtread.com/pricing",
+          "label": "JobTread pricing",
+          "availability": {
+            "url": "https://www.jobtread.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/pricing",
+            "checked_at": "2026-12-31T06:25:16.005Z"
+          }
+        },
+        {
+          "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+          "label": "user pricing details",
+          "availability": {
+            "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+            "checked_at": "2026-12-31T06:25:16.000Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/pricing/",
+          "label": "Buildertrend custom pricing",
+          "availability": {
+            "url": "https://buildertrend.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/pricing/",
+            "checked_at": "2026-12-31T06:25:16.165Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact rates",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:16.305Z"
+          }
+        },
+        {
+          "url": "https://www.jobtread.com/",
+          "label": "JobTread",
+          "availability": {
+            "url": "https://www.jobtread.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/",
+            "checked_at": "2026-12-31T06:25:16.051Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/",
+          "label": "Buildertrend",
+          "availability": {
+            "url": "https://buildertrend.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/",
+            "checked_at": "2026-12-31T06:25:16.121Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+          "label": "selection workflow documentation",
+          "availability": {
+            "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+            "checked_at": "2026-12-31T06:25:16.203Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:16.295Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Further volume discounts generally begin above ten users.",
+      "evidence_links": [
+        {
+          "url": "https://www.jobtread.com/pricing",
+          "label": "JobTread pricing",
+          "availability": {
+            "url": "https://www.jobtread.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/pricing",
+            "checked_at": "2026-12-31T06:25:16.005Z"
+          }
+        },
+        {
+          "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+          "label": "user pricing details",
+          "availability": {
+            "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+            "checked_at": "2026-12-31T06:25:16.000Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/pricing/",
+          "label": "Buildertrend custom pricing",
+          "availability": {
+            "url": "https://buildertrend.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/pricing/",
+            "checked_at": "2026-12-31T06:25:16.165Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact rates",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:16.305Z"
+          }
+        },
+        {
+          "url": "https://www.jobtread.com/",
+          "label": "JobTread",
+          "availability": {
+            "url": "https://www.jobtread.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/",
+            "checked_at": "2026-12-31T06:25:16.051Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/",
+          "label": "Buildertrend",
+          "availability": {
+            "url": "https://buildertrend.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/",
+            "checked_at": "2026-12-31T06:25:16.121Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+          "label": "selection workflow documentation",
+          "availability": {
+            "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+            "checked_at": "2026-12-31T06:25:16.203Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:16.295Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "During the demo, convert an approved estimate into a live budget; issue a purchase order; enter a supplier invoice and compare committed costs, actual costs and forecast completion cost.",
+      "evidence_links": [
+        {
+          "url": "https://www.jobtread.com/pricing",
+          "label": "JobTread pricing",
+          "availability": {
+            "url": "https://www.jobtread.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/pricing",
+            "checked_at": "2026-12-31T06:25:16.005Z"
+          }
+        },
+        {
+          "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+          "label": "user pricing details",
+          "availability": {
+            "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+            "checked_at": "2026-12-31T06:25:16.000Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/pricing/",
+          "label": "Buildertrend custom pricing",
+          "availability": {
+            "url": "https://buildertrend.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/pricing/",
+            "checked_at": "2026-12-31T06:25:16.165Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact rates",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:16.305Z"
+          }
+        },
+        {
+          "url": "https://www.jobtread.com/",
+          "label": "JobTread",
+          "availability": {
+            "url": "https://www.jobtread.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/",
+            "checked_at": "2026-12-31T06:25:16.051Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/",
+          "label": "Buildertrend",
+          "availability": {
+            "url": "https://buildertrend.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/",
+            "checked_at": "2026-12-31T06:25:16.121Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+          "label": "selection workflow documentation",
+          "availability": {
+            "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+            "checked_at": "2026-12-31T06:25:16.203Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:16.295Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Obtain a quote with your active project count, required features, implementation needs and contract terms.",
+      "evidence_links": [
+        {
+          "url": "https://www.jobtread.com/pricing",
+          "label": "JobTread pricing",
+          "availability": {
+            "url": "https://www.jobtread.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/pricing",
+            "checked_at": "2026-12-31T06:25:16.005Z"
+          }
+        },
+        {
+          "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+          "label": "user pricing details",
+          "availability": {
+            "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+            "checked_at": "2026-12-31T06:25:16.000Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/pricing/",
+          "label": "Buildertrend custom pricing",
+          "availability": {
+            "url": "https://buildertrend.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/pricing/",
+            "checked_at": "2026-12-31T06:25:16.165Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact rates",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:16.305Z"
+          }
+        },
+        {
+          "url": "https://www.jobtread.com/",
+          "label": "JobTread",
+          "availability": {
+            "url": "https://www.jobtread.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/",
+            "checked_at": "2026-12-31T06:25:16.051Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/",
+          "label": "Buildertrend",
+          "availability": {
+            "url": "https://buildertrend.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/",
+            "checked_at": "2026-12-31T06:25:16.121Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+          "label": "selection workflow documentation",
+          "availability": {
+            "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+            "checked_at": "2026-12-31T06:25:16.203Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:16.295Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Because the public price page describes unlimited users for its base platform plans, it may be a useful alternative for businesses with several field employees.",
+      "evidence_links": [
+        {
+          "url": "https://www.jobtread.com/pricing",
+          "label": "JobTread pricing",
+          "availability": {
+            "url": "https://www.jobtread.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/pricing",
+            "checked_at": "2026-12-31T06:25:16.005Z"
+          }
+        },
+        {
+          "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+          "label": "user pricing details",
+          "availability": {
+            "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+            "checked_at": "2026-12-31T06:25:16.000Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/pricing/",
+          "label": "Buildertrend custom pricing",
+          "availability": {
+            "url": "https://buildertrend.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/pricing/",
+            "checked_at": "2026-12-31T06:25:16.165Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact rates",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:16.305Z"
+          }
+        },
+        {
+          "url": "https://www.jobtread.com/",
+          "label": "JobTread",
+          "availability": {
+            "url": "https://www.jobtread.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/",
+            "checked_at": "2026-12-31T06:25:16.051Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/",
+          "label": "Buildertrend",
+          "availability": {
+            "url": "https://buildertrend.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/",
+            "checked_at": "2026-12-31T06:25:16.121Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+          "label": "selection workflow documentation",
+          "availability": {
+            "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+            "checked_at": "2026-12-31T06:25:16.203Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:16.295Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Use a real change order as the purchase test Suppose the approved allowance for bathroom fixtures is $4,000 and the clients select a $5,600 alternative.",
+      "evidence_links": [
+        {
+          "url": "https://www.jobtread.com/pricing",
+          "label": "JobTread pricing",
+          "availability": {
+            "url": "https://www.jobtread.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/pricing",
+            "checked_at": "2026-12-31T06:25:16.005Z"
+          }
+        },
+        {
+          "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+          "label": "user pricing details",
+          "availability": {
+            "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+            "checked_at": "2026-12-31T06:25:16.000Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/pricing/",
+          "label": "Buildertrend custom pricing",
+          "availability": {
+            "url": "https://buildertrend.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/pricing/",
+            "checked_at": "2026-12-31T06:25:16.165Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact rates",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:16.305Z"
+          }
+        },
+        {
+          "url": "https://www.jobtread.com/",
+          "label": "JobTread",
+          "availability": {
+            "url": "https://www.jobtread.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/",
+            "checked_at": "2026-12-31T06:25:16.051Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/",
+          "label": "Buildertrend",
+          "availability": {
+            "url": "https://buildertrend.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/",
+            "checked_at": "2026-12-31T06:25:16.121Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+          "label": "selection workflow documentation",
+          "availability": {
+            "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+            "checked_at": "2026-12-31T06:25:16.203Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:16.295Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Your direct cost difference is $1,600 before any additional installation or schedule impact.",
+      "evidence_links": [
+        {
+          "url": "https://www.jobtread.com/pricing",
+          "label": "JobTread pricing",
+          "availability": {
+            "url": "https://www.jobtread.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/pricing",
+            "checked_at": "2026-12-31T06:25:16.005Z"
+          }
+        },
+        {
+          "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+          "label": "user pricing details",
+          "availability": {
+            "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+            "checked_at": "2026-12-31T06:25:16.000Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/pricing/",
+          "label": "Buildertrend custom pricing",
+          "availability": {
+            "url": "https://buildertrend.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/pricing/",
+            "checked_at": "2026-12-31T06:25:16.165Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact rates",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:16.305Z"
+          }
+        },
+        {
+          "url": "https://www.jobtread.com/",
+          "label": "JobTread",
+          "availability": {
+            "url": "https://www.jobtread.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/",
+            "checked_at": "2026-12-31T06:25:16.051Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/",
+          "label": "Buildertrend",
+          "availability": {
+            "url": "https://buildertrend.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/",
+            "checked_at": "2026-12-31T06:25:16.121Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+          "label": "selection workflow documentation",
+          "availability": {
+            "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+            "checked_at": "2026-12-31T06:25:16.203Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:16.295Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If the contract permits a 15% markup on this extra cost, the illustrative proposed change becomes $1,840 before applicable taxes or other adjustments.",
+      "evidence_links": [
+        {
+          "url": "https://www.jobtread.com/pricing",
+          "label": "JobTread pricing",
+          "availability": {
+            "url": "https://www.jobtread.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/pricing",
+            "checked_at": "2026-12-31T06:25:16.005Z"
+          }
+        },
+        {
+          "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+          "label": "user pricing details",
+          "availability": {
+            "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+            "checked_at": "2026-12-31T06:25:16.000Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/pricing/",
+          "label": "Buildertrend custom pricing",
+          "availability": {
+            "url": "https://buildertrend.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/pricing/",
+            "checked_at": "2026-12-31T06:25:16.165Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact rates",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:16.305Z"
+          }
+        },
+        {
+          "url": "https://www.jobtread.com/",
+          "label": "JobTread",
+          "availability": {
+            "url": "https://www.jobtread.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/",
+            "checked_at": "2026-12-31T06:25:16.051Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/",
+          "label": "Buildertrend",
+          "availability": {
+            "url": "https://buildertrend.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/",
+            "checked_at": "2026-12-31T06:25:16.121Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+          "label": "selection workflow documentation",
+          "availability": {
+            "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+            "checked_at": "2026-12-31T06:25:16.203Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:16.295Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For example, suppose a homeowner must choose a countertop by May 1, the supplier quotes a three-week lead time after measurement and approval, and installation is required before a plumbing fixture can be completed.",
+      "evidence_links": [
+        {
+          "url": "https://www.jobtread.com/pricing",
+          "label": "JobTread pricing",
+          "availability": {
+            "url": "https://www.jobtread.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/pricing",
+            "checked_at": "2026-12-31T06:25:16.005Z"
+          }
+        },
+        {
+          "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+          "label": "user pricing details",
+          "availability": {
+            "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+            "checked_at": "2026-12-31T06:25:16.000Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/pricing/",
+          "label": "Buildertrend custom pricing",
+          "availability": {
+            "url": "https://buildertrend.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/pricing/",
+            "checked_at": "2026-12-31T06:25:16.165Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact rates",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:16.305Z"
+          }
+        },
+        {
+          "url": "https://www.jobtread.com/",
+          "label": "JobTread",
+          "availability": {
+            "url": "https://www.jobtread.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/",
+            "checked_at": "2026-12-31T06:25:16.051Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/",
+          "label": "Buildertrend",
+          "availability": {
+            "url": "https://buildertrend.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/",
+            "checked_at": "2026-12-31T06:25:16.121Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+          "label": "selection workflow documentation",
+          "availability": {
+            "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+            "checked_at": "2026-12-31T06:25:16.203Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:16.295Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A $5,000 plumbing allowance in the customer budget is not identical to a $5,000 purchase commitment.",
+      "evidence_links": [
+        {
+          "url": "https://www.jobtread.com/pricing",
+          "label": "JobTread pricing",
+          "availability": {
+            "url": "https://www.jobtread.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/pricing",
+            "checked_at": "2026-12-31T06:25:16.005Z"
+          }
+        },
+        {
+          "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+          "label": "user pricing details",
+          "availability": {
+            "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+            "checked_at": "2026-12-31T06:25:16.000Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/pricing/",
+          "label": "Buildertrend custom pricing",
+          "availability": {
+            "url": "https://buildertrend.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/pricing/",
+            "checked_at": "2026-12-31T06:25:16.165Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact rates",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:16.305Z"
+          }
+        },
+        {
+          "url": "https://www.jobtread.com/",
+          "label": "JobTread",
+          "availability": {
+            "url": "https://www.jobtread.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/",
+            "checked_at": "2026-12-31T06:25:16.051Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/",
+          "label": "Buildertrend",
+          "availability": {
+            "url": "https://buildertrend.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/",
+            "checked_at": "2026-12-31T06:25:16.121Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+          "label": "selection workflow documentation",
+          "availability": {
+            "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+            "checked_at": "2026-12-31T06:25:16.203Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:16.295Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If quotes total $5,700, the contractor should examine the accepted scope, documents and change-order terms before treating the $700 difference as approved additional revenue.",
+      "evidence_links": [
+        {
+          "url": "https://www.jobtread.com/pricing",
+          "label": "JobTread pricing",
+          "availability": {
+            "url": "https://www.jobtread.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/pricing",
+            "checked_at": "2026-12-31T06:25:16.005Z"
+          }
+        },
+        {
+          "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+          "label": "user pricing details",
+          "availability": {
+            "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+            "checked_at": "2026-12-31T06:25:16.000Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/pricing/",
+          "label": "Buildertrend custom pricing",
+          "availability": {
+            "url": "https://buildertrend.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/pricing/",
+            "checked_at": "2026-12-31T06:25:16.165Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact rates",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:16.305Z"
+          }
+        },
+        {
+          "url": "https://www.jobtread.com/",
+          "label": "JobTread",
+          "availability": {
+            "url": "https://www.jobtread.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/",
+            "checked_at": "2026-12-31T06:25:16.051Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/",
+          "label": "Buildertrend",
+          "availability": {
+            "url": "https://buildertrend.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/",
+            "checked_at": "2026-12-31T06:25:16.121Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+          "label": "selection workflow documentation",
+          "availability": {
+            "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+            "checked_at": "2026-12-31T06:25:16.203Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:16.295Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Include staff training, historical data migration and the time needed to define consistent job cost codes.",
+      "evidence_links": [
+        {
+          "url": "https://www.jobtread.com/pricing",
+          "label": "JobTread pricing",
+          "availability": {
+            "url": "https://www.jobtread.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/pricing",
+            "checked_at": "2026-12-31T06:25:16.005Z"
+          }
+        },
+        {
+          "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+          "label": "user pricing details",
+          "availability": {
+            "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+            "checked_at": "2026-12-31T06:25:16.000Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/pricing/",
+          "label": "Buildertrend custom pricing",
+          "availability": {
+            "url": "https://buildertrend.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/pricing/",
+            "checked_at": "2026-12-31T06:25:16.165Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact rates",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:16.305Z"
+          }
+        },
+        {
+          "url": "https://www.jobtread.com/",
+          "label": "JobTread",
+          "availability": {
+            "url": "https://www.jobtread.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/",
+            "checked_at": "2026-12-31T06:25:16.051Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/",
+          "label": "Buildertrend",
+          "availability": {
+            "url": "https://buildertrend.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/",
+            "checked_at": "2026-12-31T06:25:16.121Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+          "label": "selection workflow documentation",
+          "availability": {
+            "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+            "checked_at": "2026-12-31T06:25:16.203Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:16.295Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Choose JobTread for cost visibility and small-team administration, Buildertrend when the richer homeowner workflow is worth its specific quote, or Buildxact if project execution should begin directly from your estimating process.",
+      "evidence_links": [
+        {
+          "url": "https://www.jobtread.com/pricing",
+          "label": "JobTread pricing",
+          "availability": {
+            "url": "https://www.jobtread.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/pricing",
+            "checked_at": "2026-12-31T06:25:16.005Z"
+          }
+        },
+        {
+          "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+          "label": "user pricing details",
+          "availability": {
+            "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+            "checked_at": "2026-12-31T06:25:16.000Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/pricing/",
+          "label": "Buildertrend custom pricing",
+          "availability": {
+            "url": "https://buildertrend.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/pricing/",
+            "checked_at": "2026-12-31T06:25:16.165Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact rates",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:16.305Z"
+          }
+        },
+        {
+          "url": "https://www.jobtread.com/",
+          "label": "JobTread",
+          "availability": {
+            "url": "https://www.jobtread.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jobtread.com/",
+            "checked_at": "2026-12-31T06:25:16.051Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/",
+          "label": "Buildertrend",
+          "availability": {
+            "url": "https://buildertrend.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/",
+            "checked_at": "2026-12-31T06:25:16.121Z"
+          }
+        },
+        {
+          "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+          "label": "selection workflow documentation",
+          "availability": {
+            "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+            "checked_at": "2026-12-31T06:25:16.203Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:16.295Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.jobtread.com/pricing",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.jobtread.com/pricing",
+      "checked_at": "2026-12-31T06:25:16.005Z"
+    },
+    {
+      "url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.jobtread.com/blog/jobtread-for-large-construction-companies",
+      "checked_at": "2026-12-31T06:25:16.000Z"
+    },
+    {
+      "url": "https://buildertrend.com/pricing/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://buildertrend.com/pricing/",
+      "checked_at": "2026-12-31T06:25:16.165Z"
+    },
+    {
+      "url": "https://www.buildxact.com/us/pricing-sales/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.buildxact.com/us/pricing-sales/",
+      "checked_at": "2026-12-31T06:25:16.305Z"
+    },
+    {
+      "url": "https://www.jobtread.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.jobtread.com/",
+      "checked_at": "2026-12-31T06:25:16.051Z"
+    },
+    {
+      "url": "https://buildertrend.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://buildertrend.com/",
+      "checked_at": "2026-12-31T06:25:16.121Z"
+    },
+    {
+      "url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://buildertrend.com/help-article/advanced-selections-overview/",
+      "checked_at": "2026-12-31T06:25:16.203Z"
+    },
+    {
+      "url": "https://www.buildxact.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.buildxact.com/us/",
+      "checked_at": "2026-12-31T06:25:16.295Z"
+    }
+  ]
+}

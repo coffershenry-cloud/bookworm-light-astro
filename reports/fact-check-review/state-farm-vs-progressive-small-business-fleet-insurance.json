@@ -1,0 +1,604 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "State Farm vs. Progressive for Small Business Commercial Vehicle Fleets",
+    "slug": "state-farm-vs-progressive-small-business-fleet-insurance",
+    "source_file": "src/content/posts/state-farm-vs-progressive-small-business-fleet-insurance.md"
+  },
+  "generated_at": "2026-12-31T06:25:41.925Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 23,
+    "claims_with_source_links": 23,
+    "claims_needing_sources": 0,
+    "source_links_tested": 5,
+    "accessible_source_links": 5,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "The insurance design should allow a business to keep working through a breakdown in its fleet, while satisfying state law, customer contracts and vehicle financing requirements.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/business-resources/fleet-insurance/",
+          "label": "small fleet insurance guide",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/business-resources/fleet-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/business-resources/fleet-insurance/",
+            "checked_at": "2026-12-31T06:25:41.551Z"
+          }
+        },
+        {
+          "url": "https://www.statefarm.com/insurance/small-business/commercial-auto",
+          "label": "commercial auto offering",
+          "availability": {
+            "url": "https://www.statefarm.com/insurance/small-business/commercial-auto",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.statefarm.com/insurance/small-business/commercial-auto",
+            "checked_at": "2026-12-31T06:25:41.925Z"
+          }
+        },
+        {
+          "url": "https://www.statefarm.com/",
+          "label": "State Farm",
+          "availability": {
+            "url": "https://www.statefarm.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.statefarm.com/",
+            "checked_at": "2026-12-31T06:25:41.444Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "State Farm and Progressive both offer commercial auto protection.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/business-resources/fleet-insurance/",
+          "label": "small fleet insurance guide",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/business-resources/fleet-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/business-resources/fleet-insurance/",
+            "checked_at": "2026-12-31T06:25:41.551Z"
+          }
+        },
+        {
+          "url": "https://www.statefarm.com/insurance/small-business/commercial-auto",
+          "label": "commercial auto offering",
+          "availability": {
+            "url": "https://www.statefarm.com/insurance/small-business/commercial-auto",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.statefarm.com/insurance/small-business/commercial-auto",
+            "checked_at": "2026-12-31T06:25:41.925Z"
+          }
+        },
+        {
+          "url": "https://www.statefarm.com/",
+          "label": "State Farm",
+          "availability": {
+            "url": "https://www.statefarm.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.statefarm.com/",
+            "checked_at": "2026-12-31T06:25:41.444Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "State Farm is worth speaking with for locally serviced business-owned vehicles and coordination with other small business lines.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/business-resources/fleet-insurance/",
+          "label": "small fleet insurance guide",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/business-resources/fleet-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/business-resources/fleet-insurance/",
+            "checked_at": "2026-12-31T06:25:41.551Z"
+          }
+        },
+        {
+          "url": "https://www.statefarm.com/insurance/small-business/commercial-auto",
+          "label": "commercial auto offering",
+          "availability": {
+            "url": "https://www.statefarm.com/insurance/small-business/commercial-auto",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.statefarm.com/insurance/small-business/commercial-auto",
+            "checked_at": "2026-12-31T06:25:41.925Z"
+          }
+        },
+        {
+          "url": "https://www.statefarm.com/",
+          "label": "State Farm",
+          "availability": {
+            "url": "https://www.statefarm.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.statefarm.com/",
+            "checked_at": "2026-12-31T06:25:41.444Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Start with the number and kind of vehicles Progressive's small fleet insurance guide states that businesses with nine or fewer vehicles can typically insure them on its standard commercial auto policy; its small fleet program is described for 10 to 40 vehicles, with separate fleet and specialty options for larger or specialized operations.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/business-resources/fleet-insurance/",
+          "label": "small fleet insurance guide",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/business-resources/fleet-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/business-resources/fleet-insurance/",
+            "checked_at": "2026-12-31T06:25:41.551Z"
+          }
+        },
+        {
+          "url": "https://www.statefarm.com/insurance/small-business/commercial-auto",
+          "label": "commercial auto offering",
+          "availability": {
+            "url": "https://www.statefarm.com/insurance/small-business/commercial-auto",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.statefarm.com/insurance/small-business/commercial-auto",
+            "checked_at": "2026-12-31T06:25:41.925Z"
+          }
+        },
+        {
+          "url": "https://www.statefarm.com/",
+          "label": "State Farm",
+          "availability": {
+            "url": "https://www.statefarm.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.statefarm.com/",
+            "checked_at": "2026-12-31T06:25:41.444Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Verify the current program, eligible vehicle mix and operations before applying.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/business-resources/fleet-insurance/",
+          "label": "small fleet insurance guide",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/business-resources/fleet-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/business-resources/fleet-insurance/",
+            "checked_at": "2026-12-31T06:25:41.551Z"
+          }
+        },
+        {
+          "url": "https://www.statefarm.com/insurance/small-business/commercial-auto",
+          "label": "commercial auto offering",
+          "availability": {
+            "url": "https://www.statefarm.com/insurance/small-business/commercial-auto",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.statefarm.com/insurance/small-business/commercial-auto",
+            "checked_at": "2026-12-31T06:25:41.925Z"
+          }
+        },
+        {
+          "url": "https://www.statefarm.com/",
+          "label": "State Farm",
+          "availability": {
+            "url": "https://www.statefarm.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.statefarm.com/",
+            "checked_at": "2026-12-31T06:25:41.444Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "State Farm's commercial auto offering covers business-owned or leased vehicles including cars, pickups, box trucks and vans, subject to policy terms.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/business-resources/fleet-insurance/",
+          "label": "small fleet insurance guide",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/business-resources/fleet-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/business-resources/fleet-insurance/",
+            "checked_at": "2026-12-31T06:25:41.551Z"
+          }
+        },
+        {
+          "url": "https://www.statefarm.com/insurance/small-business/commercial-auto",
+          "label": "commercial auto offering",
+          "availability": {
+            "url": "https://www.statefarm.com/insurance/small-business/commercial-auto",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.statefarm.com/insurance/small-business/commercial-auto",
+            "checked_at": "2026-12-31T06:25:41.925Z"
+          }
+        },
+        {
+          "url": "https://www.statefarm.com/",
+          "label": "State Farm",
+          "availability": {
+            "url": "https://www.statefarm.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.statefarm.com/",
+            "checked_at": "2026-12-31T06:25:41.444Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Coverage comparison for a service or delivery fleet Risk Fleet insurance response to ask about What to verify Driver collision injuries and damage to others Commercial auto liability Applicable combined/split liability limit Damaged financed van Collision and comprehensive Vehicle valuation, deductible and lender Employee using own car for work Hired/non-owned auto where appropriate Named insured and vehicle use Stolen portable tools Inland marine or equipment coverage Limit per item, storage and theft conditions Customer parcels damaged in transit Cargo coverage if needed Types of cargo, geographic limits, exclusions State Farm: local agent and business insurance coordination Source · State Farm",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/business-resources/fleet-insurance/",
+          "label": "small fleet insurance guide",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/business-resources/fleet-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/business-resources/fleet-insurance/",
+            "checked_at": "2026-12-31T06:25:41.551Z"
+          }
+        },
+        {
+          "url": "https://www.statefarm.com/insurance/small-business/commercial-auto",
+          "label": "commercial auto offering",
+          "availability": {
+            "url": "https://www.statefarm.com/insurance/small-business/commercial-auto",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.statefarm.com/insurance/small-business/commercial-auto",
+            "checked_at": "2026-12-31T06:25:41.925Z"
+          }
+        },
+        {
+          "url": "https://www.statefarm.com/",
+          "label": "State Farm",
+          "availability": {
+            "url": "https://www.statefarm.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.statefarm.com/",
+            "checked_at": "2026-12-31T06:25:41.444Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "State Farm notes that equipment not permanently attached to the vehicle would typically fall under a commercial inland marine policy rather than ordinary auto coverage.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/",
+          "label": "Progressive Commercial",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/",
+            "checked_at": "2026-12-31T06:25:41.577Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask the agent to coordinate proposals across those coverage lines while keeping their separate deductibles and limits clear.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/",
+          "label": "Progressive Commercial",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/",
+            "checked_at": "2026-12-31T06:25:41.577Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask about operations involving third-party transportation, vehicle radius, hired/non-owned coverage, physical damage and any federal filings required for its vehicle and business type.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+          "label": "commercial auto line",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+            "checked_at": "2026-12-31T06:25:41.515Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare operating costs after a covered collision Suppose one vehicle with a $35,000 value is damaged on a busy week.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+          "label": "commercial auto line",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+            "checked_at": "2026-12-31T06:25:41.515Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Insurance may pay covered repair costs less the deductible, but the loss of a vehicle can also affect revenue while it is out of service.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+          "label": "commercial auto line",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+            "checked_at": "2026-12-31T06:25:41.515Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Replacement cost, permanently attached equipment and loss-of-use terms need direct confirmation.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+          "label": "commercial auto line",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+            "checked_at": "2026-12-31T06:25:41.515Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A fleet adding seasonal employees must know which drivers need to be reported, whether exclusions for age or driving records apply, and what documentation is required to add a vehicle.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+          "label": "commercial auto line",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+            "checked_at": "2026-12-31T06:25:41.515Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare the annual premium after any policy fees, whether rental coverage and important endorsements are included, the excluded drivers or activities, and how the insurer handles additions and claims.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+          "label": "commercial auto line",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+            "checked_at": "2026-12-31T06:25:41.515Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Quantify the hidden costs of fleet downtime and vehicle changes A six-vehicle plumbing operation may need all of its vehicles on the road to service scheduled jobs.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+          "label": "commercial auto line",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+            "checked_at": "2026-12-31T06:25:41.515Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare the costs that matter beyond the repair invoice: the availability and maximum daily amount of any rental reimbursement, its qualifying events, limitations and whether your current supplier can provide a suitable vehicle promptly.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+          "label": "commercial auto line",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+            "checked_at": "2026-12-31T06:25:41.515Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For a purely illustrative estimate, assume that a business spends $100 per day on an eligible replacement vehicle and $90 per day in additional crew time to move tools and materials.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+          "label": "commercial auto line",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+            "checked_at": "2026-12-31T06:25:41.515Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Over 15 working days, the disruption costs $2,850 before any deductible.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+          "label": "commercial auto line",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+            "checked_at": "2026-12-31T06:25:41.515Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A sales representative using a personal car to visit customers, a leased truck provided by an outside company and a newly purchased service van should prompt different questions.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+          "label": "commercial auto line",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+            "checked_at": "2026-12-31T06:25:41.515Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Include date acquired, disposed or temporarily rented.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+          "label": "commercial auto line",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+            "checked_at": "2026-12-31T06:25:41.515Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "State Farm is a reasonable candidate for a service business with a modest number of business vehicles and a need for agent-based account servicing.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+          "label": "commercial auto line",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+            "checked_at": "2026-12-31T06:25:41.515Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The better policy is the one whose accepted driver and vehicle uses align with the entire fleet and whose coverage and administration work when a vehicle is out of operation.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+          "label": "commercial auto line",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+            "checked_at": "2026-12-31T06:25:41.515Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.progressivecommercial.com/business-resources/fleet-insurance/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.progressivecommercial.com/business-resources/fleet-insurance/",
+      "checked_at": "2026-12-31T06:25:41.551Z"
+    },
+    {
+      "url": "https://www.statefarm.com/insurance/small-business/commercial-auto",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.statefarm.com/insurance/small-business/commercial-auto",
+      "checked_at": "2026-12-31T06:25:41.925Z"
+    },
+    {
+      "url": "https://www.statefarm.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.statefarm.com/",
+      "checked_at": "2026-12-31T06:25:41.444Z"
+    },
+    {
+      "url": "https://www.progressivecommercial.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.progressivecommercial.com/",
+      "checked_at": "2026-12-31T06:25:41.577Z"
+    },
+    {
+      "url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+      "checked_at": "2026-12-31T06:25:41.515Z"
+    }
+  ]
+}

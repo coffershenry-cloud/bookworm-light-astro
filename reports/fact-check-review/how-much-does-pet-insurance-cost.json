@@ -1,0 +1,1068 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "How Much Does Pet Insurance Cost?",
+    "slug": "how-much-does-pet-insurance-cost",
+    "source_file": "src/content/posts/how-much-does-pet-insurance-cost.md"
+  },
+  "generated_at": "2026-12-31T06:25:26.384Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 61,
+    "claims_with_source_links": 61,
+    "claims_needing_sources": 0,
+    "source_links_tested": 1,
+    "accessible_source_links": 1,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "&nbsp; Pet insurance can cost anywhere from around $10 to more than $100 per month, depending on your pet and the policy you choose.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For accident and illness coverage, 2026 data puts the average at about $62 per month for dogs and $32 per month for cats.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Accident only coverage is considerably cheaper, averaging around $16 per month for dogs and $9 per month for cats.&nbsp;&nbsp; Other 2026 research produces different averages because the policies being compared have different deductibles, reimbursement rates and annual coverage limits.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For example, Forbes Advisor’s comparison using a $250 deductible and 80% reimbursement found monthly averages of $61 for Healthy Paws unlimited coverage for dogs, $47 for Lemonade unlimited coverage for dogs, $38 for Healthy Paws unlimited coverage for cats, and $32 for Lemonade unlimited coverage for cats.&nbsp;&nbsp; That is why there is no single price for pet insurance.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Your quote depends on several details about your pet and the coverage you select.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Average Cost of Pet Insurance for Dogs Dogs generally cost more to insure than cats.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "2026 data puts accident and illness coverage for dogs at around $62 per month on average, although individual quotes can be substantially higher or lower.&nbsp;&nbsp; The price can change considerably based on the dog’s age and breed.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Older dogs generally cost more to insure, while breeds with higher risks of certain medical conditions can also have higher premiums.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The coverage you choose makes a major difference as well.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A policy with a higher annual limit, lower deductible and higher reimbursement percentage can cost more each month.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Average Cost of Pet Insurance for Cats Cat insurance is generally less expensive than dog insurance.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The current average for accident and illness coverage is around $32 per month, according to ValuePenguin’s 2026 analysis.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Accident only coverage averages about $9 per month.&nbsp;&nbsp; Forbes Advisor’s comparison found Lemonade averaging $22 per month for cats with $5,000 in annual coverage and $32 for unlimited annual coverage.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Healthy Paws averaged $38 per month for unlimited coverage under the comparison’s specified policy structure.&nbsp;&nbsp; These figures are useful for comparison, but your actual quote can be different.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "What Determines the Cost of Pet Insurance?",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Younger pets generally cost less to insure.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For example, Pawlicy Advisor’s 2026 data shows Lemonade prices ranging from approximately $36 to $71 per month for younger Golden Retrievers, while older dogs in its sample ranged from about $69 to $107 per month.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Veterinary costs differ between states and cities, and insurers take local costs into account when calculating premiums.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A pet owner in an area with higher veterinary costs can therefore receive a higher quote than someone with a similar pet living somewhere else.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Your Deductible The deductible is the amount you pay toward eligible veterinary expenses before your insurance starts reimbursing covered costs.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For example, Lemonade explains that increasing the deductible can reduce the premium, while also increasing the amount you pay yourself when your pet needs covered treatment.&nbsp;&nbsp; Choosing the deductible is therefore a tradeoff between your monthly premium and your potential out of pocket costs.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "An 80% reimbursement rate means the insurer reimburses 80% of eligible costs after the applicable deductible, according to the policy terms.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Your Annual Coverage Limit Your annual limit determines how much the insurer can pay toward eligible covered expenses during a policy year.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Lemonade, for example, currently offers annual coverage limits ranging from $5,000 to $100,000, depending on the policy and availability.&nbsp;&nbsp; Other insurers have their own limits and plan structures, so this is an important feature to compare when looking at quotes.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "It can cover situations such as broken bones, swallowed objects and other eligible accident related veterinary treatment.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Accident and illness insurance provides broader protection by covering eligible illnesses as well as accidents.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Because accident and illness policies provide broader coverage, they generally cost more.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "2026 data puts accident only coverage at around $16 per month for dogs and $9 per month for cats, compared with approximately $62 and $32 respectively for accident and illness coverage.&nbsp;&nbsp; How Much Does Lemonade Pet Insurance Cost?",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Pawlicy Advisor’s 2026 customer data shows average Lemonade premiums of about $55 per month for dogs and $33 per month for cats, although prices vary based on the pet, location and coverage selected.&nbsp;&nbsp; Forbes Advisor’s standardized comparison produced lower averages because it used a specific coverage configuration.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Under that comparison, Lemonade averaged $32 per month for dogs with $5,000 in annual coverage and $47 for unlimited annual coverage.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For cats, the figures were $22 and $32 respectively.&nbsp;&nbsp; These differences demonstrate why comparing personalized quotes is more useful than relying on one national average.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "How Much Does Healthy Paws Pet Insurance Cost?",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Healthy Paws is another pet insurance provider that can be included when comparing coverage and pricing.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Forbes Advisor’s 2026 comparison found an average monthly cost of $61 for unlimited dog coverage and $38 for unlimited cat coverage, using a $250 deductible and 80% reimbursement rate.&nbsp;&nbsp; Other current analyses show different averages because the sample pets and coverage configurations vary.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Does Cheap Pet Insurance Provide Enough Coverage?",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A lower price may come with a higher deductible, lower reimbursement rate or lower annual coverage limit.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Imagine two policies cost $25 and $45 per month.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The $25 policy may look better initially, but the $45 policy could provide a higher reimbursement percentage and a larger annual limit.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The better choice depends on how much you can comfortably pay each month and how much veterinary expense you would be able to handle yourself.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "How Can You Lower Your Pet Insurance Cost?",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Choosing a higher deductible can lower your monthly cost.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Some insurers allow you to adjust annual coverage limits to find a price that fits your budget.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Whether pet insurance is worth the cost depends on your financial situation and how you want to handle veterinary expenses.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A major veterinary emergency can cost thousands of dollars.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Insurance can help transfer some of that financial risk to the insurer in exchange for a monthly premium and the other costs specified in the policy.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The decision comes down to the coverage you want, the price you receive and the amount you could comfortably pay yourself.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A young mixed breed dog in one state can receive a completely different quote from an older purebred dog in another state.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The Bottom Line Pet insurance costs around $62 per month for dogs and $32 per month for cats on average for accident and illness coverage, according to 2026 data.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Accident only coverage costs considerably less.&nbsp;&nbsp; Your actual price can change based on your pet’s age, breed, location, coverage type, deductible, reimbursement rate and annual limit.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The most useful comparison is based on quotes for your specific pet and the coverage you actually want.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Check what the policy covers, how the deductible works, how much the insurer reimburses and how much the policy can pay each year.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "That gives you a much clearer picture of what your pet insurance will actually cost and what you will receive in return.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Frequently Asked Questions How much is pet insurance per month?",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "In 2026, accident and illness pet insurance averages around $62 per month for dogs and $32 per month for cats.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Accident only coverage averages around $16 for dogs and $9 for cats.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Age, breed, location and coverage choices can have a significant effect on the premium.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "2026 data puts accident and illness dog insurance at approximately $62 per month on average, although individual quotes can be much lower or higher.&nbsp;&nbsp; How much does cat insurance cost?",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Accident and illness cat insurance averages approximately $32 per month in 2026 data.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Accident only coverage averages around $9 per month.&nbsp;&nbsp; Does a higher deductible make pet insurance cheaper?",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Their prices vary according to the pet and policy.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "In Forbes Advisor’s 2026 comparison, Lemonade averaged $47 per month for unlimited dog coverage and $32 for unlimited cat coverage, while Healthy Paws averaged $61 for dogs and $38 for cats under the specified comparison conditions.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+            "checked_at": "2026-12-31T06:25:26.384Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiX5Hcw4SpQk0hrezWYpEVkDNVOlvC6W1UX17DGTfUgwW8_66l_obYV3i7592Z1NwooOhBb5v8QK19mJ3dB9LJNXYmOkdvU89Dm88nuGkNbOJ8uPw6fbXrJzDnNUmswDX3mavyhSMRXGFv1tHqi9rxkDu9X1yLZVVoq0gK8JcgBa0qQAYPX_yon9BYb1uw/s7900/medium-shot-owner-holding-dog.jpg",
+      "checked_at": "2026-12-31T06:25:26.384Z"
+    }
+  ]
+}

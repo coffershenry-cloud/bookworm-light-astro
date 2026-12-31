@@ -1,0 +1,648 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Business Checking Account Fees Explained",
+    "slug": "business-checking-account-fees-explained",
+    "source_file": "src/content/posts/business-checking-account-fees-explained.md"
+  },
+  "generated_at": "2026-12-31T06:25:09.072Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 125,
+    "claims_with_source_links": 0,
+    "claims_needing_sources": 125,
+    "source_links_tested": 0,
+    "accessible_source_links": 0,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "Some banks advertise accounts with no monthly maintenance fee, while others offer to waive their standard charges if you maintain a certain balance.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "But the monthly fee is only one part of the cost.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Over several months, however, they can become a meaningful business expense—especially for a startup or small company managing a tight budget.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "This guide explains the most common business checking account fees, how banks calculate them, what to look for in a fee schedule and how to reduce unnecessary charges.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "It also uses published fee information from major US banks to show how account costs can differ.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Quick answer: What fees should you watch for?",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Monthly maintenance fee: A recurring charge for keeping the account open.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Excess transaction fee: A charge for going beyond the account's included transaction allowance.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Cash deposit fee: A charge when cash deposits exceed a monthly allowance.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Wire transfer fee: A charge for sending or receiving certain domestic and international transfers.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "ATM fee: A charge for using an ATM outside the bank's network, sometimes in addition to the ATM operator's fee.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Overdraft or returned-item fee: A possible charge when a transaction cannot be completed because of insufficient funds or other account conditions.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "What Are Business Checking Account Fees?",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Business checking account fees are charges a financial institution may apply for maintaining and using a checking account registered to a business.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Not every bank charges the same fees.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Some business checking accounts have no monthly maintenance charge, while others charge a recurring fee that can be waived if the account holder meets certain conditions.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "That is why comparing business bank accounts requires looking beyond the headline monthly fee.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The account's transaction rules, cash deposit allowance and fee-waiver conditions can matter just as much.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Monthly Maintenance Fees A monthly maintenance fee is a recurring charge a bank applies for maintaining a business checking account.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Depending on the account, this fee may be charged automatically each statement cycle unless the business meets specific waiver requirements.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "For example, a bank might charge $15 per month but waive the fee if the account maintains a required minimum daily balance.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Another bank may allow the fee to be waived through eligible debit-card purchases, qualifying deposits or a linked banking relationship.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "How monthly maintenance fees work Imagine a business checking account with a $15 monthly fee.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "If the business does not qualify for a waiver, its annual maintenance cost would be: Annual maintenance cost $15 × 12 = $180 Before any other account charges For a small business, $180 a year may be worth avoiding if a suitable no-monthly-fee alternative exists.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "However, do not automatically reject every account with a maintenance fee.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "A bank may provide branch access, cash-handling services, payment tools or other features that justify the cost for a particular business.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Examples from US banks Published account terms show how monthly charges and waiver requirements differ: Chase Business Complete Banking: A $15 monthly service fee, with several waiver routes.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "One option is maintaining a $2,000 minimum daily ending balance.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Bank of America Business Advantage Fundamentals: A $16 monthly fee, with waiver options including a $5,000 combined average monthly balance in eligible linked business deposit accounts or at least $500 in qualifying new net debit-card purchases each statement cycle.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Wells Fargo Initiate Business Checking: A $15 monthly service fee, with waiver conditions that include a $2,000 minimum daily balance or $5,000 average combined business deposit balance.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "PNC Business Checking: A $12 monthly account maintenance fee, with a waiver option based on maintaining a $500 average monthly collected balance.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Always confirm the exact fee schedule for the account and state where you plan to open it.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Excess Transaction Fees Some business checking accounts include a limited number of transactions per statement cycle.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Once the business exceeds that allowance, the bank may charge an additional fee for each eligible transaction.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "For example, an account may include 100 transactions per month and charge $0.50 for every additional transaction.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "A transaction allowance may include some combination of: Deposits made at a branch.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "For example, electronic deposits, ATM activity, debit-card purchases and internal transfers may be excluded from a particular transaction fee calculation.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Example: Calculating excess transaction fees Suppose your account includes 100 transactions per statement cycle and charges $0.50 for each additional transaction.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Your business processes 135 eligible transactions in one month.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Calculation 135 total transactions − 100 included transactions = 35 excess transactions 35 × $0.50 = $17.50 Your excess transaction charge would be $17.50 for that statement cycle.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Cash Deposit Processing Fees Cash deposit fees are particularly important for businesses that regularly receive physical currency.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Restaurants, convenience stores, salons, retail shops and other cash-intensive businesses may deposit substantial amounts of cash each month.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Some business checking accounts include a fixed amount of cash deposits at no additional cost.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Deposits above that allowance can trigger a processing fee.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "These charges are often calculated for every $100 deposited above the included limit.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "How cash deposit fees are calculated Imagine your bank includes $5,000 in cash deposits per statement cycle and charges $0.30 per $100 above that allowance.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "If your business deposits $8,000 in cash during the cycle, the calculation would be: Cash deposit calculation $8,000 total cash deposits − $5,000 included allowance = $3,000 above the limit $3,000 ÷ $100 = 30 units 30 × $0.30 = $9.00 The business would pay $9 in additional cash deposit processing fees.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Although $9 may not seem significant, a cash-heavy business depositing more than its allowance every month could pay this charge repeatedly.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Examples from bank fee schedules Chase Business Complete Banking: The first $5,000 in cash deposits per statement period is included.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Its published terms list an additional $3 per $1,000 after that allowance for specified cash deposit methods.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Bank of America Business Advantage Fundamentals: The fee schedule provides a cash deposit allowance and lists a charge of $0.30 per $100 above the applicable allowance.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Wells Fargo Initiate Business Checking: The first $5,000 in cash deposits per fee period is included, with a published fee of $0.30 per $100 above that amount.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "PNC Business Checking: The standard Business Checking account includes $5,000 in monthly cash deposits, then charges $0.30 per $100 above the allowance.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Wire Transfer Fees A wire transfer is a method of moving money electronically between financial institutions.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Businesses may use wires to pay suppliers, receive funds from customers or transfer money internationally. &nbsp; Banks may charge separate fees for: Incoming domestic wire transfers.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "International transfers can involve additional costs beyond the sending bank's stated fee.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Why wire transfer fees matter Suppose a business sends four domestic wires in one month and its bank charges $25 per outgoing transfer.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Four transfers would cost: Monthly wire transfer cost 4 × $25 = $100 Businesses that frequently pay vendors electronically should compare ACH transfers and other available payment methods where appropriate.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "ATM Fees Business checking accounts usually provide access to a bank's ATM network.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Using an ATM outside that network may trigger an out-of-network fee.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "There can be two separate charges: Your bank's fee: The fee your financial institution charges for using an ATM outside its network.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The ATM operator's surcharge: An additional fee charged by the company or bank operating the ATM.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Overdraft and Returned-Item Fees An overdraft can occur when a transaction is presented for payment but the account does not have enough available funds to cover it.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Return or reject an item, potentially triggering a fee under the account agreement.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Do not assume that consumer account protections or fee rules automatically apply to a business account.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Other Business Checking Account Charges Beyond the main fees, a business may encounter charges for optional or less frequently used services.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Fee type What it covers What to check Paper statement fee Receiving printed account statements Whether electronic statements are free Stop-payment fee Requesting that a check or payment not be processed The fee and how long the stop order remains active Cashier's check fee Obtaining a bank-issued check Whether business account holders receive a waiver Returned deposit fee A deposited check returned unpaid or rejected The bank's returned-item policy Account research fee Special requests to investigate or retrieve account records Whether ordinary statements and online records are sufficient Foreign transaction or currency fee Certain international card or currency transactions Exchange-rate markups and separate transaction charges Not every bank charges every fee.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The bank's official business fee schedule is the best place to confirm what applies.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "How to Calculate the Real Cost of a Business Checking Account To compare accounts accurately, estimate how your business will use the account in a normal month.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Start with the monthly maintenance fee, then add any charges you expect to incur for transactions, cash deposits, wires, ATM withdrawals and optional services.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "A simple estimate looks like this: Estimated monthly account cost Monthly maintenance fee + Excess transaction charges + Cash deposit processing charges + Wire transfer charges + ATM and other service charges = Estimated total monthly banking cost A worked example Imagine a small retail business considering a checking account with these terms: $15 monthly maintenance fee.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "100 included transactions, then $0.50 per additional transaction. $5,000 in included cash deposits, then $0.30 per $100 above the limit.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "During a particular month, the business: Does not qualify for the monthly fee waiver.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Processes 130 eligible transactions.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The estimated fees would be: Charge Calculation Cost Monthly maintenance $15 $15.00 Excess transactions 30 × $0.50 $15.00 Cash deposit processing 20 × $0.30 $6.00 Estimated monthly total $36.00 In this example, the account costs $36 for the month, not merely the advertised $15 maintenance fee.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Actual account fees depend on the bank's definitions, statement period and fee schedule.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "How to Avoid Unnecessary Business Checking Account Fees You do not necessarily need the most expensive business checking account to get useful banking services.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Choose an account that matches your transaction volume Estimate how many eligible transactions your business makes each month.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "If your account regularly exceeds its free allowance, a plan with a higher transaction limit—or unlimited eligible transactions—may be more economical.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Do not pay for a premium account simply because it offers a larger allowance.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Compare the extra monthly fee with the charges you would otherwise incur.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Understand the monthly fee waiver conditions If the bank allows you to avoid its monthly maintenance fee, identify the easiest condition for your business to meet.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Be careful about tying up money just to avoid a small fee.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "A no-monthly-fee account may still be expensive for a business that regularly exceeds its cash deposit allowance.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Compare the allowance, fee calculation and available deposit locations.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Monitor account activity and statements Review your statements every month.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Look for recurring fees, unexpected charges and patterns that suggest your account no longer fits your business.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Reassess your account as the business grows The account that works for a new business may not be suitable two years later.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "As your transaction volume, cash deposits, employees and payment needs change, review whether your existing checking account remains cost-effective.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Are No-Monthly-Fee Business Checking Accounts Really Free? &nbsp; Not necessarily.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "A business checking account with no monthly maintenance fee can still charge for services that fall outside its included features.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "For example, an account might have no monthly fee but charge for: Cash deposits through a particular retail partner.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Others rely on third-party networks or retailers that may charge their own fees.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "It is whether the account's total cost is low for the way your business actually banks.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "What to Check Before Opening a Business Checking Account Before submitting an application, review the bank's official account disclosures and fee schedule.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Pay particular attention to: The monthly maintenance fee and waiver conditions.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The cash deposit allowance and excess deposit fee.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "ATM access and out-of-network fees.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Account eligibility and required business documents.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Also check whether the bank operates in your state and whether the account is available to your business structure.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "A fee schedule may differ by location, product version or customer eligibility.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Final Thoughts: Look Beyond the Monthly Fee &nbsp; Business checking account fees can affect how much money your company spends simply managing its everyday finances.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Monthly maintenance charges are easy to notice, but transaction limits, cash deposit allowances, wire transfers and other service fees can make a bigger difference depending on how your business operates.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Before choosing an account, estimate your typical monthly activity and compare it with the bank's fee schedule.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "A genuinely cost-effective business checking account is not necessarily the one with the lowest advertised fee.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "It is the one that provides the banking services your business needs at the lowest reasonable total cost.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Frequently Asked Questions What is the average monthly fee for a business checking account?",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "There is no single standard fee across all banks and account types.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Some business checking accounts have no monthly maintenance fee, while others charge a recurring fee that may be waived when the business meets specified requirements.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Compare the actual fee schedule for each account.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "What is a monthly maintenance fee on a business checking account?",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "A monthly maintenance fee is a recurring charge for keeping a business checking account open.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Some banks waive it when the business maintains a required balance, makes qualifying purchases or meets another account condition.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Some accounts include a certain number of eligible transactions each statement cycle, while others offer unlimited transactions for specified activity.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "A bank may charge an additional fee when the business exceeds its included allowance.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "What are cash deposit processing fees?",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Cash deposit processing fees are charges that may apply when a business deposits more cash than its account allows without an additional fee.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Can I avoid business checking account fees?",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Depending on the account, you may be able to avoid certain fees by meeting balance requirements, using eligible digital services, staying within transaction limits and choosing an account that fits your cash deposit needs.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Some online business checking accounts have no monthly maintenance fee and offer generous transaction allowances.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Compare the total cost and practical limitations rather than assuming online accounts are always cheaper.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Where can I find my bank's business checking account fees?",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Look for the bank's business account fee schedule, account agreement or business deposit account disclosures.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "These documents explain maintenance charges, transaction allowances, cash deposit fees, wire transfer charges and other applicable costs.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Bank fees, account features and eligibility requirements can change and may vary by state or account type.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    }
+  ],
+  "source_link_checks": []
+}

@@ -1,0 +1,2502 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best Property Management Software for Landlords With 5–20 Units",
+    "slug": "property-management-software-landlords-5-20-units",
+    "source_file": "src/content/posts/property-management-software-landlords-5-20-units.md"
+  },
+  "generated_at": "2026-12-31T06:25:35.167Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 23,
+    "claims_with_source_links": 23,
+    "claims_needing_sources": 0,
+    "source_links_tested": 9,
+    "accessible_source_links": 9,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "With 18 units, however, a missed maintenance message, a lease renewal forgotten for one apartment or a payment accidentally allocated to the wrong tenant can become a persistent operational problem.",
+      "evidence_links": [
+        {
+          "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+          "label": "TurboTenant fee guide",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "checked_at": "2026-12-31T06:25:34.757Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing",
+          "label": "TenantCloud pricing",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing",
+            "checked_at": "2026-12-31T06:25:34.475Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/pricing/",
+          "label": "Stessa paid-plan information",
+          "availability": {
+            "url": "https://www.stessa.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/pricing/",
+            "checked_at": "2026-12-31T06:25:34.887Z"
+          }
+        },
+        {
+          "url": "https://www.turbotenant.com/",
+          "label": "TurboTenant",
+          "availability": {
+            "url": "https://www.turbotenant.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.turbotenant.com/",
+            "checked_at": "2026-12-31T06:25:34.587Z"
+          }
+        },
+        {
+          "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+          "label": "current help documentation",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "checked_at": "2026-12-31T06:25:34.763Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:25:34.645Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/",
+          "label": "Stessa",
+          "availability": {
+            "url": "https://www.stessa.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/",
+            "checked_at": "2026-12-31T06:25:35.109Z"
+          }
+        },
+        {
+          "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+          "label": "plan explanation",
+          "availability": {
+            "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "checked_at": "2026-12-31T06:25:35.167Z"
+          }
+        },
+        {
+          "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+          "label": "HUD screening guidance",
+          "availability": {
+            "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "checked_at": "2026-12-31T06:25:35.067Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare subscription costs at your actual unit count Platform Published starting plans Best fit TurboTenant Free; Essentials from $149/year Rental marketing, applications and lease administration TenantCloud Free; Essentials from $12.42/month; Pro from $16.58/month Integrated self-management; confirm pricing and features with portfolio size Stessa Free to start; Manage $15/month monthly or $12 when billed annually; Pro $35 or $28 respectively Finance-first portfolio tracking and reporting Sources are the TurboTenant fee guide , TenantCloud pricing and Stessa paid-plan information .",
+      "evidence_links": [
+        {
+          "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+          "label": "TurboTenant fee guide",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "checked_at": "2026-12-31T06:25:34.757Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing",
+          "label": "TenantCloud pricing",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing",
+            "checked_at": "2026-12-31T06:25:34.475Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/pricing/",
+          "label": "Stessa paid-plan information",
+          "availability": {
+            "url": "https://www.stessa.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/pricing/",
+            "checked_at": "2026-12-31T06:25:34.887Z"
+          }
+        },
+        {
+          "url": "https://www.turbotenant.com/",
+          "label": "TurboTenant",
+          "availability": {
+            "url": "https://www.turbotenant.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.turbotenant.com/",
+            "checked_at": "2026-12-31T06:25:34.587Z"
+          }
+        },
+        {
+          "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+          "label": "current help documentation",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "checked_at": "2026-12-31T06:25:34.763Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:25:34.645Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/",
+          "label": "Stessa",
+          "availability": {
+            "url": "https://www.stessa.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/",
+            "checked_at": "2026-12-31T06:25:35.109Z"
+          }
+        },
+        {
+          "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+          "label": "plan explanation",
+          "availability": {
+            "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "checked_at": "2026-12-31T06:25:35.167Z"
+          }
+        },
+        {
+          "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+          "label": "HUD screening guidance",
+          "availability": {
+            "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "checked_at": "2026-12-31T06:25:35.067Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Tenant charges, processor fees, screening, supplemental services and optional upgrades need separate consideration.",
+      "evidence_links": [
+        {
+          "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+          "label": "TurboTenant fee guide",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "checked_at": "2026-12-31T06:25:34.757Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing",
+          "label": "TenantCloud pricing",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing",
+            "checked_at": "2026-12-31T06:25:34.475Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/pricing/",
+          "label": "Stessa paid-plan information",
+          "availability": {
+            "url": "https://www.stessa.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/pricing/",
+            "checked_at": "2026-12-31T06:25:34.887Z"
+          }
+        },
+        {
+          "url": "https://www.turbotenant.com/",
+          "label": "TurboTenant",
+          "availability": {
+            "url": "https://www.turbotenant.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.turbotenant.com/",
+            "checked_at": "2026-12-31T06:25:34.587Z"
+          }
+        },
+        {
+          "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+          "label": "current help documentation",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "checked_at": "2026-12-31T06:25:34.763Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:25:34.645Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/",
+          "label": "Stessa",
+          "availability": {
+            "url": "https://www.stessa.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/",
+            "checked_at": "2026-12-31T06:25:35.109Z"
+          }
+        },
+        {
+          "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+          "label": "plan explanation",
+          "availability": {
+            "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "checked_at": "2026-12-31T06:25:35.167Z"
+          }
+        },
+        {
+          "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+          "label": "HUD screening guidance",
+          "availability": {
+            "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "checked_at": "2026-12-31T06:25:35.067Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For the 1–10 unit tier, Essentials is $149 annually and Pro $199.",
+      "evidence_links": [
+        {
+          "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+          "label": "TurboTenant fee guide",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "checked_at": "2026-12-31T06:25:34.757Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing",
+          "label": "TenantCloud pricing",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing",
+            "checked_at": "2026-12-31T06:25:34.475Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/pricing/",
+          "label": "Stessa paid-plan information",
+          "availability": {
+            "url": "https://www.stessa.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/pricing/",
+            "checked_at": "2026-12-31T06:25:34.887Z"
+          }
+        },
+        {
+          "url": "https://www.turbotenant.com/",
+          "label": "TurboTenant",
+          "availability": {
+            "url": "https://www.turbotenant.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.turbotenant.com/",
+            "checked_at": "2026-12-31T06:25:34.587Z"
+          }
+        },
+        {
+          "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+          "label": "current help documentation",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "checked_at": "2026-12-31T06:25:34.763Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:25:34.645Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/",
+          "label": "Stessa",
+          "availability": {
+            "url": "https://www.stessa.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/",
+            "checked_at": "2026-12-31T06:25:35.109Z"
+          }
+        },
+        {
+          "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+          "label": "plan explanation",
+          "availability": {
+            "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "checked_at": "2026-12-31T06:25:35.167Z"
+          }
+        },
+        {
+          "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+          "label": "HUD screening guidance",
+          "availability": {
+            "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "checked_at": "2026-12-31T06:25:35.067Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For 11–30 units, Essentials is $199 and Pro $399.",
+      "evidence_links": [
+        {
+          "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+          "label": "TurboTenant fee guide",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "checked_at": "2026-12-31T06:25:34.757Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing",
+          "label": "TenantCloud pricing",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing",
+            "checked_at": "2026-12-31T06:25:34.475Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/pricing/",
+          "label": "Stessa paid-plan information",
+          "availability": {
+            "url": "https://www.stessa.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/pricing/",
+            "checked_at": "2026-12-31T06:25:34.887Z"
+          }
+        },
+        {
+          "url": "https://www.turbotenant.com/",
+          "label": "TurboTenant",
+          "availability": {
+            "url": "https://www.turbotenant.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.turbotenant.com/",
+            "checked_at": "2026-12-31T06:25:34.587Z"
+          }
+        },
+        {
+          "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+          "label": "current help documentation",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "checked_at": "2026-12-31T06:25:34.763Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:25:34.645Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/",
+          "label": "Stessa",
+          "availability": {
+            "url": "https://www.stessa.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/",
+            "checked_at": "2026-12-31T06:25:35.109Z"
+          }
+        },
+        {
+          "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+          "label": "plan explanation",
+          "availability": {
+            "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "checked_at": "2026-12-31T06:25:35.167Z"
+          }
+        },
+        {
+          "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+          "label": "HUD screening guidance",
+          "availability": {
+            "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "checked_at": "2026-12-31T06:25:35.067Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The Pro tier offers additional accounting, applicant verification and team-management features according to the current help documentation .",
+      "evidence_links": [
+        {
+          "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+          "label": "TurboTenant fee guide",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "checked_at": "2026-12-31T06:25:34.757Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing",
+          "label": "TenantCloud pricing",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing",
+            "checked_at": "2026-12-31T06:25:34.475Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/pricing/",
+          "label": "Stessa paid-plan information",
+          "availability": {
+            "url": "https://www.stessa.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/pricing/",
+            "checked_at": "2026-12-31T06:25:34.887Z"
+          }
+        },
+        {
+          "url": "https://www.turbotenant.com/",
+          "label": "TurboTenant",
+          "availability": {
+            "url": "https://www.turbotenant.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.turbotenant.com/",
+            "checked_at": "2026-12-31T06:25:34.587Z"
+          }
+        },
+        {
+          "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+          "label": "current help documentation",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "checked_at": "2026-12-31T06:25:34.763Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:25:34.645Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/",
+          "label": "Stessa",
+          "availability": {
+            "url": "https://www.stessa.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/",
+            "checked_at": "2026-12-31T06:25:35.109Z"
+          }
+        },
+        {
+          "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+          "label": "plan explanation",
+          "availability": {
+            "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "checked_at": "2026-12-31T06:25:35.167Z"
+          }
+        },
+        {
+          "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+          "label": "HUD screening guidance",
+          "availability": {
+            "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "checked_at": "2026-12-31T06:25:35.067Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A landlord should test the renewal workflow and tenant-facing mobile experience, especially when the portfolio includes several lease start dates and different rent amounts.",
+      "evidence_links": [
+        {
+          "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+          "label": "TurboTenant fee guide",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "checked_at": "2026-12-31T06:25:34.757Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing",
+          "label": "TenantCloud pricing",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing",
+            "checked_at": "2026-12-31T06:25:34.475Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/pricing/",
+          "label": "Stessa paid-plan information",
+          "availability": {
+            "url": "https://www.stessa.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/pricing/",
+            "checked_at": "2026-12-31T06:25:34.887Z"
+          }
+        },
+        {
+          "url": "https://www.turbotenant.com/",
+          "label": "TurboTenant",
+          "availability": {
+            "url": "https://www.turbotenant.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.turbotenant.com/",
+            "checked_at": "2026-12-31T06:25:34.587Z"
+          }
+        },
+        {
+          "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+          "label": "current help documentation",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "checked_at": "2026-12-31T06:25:34.763Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:25:34.645Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/",
+          "label": "Stessa",
+          "availability": {
+            "url": "https://www.stessa.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/",
+            "checked_at": "2026-12-31T06:25:35.109Z"
+          }
+        },
+        {
+          "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+          "label": "plan explanation",
+          "availability": {
+            "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "checked_at": "2026-12-31T06:25:35.167Z"
+          }
+        },
+        {
+          "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+          "label": "HUD screening guidance",
+          "availability": {
+            "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "checked_at": "2026-12-31T06:25:35.067Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its pricing page shows starting rather than universal prices.",
+      "evidence_links": [
+        {
+          "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+          "label": "TurboTenant fee guide",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "checked_at": "2026-12-31T06:25:34.757Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing",
+          "label": "TenantCloud pricing",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing",
+            "checked_at": "2026-12-31T06:25:34.475Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/pricing/",
+          "label": "Stessa paid-plan information",
+          "availability": {
+            "url": "https://www.stessa.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/pricing/",
+            "checked_at": "2026-12-31T06:25:34.887Z"
+          }
+        },
+        {
+          "url": "https://www.turbotenant.com/",
+          "label": "TurboTenant",
+          "availability": {
+            "url": "https://www.turbotenant.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.turbotenant.com/",
+            "checked_at": "2026-12-31T06:25:34.587Z"
+          }
+        },
+        {
+          "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+          "label": "current help documentation",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "checked_at": "2026-12-31T06:25:34.763Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:25:34.645Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/",
+          "label": "Stessa",
+          "availability": {
+            "url": "https://www.stessa.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/",
+            "checked_at": "2026-12-31T06:25:35.109Z"
+          }
+        },
+        {
+          "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+          "label": "plan explanation",
+          "availability": {
+            "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "checked_at": "2026-12-31T06:25:35.167Z"
+          }
+        },
+        {
+          "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+          "label": "HUD screening guidance",
+          "availability": {
+            "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "checked_at": "2026-12-31T06:25:35.067Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Review whether a landlord can correctly allocate funds to rent, deposits, fees or credits rather than classifying every receipt as monthly rental income.",
+      "evidence_links": [
+        {
+          "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+          "label": "TurboTenant fee guide",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "checked_at": "2026-12-31T06:25:34.757Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing",
+          "label": "TenantCloud pricing",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing",
+            "checked_at": "2026-12-31T06:25:34.475Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/pricing/",
+          "label": "Stessa paid-plan information",
+          "availability": {
+            "url": "https://www.stessa.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/pricing/",
+            "checked_at": "2026-12-31T06:25:34.887Z"
+          }
+        },
+        {
+          "url": "https://www.turbotenant.com/",
+          "label": "TurboTenant",
+          "availability": {
+            "url": "https://www.turbotenant.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.turbotenant.com/",
+            "checked_at": "2026-12-31T06:25:34.587Z"
+          }
+        },
+        {
+          "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+          "label": "current help documentation",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "checked_at": "2026-12-31T06:25:34.763Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:25:34.645Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/",
+          "label": "Stessa",
+          "availability": {
+            "url": "https://www.stessa.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/",
+            "checked_at": "2026-12-31T06:25:35.109Z"
+          }
+        },
+        {
+          "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+          "label": "plan explanation",
+          "availability": {
+            "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "checked_at": "2026-12-31T06:25:35.167Z"
+          }
+        },
+        {
+          "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+          "label": "HUD screening guidance",
+          "availability": {
+            "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "checked_at": "2026-12-31T06:25:35.067Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Understand transfer times, the cost of payment methods and the process for reversals before relying on the tool for important expenses.",
+      "evidence_links": [
+        {
+          "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+          "label": "TurboTenant fee guide",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "checked_at": "2026-12-31T06:25:34.757Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing",
+          "label": "TenantCloud pricing",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing",
+            "checked_at": "2026-12-31T06:25:34.475Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/pricing/",
+          "label": "Stessa paid-plan information",
+          "availability": {
+            "url": "https://www.stessa.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/pricing/",
+            "checked_at": "2026-12-31T06:25:34.887Z"
+          }
+        },
+        {
+          "url": "https://www.turbotenant.com/",
+          "label": "TurboTenant",
+          "availability": {
+            "url": "https://www.turbotenant.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.turbotenant.com/",
+            "checked_at": "2026-12-31T06:25:34.587Z"
+          }
+        },
+        {
+          "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+          "label": "current help documentation",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "checked_at": "2026-12-31T06:25:34.763Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:25:34.645Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/",
+          "label": "Stessa",
+          "availability": {
+            "url": "https://www.stessa.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/",
+            "checked_at": "2026-12-31T06:25:35.109Z"
+          }
+        },
+        {
+          "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+          "label": "plan explanation",
+          "availability": {
+            "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "checked_at": "2026-12-31T06:25:35.167Z"
+          }
+        },
+        {
+          "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+          "label": "HUD screening guidance",
+          "availability": {
+            "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "checked_at": "2026-12-31T06:25:35.067Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Check how a portfolio of multiple entities is handled and whether the export matches the accountant's required format.",
+      "evidence_links": [
+        {
+          "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+          "label": "TurboTenant fee guide",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "checked_at": "2026-12-31T06:25:34.757Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing",
+          "label": "TenantCloud pricing",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing",
+            "checked_at": "2026-12-31T06:25:34.475Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/pricing/",
+          "label": "Stessa paid-plan information",
+          "availability": {
+            "url": "https://www.stessa.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/pricing/",
+            "checked_at": "2026-12-31T06:25:34.887Z"
+          }
+        },
+        {
+          "url": "https://www.turbotenant.com/",
+          "label": "TurboTenant",
+          "availability": {
+            "url": "https://www.turbotenant.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.turbotenant.com/",
+            "checked_at": "2026-12-31T06:25:34.587Z"
+          }
+        },
+        {
+          "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+          "label": "current help documentation",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "checked_at": "2026-12-31T06:25:34.763Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:25:34.645Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/",
+          "label": "Stessa",
+          "availability": {
+            "url": "https://www.stessa.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/",
+            "checked_at": "2026-12-31T06:25:35.109Z"
+          }
+        },
+        {
+          "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+          "label": "plan explanation",
+          "availability": {
+            "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "checked_at": "2026-12-31T06:25:35.167Z"
+          }
+        },
+        {
+          "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+          "label": "HUD screening guidance",
+          "availability": {
+            "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "checked_at": "2026-12-31T06:25:35.067Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Maintain the accounts and records required for your business and jurisdiction; classify unusual items with your accountant.",
+      "evidence_links": [
+        {
+          "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+          "label": "TurboTenant fee guide",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "checked_at": "2026-12-31T06:25:34.757Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing",
+          "label": "TenantCloud pricing",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing",
+            "checked_at": "2026-12-31T06:25:34.475Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/pricing/",
+          "label": "Stessa paid-plan information",
+          "availability": {
+            "url": "https://www.stessa.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/pricing/",
+            "checked_at": "2026-12-31T06:25:34.887Z"
+          }
+        },
+        {
+          "url": "https://www.turbotenant.com/",
+          "label": "TurboTenant",
+          "availability": {
+            "url": "https://www.turbotenant.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.turbotenant.com/",
+            "checked_at": "2026-12-31T06:25:34.587Z"
+          }
+        },
+        {
+          "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+          "label": "current help documentation",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "checked_at": "2026-12-31T06:25:34.763Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:25:34.645Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/",
+          "label": "Stessa",
+          "availability": {
+            "url": "https://www.stessa.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/",
+            "checked_at": "2026-12-31T06:25:35.109Z"
+          }
+        },
+        {
+          "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+          "label": "plan explanation",
+          "availability": {
+            "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "checked_at": "2026-12-31T06:25:35.167Z"
+          }
+        },
+        {
+          "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+          "label": "HUD screening guidance",
+          "availability": {
+            "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "checked_at": "2026-12-31T06:25:35.067Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Work out the real portfolio cost For a 15-unit business, TurboTenant Essentials is $199 per year, or $16.58 as an annual equivalent.",
+      "evidence_links": [
+        {
+          "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+          "label": "TurboTenant fee guide",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "checked_at": "2026-12-31T06:25:34.757Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing",
+          "label": "TenantCloud pricing",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing",
+            "checked_at": "2026-12-31T06:25:34.475Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/pricing/",
+          "label": "Stessa paid-plan information",
+          "availability": {
+            "url": "https://www.stessa.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/pricing/",
+            "checked_at": "2026-12-31T06:25:34.887Z"
+          }
+        },
+        {
+          "url": "https://www.turbotenant.com/",
+          "label": "TurboTenant",
+          "availability": {
+            "url": "https://www.turbotenant.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.turbotenant.com/",
+            "checked_at": "2026-12-31T06:25:34.587Z"
+          }
+        },
+        {
+          "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+          "label": "current help documentation",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "checked_at": "2026-12-31T06:25:34.763Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:25:34.645Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/",
+          "label": "Stessa",
+          "availability": {
+            "url": "https://www.stessa.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/",
+            "checked_at": "2026-12-31T06:25:35.109Z"
+          }
+        },
+        {
+          "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+          "label": "plan explanation",
+          "availability": {
+            "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "checked_at": "2026-12-31T06:25:35.167Z"
+          }
+        },
+        {
+          "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+          "label": "HUD screening guidance",
+          "availability": {
+            "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "checked_at": "2026-12-31T06:25:35.067Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Pro is $399 per year, or $33.25 per month equivalent.",
+      "evidence_links": [
+        {
+          "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+          "label": "TurboTenant fee guide",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "checked_at": "2026-12-31T06:25:34.757Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing",
+          "label": "TenantCloud pricing",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing",
+            "checked_at": "2026-12-31T06:25:34.475Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/pricing/",
+          "label": "Stessa paid-plan information",
+          "availability": {
+            "url": "https://www.stessa.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/pricing/",
+            "checked_at": "2026-12-31T06:25:34.887Z"
+          }
+        },
+        {
+          "url": "https://www.turbotenant.com/",
+          "label": "TurboTenant",
+          "availability": {
+            "url": "https://www.turbotenant.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.turbotenant.com/",
+            "checked_at": "2026-12-31T06:25:34.587Z"
+          }
+        },
+        {
+          "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+          "label": "current help documentation",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "checked_at": "2026-12-31T06:25:34.763Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:25:34.645Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/",
+          "label": "Stessa",
+          "availability": {
+            "url": "https://www.stessa.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/",
+            "checked_at": "2026-12-31T06:25:35.109Z"
+          }
+        },
+        {
+          "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+          "label": "plan explanation",
+          "availability": {
+            "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "checked_at": "2026-12-31T06:25:35.167Z"
+          }
+        },
+        {
+          "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+          "label": "HUD screening guidance",
+          "availability": {
+            "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "checked_at": "2026-12-31T06:25:35.067Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Stessa's Manage tier is $144/year on its annual rate and Pro $336/year, before other charges.",
+      "evidence_links": [
+        {
+          "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+          "label": "TurboTenant fee guide",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "checked_at": "2026-12-31T06:25:34.757Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing",
+          "label": "TenantCloud pricing",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing",
+            "checked_at": "2026-12-31T06:25:34.475Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/pricing/",
+          "label": "Stessa paid-plan information",
+          "availability": {
+            "url": "https://www.stessa.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/pricing/",
+            "checked_at": "2026-12-31T06:25:34.887Z"
+          }
+        },
+        {
+          "url": "https://www.turbotenant.com/",
+          "label": "TurboTenant",
+          "availability": {
+            "url": "https://www.turbotenant.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.turbotenant.com/",
+            "checked_at": "2026-12-31T06:25:34.587Z"
+          }
+        },
+        {
+          "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+          "label": "current help documentation",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "checked_at": "2026-12-31T06:25:34.763Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:25:34.645Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/",
+          "label": "Stessa",
+          "availability": {
+            "url": "https://www.stessa.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/",
+            "checked_at": "2026-12-31T06:25:35.109Z"
+          }
+        },
+        {
+          "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+          "label": "plan explanation",
+          "availability": {
+            "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "checked_at": "2026-12-31T06:25:35.167Z"
+          }
+        },
+        {
+          "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+          "label": "HUD screening guidance",
+          "availability": {
+            "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "checked_at": "2026-12-31T06:25:35.067Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If the software reduces that by two hours at a hypothetical owner time value of $30 per hour, the time savings are $60 monthly.",
+      "evidence_links": [
+        {
+          "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+          "label": "TurboTenant fee guide",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "checked_at": "2026-12-31T06:25:34.757Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing",
+          "label": "TenantCloud pricing",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing",
+            "checked_at": "2026-12-31T06:25:34.475Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/pricing/",
+          "label": "Stessa paid-plan information",
+          "availability": {
+            "url": "https://www.stessa.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/pricing/",
+            "checked_at": "2026-12-31T06:25:34.887Z"
+          }
+        },
+        {
+          "url": "https://www.turbotenant.com/",
+          "label": "TurboTenant",
+          "availability": {
+            "url": "https://www.turbotenant.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.turbotenant.com/",
+            "checked_at": "2026-12-31T06:25:34.587Z"
+          }
+        },
+        {
+          "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+          "label": "current help documentation",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "checked_at": "2026-12-31T06:25:34.763Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:25:34.645Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/",
+          "label": "Stessa",
+          "availability": {
+            "url": "https://www.stessa.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/",
+            "checked_at": "2026-12-31T06:25:35.109Z"
+          }
+        },
+        {
+          "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+          "label": "plan explanation",
+          "availability": {
+            "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "checked_at": "2026-12-31T06:25:35.167Z"
+          }
+        },
+        {
+          "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+          "label": "HUD screening guidance",
+          "availability": {
+            "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "checked_at": "2026-12-31T06:25:35.067Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A service that tracks rent payments but cannot clearly distinguish security deposits, prepaid rent and repairs may complicate year-end work.",
+      "evidence_links": [
+        {
+          "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+          "label": "TurboTenant fee guide",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "checked_at": "2026-12-31T06:25:34.757Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing",
+          "label": "TenantCloud pricing",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing",
+            "checked_at": "2026-12-31T06:25:34.475Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/pricing/",
+          "label": "Stessa paid-plan information",
+          "availability": {
+            "url": "https://www.stessa.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/pricing/",
+            "checked_at": "2026-12-31T06:25:34.887Z"
+          }
+        },
+        {
+          "url": "https://www.turbotenant.com/",
+          "label": "TurboTenant",
+          "availability": {
+            "url": "https://www.turbotenant.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.turbotenant.com/",
+            "checked_at": "2026-12-31T06:25:34.587Z"
+          }
+        },
+        {
+          "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+          "label": "current help documentation",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "checked_at": "2026-12-31T06:25:34.763Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:25:34.645Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/",
+          "label": "Stessa",
+          "availability": {
+            "url": "https://www.stessa.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/",
+            "checked_at": "2026-12-31T06:25:35.109Z"
+          }
+        },
+        {
+          "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+          "label": "plan explanation",
+          "availability": {
+            "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "checked_at": "2026-12-31T06:25:35.167Z"
+          }
+        },
+        {
+          "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+          "label": "HUD screening guidance",
+          "availability": {
+            "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "checked_at": "2026-12-31T06:25:35.067Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Imagine a fictional building with eight occupied units, each renting for $1,250.",
+      "evidence_links": [
+        {
+          "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+          "label": "TurboTenant fee guide",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "checked_at": "2026-12-31T06:25:34.757Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing",
+          "label": "TenantCloud pricing",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing",
+            "checked_at": "2026-12-31T06:25:34.475Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/pricing/",
+          "label": "Stessa paid-plan information",
+          "availability": {
+            "url": "https://www.stessa.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/pricing/",
+            "checked_at": "2026-12-31T06:25:34.887Z"
+          }
+        },
+        {
+          "url": "https://www.turbotenant.com/",
+          "label": "TurboTenant",
+          "availability": {
+            "url": "https://www.turbotenant.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.turbotenant.com/",
+            "checked_at": "2026-12-31T06:25:34.587Z"
+          }
+        },
+        {
+          "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+          "label": "current help documentation",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "checked_at": "2026-12-31T06:25:34.763Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:25:34.645Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/",
+          "label": "Stessa",
+          "availability": {
+            "url": "https://www.stessa.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/",
+            "checked_at": "2026-12-31T06:25:35.109Z"
+          }
+        },
+        {
+          "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+          "label": "plan explanation",
+          "availability": {
+            "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "checked_at": "2026-12-31T06:25:35.167Z"
+          }
+        },
+        {
+          "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+          "label": "HUD screening guidance",
+          "availability": {
+            "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "checked_at": "2026-12-31T06:25:35.067Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Gross scheduled monthly rent is $10,000.",
+      "evidence_links": [
+        {
+          "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+          "label": "TurboTenant fee guide",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "checked_at": "2026-12-31T06:25:34.757Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing",
+          "label": "TenantCloud pricing",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing",
+            "checked_at": "2026-12-31T06:25:34.475Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/pricing/",
+          "label": "Stessa paid-plan information",
+          "availability": {
+            "url": "https://www.stessa.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/pricing/",
+            "checked_at": "2026-12-31T06:25:34.887Z"
+          }
+        },
+        {
+          "url": "https://www.turbotenant.com/",
+          "label": "TurboTenant",
+          "availability": {
+            "url": "https://www.turbotenant.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.turbotenant.com/",
+            "checked_at": "2026-12-31T06:25:34.587Z"
+          }
+        },
+        {
+          "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+          "label": "current help documentation",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "checked_at": "2026-12-31T06:25:34.763Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:25:34.645Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/",
+          "label": "Stessa",
+          "availability": {
+            "url": "https://www.stessa.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/",
+            "checked_at": "2026-12-31T06:25:35.109Z"
+          }
+        },
+        {
+          "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+          "label": "plan explanation",
+          "availability": {
+            "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "checked_at": "2026-12-31T06:25:35.167Z"
+          }
+        },
+        {
+          "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+          "label": "HUD screening guidance",
+          "availability": {
+            "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "checked_at": "2026-12-31T06:25:35.067Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If one tenant has paid only $750 and the remaining seven have paid in full, actual rent collected is $9,500 and the outstanding amount is $500, before any other charges or credits.",
+      "evidence_links": [
+        {
+          "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+          "label": "TurboTenant fee guide",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "checked_at": "2026-12-31T06:25:34.757Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing",
+          "label": "TenantCloud pricing",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing",
+            "checked_at": "2026-12-31T06:25:34.475Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/pricing/",
+          "label": "Stessa paid-plan information",
+          "availability": {
+            "url": "https://www.stessa.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/pricing/",
+            "checked_at": "2026-12-31T06:25:34.887Z"
+          }
+        },
+        {
+          "url": "https://www.turbotenant.com/",
+          "label": "TurboTenant",
+          "availability": {
+            "url": "https://www.turbotenant.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.turbotenant.com/",
+            "checked_at": "2026-12-31T06:25:34.587Z"
+          }
+        },
+        {
+          "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+          "label": "current help documentation",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "checked_at": "2026-12-31T06:25:34.763Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:25:34.645Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/",
+          "label": "Stessa",
+          "availability": {
+            "url": "https://www.stessa.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/",
+            "checked_at": "2026-12-31T06:25:35.109Z"
+          }
+        },
+        {
+          "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+          "label": "plan explanation",
+          "availability": {
+            "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "checked_at": "2026-12-31T06:25:35.167Z"
+          }
+        },
+        {
+          "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+          "label": "HUD screening guidance",
+          "availability": {
+            "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "checked_at": "2026-12-31T06:25:35.067Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Keep tenant screening fair and predictable Use documented and consistent application criteria, protect applicants' personal data and check applicable federal, state and local requirements before rejecting an application or collecting a fee.",
+      "evidence_links": [
+        {
+          "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+          "label": "TurboTenant fee guide",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "checked_at": "2026-12-31T06:25:34.757Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing",
+          "label": "TenantCloud pricing",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing",
+            "checked_at": "2026-12-31T06:25:34.475Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/pricing/",
+          "label": "Stessa paid-plan information",
+          "availability": {
+            "url": "https://www.stessa.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/pricing/",
+            "checked_at": "2026-12-31T06:25:34.887Z"
+          }
+        },
+        {
+          "url": "https://www.turbotenant.com/",
+          "label": "TurboTenant",
+          "availability": {
+            "url": "https://www.turbotenant.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.turbotenant.com/",
+            "checked_at": "2026-12-31T06:25:34.587Z"
+          }
+        },
+        {
+          "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+          "label": "current help documentation",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "checked_at": "2026-12-31T06:25:34.763Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:25:34.645Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/",
+          "label": "Stessa",
+          "availability": {
+            "url": "https://www.stessa.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/",
+            "checked_at": "2026-12-31T06:25:35.109Z"
+          }
+        },
+        {
+          "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+          "label": "plan explanation",
+          "availability": {
+            "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "checked_at": "2026-12-31T06:25:35.167Z"
+          }
+        },
+        {
+          "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+          "label": "HUD screening guidance",
+          "availability": {
+            "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "checked_at": "2026-12-31T06:25:35.067Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Determine how to record decisions, dispute incorrect reports, handle any required notices and keep sensitive records appropriately restricted.",
+      "evidence_links": [
+        {
+          "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+          "label": "TurboTenant fee guide",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "checked_at": "2026-12-31T06:25:34.757Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing",
+          "label": "TenantCloud pricing",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing",
+            "checked_at": "2026-12-31T06:25:34.475Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/pricing/",
+          "label": "Stessa paid-plan information",
+          "availability": {
+            "url": "https://www.stessa.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/pricing/",
+            "checked_at": "2026-12-31T06:25:34.887Z"
+          }
+        },
+        {
+          "url": "https://www.turbotenant.com/",
+          "label": "TurboTenant",
+          "availability": {
+            "url": "https://www.turbotenant.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.turbotenant.com/",
+            "checked_at": "2026-12-31T06:25:34.587Z"
+          }
+        },
+        {
+          "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+          "label": "current help documentation",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "checked_at": "2026-12-31T06:25:34.763Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:25:34.645Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/",
+          "label": "Stessa",
+          "availability": {
+            "url": "https://www.stessa.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/",
+            "checked_at": "2026-12-31T06:25:35.109Z"
+          }
+        },
+        {
+          "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+          "label": "plan explanation",
+          "availability": {
+            "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "checked_at": "2026-12-31T06:25:35.167Z"
+          }
+        },
+        {
+          "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+          "label": "HUD screening guidance",
+          "availability": {
+            "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "checked_at": "2026-12-31T06:25:35.067Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The federal HUD screening guidance offers background for evaluating fair screening practices; confirm current local and federal rules before implementing a policy.",
+      "evidence_links": [
+        {
+          "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+          "label": "TurboTenant fee guide",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+            "checked_at": "2026-12-31T06:25:34.757Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing",
+          "label": "TenantCloud pricing",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing",
+            "checked_at": "2026-12-31T06:25:34.475Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/pricing/",
+          "label": "Stessa paid-plan information",
+          "availability": {
+            "url": "https://www.stessa.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/pricing/",
+            "checked_at": "2026-12-31T06:25:34.887Z"
+          }
+        },
+        {
+          "url": "https://www.turbotenant.com/",
+          "label": "TurboTenant",
+          "availability": {
+            "url": "https://www.turbotenant.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.turbotenant.com/",
+            "checked_at": "2026-12-31T06:25:34.587Z"
+          }
+        },
+        {
+          "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+          "label": "current help documentation",
+          "availability": {
+            "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+            "checked_at": "2026-12-31T06:25:34.763Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:25:34.645Z"
+          }
+        },
+        {
+          "url": "https://www.stessa.com/",
+          "label": "Stessa",
+          "availability": {
+            "url": "https://www.stessa.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stessa.com/",
+            "checked_at": "2026-12-31T06:25:35.109Z"
+          }
+        },
+        {
+          "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+          "label": "plan explanation",
+          "availability": {
+            "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+            "checked_at": "2026-12-31T06:25:35.167Z"
+          }
+        },
+        {
+          "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+          "label": "HUD screening guidance",
+          "availability": {
+            "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+            "checked_at": "2026-12-31T06:25:35.067Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://support.turbotenant.com/en/articles/4003980-is-there-a-cost-to-sign-up-for-turbotenant",
+      "checked_at": "2026-12-31T06:25:34.757Z"
+    },
+    {
+      "url": "https://www.tenantcloud.com/pricing",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.tenantcloud.com/pricing",
+      "checked_at": "2026-12-31T06:25:34.475Z"
+    },
+    {
+      "url": "https://www.stessa.com/pricing/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.stessa.com/pricing/",
+      "checked_at": "2026-12-31T06:25:34.887Z"
+    },
+    {
+      "url": "https://www.turbotenant.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.turbotenant.com/",
+      "checked_at": "2026-12-31T06:25:34.587Z"
+    },
+    {
+      "url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://support.turbotenant.com/en/articles/6046107-what-s-included-in-the-pro-plan-now-part-of-premium",
+      "checked_at": "2026-12-31T06:25:34.763Z"
+    },
+    {
+      "url": "https://www.tenantcloud.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.tenantcloud.com/",
+      "checked_at": "2026-12-31T06:25:34.645Z"
+    },
+    {
+      "url": "https://www.stessa.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.stessa.com/",
+      "checked_at": "2026-12-31T06:25:35.109Z"
+    },
+    {
+      "url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://support.stessa.com/en/articles/8923940-stessa-pro-faqs",
+      "checked_at": "2026-12-31T06:25:35.167Z"
+    },
+    {
+      "url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://archives.hud.gov/news/2024/FHEO_Guidance_on_Screening_of_Applicants_for_Rental_Housing.pdf",
+      "checked_at": "2026-12-31T06:25:35.067Z"
+    }
+  ]
+}

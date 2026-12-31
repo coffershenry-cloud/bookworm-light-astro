@@ -1,0 +1,417 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best E-Signature Software for Small Businesses in 2027",
+    "slug": "best-e-signature-software-for-small",
+    "source_file": "src/content/posts/best-e-signature-software-for-small.md"
+  },
+  "generated_at": "2026-12-31T06:24:30.118Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 71,
+    "claims_with_source_links": 2,
+    "claims_needing_sources": 69,
+    "source_links_tested": 2,
+    "accessible_source_links": 2,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "However, not every electronic signature platform offers the same value.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Some focus on straightforward document signing, while others include proposal creation, approval workflows, document tracking and integrations with other business applications.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The right option depends on how many documents your business sends, how many employees need to manage them and which features you actually use.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "In This Guide E-signature software comparison How we evaluated the platforms DocuSign Dropbox Sign PandaDoc Zoho Sign Adobe Acrobat Sign Important features to compare How much does e-signature software cost?",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Software Best For Main Strength Pricing Approach DocuSign General business agreements Established signing workflows and integrations Per-user plans with sending limits Dropbox Sign Simple document signing Straightforward signature requests and Dropbox workflows Individual and team subscriptions PandaDoc Sales proposals and client agreements Document creation, tracking and e-signatures Free option and paid per-seat plans Zoho Sign Businesses using Zoho applications Connected workflows and document management Free and paid plans with envelope limits Adobe Acrobat Sign PDF-heavy businesses PDF editing and signature workflows Acrobat business subscriptions and specialist plans",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Pricing note: Prices, billing options, plan names and usage allowances can change.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The comparison below explains the publicly listed plan structures found during research.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Check the vendor's current pricing page for the exact amount available to your country and billing arrangement before purchasing.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Document management: Can users organize, find and download completed agreements?",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Pricing and limits: Are there restrictions on users, signature requests, envelopes or advanced features?",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "DocuSign is one of the most established names in electronic signatures.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "For a small business that regularly works with customers, contractors, suppliers or business partners, DocuSign offers a familiar signing process and a range of integrations.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "What DocuSign Offers Electronic signature requests and signing workflows.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Team collaboration and additional workflow features on eligible plans.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "DocuSign offers Personal, Standard and Business Pro plans, alongside options for larger organizations.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Its US pricing page lists Personal at $10 per month when billed annually, Standard at $25 per user per month and Business Pro at $40 per user per month.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The plans have different sending allowances, and the Standard and Business Pro plans list 100 envelopes per user per year.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "These figures are a US pricing reference, not a guaranteed price in every country.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Per-user pricing can add up as the team grows.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "What Dropbox Sign Offers Online signature requests.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Team-oriented features on eligible plans.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Its pricing page has displayed Essentials from $15 per month and Standard from $25 per user per month, with annual billing options and regional variations.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Team subscriptions can cost more than individual plans.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "View Dropbox Sign plans and pricing",
+      "evidence_links": [
+        {
+          "url": "https://sign.dropbox.com/products/dropbox-sign/pricing",
+          "label": "View Dropbox Sign plans and pricing",
+          "availability": {
+            "url": "https://sign.dropbox.com/products/dropbox-sign/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://sign.dropbox.com/products/dropbox-sign/pricing",
+            "checked_at": "2026-12-31T06:24:30.118Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "This makes it particularly useful for small businesses that regularly send documents to prospective and existing customers.&nbsp; &nbsp;",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "For example, a marketing agency could prepare a service proposal, include pricing information, send it to a prospective client and track the document as the client reviews and signs it.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "What PandaDoc Offers Document creation and editing tools.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Approval workflows and team collaboration on eligible plans.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "PandaDoc offers a Free plan, Starter, Business and Enterprise options.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Its published US annual-billing prices list Starter at $19 per seat per month and Business at $49 per seat per month.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The Free plan includes five documents per month, while paid plans provide additional document creation and workflow capabilities.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Some automation features involve usage credits or additional costs.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "It supports signature requests, templates, reminders, audit trails and workflows.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "What Zoho Sign Offers Electronic signatures and document workflows.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Advanced workflow and automation options on eligible plans.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Zoho Sign offers a Free plan for a single user, with five envelopes per month.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The Standard plan includes 25 envelopes per user per month, while higher plans add further capabilities such as unlimited envelopes, branding, bulk sending and additional workflow controls.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Zoho also offers custom pricing for organizations with specialized or high-volume requirements.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Visit Zoho Sign's official pricing page",
+      "evidence_links": [
+        {
+          "url": "https://www.zoho.com/sign/pricing.html",
+          "label": "Visit Zoho Sign's official pricing page",
+          "availability": {
+            "url": "https://www.zoho.com/sign/pricing.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoho.com/sign/pricing.html",
+            "checked_at": "2026-12-31T06:24:30.034Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "What Adobe Acrobat Sign Offers Electronic signature requests.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Adobe's business pricing page lists Acrobat Standard for teams at US$16.99 per license per month and Acrobat Pro for teams at US$23.99 per license per month, on annual commitments billed monthly.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Adobe also offers Acrobat Sign Solutions for organizations that need more specialized electronic signature capabilities.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Some platforms limit how many documents or signature requests a user can send during a month or year.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "These tools become more valuable as a business adds employees and handles more agreements.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Depending on the provider and plan, this may include timestamps, recipient activity and document completion details.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Business agreements can contain personal information, pricing details, confidential terms and other sensitive data.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Depending on the platform, these may include customer relationship management systems, cloud storage, productivity tools and document management applications.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Check whether the integration you need is included in the subscription or requires a higher plan, usage credits or a separate service.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "How Much Does E-Signature Software Cost?",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Some providers charge per user, while others offer individual subscriptions, account-based pricing or custom plans.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "When comparing the total cost, consider these factors:",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Cost Factor What to Check User licenses How many employees need permission to send documents?",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "A Practical Buying Tip Estimate how many documents your business sends in a typical month, then identify the employees who actually need to send them.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Customers and suppliers who receive and sign a request generally do not need the same paid sender subscription as your employees.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "In the United States, the federal Electronic Signatures in Global and National Commerce Act (ESIGN Act) generally establishes that a signature or contract cannot be denied legal effect solely because it is electronic.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "State laws based on the Uniform Electronic Transactions Act (UETA) also provide a framework for electronic transactions in many states.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Electronic signatures are generally capable of being used to execute documents under UK law.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "However, the required form of signature, witnessing rules and document type can affect whether a particular signing process is appropriate.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Canada and other countries have their own laws governing electronic signatures and electronic transactions.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Businesses serving international customers should confirm which legal rules apply before relying on a particular signing process.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The best platform is the one that supports your document workflow without making you pay for features you rarely use.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Focus on sending allowances, templates, ease of use and the number of employees who need access.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Consider whether PDF editing and signing in one environment justify the subscription cost.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "A signing process should be straightforward for customers, suppliers and contractors, not just for the employee sending the document.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Some providers offer free plans with usage restrictions.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "PandaDoc has a free option that includes five documents per month, while Zoho Sign offers a free single-user plan with five envelopes per month.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Do customers need an account to sign an electronic document?",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Check the number of sending users, monthly or annual envelope limits, templates, signing order, audit trails, authentication options, integrations, storage, billing commitment and extra usage charges.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Compare the number of senders, expected document volume, included features and annual cost.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Test each one with a typical business agreement, check the recipient signing experience and calculate the cost using your actual number of senders and expected monthly volume.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Pricing references are provided for comparison and may vary by country, billing period, taxes and promotional offers.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://sign.dropbox.com/products/dropbox-sign/pricing",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://sign.dropbox.com/products/dropbox-sign/pricing",
+      "checked_at": "2026-12-31T06:24:30.118Z"
+    },
+    {
+      "url": "https://www.zoho.com/sign/pricing.html",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.zoho.com/sign/pricing.html",
+      "checked_at": "2026-12-31T06:24:30.034Z"
+    }
+  ]
+}

@@ -1,0 +1,1004 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Geico Commercial vs. Progressive Commercial for Box Trucks & Dump Trucks",
+    "slug": "geico-vs-progressive-box-dump-truck-insurance",
+    "source_file": "src/content/posts/geico-vs-progressive-box-dump-truck-insurance.md"
+  },
+  "generated_at": "2026-12-31T06:25:23.361Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 25,
+    "claims_with_source_links": 25,
+    "claims_needing_sources": 0,
+    "source_links_tested": 7,
+    "accessible_source_links": 7,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "Provide the truck's gross vehicle weight rating, body type, payload, radius, ownership, financing, operating authority, states travelled, and hired or owner drivers.",
+      "evidence_links": [
+        {
+          "url": "https://www.geico.com/commercial-auto-insurance/",
+          "label": "GEICO",
+          "availability": {
+            "url": "https://www.geico.com/commercial-auto-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.geico.com/commercial-auto-insurance/",
+            "checked_at": "2026-12-31T06:25:23.316Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Misclassifying delivery or dump operations as ordinary business use can cause serious coverage and underwriting problems.",
+      "evidence_links": [
+        {
+          "url": "https://www.geico.com/commercial-auto-insurance/",
+          "label": "GEICO",
+          "availability": {
+            "url": "https://www.geico.com/commercial-auto-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.geico.com/commercial-auto-insurance/",
+            "checked_at": "2026-12-31T06:25:23.316Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The material describes coverage for relevant truck types and discusses physical damage protection for certain situations.",
+      "evidence_links": [
+        {
+          "url": "https://www.geico.com/commercial-auto-insurance/truck-insurance/box-truck-insurance/",
+          "label": "commercial box truck insurance",
+          "availability": {
+            "url": "https://www.geico.com/commercial-auto-insurance/truck-insurance/box-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.geico.com/commercial-auto-insurance/truck-insurance/box-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.299Z"
+          }
+        },
+        {
+          "url": "https://www.geico.com/commercial-auto-insurance/truck-insurance/dump-truck-insurance/",
+          "label": "dump truck insurance",
+          "availability": {
+            "url": "https://www.geico.com/commercial-auto-insurance/truck-insurance/dump-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.geico.com/commercial-auto-insurance/truck-insurance/dump-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.324Z"
+          }
+        },
+        {
+          "url": "https://www.progressivecommercial.com/",
+          "label": "Progressive Commercial",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/",
+            "checked_at": "2026-12-31T06:25:23.204Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "GEICO discusses commercial coverage options rather than promising approval of every vehicle and commodity.",
+      "evidence_links": [
+        {
+          "url": "https://www.geico.com/commercial-auto-insurance/truck-insurance/box-truck-insurance/",
+          "label": "commercial box truck insurance",
+          "availability": {
+            "url": "https://www.geico.com/commercial-auto-insurance/truck-insurance/box-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.geico.com/commercial-auto-insurance/truck-insurance/box-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.299Z"
+          }
+        },
+        {
+          "url": "https://www.geico.com/commercial-auto-insurance/truck-insurance/dump-truck-insurance/",
+          "label": "dump truck insurance",
+          "availability": {
+            "url": "https://www.geico.com/commercial-auto-insurance/truck-insurance/dump-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.geico.com/commercial-auto-insurance/truck-insurance/dump-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.324Z"
+          }
+        },
+        {
+          "url": "https://www.progressivecommercial.com/",
+          "label": "Progressive Commercial",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/",
+            "checked_at": "2026-12-31T06:25:23.204Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask who the actual issuing insurer will be, whether the specific operation and state are eligible, and whether required filings, cargo and physical damage are available.",
+      "evidence_links": [
+        {
+          "url": "https://www.geico.com/commercial-auto-insurance/truck-insurance/box-truck-insurance/",
+          "label": "commercial box truck insurance",
+          "availability": {
+            "url": "https://www.geico.com/commercial-auto-insurance/truck-insurance/box-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.geico.com/commercial-auto-insurance/truck-insurance/box-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.299Z"
+          }
+        },
+        {
+          "url": "https://www.geico.com/commercial-auto-insurance/truck-insurance/dump-truck-insurance/",
+          "label": "dump truck insurance",
+          "availability": {
+            "url": "https://www.geico.com/commercial-auto-insurance/truck-insurance/dump-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.geico.com/commercial-auto-insurance/truck-insurance/dump-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.324Z"
+          }
+        },
+        {
+          "url": "https://www.progressivecommercial.com/",
+          "label": "Progressive Commercial",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/",
+            "checked_at": "2026-12-31T06:25:23.204Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A physical damage-only option is not a substitute for legally required liability insurance or a carrier's operating requirements.",
+      "evidence_links": [
+        {
+          "url": "https://www.geico.com/commercial-auto-insurance/truck-insurance/box-truck-insurance/",
+          "label": "commercial box truck insurance",
+          "availability": {
+            "url": "https://www.geico.com/commercial-auto-insurance/truck-insurance/box-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.geico.com/commercial-auto-insurance/truck-insurance/box-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.299Z"
+          }
+        },
+        {
+          "url": "https://www.geico.com/commercial-auto-insurance/truck-insurance/dump-truck-insurance/",
+          "label": "dump truck insurance",
+          "availability": {
+            "url": "https://www.geico.com/commercial-auto-insurance/truck-insurance/dump-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.geico.com/commercial-auto-insurance/truck-insurance/dump-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.324Z"
+          }
+        },
+        {
+          "url": "https://www.progressivecommercial.com/",
+          "label": "Progressive Commercial",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/",
+            "checked_at": "2026-12-31T06:25:23.204Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Progressive also publishes guidance on box truck coverage and dump truck coverage .",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+          "label": "box truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.106Z"
+          }
+        },
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+          "label": "dump truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.361Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+          "label": "FMCSA's insurance filing requirements",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "checked_at": "2026-12-31T06:25:23.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Request the specific policy for the insured activity, including the truck's configuration, in-transit goods, and any federal or state filings.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+          "label": "box truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.106Z"
+          }
+        },
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+          "label": "dump truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.361Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+          "label": "FMCSA's insurance filing requirements",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "checked_at": "2026-12-31T06:25:23.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Confirm whether separate cargo, trailer interchange, equipment or motor carrier liability coverage is needed.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+          "label": "box truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.106Z"
+          }
+        },
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+          "label": "dump truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.361Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+          "label": "FMCSA's insurance filing requirements",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "checked_at": "2026-12-31T06:25:23.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare the coverages that matter to each truck Coverage question Box truck Dump truck Auto liability Road accidents and deliveries Road accidents and heavy hauling Physical damage Cab, cargo body and permanently attached equipment Truck, dump body and hydraulic system as insured Cargo Customer goods, loading/unloading and theft risks Check commodity and contractual exposure Commercial general liability Non-auto operations if needed Jobsite and non-auto operations as applicable Additional exposures Refrigeration breakdown, rental substitute, freight contracts Specialized repair, onsite operations, equipment limitations Commercial auto insurance does not automatically cover damage to everything carried, portable equipment or every incident at a jobsite.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+          "label": "box truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.106Z"
+          }
+        },
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+          "label": "dump truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.361Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+          "label": "FMCSA's insurance filing requirements",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "checked_at": "2026-12-31T06:25:23.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Separately address motor truck cargo for qualifying customer freight and other necessary coverage lines.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+          "label": "box truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.106Z"
+          }
+        },
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+          "label": "dump truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.361Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+          "label": "FMCSA's insurance filing requirements",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "checked_at": "2026-12-31T06:25:23.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Understand the federal minimum before comparing premiums FMCSA's insurance filing requirements identify, for regulated for-hire non-hazardous property carriers, $300,000 bodily injury/property damage liability for vehicles under 10,001 pounds and $750,000 for vehicles at or over that threshold in the listed category.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+          "label": "box truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.106Z"
+          }
+        },
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+          "label": "dump truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.361Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+          "label": "FMCSA's insurance filing requirements",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "checked_at": "2026-12-31T06:25:23.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "States and contracts can impose other requirements.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+          "label": "box truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.106Z"
+          }
+        },
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+          "label": "dump truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.361Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+          "label": "FMCSA's insurance filing requirements",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "checked_at": "2026-12-31T06:25:23.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Many shippers or project contracts may stipulate higher limits and separate cargo coverage.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+          "label": "box truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.106Z"
+          }
+        },
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+          "label": "dump truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.361Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+          "label": "FMCSA's insurance filing requirements",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "checked_at": "2026-12-31T06:25:23.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Use the correct regulatory category and have the licensed insurer complete any necessary filings.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+          "label": "box truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.106Z"
+          }
+        },
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+          "label": "dump truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.361Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+          "label": "FMCSA's insurance filing requirements",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "checked_at": "2026-12-31T06:25:23.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A certificate showing insurance is not proof that the required federal filing has been accepted or that operating authority is active.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+          "label": "box truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.106Z"
+          }
+        },
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+          "label": "dump truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.361Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+          "label": "FMCSA's insurance filing requirements",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "checked_at": "2026-12-31T06:25:23.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Choose a physical damage valuation that reflects the equipment For illustration, an operator purchases a used dump truck for $68,000 and adds $12,000 of equipment.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+          "label": "box truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.106Z"
+          }
+        },
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+          "label": "dump truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.361Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+          "label": "FMCSA's insurance filing requirements",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "checked_at": "2026-12-31T06:25:23.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A business transporting unrelated customers' goods for compensation should disclose the for-hire operation and the commodities hauled.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+          "label": "box truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.106Z"
+          }
+        },
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+          "label": "dump truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.361Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+          "label": "FMCSA's insurance filing requirements",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "checked_at": "2026-12-31T06:25:23.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Those details can affect insurance classification, cargo coverage and applicable regulatory obligations.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+          "label": "box truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.106Z"
+          }
+        },
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+          "label": "dump truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.361Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+          "label": "FMCSA's insurance filing requirements",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "checked_at": "2026-12-31T06:25:23.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "An illustration: a $65,000 vehicle with a $25,000 specialty body and $15,000 worth of goods has multiple exposures; asking only for collision and comprehensive coverage on a $65,000 vehicle may leave unresolved questions about both the body and cargo.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+          "label": "box truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.106Z"
+          }
+        },
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+          "label": "dump truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.361Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+          "label": "FMCSA's insurance filing requirements",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "checked_at": "2026-12-31T06:25:23.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Claim example Review item Truck damages another vehicle in a collision Covered auto liability and applicable limit Dump body suffers accidental physical damage Equipment definition, selected physical damage coverage, valuation and deductible Customer's cargo is damaged in transit Applicable motor truck cargo or other liability arrangement, exclusions and limits Truck is off the road awaiting specialized repairs Rental or downtime arrangements if offered and business reserves Any required filings deserve separate verification.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+          "label": "box truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.106Z"
+          }
+        },
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+          "label": "dump truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.361Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+          "label": "FMCSA's insurance filing requirements",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "checked_at": "2026-12-31T06:25:23.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask the insurer whether it can handle the specific federal or state filings relevant to your operation.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+          "label": "box truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.106Z"
+          }
+        },
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+          "label": "dump truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.361Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+          "label": "FMCSA's insurance filing requirements",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "checked_at": "2026-12-31T06:25:23.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Send GEICO and Progressive an identical submission Gather vehicle VIN, body details, equipment values, driver histories, route/radius, commodities, annual mileage, past coverage and loss history, authority details and contracts.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+          "label": "box truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.106Z"
+          }
+        },
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+          "label": "dump truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.361Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+          "label": "FMCSA's insurance filing requirements",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "checked_at": "2026-12-31T06:25:23.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Request matching liability limits, physical damage valuations, deductibles, cargo, filings and any required endorsements.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+          "label": "box truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.106Z"
+          }
+        },
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+          "label": "dump truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.361Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+          "label": "FMCSA's insurance filing requirements",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "checked_at": "2026-12-31T06:25:23.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The winner is the insurer that accepts precisely the box or dump truck's use at a competitive total annual cost while satisfying legal and contract requirements.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+          "label": "box truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.106Z"
+          }
+        },
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+          "label": "dump truck coverage",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+            "checked_at": "2026-12-31T06:25:23.361Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+          "label": "FMCSA's insurance filing requirements",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "checked_at": "2026-12-31T06:25:23.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.geico.com/commercial-auto-insurance/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.geico.com/commercial-auto-insurance/",
+      "checked_at": "2026-12-31T06:25:23.316Z"
+    },
+    {
+      "url": "https://www.geico.com/commercial-auto-insurance/truck-insurance/box-truck-insurance/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.geico.com/commercial-auto-insurance/truck-insurance/box-truck-insurance/",
+      "checked_at": "2026-12-31T06:25:23.299Z"
+    },
+    {
+      "url": "https://www.geico.com/commercial-auto-insurance/truck-insurance/dump-truck-insurance/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.geico.com/commercial-auto-insurance/truck-insurance/dump-truck-insurance/",
+      "checked_at": "2026-12-31T06:25:23.324Z"
+    },
+    {
+      "url": "https://www.progressivecommercial.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.progressivecommercial.com/",
+      "checked_at": "2026-12-31T06:25:23.204Z"
+    },
+    {
+      "url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/box-truck-insurance/",
+      "checked_at": "2026-12-31T06:25:23.106Z"
+    },
+    {
+      "url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/dump-truck-insurance/",
+      "checked_at": "2026-12-31T06:25:23.361Z"
+    },
+    {
+      "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+      "checked_at": "2026-12-31T06:25:23.236Z"
+    }
+  ]
+}

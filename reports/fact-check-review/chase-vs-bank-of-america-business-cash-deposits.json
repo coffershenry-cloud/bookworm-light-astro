@@ -1,0 +1,913 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Chase Business Complete vs. Bank of America Business Advantage for Cash Deposits",
+    "slug": "chase-vs-bank-of-america-business-cash-deposits",
+    "source_file": "src/content/posts/chase-vs-bank-of-america-business-cash-deposits.md"
+  },
+  "generated_at": "2026-12-31T06:25:13.041Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 31,
+    "claims_with_source_links": 31,
+    "claims_needing_sources": 0,
+    "source_links_tested": 3,
+    "accessible_source_links": 2,
+    "inaccessible_source_links": 1
+  },
+  "candidates": [
+    {
+      "claim": "The wrong business checking account can turn that routine into recurring processing fees and administrative work.",
+      "evidence_links": [
+        {
+          "url": "https://www.chase.com/business/banking/checking",
+          "label": "Chase Checking",
+          "availability": {
+            "url": "https://www.chase.com/business/banking/checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chase.com/business/banking/checking",
+            "checked_at": "2026-12-31T06:25:12.800Z"
+          }
+        },
+        {
+          "url": "https://www.bankofamerica.com/smallbusiness/deposits/business-checking-accounts/",
+          "label": "Bank of America",
+          "availability": {
+            "url": "https://www.bankofamerica.com/smallbusiness/deposits/business-checking-accounts/",
+            "status": 404,
+            "accessible": false,
+            "final_url": "https://www.bankofamerica.com/smallbusiness/deposits/business-checking-accounts/",
+            "checked_at": "2026-12-31T06:25:13.041Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Both offer a cash deposit allowance of $5,000 per statement cycle under their published standard terms, but their monthly fee waivers and higher-level accounts differ.",
+      "evidence_links": [
+        {
+          "url": "https://www.chase.com/business/banking/checking",
+          "label": "Chase Checking",
+          "availability": {
+            "url": "https://www.chase.com/business/banking/checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chase.com/business/banking/checking",
+            "checked_at": "2026-12-31T06:25:12.800Z"
+          }
+        },
+        {
+          "url": "https://www.bankofamerica.com/smallbusiness/deposits/business-checking-accounts/",
+          "label": "Bank of America",
+          "availability": {
+            "url": "https://www.bankofamerica.com/smallbusiness/deposits/business-checking-accounts/",
+            "status": 404,
+            "accessible": false,
+            "final_url": "https://www.bankofamerica.com/smallbusiness/deposits/business-checking-accounts/",
+            "checked_at": "2026-12-31T06:25:13.041Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare the branch process as carefully as the fee schedule, especially if the business closes after normal banking hours.",
+      "evidence_links": [
+        {
+          "url": "https://www.chase.com/business/banking/checking",
+          "label": "Chase Checking",
+          "availability": {
+            "url": "https://www.chase.com/business/banking/checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chase.com/business/banking/checking",
+            "checked_at": "2026-12-31T06:25:12.800Z"
+          }
+        },
+        {
+          "url": "https://www.bankofamerica.com/smallbusiness/deposits/business-checking-accounts/",
+          "label": "Bank of America",
+          "availability": {
+            "url": "https://www.bankofamerica.com/smallbusiness/deposits/business-checking-accounts/",
+            "status": 404,
+            "accessible": false,
+            "final_url": "https://www.bankofamerica.com/smallbusiness/deposits/business-checking-accounts/",
+            "checked_at": "2026-12-31T06:25:13.041Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Entry-level fees and deposit allowances Account Monthly service fee Included cash deposits Chase Business Complete $15 or $0 with qualifying activity $5,000 in branch each statement cycle BofA Business Advantage Fundamentals $16 or $0 with qualifying activity $5,000 at eligible ATM or financial center per statement cycle; then $0.30 for every $100 BofA Business Advantage Relationship $29.95 or $0 with qualifying activity $20,000; then published $0.30 per $100 excess Chase Performance Business Checking $40 or $0 with qualifying activity $20,000 in branch each statement cycle Source · Chase Checking Source · Bank of America",
+      "evidence_links": [
+        {
+          "url": "https://www.chase.com/business/banking/checking",
+          "label": "Chase Checking",
+          "availability": {
+            "url": "https://www.chase.com/business/banking/checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chase.com/business/banking/checking",
+            "checked_at": "2026-12-31T06:25:12.800Z"
+          }
+        },
+        {
+          "url": "https://www.bankofamerica.com/smallbusiness/deposits/business-checking-accounts/",
+          "label": "Bank of America",
+          "availability": {
+            "url": "https://www.bankofamerica.com/smallbusiness/deposits/business-checking-accounts/",
+            "status": 404,
+            "accessible": false,
+            "final_url": "https://www.bankofamerica.com/smallbusiness/deposits/business-checking-accounts/",
+            "checked_at": "2026-12-31T06:25:13.041Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "See the Chase checking comparison alongside the Bank of America current fee schedule .",
+      "evidence_links": [
+        {
+          "url": "https://www.chase.com/business/banking/checking",
+          "label": "Chase checking comparison",
+          "availability": {
+            "url": "https://www.chase.com/business/banking/checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chase.com/business/banking/checking",
+            "checked_at": "2026-12-31T06:25:12.800Z"
+          }
+        },
+        {
+          "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+          "label": "Bank of America current fee schedule",
+          "availability": {
+            "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "checked_at": "2026-12-31T06:25:13.035Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Bank of America offers location-specific fee information, so select your state before making a decision.",
+      "evidence_links": [
+        {
+          "url": "https://www.chase.com/business/banking/checking",
+          "label": "Chase checking comparison",
+          "availability": {
+            "url": "https://www.chase.com/business/banking/checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chase.com/business/banking/checking",
+            "checked_at": "2026-12-31T06:25:12.800Z"
+          }
+        },
+        {
+          "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+          "label": "Bank of America current fee schedule",
+          "availability": {
+            "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "checked_at": "2026-12-31T06:25:13.035Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "How fee waivers affect small shops Chase identifies holding a $2,000 minimum daily ending balance and receiving $2,000 in eligible deposits through its payment acceptance services among its waiver routes.",
+      "evidence_links": [
+        {
+          "url": "https://www.chase.com/business/banking/checking",
+          "label": "Chase checking comparison",
+          "availability": {
+            "url": "https://www.chase.com/business/banking/checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chase.com/business/banking/checking",
+            "checked_at": "2026-12-31T06:25:12.800Z"
+          }
+        },
+        {
+          "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+          "label": "Bank of America current fee schedule",
+          "availability": {
+            "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "checked_at": "2026-12-31T06:25:13.035Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Bank of America lists a $5,000 qualifying combined average monthly balance, $500 in qualifying net business debit card purchases or eligible Preferred Rewards for Business membership among its routes for Fundamentals.",
+      "evidence_links": [
+        {
+          "url": "https://www.chase.com/business/banking/checking",
+          "label": "Chase checking comparison",
+          "availability": {
+            "url": "https://www.chase.com/business/banking/checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chase.com/business/banking/checking",
+            "checked_at": "2026-12-31T06:25:12.800Z"
+          }
+        },
+        {
+          "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+          "label": "Bank of America current fee schedule",
+          "availability": {
+            "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "checked_at": "2026-12-31T06:25:13.035Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Avoid changing sound cash management merely to waive a modest account fee.",
+      "evidence_links": [
+        {
+          "url": "https://www.chase.com/business/banking/checking",
+          "label": "Chase checking comparison",
+          "availability": {
+            "url": "https://www.chase.com/business/banking/checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chase.com/business/banking/checking",
+            "checked_at": "2026-12-31T06:25:12.800Z"
+          }
+        },
+        {
+          "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+          "label": "Bank of America current fee schedule",
+          "availability": {
+            "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "checked_at": "2026-12-31T06:25:13.035Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Example: deciding whether to upgrade Imagine a store deposits $12,000 of cash in one Bank of America statement cycle.",
+      "evidence_links": [
+        {
+          "url": "https://www.chase.com/business/banking/checking",
+          "label": "Chase checking comparison",
+          "availability": {
+            "url": "https://www.chase.com/business/banking/checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chase.com/business/banking/checking",
+            "checked_at": "2026-12-31T06:25:12.800Z"
+          }
+        },
+        {
+          "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+          "label": "Bank of America current fee schedule",
+          "availability": {
+            "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "checked_at": "2026-12-31T06:25:13.035Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Assuming each $100 of excess deposits incurs $0.30 under the current Fundamentals schedule, $7,000 is above the allowance.",
+      "evidence_links": [
+        {
+          "url": "https://www.chase.com/business/banking/checking",
+          "label": "Chase checking comparison",
+          "availability": {
+            "url": "https://www.chase.com/business/banking/checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chase.com/business/banking/checking",
+            "checked_at": "2026-12-31T06:25:12.800Z"
+          }
+        },
+        {
+          "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+          "label": "Bank of America current fee schedule",
+          "availability": {
+            "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "checked_at": "2026-12-31T06:25:13.035Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "That produces $21 in excess cash processing fees.",
+      "evidence_links": [
+        {
+          "url": "https://www.chase.com/business/banking/checking",
+          "label": "Chase checking comparison",
+          "availability": {
+            "url": "https://www.chase.com/business/banking/checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chase.com/business/banking/checking",
+            "checked_at": "2026-12-31T06:25:12.800Z"
+          }
+        },
+        {
+          "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+          "label": "Bank of America current fee schedule",
+          "availability": {
+            "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "checked_at": "2026-12-31T06:25:13.035Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Without a monthly fee waiver, total modeled charges become $37 before any other applicable fees.",
+      "evidence_links": [
+        {
+          "url": "https://www.chase.com/business/banking/checking",
+          "label": "Chase checking comparison",
+          "availability": {
+            "url": "https://www.chase.com/business/banking/checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chase.com/business/banking/checking",
+            "checked_at": "2026-12-31T06:25:12.800Z"
+          }
+        },
+        {
+          "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+          "label": "Bank of America current fee schedule",
+          "availability": {
+            "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "checked_at": "2026-12-31T06:25:13.035Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Relationship includes $20,000 in cash deposits; its $29.95 monthly fee alone would therefore be less costly in that example.",
+      "evidence_links": [
+        {
+          "url": "https://www.chase.com/business/banking/checking",
+          "label": "Chase checking comparison",
+          "availability": {
+            "url": "https://www.chase.com/business/banking/checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chase.com/business/banking/checking",
+            "checked_at": "2026-12-31T06:25:12.800Z"
+          }
+        },
+        {
+          "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+          "label": "Bank of America current fee schedule",
+          "availability": {
+            "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "checked_at": "2026-12-31T06:25:13.035Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "At $6,000 in cash deposits, Fundamentals' modeled excess fee is $3, and the unwaived total would be $19, less than an unwaived Relationship fee.",
+      "evidence_links": [
+        {
+          "url": "https://www.chase.com/business/banking/checking",
+          "label": "Chase checking comparison",
+          "availability": {
+            "url": "https://www.chase.com/business/banking/checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chase.com/business/banking/checking",
+            "checked_at": "2026-12-31T06:25:12.800Z"
+          }
+        },
+        {
+          "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+          "label": "Bank of America current fee schedule",
+          "availability": {
+            "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "checked_at": "2026-12-31T06:25:13.035Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "At $12,000, if the business already qualifies for a Fundamentals waiver but not a Relationship waiver, the comparison changes again: $21 against $29.95.",
+      "evidence_links": [
+        {
+          "url": "https://www.chase.com/business/banking/checking",
+          "label": "Chase checking comparison",
+          "availability": {
+            "url": "https://www.chase.com/business/banking/checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chase.com/business/banking/checking",
+            "checked_at": "2026-12-31T06:25:12.800Z"
+          }
+        },
+        {
+          "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+          "label": "Bank of America current fee schedule",
+          "availability": {
+            "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "checked_at": "2026-12-31T06:25:13.035Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Branch convenience is worth paying for when it reduces time away from the shop and risk during transport, but do not carry more cash simply because a higher tier includes a larger allowance.",
+      "evidence_links": [
+        {
+          "url": "https://www.chase.com/business/banking/checking",
+          "label": "Chase checking comparison",
+          "availability": {
+            "url": "https://www.chase.com/business/banking/checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chase.com/business/banking/checking",
+            "checked_at": "2026-12-31T06:25:12.800Z"
+          }
+        },
+        {
+          "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+          "label": "Bank of America current fee schedule",
+          "availability": {
+            "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "checked_at": "2026-12-31T06:25:13.035Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Calculate the deposit-fee crossover more precisely Using the published Bank of America fees, the hypothetical difference between $16 Fundamentals and $29.95 Relationship is $13.95 a month.",
+      "evidence_links": [
+        {
+          "url": "https://www.chase.com/business/banking/checking",
+          "label": "Chase checking comparison",
+          "availability": {
+            "url": "https://www.chase.com/business/banking/checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chase.com/business/banking/checking",
+            "checked_at": "2026-12-31T06:25:12.800Z"
+          }
+        },
+        {
+          "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+          "label": "Bank of America current fee schedule",
+          "availability": {
+            "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "checked_at": "2026-12-31T06:25:13.035Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If no fee waiver applies and cash deposits remain within the $20,000 Relationship allowance, the additional Fundamentals cash charge reaches $13.95 at approximately $4,650 of excess deposits, since $0.30 per $100 is 0.3%.",
+      "evidence_links": [
+        {
+          "url": "https://www.chase.com/business/banking/checking",
+          "label": "Chase checking comparison",
+          "availability": {
+            "url": "https://www.chase.com/business/banking/checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chase.com/business/banking/checking",
+            "checked_at": "2026-12-31T06:25:12.800Z"
+          }
+        },
+        {
+          "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+          "label": "Bank of America current fee schedule",
+          "availability": {
+            "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "checked_at": "2026-12-31T06:25:13.035Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The simple crossover is therefore about $9,650 of total monthly cash deposits.",
+      "evidence_links": [
+        {
+          "url": "https://www.chase.com/business/banking/checking",
+          "label": "Chase checking comparison",
+          "availability": {
+            "url": "https://www.chase.com/business/banking/checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chase.com/business/banking/checking",
+            "checked_at": "2026-12-31T06:25:12.800Z"
+          }
+        },
+        {
+          "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+          "label": "Bank of America current fee schedule",
+          "availability": {
+            "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "checked_at": "2026-12-31T06:25:13.035Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Actual fee increments, other account charges and specific local terms may change the result.",
+      "evidence_links": [
+        {
+          "url": "https://www.chase.com/business/banking/checking",
+          "label": "Chase checking comparison",
+          "availability": {
+            "url": "https://www.chase.com/business/banking/checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chase.com/business/banking/checking",
+            "checked_at": "2026-12-31T06:25:12.800Z"
+          }
+        },
+        {
+          "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+          "label": "Bank of America current fee schedule",
+          "availability": {
+            "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "checked_at": "2026-12-31T06:25:13.035Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Look at the effect of seasonality rather than a single month.",
+      "evidence_links": [
+        {
+          "url": "https://www.chase.com/business/banking/checking",
+          "label": "Chase checking comparison",
+          "availability": {
+            "url": "https://www.chase.com/business/banking/checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chase.com/business/banking/checking",
+            "checked_at": "2026-12-31T06:25:12.800Z"
+          }
+        },
+        {
+          "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+          "label": "Bank of America current fee schedule",
+          "availability": {
+            "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "checked_at": "2026-12-31T06:25:13.035Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Consider a shop taking $8,000 of cash in each of nine quieter months and $18,000 in three busy months.",
+      "evidence_links": [
+        {
+          "url": "https://www.chase.com/business/banking/checking",
+          "label": "Chase checking comparison",
+          "availability": {
+            "url": "https://www.chase.com/business/banking/checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chase.com/business/banking/checking",
+            "checked_at": "2026-12-31T06:25:12.800Z"
+          }
+        },
+        {
+          "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+          "label": "Bank of America current fee schedule",
+          "availability": {
+            "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "checked_at": "2026-12-31T06:25:13.035Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Using the same assumptions, Fundamentals would produce modeled excess deposit fees of $9 in each quiet month and $39 in each busy month, plus the $16 monthly charge.",
+      "evidence_links": [
+        {
+          "url": "https://www.chase.com/business/banking/checking",
+          "label": "Chase checking comparison",
+          "availability": {
+            "url": "https://www.chase.com/business/banking/checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chase.com/business/banking/checking",
+            "checked_at": "2026-12-31T06:25:12.800Z"
+          }
+        },
+        {
+          "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+          "label": "Bank of America current fee schedule",
+          "availability": {
+            "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "checked_at": "2026-12-31T06:25:13.035Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Relationship's unwaived charge would total $359.40, with all those monthly cash deposits inside its allowance.",
+      "evidence_links": [
+        {
+          "url": "https://www.chase.com/business/banking/checking",
+          "label": "Chase checking comparison",
+          "availability": {
+            "url": "https://www.chase.com/business/banking/checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chase.com/business/banking/checking",
+            "checked_at": "2026-12-31T06:25:12.800Z"
+          }
+        },
+        {
+          "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+          "label": "Bank of America current fee schedule",
+          "availability": {
+            "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "checked_at": "2026-12-31T06:25:13.035Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Repeat the calculation with the branch's actual Chase excess-deposit charge, not an assumed fee borrowed from Bank of America's schedule.",
+      "evidence_links": [
+        {
+          "url": "https://www.chase.com/business/banking/checking",
+          "label": "Chase checking comparison",
+          "availability": {
+            "url": "https://www.chase.com/business/banking/checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chase.com/business/banking/checking",
+            "checked_at": "2026-12-31T06:25:12.800Z"
+          }
+        },
+        {
+          "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+          "label": "Bank of America current fee schedule",
+          "availability": {
+            "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "checked_at": "2026-12-31T06:25:13.035Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If the closest branch is expensive but saves an employee several hours per month, evaluate the trade-off using actual staff time and predictable deposit charges.",
+      "evidence_links": [
+        {
+          "url": "https://www.chase.com/business/banking/checking",
+          "label": "Chase checking comparison",
+          "availability": {
+            "url": "https://www.chase.com/business/banking/checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chase.com/business/banking/checking",
+            "checked_at": "2026-12-31T06:25:12.800Z"
+          }
+        },
+        {
+          "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+          "label": "Bank of America current fee schedule",
+          "availability": {
+            "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "checked_at": "2026-12-31T06:25:13.035Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The convenience of the cash-handling process is an operating cost, not simply a matter of personal preference.",
+      "evidence_links": [
+        {
+          "url": "https://www.chase.com/business/banking/checking",
+          "label": "Chase checking comparison",
+          "availability": {
+            "url": "https://www.chase.com/business/banking/checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chase.com/business/banking/checking",
+            "checked_at": "2026-12-31T06:25:12.800Z"
+          }
+        },
+        {
+          "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+          "label": "Bank of America current fee schedule",
+          "availability": {
+            "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "checked_at": "2026-12-31T06:25:13.035Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Choose Chase Business Complete when its local branch fits your hours and your normal balance or payment activity makes the $15 fee avoidable.",
+      "evidence_links": [
+        {
+          "url": "https://www.chase.com/business/banking/checking",
+          "label": "Chase checking comparison",
+          "availability": {
+            "url": "https://www.chase.com/business/banking/checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chase.com/business/banking/checking",
+            "checked_at": "2026-12-31T06:25:12.800Z"
+          }
+        },
+        {
+          "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+          "label": "Bank of America current fee schedule",
+          "availability": {
+            "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "checked_at": "2026-12-31T06:25:13.035Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A store with sustained cash receipts above $5,000 should compare Relationship and Performance using the last three months of statements and their actual excess-deposit fees.",
+      "evidence_links": [
+        {
+          "url": "https://www.chase.com/business/banking/checking",
+          "label": "Chase checking comparison",
+          "availability": {
+            "url": "https://www.chase.com/business/banking/checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chase.com/business/banking/checking",
+            "checked_at": "2026-12-31T06:25:12.800Z"
+          }
+        },
+        {
+          "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+          "label": "Bank of America current fee schedule",
+          "availability": {
+            "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "checked_at": "2026-12-31T06:25:13.035Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Do not count new-account promotions as permanent reductions in operating costs.",
+      "evidence_links": [
+        {
+          "url": "https://www.chase.com/business/banking/checking",
+          "label": "Chase checking comparison",
+          "availability": {
+            "url": "https://www.chase.com/business/banking/checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.chase.com/business/banking/checking",
+            "checked_at": "2026-12-31T06:25:12.800Z"
+          }
+        },
+        {
+          "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+          "label": "Bank of America current fee schedule",
+          "availability": {
+            "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+            "checked_at": "2026-12-31T06:25:13.035Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.chase.com/business/banking/checking",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.chase.com/business/banking/checking",
+      "checked_at": "2026-12-31T06:25:12.800Z"
+    },
+    {
+      "url": "https://www.bankofamerica.com/smallbusiness/deposits/business-checking-accounts/",
+      "status": 404,
+      "accessible": false,
+      "final_url": "https://www.bankofamerica.com/smallbusiness/deposits/business-checking-accounts/",
+      "checked_at": "2026-12-31T06:25:13.041Z"
+    },
+    {
+      "url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.bankofamerica.com/smallbusiness/deposits/resources/fees-at-a-glance/",
+      "checked_at": "2026-12-31T06:25:13.035Z"
+    }
+  ]
+}

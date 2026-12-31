@@ -1,0 +1,456 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": " How to Keep Track of Business Expenses Without Losing Control",
+    "slug": "how-to-keep-track-of-business-expenses",
+    "source_file": "src/content/posts/how-to-keep-track-of-business-expenses.md"
+  },
+  "generated_at": "2026-12-31T06:25:31.236Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 25,
+    "claims_with_source_links": 25,
+    "claims_needing_sources": 0,
+    "source_links_tested": 1,
+    "accessible_source_links": 1,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "Employee expenses, travel, equipment, advertising, office costs, and professional services can all become part of the monthly financial picture.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "checked_at": "2026-12-31T06:25:31.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Good expense management also makes budgeting easier, supports better financial decisions, and gives business owners useful information when planning the next stage of growth.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "checked_at": "2026-12-31T06:25:31.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "That record can include purchases made with company cards, bank payments, supplier invoices, employee expenses, subscriptions, and recurring bills.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "checked_at": "2026-12-31T06:25:31.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The more complete the record, the easier it becomes to understand the actual cost of running the business.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "checked_at": "2026-12-31T06:25:31.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Separate Fixed and Variable Expenses Some business expenses remain relatively stable from month to month.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "checked_at": "2026-12-31T06:25:31.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Other expenses change according to business activity.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "checked_at": "2026-12-31T06:25:31.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Advertising, inventory, travel, shipping, and contractor costs can increase as sales and operations change.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "checked_at": "2026-12-31T06:25:31.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Separating these expenses helps business owners understand which costs are predictable and which ones require closer monitoring.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "checked_at": "2026-12-31T06:25:31.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Keep Business Payments Organized A growing business may make payments to dozens of suppliers and service providers every month.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "checked_at": "2026-12-31T06:25:31.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Review Recurring Subscriptions Subscriptions deserve special attention because they can continue charging the business every month.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "checked_at": "2026-12-31T06:25:31.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Keep track of the monthly price, renewal date, users, and purpose of each service.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "checked_at": "2026-12-31T06:25:31.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Give Employees a Clear Expense Process Employee expenses can become difficult to organize when several people are making purchases on behalf of the company.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "checked_at": "2026-12-31T06:25:31.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Employees should know which expenses require approval, what information needs to accompany a receipt, and where expenses should be submitted.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "checked_at": "2026-12-31T06:25:31.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Digital expense management tools can also help organize receipts and approvals, especially when employees work across different locations.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "checked_at": "2026-12-31T06:25:31.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The purpose is to make financial responsibility clear while allowing employees to carry out their work efficiently.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "checked_at": "2026-12-31T06:25:31.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Review Expenses Every Month Monthly expense reviews can reveal useful patterns.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "checked_at": "2026-12-31T06:25:31.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "You may notice that software costs have increased, advertising expenses have changed, or supplier costs are taking up a larger portion of revenue.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "checked_at": "2026-12-31T06:25:31.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A monthly review can focus on: Total spending Spending by category Recurring expenses Supplier payments Employee expenses Major purchases Changes from previous months This information can help management make better decisions about future spending.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "checked_at": "2026-12-31T06:25:31.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "When expense and payment systems integrate with accounting software, information can move between systems more efficiently.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "checked_at": "2026-12-31T06:25:31.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Before choosing a financial platform, check which accounting systems it supports and how the integration works.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "checked_at": "2026-12-31T06:25:31.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Watch Expenses as Revenue Grows Higher revenue often brings higher expenses.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "checked_at": "2026-12-31T06:25:31.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A business may need more employees, more inventory, more advertising, additional software, larger offices, or more suppliers.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "checked_at": "2026-12-31T06:25:31.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "It is how spending changes in relation to revenue.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "checked_at": "2026-12-31T06:25:31.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If revenue grows by 30 percent while certain operating expenses grow by 80 percent, the business may want to examine those costs more closely.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "checked_at": "2026-12-31T06:25:31.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Tracking expenses alongside revenue gives management a much better understanding of business efficiency.",
+      "evidence_links": [
+        {
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "label": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+          "availability": {
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+            "checked_at": "2026-12-31T06:25:31.236Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1tgI-ChLuZusilPEDtZZESvESiR1Ol_pvDU_c-Dx5wfBmprGeid0-whIxh5BhQwu7dSTPl-KUzHSrKWuwjbD7gqwFl5L5C-XhDwJiRuc56ZUj1icSD7bvOpDoAu7bOUuk5xUD45ZzIla7RVLlz-zBBvsEVQHNT-YPvOZUTv2YqLRdEc7sgiWvtpgcLMI/s5511/serious-unhappy-african-american-man-having-phone-conversation-while-calculating-family-budget-kitchen.jpg",
+      "checked_at": "2026-12-31T06:25:31.236Z"
+    }
+  ]
+}

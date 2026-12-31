@@ -1,0 +1,1220 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "CNA vs. Travelers: Best Commercial Property Coverage for Warehouses",
+    "slug": "cna-vs-travelers-warehouse-commercial-property-insurance",
+    "source_file": "src/content/posts/cna-vs-travelers-warehouse-commercial-property-insurance.md"
+  },
+  "generated_at": "2026-12-31T06:25:14.692Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 25,
+    "claims_with_source_links": 25,
+    "claims_needing_sources": 0,
+    "source_links_tested": 8,
+    "accessible_source_links": 8,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "CNA's commercial property offering emphasizes tailored protection for property and income loss, while Travelers identifies warehouses among the occupancies considered for its customized property coverage.",
+      "evidence_links": [
+        {
+          "url": "https://www.cna.com/",
+          "label": "CNA",
+          "availability": {
+            "url": "https://www.cna.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.cna.com/",
+            "checked_at": "2026-12-31T06:25:13.927Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Then identify what inventory the company owns, what it holds on behalf of other parties, and how much stock it handles at the busiest time of year.",
+      "evidence_links": [
+        {
+          "url": "https://www.cna.com/",
+          "label": "CNA",
+          "availability": {
+            "url": "https://www.cna.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.cna.com/",
+            "checked_at": "2026-12-31T06:25:13.927Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A third-party logistics operator needs a different analysis because customers own the goods it holds.",
+      "evidence_links": [
+        {
+          "url": "https://www.cna.com/",
+          "label": "CNA",
+          "availability": {
+            "url": "https://www.cna.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.cna.com/",
+            "checked_at": "2026-12-31T06:25:13.927Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its Touchstone property offering describes commercial property and business income protections for eligible operations and includes equipment breakdown in that form.",
+      "evidence_links": [
+        {
+          "url": "https://www.cna.com/products/property",
+          "label": "CNA's commercial property insurance",
+          "availability": {
+            "url": "https://www.cna.com/products/property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.cna.com/products/property",
+            "checked_at": "2026-12-31T06:25:14.124Z"
+          }
+        },
+        {
+          "url": "https://www.cna.com/touchstone-property",
+          "label": "Touchstone property offering",
+          "availability": {
+            "url": "https://www.cna.com/touchstone-property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.cna.com/touchstone-property",
+            "checked_at": "2026-12-31T06:25:14.692Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/",
+          "label": "Travelers",
+          "availability": {
+            "url": "https://www.travelers.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/",
+            "checked_at": "2026-12-31T06:25:13.965Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its customized property program explicitly includes warehouses among potential large property occupancies.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/business-insurance/property",
+          "label": "Travelers' commercial property offering",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/property",
+            "checked_at": "2026-12-31T06:25:13.974Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/large/customized-property",
+          "label": "customized property program",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "checked_at": "2026-12-31T06:25:14.267Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/inland-marine",
+          "label": "inland marine insurance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/inland-marine",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/inland-marine",
+            "checked_at": "2026-12-31T06:25:14.184Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+          "label": "equipment breakdown",
+          "availability": {
+            "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "checked_at": "2026-12-31T06:25:14.344Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A small warehouse should ask whether it fits a standard business package or needs separately underwritten property coverage rather than assuming it qualifies for large property capacity.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/business-insurance/property",
+          "label": "Travelers' commercial property offering",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/property",
+            "checked_at": "2026-12-31T06:25:13.974Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/large/customized-property",
+          "label": "customized property program",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "checked_at": "2026-12-31T06:25:14.267Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/inland-marine",
+          "label": "inland marine insurance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/inland-marine",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/inland-marine",
+            "checked_at": "2026-12-31T06:25:14.184Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+          "label": "equipment breakdown",
+          "availability": {
+            "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "checked_at": "2026-12-31T06:25:14.344Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Determine where a line of coverage starts and ends rather than relying on a broad description of 'warehouse insurance.' Compare the proposals against one warehouse schedule Exposure Ask both insurers to show Owned building and tenant improvements Insured values, valuation method, construction and occupancy Inventory Peak stock exposure, seasonal increase, valuation and locations Equipment breakdown Covered electrical or mechanical failure, limits, interruptions Customers' goods Warehouse legal liability or suitable property coverage Business income Waiting period, restoration period, extra expense and limits Catastrophe risks Flood, wind, earthquake and separate deductibles or exclusions Quantify a peak inventory and interruption scenario Suppose a warehouse has $700,000 of owned inventory in a typical month, rising to $1.2 million before a major seasonal sale.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/business-insurance/property",
+          "label": "Travelers' commercial property offering",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/property",
+            "checked_at": "2026-12-31T06:25:13.974Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/large/customized-property",
+          "label": "customized property program",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "checked_at": "2026-12-31T06:25:14.267Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/inland-marine",
+          "label": "inland marine insurance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/inland-marine",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/inland-marine",
+            "checked_at": "2026-12-31T06:25:14.184Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+          "label": "equipment breakdown",
+          "availability": {
+            "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "checked_at": "2026-12-31T06:25:14.344Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its equipment and tenant improvements are worth $300,000.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/business-insurance/property",
+          "label": "Travelers' commercial property offering",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/property",
+            "checked_at": "2026-12-31T06:25:13.974Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/large/customized-property",
+          "label": "customized property program",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "checked_at": "2026-12-31T06:25:14.267Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/inland-marine",
+          "label": "inland marine insurance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/inland-marine",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/inland-marine",
+            "checked_at": "2026-12-31T06:25:14.184Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+          "label": "equipment breakdown",
+          "availability": {
+            "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "checked_at": "2026-12-31T06:25:14.344Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A simplified property exposure could reach $1.5 million at peak, before the cost of debris removal, code upgrades or other separately insured exposures.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/business-insurance/property",
+          "label": "Travelers' commercial property offering",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/property",
+            "checked_at": "2026-12-31T06:25:13.974Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/large/customized-property",
+          "label": "customized property program",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "checked_at": "2026-12-31T06:25:14.267Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/inland-marine",
+          "label": "inland marine insurance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/inland-marine",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/inland-marine",
+            "checked_at": "2026-12-31T06:25:14.184Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+          "label": "equipment breakdown",
+          "availability": {
+            "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "checked_at": "2026-12-31T06:25:14.344Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If the owner purchases only $1 million at ordinary stock values, there could be a material gap at peak.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/business-insurance/property",
+          "label": "Travelers' commercial property offering",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/property",
+            "checked_at": "2026-12-31T06:25:13.974Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/large/customized-property",
+          "label": "customized property program",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "checked_at": "2026-12-31T06:25:14.267Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/inland-marine",
+          "label": "inland marine insurance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/inland-marine",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/inland-marine",
+            "checked_at": "2026-12-31T06:25:14.184Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+          "label": "equipment breakdown",
+          "availability": {
+            "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "checked_at": "2026-12-31T06:25:14.344Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The applicable valuation and insurance-to-value requirements must be established with the carrier.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/business-insurance/property",
+          "label": "Travelers' commercial property offering",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/property",
+            "checked_at": "2026-12-31T06:25:13.974Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/large/customized-property",
+          "label": "customized property program",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "checked_at": "2026-12-31T06:25:14.267Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/inland-marine",
+          "label": "inland marine insurance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/inland-marine",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/inland-marine",
+            "checked_at": "2026-12-31T06:25:14.184Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+          "label": "equipment breakdown",
+          "availability": {
+            "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "checked_at": "2026-12-31T06:25:14.344Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Now assume a covered loss leaves part of the facility unusable for three months.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/business-insurance/property",
+          "label": "Travelers' commercial property offering",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/property",
+            "checked_at": "2026-12-31T06:25:13.974Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/large/customized-property",
+          "label": "customized property program",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "checked_at": "2026-12-31T06:25:14.267Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/inland-marine",
+          "label": "inland marine insurance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/inland-marine",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/inland-marine",
+            "checked_at": "2026-12-31T06:25:14.184Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+          "label": "equipment breakdown",
+          "availability": {
+            "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "checked_at": "2026-12-31T06:25:14.344Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The operator expects continuing fixed expenses, temporarily reduced gross profit and the cost of outsourcing orders to another warehouse.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/business-insurance/property",
+          "label": "Travelers' commercial property offering",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/property",
+            "checked_at": "2026-12-31T06:25:13.974Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/large/customized-property",
+          "label": "customized property program",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "checked_at": "2026-12-31T06:25:14.267Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/inland-marine",
+          "label": "inland marine insurance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/inland-marine",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/inland-marine",
+            "checked_at": "2026-12-31T06:25:14.184Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+          "label": "equipment breakdown",
+          "availability": {
+            "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "checked_at": "2026-12-31T06:25:14.344Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Extra expense may help with an alternative operation, but the actual limit, waiting period and exclusions determine coverage.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/business-insurance/property",
+          "label": "Travelers' commercial property offering",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/property",
+            "checked_at": "2026-12-31T06:25:13.974Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/large/customized-property",
+          "label": "customized property program",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "checked_at": "2026-12-31T06:25:14.267Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/inland-marine",
+          "label": "inland marine insurance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/inland-marine",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/inland-marine",
+            "checked_at": "2026-12-31T06:25:14.184Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+          "label": "equipment breakdown",
+          "availability": {
+            "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "checked_at": "2026-12-31T06:25:14.344Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Distinguish owned inventory from goods belonging to customers A warehouse's physical contents may include much more than the inventory shown on the owner's balance sheet.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/business-insurance/property",
+          "label": "Travelers' commercial property offering",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/property",
+            "checked_at": "2026-12-31T06:25:13.974Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/large/customized-property",
+          "label": "customized property program",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "checked_at": "2026-12-31T06:25:14.267Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/inland-marine",
+          "label": "inland marine insurance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/inland-marine",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/inland-marine",
+            "checked_at": "2026-12-31T06:25:14.184Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+          "label": "equipment breakdown",
+          "availability": {
+            "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "checked_at": "2026-12-31T06:25:14.344Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A logistics warehouse could store $800,000 worth of customer goods at a busy time while owning only $200,000 of equipment, racking and supplies.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/business-insurance/property",
+          "label": "Travelers' commercial property offering",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/property",
+            "checked_at": "2026-12-31T06:25:13.974Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/large/customized-property",
+          "label": "customized property program",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "checked_at": "2026-12-31T06:25:14.267Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/inland-marine",
+          "label": "inland marine insurance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/inland-marine",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/inland-marine",
+            "checked_at": "2026-12-31T06:25:14.184Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+          "label": "equipment breakdown",
+          "availability": {
+            "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "checked_at": "2026-12-31T06:25:14.344Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "These hypothetical figures imply $1 million of combined physical contents, but they do not establish what the warehouse operator has insured.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/business-insurance/property",
+          "label": "Travelers' commercial property offering",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/property",
+            "checked_at": "2026-12-31T06:25:13.974Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/large/customized-property",
+          "label": "customized property program",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "checked_at": "2026-12-31T06:25:14.267Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/inland-marine",
+          "label": "inland marine insurance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/inland-marine",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/inland-marine",
+            "checked_at": "2026-12-31T06:25:14.184Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+          "label": "equipment breakdown",
+          "availability": {
+            "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "checked_at": "2026-12-31T06:25:14.344Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Check whether the contract calls for direct property coverage on property of others, warehouse operators legal liability, or both.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/business-insurance/property",
+          "label": "Travelers' commercial property offering",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/property",
+            "checked_at": "2026-12-31T06:25:13.974Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/large/customized-property",
+          "label": "customized property program",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "checked_at": "2026-12-31T06:25:14.267Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/inland-marine",
+          "label": "inland marine insurance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/inland-marine",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/inland-marine",
+            "checked_at": "2026-12-31T06:25:14.184Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+          "label": "equipment breakdown",
+          "availability": {
+            "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "checked_at": "2026-12-31T06:25:14.344Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Obtain the actual applicable coverage form and compare deductibles, valuation rules, exclusions and any relevant sublimits rather than relying on a general description of coverage.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/business-insurance/property",
+          "label": "Travelers' commercial property offering",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/property",
+            "checked_at": "2026-12-31T06:25:13.974Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/large/customized-property",
+          "label": "customized property program",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "checked_at": "2026-12-31T06:25:14.267Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/inland-marine",
+          "label": "inland marine insurance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/inland-marine",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/inland-marine",
+            "checked_at": "2026-12-31T06:25:14.184Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+          "label": "equipment breakdown",
+          "availability": {
+            "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "checked_at": "2026-12-31T06:25:14.344Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If a covered fire leads to a four-month rebuild, the warehouse may have to rent overflow space, divert inbound deliveries to another location and reconfigure inventory systems.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/business-insurance/property",
+          "label": "Travelers' commercial property offering",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/property",
+            "checked_at": "2026-12-31T06:25:13.974Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/large/customized-property",
+          "label": "customized property program",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "checked_at": "2026-12-31T06:25:14.267Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/inland-marine",
+          "label": "inland marine insurance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/inland-marine",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/inland-marine",
+            "checked_at": "2026-12-31T06:25:14.184Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+          "label": "equipment breakdown",
+          "availability": {
+            "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "checked_at": "2026-12-31T06:25:14.344Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Those costs may affect service even after structural repairs are complete.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/business-insurance/property",
+          "label": "Travelers' commercial property offering",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/property",
+            "checked_at": "2026-12-31T06:25:13.974Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/large/customized-property",
+          "label": "customized property program",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "checked_at": "2026-12-31T06:25:14.267Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/inland-marine",
+          "label": "inland marine insurance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/inland-marine",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/inland-marine",
+            "checked_at": "2026-12-31T06:25:14.184Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+          "label": "equipment breakdown",
+          "availability": {
+            "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "checked_at": "2026-12-31T06:25:14.344Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask what qualifies as covered business income or extra expense, when the restoration period starts and ends, and whether any optional extension or coverage relevant to other locations is available.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/business-insurance/property",
+          "label": "Travelers' commercial property offering",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/property",
+            "checked_at": "2026-12-31T06:25:13.974Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/large/customized-property",
+          "label": "customized property program",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "checked_at": "2026-12-31T06:25:14.267Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/inland-marine",
+          "label": "inland marine insurance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/inland-marine",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/inland-marine",
+            "checked_at": "2026-12-31T06:25:14.184Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+          "label": "equipment breakdown",
+          "availability": {
+            "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "checked_at": "2026-12-31T06:25:14.344Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For businesses with potentially catastrophic inventory accumulations, review whether the carrier offers loss prevention engineering and what it expects of fire protection systems and storage arrangements.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/business-insurance/property",
+          "label": "Travelers' commercial property offering",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/property",
+            "checked_at": "2026-12-31T06:25:13.974Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/large/customized-property",
+          "label": "customized property program",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "checked_at": "2026-12-31T06:25:14.267Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/inland-marine",
+          "label": "inland marine insurance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/inland-marine",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/inland-marine",
+            "checked_at": "2026-12-31T06:25:14.184Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+          "label": "equipment breakdown",
+          "availability": {
+            "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "checked_at": "2026-12-31T06:25:14.344Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Confirm actual conditions for coverage, and maintain current inspection and maintenance documents to support accurate underwriting.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/business-insurance/property",
+          "label": "Travelers' commercial property offering",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/property",
+            "checked_at": "2026-12-31T06:25:13.974Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/large/customized-property",
+          "label": "customized property program",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "checked_at": "2026-12-31T06:25:14.267Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/inland-marine",
+          "label": "inland marine insurance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/inland-marine",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/inland-marine",
+            "checked_at": "2026-12-31T06:25:14.184Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+          "label": "equipment breakdown",
+          "availability": {
+            "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "checked_at": "2026-12-31T06:25:14.344Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Select the proposal that insures the actual warehouse operation and its recovery costs, not simply the cheapest building limit.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/business-insurance/property",
+          "label": "Travelers' commercial property offering",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/property",
+            "checked_at": "2026-12-31T06:25:13.974Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/large/customized-property",
+          "label": "customized property program",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/large/customized-property",
+            "checked_at": "2026-12-31T06:25:14.267Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/inland-marine",
+          "label": "inland marine insurance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/inland-marine",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/inland-marine",
+            "checked_at": "2026-12-31T06:25:14.184Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+          "label": "equipment breakdown",
+          "availability": {
+            "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+            "checked_at": "2026-12-31T06:25:14.344Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.cna.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.cna.com/",
+      "checked_at": "2026-12-31T06:25:13.927Z"
+    },
+    {
+      "url": "https://www.cna.com/products/property",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.cna.com/products/property",
+      "checked_at": "2026-12-31T06:25:14.124Z"
+    },
+    {
+      "url": "https://www.cna.com/touchstone-property",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.cna.com/touchstone-property",
+      "checked_at": "2026-12-31T06:25:14.692Z"
+    },
+    {
+      "url": "https://www.travelers.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.travelers.com/",
+      "checked_at": "2026-12-31T06:25:13.965Z"
+    },
+    {
+      "url": "https://www.travelers.com/business-insurance/property",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.travelers.com/business-insurance/property",
+      "checked_at": "2026-12-31T06:25:13.974Z"
+    },
+    {
+      "url": "https://www.travelers.com/business-insurance/large/customized-property",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.travelers.com/business-insurance/large/customized-property",
+      "checked_at": "2026-12-31T06:25:14.267Z"
+    },
+    {
+      "url": "https://www.travelers.com/business-insurance/inland-marine",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.travelers.com/business-insurance/inland-marine",
+      "checked_at": "2026-12-31T06:25:14.184Z"
+    },
+    {
+      "url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.travelers.com/risk-control/specialties/equipment-breakdown",
+      "checked_at": "2026-12-31T06:25:14.344Z"
+    }
+  ]
+}

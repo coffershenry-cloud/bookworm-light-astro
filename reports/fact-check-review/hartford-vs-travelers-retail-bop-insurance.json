@@ -1,0 +1,822 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": ">-",
+    "slug": "hartford-vs-travelers-retail-bop-insurance",
+    "source_file": "src/content/posts/hartford-vs-travelers-retail-bop-insurance.md"
+  },
+  "generated_at": "2026-12-31T06:25:24.413Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 27,
+    "claims_with_source_links": 27,
+    "claims_needing_sources": 0,
+    "source_links_tested": 6,
+    "accessible_source_links": 6,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "For a retailer wanting broad packaged coverage and optional protection for specific exposures, The Hartford is worth quoting.",
+      "evidence_links": [
+        {
+          "url": "https://www.iii.org/publication/insuring-your-business-small-business-owners-guide-to-insurance/insurance-for-specific-businesses/small-retail-stores",
+          "label": "Insurance Information Institute&8217;s small retail guide",
+          "availability": {
+            "url": "https://www.iii.org/publication/insuring-your-business-small-business-owners-guide-to-insurance/insurance-for-specific-businesses/small-retail-stores",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.iii.org/publication/insuring-your-business-small-business-owners-guide-to-insurance/insurance-for-specific-businesses/small-retail-stores",
+            "checked_at": "2026-12-31T06:25:24.413Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/",
+          "label": "The Hartford",
+          "availability": {
+            "url": "https://www.thehartford.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/",
+            "checked_at": "2026-12-31T06:25:23.869Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Business income coverage may replace lost business income following a covered property loss and support continuing necessary expenses while the store recovers.",
+      "evidence_links": [
+        {
+          "url": "https://www.iii.org/publication/insuring-your-business-small-business-owners-guide-to-insurance/insurance-for-specific-businesses/small-retail-stores",
+          "label": "Insurance Information Institute&8217;s small retail guide",
+          "availability": {
+            "url": "https://www.iii.org/publication/insuring-your-business-small-business-owners-guide-to-insurance/insurance-for-specific-businesses/small-retail-stores",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.iii.org/publication/insuring-your-business-small-business-owners-guide-to-insurance/insurance-for-specific-businesses/small-retail-stores",
+            "checked_at": "2026-12-31T06:25:24.413Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/",
+          "label": "The Hartford",
+          "availability": {
+            "url": "https://www.thehartford.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/",
+            "checked_at": "2026-12-31T06:25:23.869Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The Insurance Information Institute&8217;s small retail guide also highlights tenants' improvements and betterments.",
+      "evidence_links": [
+        {
+          "url": "https://www.iii.org/publication/insuring-your-business-small-business-owners-guide-to-insurance/insurance-for-specific-businesses/small-retail-stores",
+          "label": "Insurance Information Institute&8217;s small retail guide",
+          "availability": {
+            "url": "https://www.iii.org/publication/insuring-your-business-small-business-owners-guide-to-insurance/insurance-for-specific-businesses/small-retail-stores",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.iii.org/publication/insuring-your-business-small-business-owners-guide-to-insurance/insurance-for-specific-businesses/small-retail-stores",
+            "checked_at": "2026-12-31T06:25:24.413Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/",
+          "label": "The Hartford",
+          "availability": {
+            "url": "https://www.thehartford.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/",
+            "checked_at": "2026-12-31T06:25:23.869Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A clothing shop may have spent $40,000 fitting out somebody else's building.",
+      "evidence_links": [
+        {
+          "url": "https://www.iii.org/publication/insuring-your-business-small-business-owners-guide-to-insurance/insurance-for-specific-businesses/small-retail-stores",
+          "label": "Insurance Information Institute&8217;s small retail guide",
+          "availability": {
+            "url": "https://www.iii.org/publication/insuring-your-business-small-business-owners-guide-to-insurance/insurance-for-specific-businesses/small-retail-stores",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.iii.org/publication/insuring-your-business-small-business-owners-guide-to-insurance/insurance-for-specific-businesses/small-retail-stores",
+            "checked_at": "2026-12-31T06:25:24.413Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/",
+          "label": "The Hartford",
+          "availability": {
+            "url": "https://www.thehartford.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/",
+            "checked_at": "2026-12-31T06:25:23.869Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its materials also identify coverage options beyond the base package.",
+      "evidence_links": [
+        {
+          "url": "https://www.thehartford.com/business-owners-policy/faqs",
+          "label": "The Hartford's BOP explanation",
+          "availability": {
+            "url": "https://www.thehartford.com/business-owners-policy/faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/business-owners-policy/faqs",
+            "checked_at": "2026-12-31T06:25:23.897Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/",
+          "label": "Travelers",
+          "availability": {
+            "url": "https://www.travelers.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/",
+            "checked_at": "2026-12-31T06:25:23.891Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Set the limits using your real stock and fit-out Imagine a small home goods retailer whose ordinary inventory is $90,000 but holiday stock reaches $145,000.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/small-business-insurance/retail-store",
+          "label": "Travelers retail store offering",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "checked_at": "2026-12-31T06:25:24.064Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+          "label": "business income and extra expense information",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "checked_at": "2026-12-31T06:25:24.234Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Fixtures and leased-premises improvements cost another $65,000 to replace.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/small-business-insurance/retail-store",
+          "label": "Travelers retail store offering",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "checked_at": "2026-12-31T06:25:24.064Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+          "label": "business income and extra expense information",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "checked_at": "2026-12-31T06:25:24.234Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "With the same basis of valuation, a property limit of $120,000 set on a slow month would leave a potentially large shortfall in December.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/small-business-insurance/retail-store",
+          "label": "Travelers retail store offering",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "checked_at": "2026-12-31T06:25:24.064Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+          "label": "business income and extra expense information",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "checked_at": "2026-12-31T06:25:24.234Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask about seasonal increases, replacement cost versus actual cash value, and whether coinsurance or another insurance-to-value condition applies.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/small-business-insurance/retail-store",
+          "label": "Travelers retail store offering",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "checked_at": "2026-12-31T06:25:24.064Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+          "label": "business income and extra expense information",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "checked_at": "2026-12-31T06:25:24.234Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Next estimate income interruption rather than merely gross revenue.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/small-business-insurance/retail-store",
+          "label": "Travelers retail store offering",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "checked_at": "2026-12-31T06:25:24.064Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+          "label": "business income and extra expense information",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "checked_at": "2026-12-31T06:25:24.234Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A covered shutdown might erase sales while rent, certain employee costs and other continuing expenses still come due.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/small-business-insurance/retail-store",
+          "label": "Travelers retail store offering",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "checked_at": "2026-12-31T06:25:24.064Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+          "label": "business income and extra expense information",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "checked_at": "2026-12-31T06:25:24.234Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Coverage that usually needs separate consideration Employee injury: workers&8217; compensation, subject to state law, rather than premises liability.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/small-business-insurance/retail-store",
+          "label": "Travelers retail store offering",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "checked_at": "2026-12-31T06:25:24.064Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+          "label": "business income and extra expense information",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "checked_at": "2026-12-31T06:25:24.234Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Payment-card incident: cyber or data breach coverage, including notification and response expenses.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/small-business-insurance/retail-store",
+          "label": "Travelers retail store offering",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "checked_at": "2026-12-31T06:25:24.064Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+          "label": "business income and extra expense information",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "checked_at": "2026-12-31T06:25:24.234Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Dishonest employee: crime or employee dishonesty coverage; ordinary property theft wording may differ.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/small-business-insurance/retail-store",
+          "label": "Travelers retail store offering",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "checked_at": "2026-12-31T06:25:24.064Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+          "label": "business income and extra expense information",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "checked_at": "2026-12-31T06:25:24.234Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Build the retail property schedule around a plausible loss A small store might have $110,000 of stock at ordinary times, increasing to $190,000 for the holidays.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/small-business-insurance/retail-store",
+          "label": "Travelers retail store offering",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "checked_at": "2026-12-31T06:25:24.064Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+          "label": "business income and extra expense information",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "checked_at": "2026-12-31T06:25:24.234Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its point-of-sale system, furniture and displays cost another $35,000 to replace.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/small-business-insurance/retail-store",
+          "label": "Travelers retail store offering",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "checked_at": "2026-12-31T06:25:24.064Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+          "label": "business income and extra expense information",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "checked_at": "2026-12-31T06:25:24.234Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The tenant has invested $45,000 in nonremovable improvements.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/small-business-insurance/retail-store",
+          "label": "Travelers retail store offering",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "checked_at": "2026-12-31T06:25:24.064Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+          "label": "business income and extra expense information",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "checked_at": "2026-12-31T06:25:24.234Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "That creates a potential $270,000 property exposure at peak season.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/small-business-insurance/retail-store",
+          "label": "Travelers retail store offering",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "checked_at": "2026-12-31T06:25:24.064Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+          "label": "business income and extra expense information",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "checked_at": "2026-12-31T06:25:24.234Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "This is an illustrative inventory calculation, not a coverage recommendation or an insurer quote.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/small-business-insurance/retail-store",
+          "label": "Travelers retail store offering",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "checked_at": "2026-12-31T06:25:24.064Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+          "label": "business income and extra expense information",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "checked_at": "2026-12-31T06:25:24.234Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Some contracts may include a temporary increase or an optional reporting arrangement; others require a consistently higher limit.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/small-business-insurance/retail-store",
+          "label": "Travelers retail store offering",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "checked_at": "2026-12-31T06:25:24.064Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+          "label": "business income and extra expense information",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "checked_at": "2026-12-31T06:25:24.234Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Similarly, check that business personal property includes the types of merchandise you sell.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/small-business-insurance/retail-store",
+          "label": "Travelers retail store offering",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "checked_at": "2026-12-31T06:25:24.064Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+          "label": "business income and extra expense information",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "checked_at": "2026-12-31T06:25:24.234Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Potential store loss What to verify in either proposal Fire destroys stock and displays Property valuation, deductible, peak stock limit and insured tenant improvements Customers trip near the counter Premises liability, applicable exclusions and incident reporting Covered damage closes the shop for months Business income and extra expense, waiting period, restoration period and continuing expenses Refrigerator or electrical equipment fails Equipment breakdown and spoilage provisions, where appropriate For the interruption estimate, use financial statements rather than applying a single month's gross sales to the closure period.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/small-business-insurance/retail-store",
+          "label": "Travelers retail store offering",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "checked_at": "2026-12-31T06:25:24.064Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+          "label": "business income and extra expense information",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "checked_at": "2026-12-31T06:25:24.234Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Sales that would have generated variable costs are different from income and expenses that actually continue.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/small-business-insurance/retail-store",
+          "label": "Travelers retail store offering",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "checked_at": "2026-12-31T06:25:24.064Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+          "label": "business income and extra expense information",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "checked_at": "2026-12-31T06:25:24.234Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "How to compare two proposals before signing Send the same address, square footage, merchandise categories, annual sales, inventory values, employee count, construction, sprinkler information and five-year loss history to both insurers.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/small-business-insurance/retail-store",
+          "label": "Travelers retail store offering",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "checked_at": "2026-12-31T06:25:24.064Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+          "label": "business income and extra expense information",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "checked_at": "2026-12-31T06:25:24.234Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare the annual invoice, installment fees, deductibles per type of loss, and effective dates.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/small-business-insurance/retail-store",
+          "label": "Travelers retail store offering",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "checked_at": "2026-12-31T06:25:24.064Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+          "label": "business income and extra expense information",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "checked_at": "2026-12-31T06:25:24.234Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Request sample forms covering water damage, theft, income interruption, and the coverage required in your lease, including any additional-insured endorsement.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/small-business-insurance/retail-store",
+          "label": "Travelers retail store offering",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "checked_at": "2026-12-31T06:25:24.064Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+          "label": "business income and extra expense information",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "checked_at": "2026-12-31T06:25:24.234Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Coverage remains subject to the issued contract and state-specific availability.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/small-business-insurance/retail-store",
+          "label": "Travelers retail store offering",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/retail-store",
+            "checked_at": "2026-12-31T06:25:24.064Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+          "label": "business income and extra expense information",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+            "checked_at": "2026-12-31T06:25:24.234Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.iii.org/publication/insuring-your-business-small-business-owners-guide-to-insurance/insurance-for-specific-businesses/small-retail-stores",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.iii.org/publication/insuring-your-business-small-business-owners-guide-to-insurance/insurance-for-specific-businesses/small-retail-stores",
+      "checked_at": "2026-12-31T06:25:24.413Z"
+    },
+    {
+      "url": "https://www.thehartford.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.thehartford.com/",
+      "checked_at": "2026-12-31T06:25:23.869Z"
+    },
+    {
+      "url": "https://www.thehartford.com/business-owners-policy/faqs",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.thehartford.com/business-owners-policy/faqs",
+      "checked_at": "2026-12-31T06:25:23.897Z"
+    },
+    {
+      "url": "https://www.travelers.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.travelers.com/",
+      "checked_at": "2026-12-31T06:25:23.891Z"
+    },
+    {
+      "url": "https://www.travelers.com/small-business-insurance/retail-store",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.travelers.com/small-business-insurance/retail-store",
+      "checked_at": "2026-12-31T06:25:24.064Z"
+    },
+    {
+      "url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.travelers.com/small-business-insurance/business-income-extra-expense",
+      "checked_at": "2026-12-31T06:25:24.234Z"
+    }
+  ]
+}

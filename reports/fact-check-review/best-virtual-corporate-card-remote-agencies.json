@@ -1,0 +1,1279 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best Virtual Corporate Card With Per-Employee Spend Limits for Remote Agencies",
+    "slug": "best-virtual-corporate-card-remote-agencies",
+    "source_file": "src/content/posts/best-virtual-corporate-card-remote-agencies.md"
+  },
+  "generated_at": "2026-12-31T06:25:06.549Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 20,
+    "claims_with_source_links": 20,
+    "claims_needing_sources": 0,
+    "source_links_tested": 5,
+    "accessible_source_links": 5,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "Ramp and Brex for controlled corporate spending Platform Published plans Agency fit Ramp Free plan $0 per user/month; paid Plus and Enterprise options offer advanced controls Small teams prioritizing virtual cards, receipts and basic accounting automation Brex Essentials $0 per user/month; Premium $12 per user/month; Enterprise custom Growing teams with travel, multi-entity or advanced spend approval needs Source · Ramp Source · Brex Ramp's plan matrix includes physical and virtual cards, category and vendor controls, issuing controls and expense workflows on its platform.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:06.140Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:06.074Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's plan matrix",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.347Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex's pricing information",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.039Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/using-brex-internationally",
+          "label": "Brex's international-use guidance",
+          "availability": {
+            "url": "https://www.brex.com/support/using-brex-internationally",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/using-brex-internationally",
+            "checked_at": "2026-12-31T06:25:06.549Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Brex's pricing information lists account controls, accounting integrations and the $0 Essentials level.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:06.140Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:06.074Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's plan matrix",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.347Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex's pricing information",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.039Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/using-brex-internationally",
+          "label": "Brex's international-use guidance",
+          "availability": {
+            "url": "https://www.brex.com/support/using-brex-internationally",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/using-brex-internationally",
+            "checked_at": "2026-12-31T06:25:06.549Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "An agency with ten paid users on that published Premium rate would spend $120 monthly, or $1,440 annually, before other charges or negotiated terms.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:06.140Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:06.074Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's plan matrix",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.347Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex's pricing information",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.039Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/using-brex-internationally",
+          "label": "Brex's international-use guidance",
+          "availability": {
+            "url": "https://www.brex.com/support/using-brex-internationally",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/using-brex-internationally",
+            "checked_at": "2026-12-31T06:25:06.549Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Obtain a real underwriting decision and check payment frequency, available limit, supported business entities and where employees can use the cards.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:06.140Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:06.074Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's plan matrix",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.347Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex's pricing information",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.039Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/using-brex-internationally",
+          "label": "Brex's international-use guidance",
+          "availability": {
+            "url": "https://www.brex.com/support/using-brex-internationally",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/using-brex-internationally",
+            "checked_at": "2026-12-31T06:25:06.549Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Assign a spending owner and merchant restriction, if the plan supports it.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:06.140Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:06.074Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's plan matrix",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.347Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex's pricing information",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.039Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/using-brex-internationally",
+          "label": "Brex's international-use guidance",
+          "availability": {
+            "url": "https://www.brex.com/support/using-brex-internationally",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/using-brex-internationally",
+            "checked_at": "2026-12-31T06:25:06.549Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Separate those recurring costs from employee travel and one-off purchases.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:06.140Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:06.074Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's plan matrix",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.347Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex's pricing information",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.039Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/using-brex-internationally",
+          "label": "Brex's international-use guidance",
+          "availability": {
+            "url": "https://www.brex.com/support/using-brex-internationally",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/using-brex-internationally",
+            "checked_at": "2026-12-31T06:25:06.549Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Suppose an employee has $250 for general job expenses and a supervised $1,500 project budget.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:06.140Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:06.074Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's plan matrix",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.347Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex's pricing information",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.039Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/using-brex-internationally",
+          "label": "Brex's international-use guidance",
+          "availability": {
+            "url": "https://www.brex.com/support/using-brex-internationally",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/using-brex-internationally",
+            "checked_at": "2026-12-31T06:25:06.549Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A general $1,750 limit allows those purposes to mingle; two separately controlled cards or spend requests provide cleaner reconciliation.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:06.140Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:06.074Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's plan matrix",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.347Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex's pricing information",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.039Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/using-brex-internationally",
+          "label": "Brex's international-use guidance",
+          "availability": {
+            "url": "https://www.brex.com/support/using-brex-internationally",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/using-brex-internationally",
+            "checked_at": "2026-12-31T06:25:06.549Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Put the project or cost center in the card description and accounting category.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:06.140Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:06.074Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's plan matrix",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.347Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex's pricing information",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.039Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/using-brex-internationally",
+          "label": "Brex's international-use guidance",
+          "availability": {
+            "url": "https://www.brex.com/support/using-brex-internationally",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/using-brex-internationally",
+            "checked_at": "2026-12-31T06:25:06.549Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Remote contractors may not be eligible for every employee card product.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:06.140Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:06.074Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's plan matrix",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.347Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex's pricing information",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.039Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/using-brex-internationally",
+          "label": "Brex's international-use guidance",
+          "availability": {
+            "url": "https://www.brex.com/support/using-brex-internationally",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/using-brex-internationally",
+            "checked_at": "2026-12-31T06:25:06.549Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask whether individuals in other jurisdictions can be issued cards or reimbursed, and distinguish payment currency from whether the platform supports local issuance.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:06.140Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:06.074Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's plan matrix",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.347Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex's pricing information",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.039Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/using-brex-internationally",
+          "label": "Brex's international-use guidance",
+          "availability": {
+            "url": "https://www.brex.com/support/using-brex-internationally",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/using-brex-internationally",
+            "checked_at": "2026-12-31T06:25:06.549Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Give every card a purpose, an owner and an end date A remote agency buying numerous subscriptions can manage risk better by separating recurring SaaS costs from employee expenses and client-funded production costs.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:06.140Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:06.074Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's plan matrix",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.347Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex's pricing information",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.039Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/using-brex-internationally",
+          "label": "Brex's international-use guidance",
+          "availability": {
+            "url": "https://www.brex.com/support/using-brex-internationally",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/using-brex-internationally",
+            "checked_at": "2026-12-31T06:25:06.549Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "An example is a card associated with a design application's $220 monthly renewal, owned by the production manager, with a limit designed for expected taxes and modest price changes.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:06.140Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:06.074Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's plan matrix",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.347Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex's pricing information",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.039Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/using-brex-internationally",
+          "label": "Brex's international-use guidance",
+          "availability": {
+            "url": "https://www.brex.com/support/using-brex-internationally",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/using-brex-internationally",
+            "checked_at": "2026-12-31T06:25:06.549Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A separate project card may need $1,000 for a particular client event and should expire when the engagement ends if the provider offers that control.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:06.140Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:06.074Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's plan matrix",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.347Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex's pricing information",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.039Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/using-brex-internationally",
+          "label": "Brex's international-use guidance",
+          "availability": {
+            "url": "https://www.brex.com/support/using-brex-internationally",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/using-brex-internationally",
+            "checked_at": "2026-12-31T06:25:06.549Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For a team with five recurring subscriptions averaging $180 each, the baseline is $900 monthly.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:06.140Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:06.074Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's plan matrix",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.347Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex's pricing information",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.039Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/using-brex-internationally",
+          "label": "Brex's international-use guidance",
+          "availability": {
+            "url": "https://www.brex.com/support/using-brex-internationally",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/using-brex-internationally",
+            "checked_at": "2026-12-31T06:25:06.549Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A single employee card capped at $2,000 might leave the company exposed to use outside the agreed purpose.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:06.140Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:06.074Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's plan matrix",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.347Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex's pricing information",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.039Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/using-brex-internationally",
+          "label": "Brex's international-use guidance",
+          "availability": {
+            "url": "https://www.brex.com/support/using-brex-internationally",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/using-brex-internationally",
+            "checked_at": "2026-12-31T06:25:06.549Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Limits themselves do not establish that a cost was authorized; require an identifiable project and receipt.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:06.140Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:06.074Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's plan matrix",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.347Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex's pricing information",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.039Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/using-brex-internationally",
+          "label": "Brex's international-use guidance",
+          "availability": {
+            "url": "https://www.brex.com/support/using-brex-internationally",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/using-brex-internationally",
+            "checked_at": "2026-12-31T06:25:06.549Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Roll out with a reconciled pilot Choose two employees, one recurring subscription and a small approved expense.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:06.140Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:06.074Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's plan matrix",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.347Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex's pricing information",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.039Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/using-brex-internationally",
+          "label": "Brex's international-use guidance",
+          "availability": {
+            "url": "https://www.brex.com/support/using-brex-internationally",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/using-brex-internationally",
+            "checked_at": "2026-12-31T06:25:06.549Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Offboarding requires more than removing an employee's login: identify their recurring vendor payments, transfer ownership, then remove access and deactivate unnecessary cards.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:06.140Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:06.074Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's plan matrix",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.347Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex's pricing information",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.039Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/using-brex-internationally",
+          "label": "Brex's international-use guidance",
+          "availability": {
+            "url": "https://www.brex.com/support/using-brex-internationally",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/using-brex-internationally",
+            "checked_at": "2026-12-31T06:25:06.549Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ramp Free is a strong place to start for a qualified agency focused on card controls and cost discipline.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:06.140Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:06.074Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's plan matrix",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.347Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex's pricing information",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:06.039Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/using-brex-internationally",
+          "label": "Brex's international-use guidance",
+          "availability": {
+            "url": "https://www.brex.com/support/using-brex-internationally",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/using-brex-internationally",
+            "checked_at": "2026-12-31T06:25:06.549Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://ramp.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://ramp.com/",
+      "checked_at": "2026-12-31T06:25:06.140Z"
+    },
+    {
+      "url": "https://www.brex.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.brex.com/",
+      "checked_at": "2026-12-31T06:25:06.074Z"
+    },
+    {
+      "url": "https://ramp.com/pricing",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://ramp.com/pricing",
+      "checked_at": "2026-12-31T06:25:06.347Z"
+    },
+    {
+      "url": "https://www.brex.com/pricing",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.brex.com/pricing",
+      "checked_at": "2026-12-31T06:25:06.039Z"
+    },
+    {
+      "url": "https://www.brex.com/support/using-brex-internationally",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.brex.com/support/using-brex-internationally",
+      "checked_at": "2026-12-31T06:25:06.549Z"
+    }
+  ]
+}

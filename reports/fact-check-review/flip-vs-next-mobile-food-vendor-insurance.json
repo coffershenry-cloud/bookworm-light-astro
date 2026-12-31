@@ -1,0 +1,465 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Flip (Food Liability Insurance Program) vs. NEXT for Mobile Food Vendors",
+    "slug": "flip-vs-next-mobile-food-vendor-insurance",
+    "source_file": "src/content/posts/flip-vs-next-mobile-food-vendor-insurance.md"
+  },
+  "generated_at": "2026-12-31T06:25:21.638Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 20,
+    "claims_with_source_links": 20,
+    "claims_needing_sources": 0,
+    "source_links_tested": 5,
+    "accessible_source_links": 5,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "The vendor may find two low-cost options, but the policies need to do more than satisfy the organizer's registration box.",
+      "evidence_links": [
+        {
+          "url": "https://www.fliprogram.com/",
+          "label": "FLIP",
+          "availability": {
+            "url": "https://www.fliprogram.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fliprogram.com/",
+            "checked_at": "2026-12-31T06:25:21.352Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Food Liability Insurance Program (FLIP) focuses on food and beverage businesses; ERGO NEXT, formerly commonly known as NEXT Insurance, provides business coverage with options tailored to professions including mobile food operations.",
+      "evidence_links": [
+        {
+          "url": "https://www.fliprogram.com/",
+          "label": "FLIP",
+          "availability": {
+            "url": "https://www.fliprogram.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fliprogram.com/",
+            "checked_at": "2026-12-31T06:25:21.352Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A liability-focused market stall is not the same risk as a truck carrying employees and cooking equipment to several locations.",
+      "evidence_links": [
+        {
+          "url": "https://www.fliprogram.com/",
+          "label": "FLIP",
+          "availability": {
+            "url": "https://www.fliprogram.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fliprogram.com/",
+            "checked_at": "2026-12-31T06:25:21.352Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Separate food-related claims from ordinary event risks Third-party bodily injury and property damage coverage can address covered incidents at a booth, such as a fall or accidental damage to venue property.",
+      "evidence_links": [
+        {
+          "url": "https://www.fliprogram.com/",
+          "label": "FLIP",
+          "availability": {
+            "url": "https://www.fliprogram.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fliprogram.com/",
+            "checked_at": "2026-12-31T06:25:21.352Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Consider property or inland marine coverage, equipment breakdown, commercial auto, and workers&8217; compensation where required.",
+      "evidence_links": [
+        {
+          "url": "https://www.fliprogram.com/",
+          "label": "FLIP",
+          "availability": {
+            "url": "https://www.fliprogram.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fliprogram.com/",
+            "checked_at": "2026-12-31T06:25:21.352Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "FLIP's coverage description lists its Pro program as starting from $25.92 per month or $299 per year, with continuous annual coverage, general liability, additional insureds and optional tools/equipment protection.",
+      "evidence_links": [
+        {
+          "url": "https://www.fliprogram.com/coverage-details",
+          "label": "FLIP's coverage description",
+          "availability": {
+            "url": "https://www.fliprogram.com/coverage-details",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fliprogram.com/coverage-details",
+            "checked_at": "2026-12-31T06:25:21.352Z"
+          }
+        },
+        {
+          "url": "https://www.fliprogram.com/vendor-insurance",
+          "label": "FLIP's food vendor materials",
+          "availability": {
+            "url": "https://www.fliprogram.com/vendor-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fliprogram.com/vendor-insurance",
+            "checked_at": "2026-12-31T06:25:21.414Z"
+          }
+        },
+        {
+          "url": "https://www.nextinsurance.com/",
+          "label": "ERGO NEXT",
+          "availability": {
+            "url": "https://www.nextinsurance.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/",
+            "checked_at": "2026-12-31T06:25:21.605Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "It also lists a liquor option for eligible operations.",
+      "evidence_links": [
+        {
+          "url": "https://www.fliprogram.com/coverage-details",
+          "label": "FLIP's coverage description",
+          "availability": {
+            "url": "https://www.fliprogram.com/coverage-details",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fliprogram.com/coverage-details",
+            "checked_at": "2026-12-31T06:25:21.352Z"
+          }
+        },
+        {
+          "url": "https://www.fliprogram.com/vendor-insurance",
+          "label": "FLIP's food vendor materials",
+          "availability": {
+            "url": "https://www.fliprogram.com/vendor-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fliprogram.com/vendor-insurance",
+            "checked_at": "2026-12-31T06:25:21.414Z"
+          }
+        },
+        {
+          "url": "https://www.nextinsurance.com/",
+          "label": "ERGO NEXT",
+          "availability": {
+            "url": "https://www.nextinsurance.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/",
+            "checked_at": "2026-12-31T06:25:21.605Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Check whether the market or event organizer requires specific additional-insured, primary/noncontributory or waiver wording and make sure those requirements are actually supported by the policy.",
+      "evidence_links": [
+        {
+          "url": "https://www.fliprogram.com/coverage-details",
+          "label": "FLIP's coverage description",
+          "availability": {
+            "url": "https://www.fliprogram.com/coverage-details",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fliprogram.com/coverage-details",
+            "checked_at": "2026-12-31T06:25:21.352Z"
+          }
+        },
+        {
+          "url": "https://www.fliprogram.com/vendor-insurance",
+          "label": "FLIP's food vendor materials",
+          "availability": {
+            "url": "https://www.fliprogram.com/vendor-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fliprogram.com/vendor-insurance",
+            "checked_at": "2026-12-31T06:25:21.414Z"
+          }
+        },
+        {
+          "url": "https://www.nextinsurance.com/",
+          "label": "ERGO NEXT",
+          "availability": {
+            "url": "https://www.nextinsurance.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/",
+            "checked_at": "2026-12-31T06:25:21.605Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The ERGO NEXT food truck cost page advertises coverage starting as low as $25 monthly, while noting that business work, location and staffing affect price.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+          "label": "ERGO NEXT food truck cost page",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+            "checked_at": "2026-12-31T06:25:21.638Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "It describes several coverage choices food truck businesses may purchase.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+          "label": "ERGO NEXT food truck cost page",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+            "checked_at": "2026-12-31T06:25:21.638Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For an operator with employees, assets or other regular work, compare a proposal for the complete risk rather than general liability alone.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+          "label": "ERGO NEXT food truck cost page",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+            "checked_at": "2026-12-31T06:25:21.638Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Verify quotes for workers&8217; compensation and commercial auto as needed; neither should be assumed to be part of the lowest displayed monthly price.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+          "label": "ERGO NEXT food truck cost page",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+            "checked_at": "2026-12-31T06:25:21.638Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Decision checklist by vendor type Operation Coverage priority Where to begin Part-time baked goods booth Food product liability, premises and event COIs FLIP and comparable liability proposals Full-time food truck with staff Liability, commercial auto, equipment and workers&8217; comp Both; compare all required separate lines Alcohol-serving event vendor Liquor liability and event conditions Ask both about suitable liquor protection Mobile catering company Off-site cooking/service, product risks, transit and staffing Quote based on all locations and activities Make a realistic policy-cost comparison Even the published $299 annual versus $25.92 monthly FLIP price illustrates the effect of billing choice: twelve monthly payments at $25.92 total $311.04, if nothing else changes.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+          "label": "ERGO NEXT food truck cost page",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+            "checked_at": "2026-12-31T06:25:21.638Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare actual installment, tax and fee details and the annual payment option.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+          "label": "ERGO NEXT food truck cost page",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+            "checked_at": "2026-12-31T06:25:21.638Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Hypothetical incident Coverage points to confirm Customer alleges foodborne illness Products liability, products-completed operations aggregate and pertinent exclusions Accidental damage to a nearby vendor's stall General liability, event operation and cooking-related exclusions Trailer damaged in a road accident Commercial auto or appropriate trailer physical damage arrangement and scheduled equipment Food spoils after refrigeration fails Equipment breakdown, spoilage or other specifically endorsed coverage if available These are examples of coverage questions to raise, not promises that FLIP or NEXT would pay those claims.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+          "label": "ERGO NEXT food truck cost page",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+            "checked_at": "2026-12-31T06:25:21.638Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Copy the legal name of the organizer and property owner, required coverage amounts and any wording for additional insured status into the request.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+          "label": "ERGO NEXT food truck cost page",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+            "checked_at": "2026-12-31T06:25:21.638Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Certificates should be accurate, but they do not extend coverage by themselves.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+          "label": "ERGO NEXT food truck cost page",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+            "checked_at": "2026-12-31T06:25:21.638Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask for and review the underlying endorsement when required.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+          "label": "ERGO NEXT food truck cost page",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+            "checked_at": "2026-12-31T06:25:21.638Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Choose according to the mobile business, not the cheapest banner FLIP is worth starting with for specialty food-liability coverage and repeated event certificate requirements.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+          "label": "ERGO NEXT food truck cost page",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+            "checked_at": "2026-12-31T06:25:21.638Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "ERGO NEXT is worth shopping when a broader small business coverage proposal is needed.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+          "label": "ERGO NEXT food truck cost page",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+            "checked_at": "2026-12-31T06:25:21.638Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.fliprogram.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.fliprogram.com/",
+      "checked_at": "2026-12-31T06:25:21.352Z"
+    },
+    {
+      "url": "https://www.fliprogram.com/coverage-details",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.fliprogram.com/coverage-details",
+      "checked_at": "2026-12-31T06:25:21.352Z"
+    },
+    {
+      "url": "https://www.fliprogram.com/vendor-insurance",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.fliprogram.com/vendor-insurance",
+      "checked_at": "2026-12-31T06:25:21.414Z"
+    },
+    {
+      "url": "https://www.nextinsurance.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.nextinsurance.com/",
+      "checked_at": "2026-12-31T06:25:21.605Z"
+    },
+    {
+      "url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.nextinsurance.com/business/food-truck-insurance/cost/",
+      "checked_at": "2026-12-31T06:25:21.638Z"
+    }
+  ]
+}

@@ -1,0 +1,2397 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best Electronic Health Record (EHR) Software for Solo Therapists",
+    "slug": "ehr-software-solo-therapists",
+    "source_file": "src/content/posts/ehr-software-solo-therapists.md"
+  },
+  "generated_at": "2026-12-31T06:25:18.781Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 22,
+    "claims_with_source_links": 22,
+    "claims_needing_sources": 0,
+    "source_links_tested": 9,
+    "accessible_source_links": 6,
+    "inaccessible_source_links": 3
+  },
+  "candidates": [
+    {
+      "claim": "A solo therapist's electronic health record should support treatment rather than consume the time needed for treatment.",
+      "evidence_links": [
+        {
+          "url": "https://www.sessionshealth.com/pricing/",
+          "label": "Sessions Health pricing",
+          "availability": {
+            "url": "https://www.sessionshealth.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/pricing/",
+            "checked_at": "2026-12-31T06:25:18.344Z"
+          }
+        },
+        {
+          "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+          "label": "TherapyNotes subscription guide",
+          "availability": {
+            "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "checked_at": "2026-12-31T06:25:18.385Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+          "label": "SimplePractice pricing FAQs",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "checked_at": "2026-12-31T06:25:18.404Z"
+          }
+        },
+        {
+          "url": "https://www.sessionshealth.com/",
+          "label": "Sessions Health",
+          "availability": {
+            "url": "https://www.sessionshealth.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/",
+            "checked_at": "2026-12-31T06:25:18.485Z"
+          }
+        },
+        {
+          "url": "https://www.therapynotes.com/",
+          "label": "TherapyNotes",
+          "availability": {
+            "url": "https://www.therapynotes.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.therapynotes.com/",
+            "checked_at": "2026-12-31T06:25:18.437Z"
+          }
+        },
+        {
+          "url": "https://www.simplepractice.com/",
+          "label": "SimplePractice",
+          "availability": {
+            "url": "https://www.simplepractice.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplepractice.com/",
+            "checked_at": "2026-12-31T06:25:18.781Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+          "label": "plan comparison",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "checked_at": "2026-12-31T06:25:18.467Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+          "label": "HHS Security Rule information",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "checked_at": "2026-12-31T06:25:18.605Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+          "label": "guidance on HIPAA and cloud computing",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "checked_at": "2026-12-31T06:25:18.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A system that requires copying appointment notes, insurance information and payments between several applications can expose sensitive information to unnecessary access and create billing errors.",
+      "evidence_links": [
+        {
+          "url": "https://www.sessionshealth.com/pricing/",
+          "label": "Sessions Health pricing",
+          "availability": {
+            "url": "https://www.sessionshealth.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/pricing/",
+            "checked_at": "2026-12-31T06:25:18.344Z"
+          }
+        },
+        {
+          "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+          "label": "TherapyNotes subscription guide",
+          "availability": {
+            "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "checked_at": "2026-12-31T06:25:18.385Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+          "label": "SimplePractice pricing FAQs",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "checked_at": "2026-12-31T06:25:18.404Z"
+          }
+        },
+        {
+          "url": "https://www.sessionshealth.com/",
+          "label": "Sessions Health",
+          "availability": {
+            "url": "https://www.sessionshealth.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/",
+            "checked_at": "2026-12-31T06:25:18.485Z"
+          }
+        },
+        {
+          "url": "https://www.therapynotes.com/",
+          "label": "TherapyNotes",
+          "availability": {
+            "url": "https://www.therapynotes.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.therapynotes.com/",
+            "checked_at": "2026-12-31T06:25:18.437Z"
+          }
+        },
+        {
+          "url": "https://www.simplepractice.com/",
+          "label": "SimplePractice",
+          "availability": {
+            "url": "https://www.simplepractice.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplepractice.com/",
+            "checked_at": "2026-12-31T06:25:18.781Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+          "label": "plan comparison",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "checked_at": "2026-12-31T06:25:18.467Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+          "label": "HHS Security Rule information",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "checked_at": "2026-12-31T06:25:18.605Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+          "label": "guidance on HIPAA and cloud computing",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "checked_at": "2026-12-31T06:25:18.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Sessions Health is a strong starting point for a clinician who wants core documentation, scheduling and billing with fairly transparent add-on costs.",
+      "evidence_links": [
+        {
+          "url": "https://www.sessionshealth.com/pricing/",
+          "label": "Sessions Health pricing",
+          "availability": {
+            "url": "https://www.sessionshealth.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/pricing/",
+            "checked_at": "2026-12-31T06:25:18.344Z"
+          }
+        },
+        {
+          "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+          "label": "TherapyNotes subscription guide",
+          "availability": {
+            "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "checked_at": "2026-12-31T06:25:18.385Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+          "label": "SimplePractice pricing FAQs",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "checked_at": "2026-12-31T06:25:18.404Z"
+          }
+        },
+        {
+          "url": "https://www.sessionshealth.com/",
+          "label": "Sessions Health",
+          "availability": {
+            "url": "https://www.sessionshealth.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/",
+            "checked_at": "2026-12-31T06:25:18.485Z"
+          }
+        },
+        {
+          "url": "https://www.therapynotes.com/",
+          "label": "TherapyNotes",
+          "availability": {
+            "url": "https://www.therapynotes.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.therapynotes.com/",
+            "checked_at": "2026-12-31T06:25:18.437Z"
+          }
+        },
+        {
+          "url": "https://www.simplepractice.com/",
+          "label": "SimplePractice",
+          "availability": {
+            "url": "https://www.simplepractice.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplepractice.com/",
+            "checked_at": "2026-12-31T06:25:18.781Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+          "label": "plan comparison",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "checked_at": "2026-12-31T06:25:18.467Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+          "label": "HHS Security Rule information",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "checked_at": "2026-12-31T06:25:18.605Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+          "label": "guidance on HIPAA and cloud computing",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "checked_at": "2026-12-31T06:25:18.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "SimplePractice offers several feature levels and can be attractive for a solo practice that wants a broad client-facing system.",
+      "evidence_links": [
+        {
+          "url": "https://www.sessionshealth.com/pricing/",
+          "label": "Sessions Health pricing",
+          "availability": {
+            "url": "https://www.sessionshealth.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/pricing/",
+            "checked_at": "2026-12-31T06:25:18.344Z"
+          }
+        },
+        {
+          "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+          "label": "TherapyNotes subscription guide",
+          "availability": {
+            "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "checked_at": "2026-12-31T06:25:18.385Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+          "label": "SimplePractice pricing FAQs",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "checked_at": "2026-12-31T06:25:18.404Z"
+          }
+        },
+        {
+          "url": "https://www.sessionshealth.com/",
+          "label": "Sessions Health",
+          "availability": {
+            "url": "https://www.sessionshealth.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/",
+            "checked_at": "2026-12-31T06:25:18.485Z"
+          }
+        },
+        {
+          "url": "https://www.therapynotes.com/",
+          "label": "TherapyNotes",
+          "availability": {
+            "url": "https://www.therapynotes.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.therapynotes.com/",
+            "checked_at": "2026-12-31T06:25:18.437Z"
+          }
+        },
+        {
+          "url": "https://www.simplepractice.com/",
+          "label": "SimplePractice",
+          "availability": {
+            "url": "https://www.simplepractice.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplepractice.com/",
+            "checked_at": "2026-12-31T06:25:18.781Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+          "label": "plan comparison",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "checked_at": "2026-12-31T06:25:18.467Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+          "label": "HHS Security Rule information",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "checked_at": "2026-12-31T06:25:18.605Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+          "label": "guidance on HIPAA and cloud computing",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "checked_at": "2026-12-31T06:25:18.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Published solo-practice rates compared EHR Published starting subscription What to check Sessions Health $39/month for the first practitioner Telehealth add-on, claim costs, eligibility and card fees TherapyNotes Solo $69/month Telehealth and billing features; optional add-ons SimplePractice Starter $49, Essential $79, Plus $99 per month Specific plan restrictions, claim fees, automation and add-ons Sources: Sessions Health pricing , TherapyNotes subscription guide and SimplePractice pricing FAQs .",
+      "evidence_links": [
+        {
+          "url": "https://www.sessionshealth.com/pricing/",
+          "label": "Sessions Health pricing",
+          "availability": {
+            "url": "https://www.sessionshealth.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/pricing/",
+            "checked_at": "2026-12-31T06:25:18.344Z"
+          }
+        },
+        {
+          "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+          "label": "TherapyNotes subscription guide",
+          "availability": {
+            "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "checked_at": "2026-12-31T06:25:18.385Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+          "label": "SimplePractice pricing FAQs",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "checked_at": "2026-12-31T06:25:18.404Z"
+          }
+        },
+        {
+          "url": "https://www.sessionshealth.com/",
+          "label": "Sessions Health",
+          "availability": {
+            "url": "https://www.sessionshealth.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/",
+            "checked_at": "2026-12-31T06:25:18.485Z"
+          }
+        },
+        {
+          "url": "https://www.therapynotes.com/",
+          "label": "TherapyNotes",
+          "availability": {
+            "url": "https://www.therapynotes.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.therapynotes.com/",
+            "checked_at": "2026-12-31T06:25:18.437Z"
+          }
+        },
+        {
+          "url": "https://www.simplepractice.com/",
+          "label": "SimplePractice",
+          "availability": {
+            "url": "https://www.simplepractice.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplepractice.com/",
+            "checked_at": "2026-12-31T06:25:18.781Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+          "label": "plan comparison",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "checked_at": "2026-12-31T06:25:18.467Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+          "label": "HHS Security Rule information",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "checked_at": "2026-12-31T06:25:18.605Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+          "label": "guidance on HIPAA and cloud computing",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "checked_at": "2026-12-31T06:25:18.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Verify regional pricing, add-on costs and practice eligibility.",
+      "evidence_links": [
+        {
+          "url": "https://www.sessionshealth.com/pricing/",
+          "label": "Sessions Health pricing",
+          "availability": {
+            "url": "https://www.sessionshealth.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/pricing/",
+            "checked_at": "2026-12-31T06:25:18.344Z"
+          }
+        },
+        {
+          "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+          "label": "TherapyNotes subscription guide",
+          "availability": {
+            "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "checked_at": "2026-12-31T06:25:18.385Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+          "label": "SimplePractice pricing FAQs",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "checked_at": "2026-12-31T06:25:18.404Z"
+          }
+        },
+        {
+          "url": "https://www.sessionshealth.com/",
+          "label": "Sessions Health",
+          "availability": {
+            "url": "https://www.sessionshealth.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/",
+            "checked_at": "2026-12-31T06:25:18.485Z"
+          }
+        },
+        {
+          "url": "https://www.therapynotes.com/",
+          "label": "TherapyNotes",
+          "availability": {
+            "url": "https://www.therapynotes.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.therapynotes.com/",
+            "checked_at": "2026-12-31T06:25:18.437Z"
+          }
+        },
+        {
+          "url": "https://www.simplepractice.com/",
+          "label": "SimplePractice",
+          "availability": {
+            "url": "https://www.simplepractice.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplepractice.com/",
+            "checked_at": "2026-12-31T06:25:18.781Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+          "label": "plan comparison",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "checked_at": "2026-12-31T06:25:18.467Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+          "label": "HHS Security Rule information",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "checked_at": "2026-12-31T06:25:18.605Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+          "label": "guidance on HIPAA and cloud computing",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "checked_at": "2026-12-31T06:25:18.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Sessions Health: clear billing for the independent practitioner Source · Sessions Health Sessions Health includes core scheduling, patient records, portal, documentation and billing tools in its subscription.",
+      "evidence_links": [
+        {
+          "url": "https://www.sessionshealth.com/pricing/",
+          "label": "Sessions Health pricing",
+          "availability": {
+            "url": "https://www.sessionshealth.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/pricing/",
+            "checked_at": "2026-12-31T06:25:18.344Z"
+          }
+        },
+        {
+          "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+          "label": "TherapyNotes subscription guide",
+          "availability": {
+            "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "checked_at": "2026-12-31T06:25:18.385Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+          "label": "SimplePractice pricing FAQs",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "checked_at": "2026-12-31T06:25:18.404Z"
+          }
+        },
+        {
+          "url": "https://www.sessionshealth.com/",
+          "label": "Sessions Health",
+          "availability": {
+            "url": "https://www.sessionshealth.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/",
+            "checked_at": "2026-12-31T06:25:18.485Z"
+          }
+        },
+        {
+          "url": "https://www.therapynotes.com/",
+          "label": "TherapyNotes",
+          "availability": {
+            "url": "https://www.therapynotes.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.therapynotes.com/",
+            "checked_at": "2026-12-31T06:25:18.437Z"
+          }
+        },
+        {
+          "url": "https://www.simplepractice.com/",
+          "label": "SimplePractice",
+          "availability": {
+            "url": "https://www.simplepractice.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplepractice.com/",
+            "checked_at": "2026-12-31T06:25:18.781Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+          "label": "plan comparison",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "checked_at": "2026-12-31T06:25:18.467Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+          "label": "HHS Security Rule information",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "checked_at": "2026-12-31T06:25:18.605Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+          "label": "guidance on HIPAA and cloud computing",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "checked_at": "2026-12-31T06:25:18.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its published fee for integrated telehealth is $10 per practitioner each month.",
+      "evidence_links": [
+        {
+          "url": "https://www.sessionshealth.com/pricing/",
+          "label": "Sessions Health pricing",
+          "availability": {
+            "url": "https://www.sessionshealth.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/pricing/",
+            "checked_at": "2026-12-31T06:25:18.344Z"
+          }
+        },
+        {
+          "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+          "label": "TherapyNotes subscription guide",
+          "availability": {
+            "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "checked_at": "2026-12-31T06:25:18.385Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+          "label": "SimplePractice pricing FAQs",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "checked_at": "2026-12-31T06:25:18.404Z"
+          }
+        },
+        {
+          "url": "https://www.sessionshealth.com/",
+          "label": "Sessions Health",
+          "availability": {
+            "url": "https://www.sessionshealth.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/",
+            "checked_at": "2026-12-31T06:25:18.485Z"
+          }
+        },
+        {
+          "url": "https://www.therapynotes.com/",
+          "label": "TherapyNotes",
+          "availability": {
+            "url": "https://www.therapynotes.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.therapynotes.com/",
+            "checked_at": "2026-12-31T06:25:18.437Z"
+          }
+        },
+        {
+          "url": "https://www.simplepractice.com/",
+          "label": "SimplePractice",
+          "availability": {
+            "url": "https://www.simplepractice.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplepractice.com/",
+            "checked_at": "2026-12-31T06:25:18.781Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+          "label": "plan comparison",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "checked_at": "2026-12-31T06:25:18.467Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+          "label": "HHS Security Rule information",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "checked_at": "2026-12-31T06:25:18.605Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+          "label": "guidance on HIPAA and cloud computing",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "checked_at": "2026-12-31T06:25:18.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Electronic claims are separately priced from $0.19 to $0.25 per claim based on volume; eligibility checks are another potential charge.",
+      "evidence_links": [
+        {
+          "url": "https://www.sessionshealth.com/pricing/",
+          "label": "Sessions Health pricing",
+          "availability": {
+            "url": "https://www.sessionshealth.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/pricing/",
+            "checked_at": "2026-12-31T06:25:18.344Z"
+          }
+        },
+        {
+          "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+          "label": "TherapyNotes subscription guide",
+          "availability": {
+            "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "checked_at": "2026-12-31T06:25:18.385Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+          "label": "SimplePractice pricing FAQs",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "checked_at": "2026-12-31T06:25:18.404Z"
+          }
+        },
+        {
+          "url": "https://www.sessionshealth.com/",
+          "label": "Sessions Health",
+          "availability": {
+            "url": "https://www.sessionshealth.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/",
+            "checked_at": "2026-12-31T06:25:18.485Z"
+          }
+        },
+        {
+          "url": "https://www.therapynotes.com/",
+          "label": "TherapyNotes",
+          "availability": {
+            "url": "https://www.therapynotes.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.therapynotes.com/",
+            "checked_at": "2026-12-31T06:25:18.437Z"
+          }
+        },
+        {
+          "url": "https://www.simplepractice.com/",
+          "label": "SimplePractice",
+          "availability": {
+            "url": "https://www.simplepractice.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplepractice.com/",
+            "checked_at": "2026-12-31T06:25:18.781Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+          "label": "plan comparison",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "checked_at": "2026-12-31T06:25:18.467Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+          "label": "HHS Security Rule information",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "checked_at": "2026-12-31T06:25:18.605Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+          "label": "guidance on HIPAA and cloud computing",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "checked_at": "2026-12-31T06:25:18.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The provider also lists card-processing fees.",
+      "evidence_links": [
+        {
+          "url": "https://www.sessionshealth.com/pricing/",
+          "label": "Sessions Health pricing",
+          "availability": {
+            "url": "https://www.sessionshealth.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/pricing/",
+            "checked_at": "2026-12-31T06:25:18.344Z"
+          }
+        },
+        {
+          "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+          "label": "TherapyNotes subscription guide",
+          "availability": {
+            "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "checked_at": "2026-12-31T06:25:18.385Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+          "label": "SimplePractice pricing FAQs",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "checked_at": "2026-12-31T06:25:18.404Z"
+          }
+        },
+        {
+          "url": "https://www.sessionshealth.com/",
+          "label": "Sessions Health",
+          "availability": {
+            "url": "https://www.sessionshealth.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/",
+            "checked_at": "2026-12-31T06:25:18.485Z"
+          }
+        },
+        {
+          "url": "https://www.therapynotes.com/",
+          "label": "TherapyNotes",
+          "availability": {
+            "url": "https://www.therapynotes.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.therapynotes.com/",
+            "checked_at": "2026-12-31T06:25:18.437Z"
+          }
+        },
+        {
+          "url": "https://www.simplepractice.com/",
+          "label": "SimplePractice",
+          "availability": {
+            "url": "https://www.simplepractice.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplepractice.com/",
+            "checked_at": "2026-12-31T06:25:18.781Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+          "label": "plan comparison",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "checked_at": "2026-12-31T06:25:18.467Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+          "label": "HHS Security Rule information",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "checked_at": "2026-12-31T06:25:18.605Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+          "label": "guidance on HIPAA and cloud computing",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "checked_at": "2026-12-31T06:25:18.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "TherapyNotes: useful when insurance claims and records are the focus Source · TherapyNotes TherapyNotes offers solo rates and other subscriptions for larger groups.",
+      "evidence_links": [
+        {
+          "url": "https://www.sessionshealth.com/pricing/",
+          "label": "Sessions Health pricing",
+          "availability": {
+            "url": "https://www.sessionshealth.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/pricing/",
+            "checked_at": "2026-12-31T06:25:18.344Z"
+          }
+        },
+        {
+          "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+          "label": "TherapyNotes subscription guide",
+          "availability": {
+            "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "checked_at": "2026-12-31T06:25:18.385Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+          "label": "SimplePractice pricing FAQs",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "checked_at": "2026-12-31T06:25:18.404Z"
+          }
+        },
+        {
+          "url": "https://www.sessionshealth.com/",
+          "label": "Sessions Health",
+          "availability": {
+            "url": "https://www.sessionshealth.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/",
+            "checked_at": "2026-12-31T06:25:18.485Z"
+          }
+        },
+        {
+          "url": "https://www.therapynotes.com/",
+          "label": "TherapyNotes",
+          "availability": {
+            "url": "https://www.therapynotes.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.therapynotes.com/",
+            "checked_at": "2026-12-31T06:25:18.437Z"
+          }
+        },
+        {
+          "url": "https://www.simplepractice.com/",
+          "label": "SimplePractice",
+          "availability": {
+            "url": "https://www.simplepractice.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplepractice.com/",
+            "checked_at": "2026-12-31T06:25:18.781Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+          "label": "plan comparison",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "checked_at": "2026-12-31T06:25:18.467Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+          "label": "HHS Security Rule information",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "checked_at": "2026-12-31T06:25:18.605Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+          "label": "guidance on HIPAA and cloud computing",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "checked_at": "2026-12-31T06:25:18.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Include a claim that is rejected before adjudication, a later insurer payment and a corrected individual-session note.",
+      "evidence_links": [
+        {
+          "url": "https://www.sessionshealth.com/pricing/",
+          "label": "Sessions Health pricing",
+          "availability": {
+            "url": "https://www.sessionshealth.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/pricing/",
+            "checked_at": "2026-12-31T06:25:18.344Z"
+          }
+        },
+        {
+          "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+          "label": "TherapyNotes subscription guide",
+          "availability": {
+            "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "checked_at": "2026-12-31T06:25:18.385Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+          "label": "SimplePractice pricing FAQs",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "checked_at": "2026-12-31T06:25:18.404Z"
+          }
+        },
+        {
+          "url": "https://www.sessionshealth.com/",
+          "label": "Sessions Health",
+          "availability": {
+            "url": "https://www.sessionshealth.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/",
+            "checked_at": "2026-12-31T06:25:18.485Z"
+          }
+        },
+        {
+          "url": "https://www.therapynotes.com/",
+          "label": "TherapyNotes",
+          "availability": {
+            "url": "https://www.therapynotes.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.therapynotes.com/",
+            "checked_at": "2026-12-31T06:25:18.437Z"
+          }
+        },
+        {
+          "url": "https://www.simplepractice.com/",
+          "label": "SimplePractice",
+          "availability": {
+            "url": "https://www.simplepractice.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplepractice.com/",
+            "checked_at": "2026-12-31T06:25:18.781Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+          "label": "plan comparison",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "checked_at": "2026-12-31T06:25:18.467Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+          "label": "HHS Security Rule information",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "checked_at": "2026-12-31T06:25:18.605Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+          "label": "guidance on HIPAA and cloud computing",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "checked_at": "2026-12-31T06:25:18.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Check reminder charges, telehealth licensing, scheduling availability, payment fees, export and support before making a cost comparison.",
+      "evidence_links": [
+        {
+          "url": "https://www.sessionshealth.com/pricing/",
+          "label": "Sessions Health pricing",
+          "availability": {
+            "url": "https://www.sessionshealth.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/pricing/",
+            "checked_at": "2026-12-31T06:25:18.344Z"
+          }
+        },
+        {
+          "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+          "label": "TherapyNotes subscription guide",
+          "availability": {
+            "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "checked_at": "2026-12-31T06:25:18.385Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+          "label": "SimplePractice pricing FAQs",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "checked_at": "2026-12-31T06:25:18.404Z"
+          }
+        },
+        {
+          "url": "https://www.sessionshealth.com/",
+          "label": "Sessions Health",
+          "availability": {
+            "url": "https://www.sessionshealth.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/",
+            "checked_at": "2026-12-31T06:25:18.485Z"
+          }
+        },
+        {
+          "url": "https://www.therapynotes.com/",
+          "label": "TherapyNotes",
+          "availability": {
+            "url": "https://www.therapynotes.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.therapynotes.com/",
+            "checked_at": "2026-12-31T06:25:18.437Z"
+          }
+        },
+        {
+          "url": "https://www.simplepractice.com/",
+          "label": "SimplePractice",
+          "availability": {
+            "url": "https://www.simplepractice.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplepractice.com/",
+            "checked_at": "2026-12-31T06:25:18.781Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+          "label": "plan comparison",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "checked_at": "2026-12-31T06:25:18.467Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+          "label": "HHS Security Rule information",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "checked_at": "2026-12-31T06:25:18.605Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+          "label": "guidance on HIPAA and cloud computing",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "checked_at": "2026-12-31T06:25:18.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Calculate a realistic software month Assume a solo clinician needs Sessions Health, integrated telehealth and 80 electronic claims per month.",
+      "evidence_links": [
+        {
+          "url": "https://www.sessionshealth.com/pricing/",
+          "label": "Sessions Health pricing",
+          "availability": {
+            "url": "https://www.sessionshealth.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/pricing/",
+            "checked_at": "2026-12-31T06:25:18.344Z"
+          }
+        },
+        {
+          "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+          "label": "TherapyNotes subscription guide",
+          "availability": {
+            "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "checked_at": "2026-12-31T06:25:18.385Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+          "label": "SimplePractice pricing FAQs",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "checked_at": "2026-12-31T06:25:18.404Z"
+          }
+        },
+        {
+          "url": "https://www.sessionshealth.com/",
+          "label": "Sessions Health",
+          "availability": {
+            "url": "https://www.sessionshealth.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/",
+            "checked_at": "2026-12-31T06:25:18.485Z"
+          }
+        },
+        {
+          "url": "https://www.therapynotes.com/",
+          "label": "TherapyNotes",
+          "availability": {
+            "url": "https://www.therapynotes.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.therapynotes.com/",
+            "checked_at": "2026-12-31T06:25:18.437Z"
+          }
+        },
+        {
+          "url": "https://www.simplepractice.com/",
+          "label": "SimplePractice",
+          "availability": {
+            "url": "https://www.simplepractice.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplepractice.com/",
+            "checked_at": "2026-12-31T06:25:18.781Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+          "label": "plan comparison",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "checked_at": "2026-12-31T06:25:18.467Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+          "label": "HHS Security Rule information",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "checked_at": "2026-12-31T06:25:18.605Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+          "label": "guidance on HIPAA and cloud computing",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "checked_at": "2026-12-31T06:25:18.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Using the published first-practitioner base price of $39, the $10 optional telehealth amount, and the conservative illustrative upper claim fee of $0.25 per submission, the platform and those claims would be $69.",
+      "evidence_links": [
+        {
+          "url": "https://www.sessionshealth.com/pricing/",
+          "label": "Sessions Health pricing",
+          "availability": {
+            "url": "https://www.sessionshealth.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/pricing/",
+            "checked_at": "2026-12-31T06:25:18.344Z"
+          }
+        },
+        {
+          "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+          "label": "TherapyNotes subscription guide",
+          "availability": {
+            "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "checked_at": "2026-12-31T06:25:18.385Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+          "label": "SimplePractice pricing FAQs",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "checked_at": "2026-12-31T06:25:18.404Z"
+          }
+        },
+        {
+          "url": "https://www.sessionshealth.com/",
+          "label": "Sessions Health",
+          "availability": {
+            "url": "https://www.sessionshealth.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/",
+            "checked_at": "2026-12-31T06:25:18.485Z"
+          }
+        },
+        {
+          "url": "https://www.therapynotes.com/",
+          "label": "TherapyNotes",
+          "availability": {
+            "url": "https://www.therapynotes.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.therapynotes.com/",
+            "checked_at": "2026-12-31T06:25:18.437Z"
+          }
+        },
+        {
+          "url": "https://www.simplepractice.com/",
+          "label": "SimplePractice",
+          "availability": {
+            "url": "https://www.simplepractice.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplepractice.com/",
+            "checked_at": "2026-12-31T06:25:18.781Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+          "label": "plan comparison",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "checked_at": "2026-12-31T06:25:18.467Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+          "label": "HHS Security Rule information",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "checked_at": "2026-12-31T06:25:18.605Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+          "label": "guidance on HIPAA and cloud computing",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "checked_at": "2026-12-31T06:25:18.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "That does not include eligibility lookups, card charges, tax or services not required by this scenario.",
+      "evidence_links": [
+        {
+          "url": "https://www.sessionshealth.com/pricing/",
+          "label": "Sessions Health pricing",
+          "availability": {
+            "url": "https://www.sessionshealth.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/pricing/",
+            "checked_at": "2026-12-31T06:25:18.344Z"
+          }
+        },
+        {
+          "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+          "label": "TherapyNotes subscription guide",
+          "availability": {
+            "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "checked_at": "2026-12-31T06:25:18.385Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+          "label": "SimplePractice pricing FAQs",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "checked_at": "2026-12-31T06:25:18.404Z"
+          }
+        },
+        {
+          "url": "https://www.sessionshealth.com/",
+          "label": "Sessions Health",
+          "availability": {
+            "url": "https://www.sessionshealth.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/",
+            "checked_at": "2026-12-31T06:25:18.485Z"
+          }
+        },
+        {
+          "url": "https://www.therapynotes.com/",
+          "label": "TherapyNotes",
+          "availability": {
+            "url": "https://www.therapynotes.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.therapynotes.com/",
+            "checked_at": "2026-12-31T06:25:18.437Z"
+          }
+        },
+        {
+          "url": "https://www.simplepractice.com/",
+          "label": "SimplePractice",
+          "availability": {
+            "url": "https://www.simplepractice.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplepractice.com/",
+            "checked_at": "2026-12-31T06:25:18.781Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+          "label": "plan comparison",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "checked_at": "2026-12-31T06:25:18.467Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+          "label": "HHS Security Rule information",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "checked_at": "2026-12-31T06:25:18.605Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+          "label": "guidance on HIPAA and cloud computing",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "checked_at": "2026-12-31T06:25:18.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If the clinician also processes 20 successful $120 self-pay card transactions at the provider's displayed 2.9% plus $0.30 per transaction, the payment costs are 20 × ($3.48 + $0.30), or $75.60.",
+      "evidence_links": [
+        {
+          "url": "https://www.sessionshealth.com/pricing/",
+          "label": "Sessions Health pricing",
+          "availability": {
+            "url": "https://www.sessionshealth.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/pricing/",
+            "checked_at": "2026-12-31T06:25:18.344Z"
+          }
+        },
+        {
+          "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+          "label": "TherapyNotes subscription guide",
+          "availability": {
+            "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "checked_at": "2026-12-31T06:25:18.385Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+          "label": "SimplePractice pricing FAQs",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "checked_at": "2026-12-31T06:25:18.404Z"
+          }
+        },
+        {
+          "url": "https://www.sessionshealth.com/",
+          "label": "Sessions Health",
+          "availability": {
+            "url": "https://www.sessionshealth.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/",
+            "checked_at": "2026-12-31T06:25:18.485Z"
+          }
+        },
+        {
+          "url": "https://www.therapynotes.com/",
+          "label": "TherapyNotes",
+          "availability": {
+            "url": "https://www.therapynotes.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.therapynotes.com/",
+            "checked_at": "2026-12-31T06:25:18.437Z"
+          }
+        },
+        {
+          "url": "https://www.simplepractice.com/",
+          "label": "SimplePractice",
+          "availability": {
+            "url": "https://www.simplepractice.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplepractice.com/",
+            "checked_at": "2026-12-31T06:25:18.781Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+          "label": "plan comparison",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "checked_at": "2026-12-31T06:25:18.467Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+          "label": "HHS Security Rule information",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "checked_at": "2026-12-31T06:25:18.605Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+          "label": "guidance on HIPAA and cloud computing",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "checked_at": "2026-12-31T06:25:18.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The combined illustrative total would therefore be $144.60.",
+      "evidence_links": [
+        {
+          "url": "https://www.sessionshealth.com/pricing/",
+          "label": "Sessions Health pricing",
+          "availability": {
+            "url": "https://www.sessionshealth.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/pricing/",
+            "checked_at": "2026-12-31T06:25:18.344Z"
+          }
+        },
+        {
+          "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+          "label": "TherapyNotes subscription guide",
+          "availability": {
+            "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "checked_at": "2026-12-31T06:25:18.385Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+          "label": "SimplePractice pricing FAQs",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "checked_at": "2026-12-31T06:25:18.404Z"
+          }
+        },
+        {
+          "url": "https://www.sessionshealth.com/",
+          "label": "Sessions Health",
+          "availability": {
+            "url": "https://www.sessionshealth.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/",
+            "checked_at": "2026-12-31T06:25:18.485Z"
+          }
+        },
+        {
+          "url": "https://www.therapynotes.com/",
+          "label": "TherapyNotes",
+          "availability": {
+            "url": "https://www.therapynotes.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.therapynotes.com/",
+            "checked_at": "2026-12-31T06:25:18.437Z"
+          }
+        },
+        {
+          "url": "https://www.simplepractice.com/",
+          "label": "SimplePractice",
+          "availability": {
+            "url": "https://www.simplepractice.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplepractice.com/",
+            "checked_at": "2026-12-31T06:25:18.781Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+          "label": "plan comparison",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "checked_at": "2026-12-31T06:25:18.467Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+          "label": "HHS Security Rule information",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "checked_at": "2026-12-31T06:25:18.605Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+          "label": "guidance on HIPAA and cloud computing",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "checked_at": "2026-12-31T06:25:18.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For a hypothetical solo practice with 20 appointment slots per week, assume 16 are completed, two are cancelled with notice and two remain unfilled.",
+      "evidence_links": [
+        {
+          "url": "https://www.sessionshealth.com/pricing/",
+          "label": "Sessions Health pricing",
+          "availability": {
+            "url": "https://www.sessionshealth.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/pricing/",
+            "checked_at": "2026-12-31T06:25:18.344Z"
+          }
+        },
+        {
+          "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+          "label": "TherapyNotes subscription guide",
+          "availability": {
+            "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "checked_at": "2026-12-31T06:25:18.385Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+          "label": "SimplePractice pricing FAQs",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "checked_at": "2026-12-31T06:25:18.404Z"
+          }
+        },
+        {
+          "url": "https://www.sessionshealth.com/",
+          "label": "Sessions Health",
+          "availability": {
+            "url": "https://www.sessionshealth.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/",
+            "checked_at": "2026-12-31T06:25:18.485Z"
+          }
+        },
+        {
+          "url": "https://www.therapynotes.com/",
+          "label": "TherapyNotes",
+          "availability": {
+            "url": "https://www.therapynotes.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.therapynotes.com/",
+            "checked_at": "2026-12-31T06:25:18.437Z"
+          }
+        },
+        {
+          "url": "https://www.simplepractice.com/",
+          "label": "SimplePractice",
+          "availability": {
+            "url": "https://www.simplepractice.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplepractice.com/",
+            "checked_at": "2026-12-31T06:25:18.781Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+          "label": "plan comparison",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "checked_at": "2026-12-31T06:25:18.467Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+          "label": "HHS Security Rule information",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "checked_at": "2026-12-31T06:25:18.605Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+          "label": "guidance on HIPAA and cloud computing",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "checked_at": "2026-12-31T06:25:18.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Across a four-week month, that is 64 completed visits.",
+      "evidence_links": [
+        {
+          "url": "https://www.sessionshealth.com/pricing/",
+          "label": "Sessions Health pricing",
+          "availability": {
+            "url": "https://www.sessionshealth.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/pricing/",
+            "checked_at": "2026-12-31T06:25:18.344Z"
+          }
+        },
+        {
+          "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+          "label": "TherapyNotes subscription guide",
+          "availability": {
+            "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "checked_at": "2026-12-31T06:25:18.385Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+          "label": "SimplePractice pricing FAQs",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "checked_at": "2026-12-31T06:25:18.404Z"
+          }
+        },
+        {
+          "url": "https://www.sessionshealth.com/",
+          "label": "Sessions Health",
+          "availability": {
+            "url": "https://www.sessionshealth.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/",
+            "checked_at": "2026-12-31T06:25:18.485Z"
+          }
+        },
+        {
+          "url": "https://www.therapynotes.com/",
+          "label": "TherapyNotes",
+          "availability": {
+            "url": "https://www.therapynotes.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.therapynotes.com/",
+            "checked_at": "2026-12-31T06:25:18.437Z"
+          }
+        },
+        {
+          "url": "https://www.simplepractice.com/",
+          "label": "SimplePractice",
+          "availability": {
+            "url": "https://www.simplepractice.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplepractice.com/",
+            "checked_at": "2026-12-31T06:25:18.781Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+          "label": "plan comparison",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "checked_at": "2026-12-31T06:25:18.467Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+          "label": "HHS Security Rule information",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "checked_at": "2026-12-31T06:25:18.605Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+          "label": "guidance on HIPAA and cloud computing",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "checked_at": "2026-12-31T06:25:18.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If each claim requires three minutes of manual corrections, it represents more than three hours of work.",
+      "evidence_links": [
+        {
+          "url": "https://www.sessionshealth.com/pricing/",
+          "label": "Sessions Health pricing",
+          "availability": {
+            "url": "https://www.sessionshealth.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/pricing/",
+            "checked_at": "2026-12-31T06:25:18.344Z"
+          }
+        },
+        {
+          "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+          "label": "TherapyNotes subscription guide",
+          "availability": {
+            "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "checked_at": "2026-12-31T06:25:18.385Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+          "label": "SimplePractice pricing FAQs",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "checked_at": "2026-12-31T06:25:18.404Z"
+          }
+        },
+        {
+          "url": "https://www.sessionshealth.com/",
+          "label": "Sessions Health",
+          "availability": {
+            "url": "https://www.sessionshealth.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/",
+            "checked_at": "2026-12-31T06:25:18.485Z"
+          }
+        },
+        {
+          "url": "https://www.therapynotes.com/",
+          "label": "TherapyNotes",
+          "availability": {
+            "url": "https://www.therapynotes.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.therapynotes.com/",
+            "checked_at": "2026-12-31T06:25:18.437Z"
+          }
+        },
+        {
+          "url": "https://www.simplepractice.com/",
+          "label": "SimplePractice",
+          "availability": {
+            "url": "https://www.simplepractice.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplepractice.com/",
+            "checked_at": "2026-12-31T06:25:18.781Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+          "label": "plan comparison",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "checked_at": "2026-12-31T06:25:18.467Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+          "label": "HHS Security Rule information",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "checked_at": "2026-12-31T06:25:18.605Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+          "label": "guidance on HIPAA and cloud computing",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "checked_at": "2026-12-31T06:25:18.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Do not rely on a software feature to replace clinical judgment or required documentation.",
+      "evidence_links": [
+        {
+          "url": "https://www.sessionshealth.com/pricing/",
+          "label": "Sessions Health pricing",
+          "availability": {
+            "url": "https://www.sessionshealth.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/pricing/",
+            "checked_at": "2026-12-31T06:25:18.344Z"
+          }
+        },
+        {
+          "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+          "label": "TherapyNotes subscription guide",
+          "availability": {
+            "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+            "checked_at": "2026-12-31T06:25:18.385Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+          "label": "SimplePractice pricing FAQs",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+            "checked_at": "2026-12-31T06:25:18.404Z"
+          }
+        },
+        {
+          "url": "https://www.sessionshealth.com/",
+          "label": "Sessions Health",
+          "availability": {
+            "url": "https://www.sessionshealth.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sessionshealth.com/",
+            "checked_at": "2026-12-31T06:25:18.485Z"
+          }
+        },
+        {
+          "url": "https://www.therapynotes.com/",
+          "label": "TherapyNotes",
+          "availability": {
+            "url": "https://www.therapynotes.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.therapynotes.com/",
+            "checked_at": "2026-12-31T06:25:18.437Z"
+          }
+        },
+        {
+          "url": "https://www.simplepractice.com/",
+          "label": "SimplePractice",
+          "availability": {
+            "url": "https://www.simplepractice.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplepractice.com/",
+            "checked_at": "2026-12-31T06:25:18.781Z"
+          }
+        },
+        {
+          "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+          "label": "plan comparison",
+          "availability": {
+            "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+            "checked_at": "2026-12-31T06:25:18.467Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+          "label": "HHS Security Rule information",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+            "checked_at": "2026-12-31T06:25:18.605Z"
+          }
+        },
+        {
+          "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+          "label": "guidance on HIPAA and cloud computing",
+          "availability": {
+            "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+            "checked_at": "2026-12-31T06:25:18.583Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.sessionshealth.com/pricing/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.sessionshealth.com/pricing/",
+      "checked_at": "2026-12-31T06:25:18.344Z"
+    },
+    {
+      "url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://support.therapynotes.com/hc/en-us/articles/30661380110747-TherapyNotes-Pricing-and-Subscription-Options",
+      "checked_at": "2026-12-31T06:25:18.385Z"
+    },
+    {
+      "url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://support.simplepractice.com/hc/en-us/articles/115005956266-Subscription-plan-and-pricing-FAQs",
+      "checked_at": "2026-12-31T06:25:18.404Z"
+    },
+    {
+      "url": "https://www.sessionshealth.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.sessionshealth.com/",
+      "checked_at": "2026-12-31T06:25:18.485Z"
+    },
+    {
+      "url": "https://www.therapynotes.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.therapynotes.com/",
+      "checked_at": "2026-12-31T06:25:18.437Z"
+    },
+    {
+      "url": "https://www.simplepractice.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.simplepractice.com/",
+      "checked_at": "2026-12-31T06:25:18.781Z"
+    },
+    {
+      "url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://support.simplepractice.com/hc/en-us/articles/360034957931-Comparing-SimplePractice-features-by-plan",
+      "checked_at": "2026-12-31T06:25:18.467Z"
+    },
+    {
+      "url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.hhs.gov/hipaa/for-professionals/security/index.html",
+      "checked_at": "2026-12-31T06:25:18.605Z"
+    },
+    {
+      "url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.hhs.gov/hipaa/for-professionals/special-topics/health-information-technology/cloud-computing/index.html",
+      "checked_at": "2026-12-31T06:25:18.583Z"
+    }
+  ]
+}

@@ -1,0 +1,823 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": ">-",
+    "slug": "commercial-auto-insurance-vs-personal",
+    "source_file": "src/content/posts/commercial-auto-insurance-vs-personal.md"
+  },
+  "generated_at": "2026-12-31T06:25:15.615Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 114,
+    "claims_with_source_links": 8,
+    "claims_needing_sources": 106,
+    "source_links_tested": 8,
+    "accessible_source_links": 8,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "Using your personal car to visit customers, transport equipment or make business deliveries may seem harmless.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Although the two types of policies share some coverage features, they are not interchangeable in every situation.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "This guide explains the differences between commercial auto insurance and personal auto insurance, when business use requires additional coverage, how much commercial policies can cost and how to choose the right protection.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Personal auto policies commonly include several coverage options:",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Liability coverage: Helps pay for injuries or property damage you cause to other people in an accident for which you are legally responsible.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Collision coverage: Helps pay to repair or replace your vehicle after a covered collision, subject to the policy deductible.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Comprehensive coverage: Helps cover certain non-collision losses, such as theft, vandalism, fire or weather-related damage.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Uninsured or underinsured motorist coverage: May help protect you when an at-fault driver has no insurance or insufficient insurance.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Medical payments or personal injury protection: Depending on the state and policy, may help pay eligible medical expenses and other costs after an accident.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The exact protection depends on the coverage selected, policy wording and applicable state requirements.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Businesses may need this coverage for cars, pickup trucks, vans, trailers and other eligible vehicles used to perform work.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "For example, a cleaning company may use vans to transport employees and supplies between customer locations.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Depending on the insurer and policy, additional options may include uninsured motorist coverage, medical payments, rental reimbursement and towing assistance.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Commercial policies may also accommodate multiple employee drivers and vehicles, subject to the insurer's eligibility requirements and driver-listing rules.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Feature Personal Auto Insurance Commercial Auto Insurance Primary purpose Private driving and ordinary commuting Business-related vehicle use Typical users Individuals and families Businesses, contractors and commercial vehicle operators Vehicle ownership Usually personally owned vehicles Business-owned, leased or eligible personally owned vehicles Drivers Named household drivers and other permitted drivers, subject to policy terms Eligible employees and other approved drivers Business deliveries May be excluded or restricted Can cover eligible delivery activities Liability limits Selected personal coverage limits Business-specific limits and potentially higher coverage amounts Vehicle damage Collision and comprehensive options Commercial collision and comprehensive options Pricing factors Personal driving history, vehicle, location and coverage Business activity, vehicles, drivers, mileage, location and claims history",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "A commercial policy may cost more because business vehicles can spend more time on the road, carry equipment or goods, and be driven by multiple employees.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "However, the actual price depends on the business and the coverage selected.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Transporting products or inventory for customers.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Allowing employees to drive your vehicle for business activities.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "For example, imagine a restaurant employee who uses a personal car to deliver meals to customers.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Businesses that rely on employee-owned vehicles may need to consider hired and non-owned auto coverage.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "This can help protect the business against certain liability claims arising from employees using personal or rented vehicles for work.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Importantly, hired and non-owned auto coverage generally protects the business's liability exposure.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The policy can be arranged to cover eligible company vehicles and authorised drivers.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Cleaning company: A business operates vehicles that employees use to travel between customer properties with cleaning supplies.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Tools, inventory and other business property may require separate coverage.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "What If Employees Drive Their Own Vehicles for Business?",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "If an employee causes an accident while performing work duties, the business could face a liability claim depending on the circumstances and applicable law.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Hired auto coverage generally relates to vehicles a business rents, hires or leases for work purposes.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Non-owned auto coverage generally relates to vehicles the business does not own but that employees use for business activities.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "You can learn more from Travelers' explanation of hired and non-owned auto coverage .",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/business-insurance/commercial-auto/hired-non-owned-auto-coverages",
+          "label": "Travelers' explanation of hired and non-owned auto coverage",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/commercial-auto/hired-non-owned-auto-coverages",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/commercial-auto/hired-non-owned-auto-coverages",
+            "checked_at": "2026-12-31T06:25:15.382Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "What Coverage Does Commercial Auto Insurance Include?",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Commercial auto insurance can include several types of protection.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Liability coverage helps protect a business when an insured driver is legally responsible for an accident that injures another person or damages someone else's property.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Bodily injury liability: Helps pay eligible costs associated with injuries or death caused to other people.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Liability coverage may also help pay legal defence costs, depending on the policy.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Collision coverage can help pay to repair or replace a covered business vehicle after a collision with another vehicle or object, subject to the policy terms and deductible.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Comprehensive coverage can help pay for certain non-collision losses involving a covered vehicle.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Examples may include theft, vandalism, fire, falling objects and certain weather-related damage.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Uninsured and Underinsured Motorist Coverage",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "This coverage may help protect eligible insured people when an accident involves another driver who has no insurance or insufficient insurance.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Availability and requirements vary by state.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Depending on the state and policy, medical payments or personal injury protection may help cover certain medical expenses and other eligible costs following an accident.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Some policies offer additional options that help pay for a temporary rental vehicle or towing after a covered incident.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "How Much Does Commercial Auto Insurance Cost in 2026?",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Commercial auto insurance generally costs more than personal auto insurance because business vehicles can face additional exposure.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Insurers consider the type of business, vehicles, drivers, mileage, location, claims history and coverage limits when calculating premiums.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Progressive Commercial: Its published 2025 averages for new commercial auto policies included approximately $276 per month for business auto and $260 per month for contractors.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "For-hire transport trucks averaged approximately $926 per month.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The Hartford: The insurer reports that its commercial auto customers pay an average of approximately $574 per month, or $6,884 annually.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Business or vehicle type Published monthly average Source Business auto $276 Progressive Commercial Contractors $260 Progressive Commercial For-hire transport trucks $926 Progressive Commercial The Hartford commercial auto customers $574 The Hartford",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Sources: Progressive Commercial cost information and The Hartford commercial auto insurance .",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-cost/",
+          "label": "Progressive Commercial cost information",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-cost/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-cost/",
+            "checked_at": "2026-12-31T06:25:15.347Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/commercial-auto-insurance",
+          "label": "The Hartford commercial auto insurance",
+          "availability": {
+            "url": "https://www.thehartford.com/commercial-auto-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/commercial-auto-insurance",
+            "checked_at": "2026-12-31T06:25:15.238Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A business that operates delivery vehicles or transports goods may have a different risk profile from a consultancy whose employees occasionally visit clients.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "A standard sedan, pickup truck, cargo van and heavy commercial truck do not carry the same risks or repair costs.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Insurers may review the driving records of employees who operate business vehicles.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Previous accidents, traffic violations and other driving incidents can influence the cost of coverage.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Traffic density, accident frequency, theft exposure, repair costs and state insurance requirements can influence pricing.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "More vehicles can increase the overall cost of the policy.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Selecting a higher deductible for eligible physical damage coverage may reduce the upfront cost, but it also means the business could pay more out of pocket after a covered loss.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Food delivery business: Regularly transporting meals for customers may require commercial auto coverage or a specialised delivery arrangement.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Contractor carrying tools: A pickup truck used to travel between construction sites may need commercial coverage.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Employee using a rented vehicle: The business may need hired auto liability coverage to address certain risks involving rented vehicles.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Businesses operating commercial trucks across state lines may also face federal financial responsibility requirements.",
+      "evidence_links": [
+        {
+          "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+          "label": "official insurance filing guide",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "checked_at": "2026-12-31T06:25:15.216Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "State insurance laws and the vehicle's actual use must also be considered.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Which Insurance Providers Offer Commercial Auto Coverage?",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Several insurance companies offer commercial auto products or help businesses arrange this type of coverage.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Availability, eligible vehicle types and policy features vary by state and business.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Progressive Commercial offers business auto insurance for a range of vehicles and professions, including contractors, delivery businesses and other companies that rely on transportation.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+          "label": "Progressive Commercial",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+            "checked_at": "2026-12-31T06:25:15.355Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its coverage information includes liability and physical damage options, while its commercial insurance resources explain non-owned auto coverage and other business driving risks.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Worth considering if: Your business uses vehicles regularly and you want to compare coverage options from a specialist commercial auto provider.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The Hartford provides commercial auto insurance information and coverage options for businesses.",
+      "evidence_links": [
+        {
+          "url": "https://www.thehartford.com/commercial-auto-insurance",
+          "label": "The Hartford",
+          "availability": {
+            "url": "https://www.thehartford.com/commercial-auto-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/commercial-auto-insurance",
+            "checked_at": "2026-12-31T06:25:15.238Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its published customer pricing information can also help businesses understand why premiums differ between industries and vehicle types.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Check current purchasing arrangements and availability with the insurer or a licensed agency.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Worth considering if: You want to compare commercial auto coverage alongside other business insurance products.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "GEICO Commercial offers business vehicle insurance for eligible cars, vans and other commercial vehicles.",
+      "evidence_links": [
+        {
+          "url": "https://www.geico.com/commercial-auto-insurance/",
+          "label": "GEICO Commercial",
+          "availability": {
+            "url": "https://www.geico.com/commercial-auto-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.geico.com/commercial-auto-insurance/",
+            "checked_at": "2026-12-31T06:25:15.615Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its coverage information includes liability, collision and comprehensive options.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The company also describes additional protection for certain business driving arrangements, including hired auto and employee personal vehicle coverage.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Worth considering if: You want to explore commercial coverage for business vehicles and compare available options for your drivers and operations.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "ERGO NEXT Insurance offers commercial auto insurance through its partnership with Progressive Insurance.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/commercial-auto-insurance/",
+          "label": "ERGO NEXT Insurance",
+          "availability": {
+            "url": "https://www.nextinsurance.com/commercial-auto-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/commercial-auto-insurance/",
+            "checked_at": "2026-12-31T06:25:15.577Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its online resources explain coverage for business cars, vans and trucks, along with factors that influence premiums.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "For example, its current commercial auto FAQ states that its particular product does not cover certain mobile-business vehicles such as food trucks.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Worth considering if: You prefer an online insurance process and your business and vehicle fit the product's eligibility requirements.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Step 1: Identify How the Vehicle Is Used",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Step 2: Confirm Who Owns the Vehicle",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Step 3: Identify Every Regular Driver",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Make a list of employees and other individuals who may operate the vehicle.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Ask the insurer how drivers must be listed and whether occasional drivers are eligible.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Step 4: Review Liability Requirements",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Check your state's minimum insurance requirements and any additional obligations created by your business contracts or industry.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Step 5: Compare Coverage and Quotes",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Compare liability limits, collision and comprehensive coverage, deductibles, exclusions, driver restrictions and additional options.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Are all employees who drive our vehicles eligible for coverage?",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Are personally owned vehicles used by employees covered through an HNOA option?",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Does the policy include collision and comprehensive coverage?",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "However, the actual premium depends on the vehicle, business activity, location, driving history and coverage selected.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Some commercial auto policies cover eligible vehicles during both business and personal use.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Confirm that personal use is permitted before relying on the coverage.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "In many cases, a personally owned vehicle used for business can be insured under a commercial auto policy, subject to eligibility and ownership requirements.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The appropriate coverage depends on the vehicle, activity and applicable state requirements.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Businesses may need separate tools and equipment or inland marine coverage for those items.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Does commercial auto insurance cover employees driving company vehicles?",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "It can cover eligible employees driving covered business vehicles, provided the policy permits their use and any driver-listing requirements are satisfied.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The employer may also need hired and non-owned auto coverage to address certain business liability exposures.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Is commercial auto insurance legally required?",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Most states require liability insurance for vehicles operated on public roads, but the exact requirements depend on the vehicle and its use.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Certain commercial transportation activities also face additional state or federal insurance requirements.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Freelancers and independent contractors may be able to purchase commercial auto insurance when they use eligible vehicles for work.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "For example, a contractor who transports tools between job sites may need business vehicle coverage.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "If employees use their own vehicles for business, hired and non-owned auto coverage may also be worth considering.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Before choosing a policy, describe your actual driving activities to an insurer, confirm which drivers and vehicles are covered, and compare quotes using similar limits and coverage options.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Personal Auto Insurance Progressive Commercial — Commercial Auto Insurance Costs The Hartford — Commercial Auto Insurance GEICO — Commercial Auto Insurance ERGO NEXT — Commercial Auto Insurance Travelers — Hired and Non-Owned Auto Coverage Federal Motor Carrier Safety Administration — Insurance Filing Requirements",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-vs-personal/",
+          "label": "Progressive Commercial — Commercial vs. Personal Auto Insurance",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-vs-personal/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-vs-personal/",
+            "checked_at": "2026-12-31T06:25:15.494Z"
+          }
+        },
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-cost/",
+          "label": "Progressive Commercial — Commercial Auto Insurance Costs",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-cost/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-cost/",
+            "checked_at": "2026-12-31T06:25:15.347Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/commercial-auto-insurance",
+          "label": "The Hartford — Commercial Auto Insurance",
+          "availability": {
+            "url": "https://www.thehartford.com/commercial-auto-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/commercial-auto-insurance",
+            "checked_at": "2026-12-31T06:25:15.238Z"
+          }
+        },
+        {
+          "url": "https://www.geico.com/commercial-auto-insurance/",
+          "label": "GEICO — Commercial Auto Insurance",
+          "availability": {
+            "url": "https://www.geico.com/commercial-auto-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.geico.com/commercial-auto-insurance/",
+            "checked_at": "2026-12-31T06:25:15.615Z"
+          }
+        },
+        {
+          "url": "https://www.nextinsurance.com/commercial-auto-insurance/",
+          "label": "ERGO NEXT — Commercial Auto Insurance",
+          "availability": {
+            "url": "https://www.nextinsurance.com/commercial-auto-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/commercial-auto-insurance/",
+            "checked_at": "2026-12-31T06:25:15.577Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/commercial-auto/hired-non-owned-auto-coverages",
+          "label": "Travelers — Hired and Non-Owned Auto Coverage",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/commercial-auto/hired-non-owned-auto-coverages",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/commercial-auto/hired-non-owned-auto-coverages",
+            "checked_at": "2026-12-31T06:25:15.382Z"
+          }
+        },
+        {
+          "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+          "label": "Federal Motor Carrier Safety Administration — Insurance Filing Requirements",
+          "availability": {
+            "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+            "checked_at": "2026-12-31T06:25:15.216Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Coverage, exclusions, premiums and eligibility depend on the insurer, policy wording, vehicle use and applicable state or federal requirements.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Provider pricing examples are not guaranteed quotes.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Speak with a licensed insurance professional before purchasing or changing coverage.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.travelers.com/business-insurance/commercial-auto/hired-non-owned-auto-coverages",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.travelers.com/business-insurance/commercial-auto/hired-non-owned-auto-coverages",
+      "checked_at": "2026-12-31T06:25:15.382Z"
+    },
+    {
+      "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-cost/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-cost/",
+      "checked_at": "2026-12-31T06:25:15.347Z"
+    },
+    {
+      "url": "https://www.thehartford.com/commercial-auto-insurance",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.thehartford.com/commercial-auto-insurance",
+      "checked_at": "2026-12-31T06:25:15.238Z"
+    },
+    {
+      "url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.fmcsa.dot.gov/registration/insurance-filing-requirements",
+      "checked_at": "2026-12-31T06:25:15.216Z"
+    },
+    {
+      "url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/",
+      "checked_at": "2026-12-31T06:25:15.355Z"
+    },
+    {
+      "url": "https://www.geico.com/commercial-auto-insurance/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.geico.com/commercial-auto-insurance/",
+      "checked_at": "2026-12-31T06:25:15.615Z"
+    },
+    {
+      "url": "https://www.nextinsurance.com/commercial-auto-insurance/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.nextinsurance.com/commercial-auto-insurance/",
+      "checked_at": "2026-12-31T06:25:15.577Z"
+    },
+    {
+      "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-vs-personal/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-vs-personal/",
+      "checked_at": "2026-12-31T06:25:15.494Z"
+    }
+  ]
+}

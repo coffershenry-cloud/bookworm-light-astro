@@ -1,0 +1,963 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Progressive Commercial vs. BiBERK: Cheapest Commercial Auto for Work Vans",
+    "slug": "progressive-vs-biberk-commercial-auto-work-vans",
+    "source_file": "src/content/posts/progressive-vs-biberk-commercial-auto-work-vans.md"
+  },
+  "generated_at": "2026-12-31T06:25:34.300Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 23,
+    "claims_with_source_links": 23,
+    "claims_needing_sources": 0,
+    "source_links_tested": 6,
+    "accessible_source_links": 6,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "The premium on a new service van often looks like another fixed cost until the business has to replace it.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/van-insurance/",
+          "label": "Progressive's commercial van page",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/van-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/van-insurance/",
+            "checked_at": "2026-12-31T06:25:33.624Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/how-much-does-commercial-auto-insurance-cost-on-average",
+          "label": "biBERK's cost FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/how-much-does-commercial-auto-insurance-cost-on-average",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/how-much-does-commercial-auto-insurance-cost-on-average",
+            "checked_at": "2026-12-31T06:25:33.633Z"
+          }
+        },
+        {
+          "url": "https://www.progressivecommercial.com/",
+          "label": "Progressive Commercial",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/",
+            "checked_at": "2026-12-31T06:25:33.957Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Some of those risks belong on commercial auto coverage, while others require separate coverage.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/van-insurance/",
+          "label": "Progressive's commercial van page",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/van-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/van-insurance/",
+            "checked_at": "2026-12-31T06:25:33.624Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/how-much-does-commercial-auto-insurance-cost-on-average",
+          "label": "biBERK's cost FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/how-much-does-commercial-auto-insurance-cost-on-average",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/how-much-does-commercial-auto-insurance-cost-on-average",
+            "checked_at": "2026-12-31T06:25:33.633Z"
+          }
+        },
+        {
+          "url": "https://www.progressivecommercial.com/",
+          "label": "Progressive Commercial",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/",
+            "checked_at": "2026-12-31T06:25:33.957Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Progressive is an obvious first quote for a van-based operation because it publicly describes specific commercial van eligibility and coverage options. biBERK is a reasonable second quote for businesses seeking straightforward direct commercial insurance.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/van-insurance/",
+          "label": "Progressive's commercial van page",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/van-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/van-insurance/",
+            "checked_at": "2026-12-31T06:25:33.624Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/how-much-does-commercial-auto-insurance-cost-on-average",
+          "label": "biBERK's cost FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/how-much-does-commercial-auto-insurance-cost-on-average",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/how-much-does-commercial-auto-insurance-cost-on-average",
+            "checked_at": "2026-12-31T06:25:33.633Z"
+          }
+        },
+        {
+          "url": "https://www.progressivecommercial.com/",
+          "label": "Progressive Commercial",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/",
+            "checked_at": "2026-12-31T06:25:33.957Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Tell the carrier which activities are performed, operating radius, material or cargo carried, whether deliveries are for your own business or third parties, which drivers will use it, and whether employees make personal trips.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/van-insurance/",
+          "label": "Progressive's commercial van page",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/van-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/van-insurance/",
+            "checked_at": "2026-12-31T06:25:33.624Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/how-much-does-commercial-auto-insurance-cost-on-average",
+          "label": "biBERK's cost FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/how-much-does-commercial-auto-insurance-cost-on-average",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/how-much-does-commercial-auto-insurance-cost-on-average",
+            "checked_at": "2026-12-31T06:25:33.633Z"
+          }
+        },
+        {
+          "url": "https://www.progressivecommercial.com/",
+          "label": "Progressive Commercial",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/",
+            "checked_at": "2026-12-31T06:25:33.957Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Include trailers and permanently installed tools or equipment.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/van-insurance/",
+          "label": "Progressive's commercial van page",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/van-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/van-insurance/",
+            "checked_at": "2026-12-31T06:25:33.624Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/how-much-does-commercial-auto-insurance-cost-on-average",
+          "label": "biBERK's cost FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/how-much-does-commercial-auto-insurance-cost-on-average",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/how-much-does-commercial-auto-insurance-cost-on-average",
+            "checked_at": "2026-12-31T06:25:33.633Z"
+          }
+        },
+        {
+          "url": "https://www.progressivecommercial.com/",
+          "label": "Progressive Commercial",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/",
+            "checked_at": "2026-12-31T06:25:33.957Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Eligibility and premium can change substantially if the actual use is different from the business description.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/van-insurance/",
+          "label": "Progressive's commercial van page",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/van-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/van-insurance/",
+            "checked_at": "2026-12-31T06:25:33.624Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/how-much-does-commercial-auto-insurance-cost-on-average",
+          "label": "biBERK's cost FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/how-much-does-commercial-auto-insurance-cost-on-average",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/how-much-does-commercial-auto-insurance-cost-on-average",
+            "checked_at": "2026-12-31T06:25:33.633Z"
+          }
+        },
+        {
+          "url": "https://www.progressivecommercial.com/",
+          "label": "Progressive Commercial",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/",
+            "checked_at": "2026-12-31T06:25:33.957Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Progressive's commercial van page identifies contractors, delivery businesses and other van-dependent trades as examples and lists vehicle value, mileage, limits, deductible, location and driving history as pricing factors. biBERK's cost FAQ likewise says cost depends on how the vehicle is used, who drives it and the vehicle type.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/van-insurance/",
+          "label": "Progressive's commercial van page",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/van-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/van-insurance/",
+            "checked_at": "2026-12-31T06:25:33.624Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/how-much-does-commercial-auto-insurance-cost-on-average",
+          "label": "biBERK's cost FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/how-much-does-commercial-auto-insurance-cost-on-average",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/how-much-does-commercial-auto-insurance-cost-on-average",
+            "checked_at": "2026-12-31T06:25:33.633Z"
+          }
+        },
+        {
+          "url": "https://www.progressivecommercial.com/",
+          "label": "Progressive Commercial",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/",
+            "checked_at": "2026-12-31T06:25:33.957Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Coverage Why it matters for a work van What to compare Auto liability Injury and property damage caused to others Same combined single limit or split limits Collision Covered crash damage to insured van Same valuation and deductible Comprehensive Covered non-collision events, such as theft Same exclusions and deductible Uninsured or underinsured motorists Losses involving drivers without sufficient insurance State rules, available options and limits Hired/non-owned auto Rented or employee-owned vehicles used for work What the endorsement actually protects Progressive Commercial: a detailed van-specific starting point Source · Progressive Commercial",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/van-insurance/",
+          "label": "Progressive's commercial van page",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/van-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/van-insurance/",
+            "checked_at": "2026-12-31T06:25:33.624Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/how-much-does-commercial-auto-insurance-cost-on-average",
+          "label": "biBERK's cost FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/how-much-does-commercial-auto-insurance-cost-on-average",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/how-much-does-commercial-auto-insurance-cost-on-average",
+            "checked_at": "2026-12-31T06:25:33.633Z"
+          }
+        },
+        {
+          "url": "https://www.progressivecommercial.com/",
+          "label": "Progressive Commercial",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/",
+            "checked_at": "2026-12-31T06:25:33.957Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its own commercial auto FAQ distinguishes business-use vehicles from personal-only vehicles and describes hired/non-owned coverage under general liability or a BOP for certain exposures.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+          "label": "commercial auto coverages",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+            "checked_at": "2026-12-31T06:25:33.638Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+          "label": "commercial auto quote path",
+          "availability": {
+            "url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+            "checked_at": "2026-12-31T06:25:34.300Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+          "label": "commercial auto FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+            "checked_at": "2026-12-31T06:25:33.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Confirm whether your purchased contract includes the specific exposure.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+          "label": "commercial auto coverages",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+            "checked_at": "2026-12-31T06:25:33.638Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+          "label": "commercial auto quote path",
+          "availability": {
+            "url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+            "checked_at": "2026-12-31T06:25:34.300Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+          "label": "commercial auto FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+            "checked_at": "2026-12-31T06:25:33.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Determine the real annual cost with a deductible scenario For illustration only, suppose the same insured van receives one quote at $3,120 annually with a $500 collision deductible and another at $2,760 with a $1,500 deductible.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+          "label": "commercial auto coverages",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+            "checked_at": "2026-12-31T06:25:33.638Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+          "label": "commercial auto quote path",
+          "availability": {
+            "url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+            "checked_at": "2026-12-31T06:25:34.300Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+          "label": "commercial auto FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+            "checked_at": "2026-12-31T06:25:33.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The second costs $360 less for a claim-free year.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+          "label": "commercial auto coverages",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+            "checked_at": "2026-12-31T06:25:33.638Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+          "label": "commercial auto quote path",
+          "availability": {
+            "url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+            "checked_at": "2026-12-31T06:25:34.300Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+          "label": "commercial auto FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+            "checked_at": "2026-12-31T06:25:33.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "One covered collision in that year could leave the business paying $1,000 more out of pocket, offsetting those savings.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+          "label": "commercial auto coverages",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+            "checked_at": "2026-12-31T06:25:33.638Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+          "label": "commercial auto quote path",
+          "availability": {
+            "url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+            "checked_at": "2026-12-31T06:25:34.300Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+          "label": "commercial auto FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+            "checked_at": "2026-12-31T06:25:33.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Also compare annual totals rather than down payments or monthly amounts, because installment fees and billing schedules can distort the apparent discount.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+          "label": "commercial auto coverages",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+            "checked_at": "2026-12-31T06:25:33.638Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+          "label": "commercial auto quote path",
+          "availability": {
+            "url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+            "checked_at": "2026-12-31T06:25:34.300Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+          "label": "commercial auto FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+            "checked_at": "2026-12-31T06:25:33.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Tools, inventory and the jobs you could lose Do not assume liability pays for damaged stock, customer packages or a $6,000 kit of portable tools.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+          "label": "commercial auto coverages",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+            "checked_at": "2026-12-31T06:25:33.638Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+          "label": "commercial auto quote path",
+          "availability": {
+            "url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+            "checked_at": "2026-12-31T06:25:34.300Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+          "label": "commercial auto FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+            "checked_at": "2026-12-31T06:25:33.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "When one vehicle supports all revenue, ask whether the auto plan can pay for a temporary replacement after a covered event, and what type of rental and daily limit apply.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+          "label": "commercial auto coverages",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+            "checked_at": "2026-12-31T06:25:33.638Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+          "label": "commercial auto quote path",
+          "availability": {
+            "url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+            "checked_at": "2026-12-31T06:25:34.300Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+          "label": "commercial auto FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+            "checked_at": "2026-12-31T06:25:33.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A hired or non-owned auto provision may address certain liability exposures, but it is not automatically physical damage coverage for every rented or employee-owned vehicle.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+          "label": "commercial auto coverages",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+            "checked_at": "2026-12-31T06:25:33.638Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+          "label": "commercial auto quote path",
+          "availability": {
+            "url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+            "checked_at": "2026-12-31T06:25:34.300Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+          "label": "commercial auto FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+            "checked_at": "2026-12-31T06:25:33.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Consider an illustrative business with one van worth $42,000 carrying $12,000 in equipment.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+          "label": "commercial auto coverages",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+            "checked_at": "2026-12-31T06:25:33.638Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+          "label": "commercial auto quote path",
+          "availability": {
+            "url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+            "checked_at": "2026-12-31T06:25:34.300Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+          "label": "commercial auto FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+            "checked_at": "2026-12-31T06:25:33.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "It estimates that losing the van means transferring jobs to another crew at an additional $250 per business day.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+          "label": "commercial auto coverages",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+            "checked_at": "2026-12-31T06:25:33.638Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+          "label": "commercial auto quote path",
+          "availability": {
+            "url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+            "checked_at": "2026-12-31T06:25:34.300Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+          "label": "commercial auto FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+            "checked_at": "2026-12-31T06:25:33.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If a collision requires 12 working days of repairs, the extra operating expense could reach $3,000, even before the collision deductible or rental charges.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+          "label": "commercial auto coverages",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+            "checked_at": "2026-12-31T06:25:33.638Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+          "label": "commercial auto quote path",
+          "availability": {
+            "url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+            "checked_at": "2026-12-31T06:25:34.300Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+          "label": "commercial auto FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+            "checked_at": "2026-12-31T06:25:33.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Request liability at the same limit, both physical damage deductibles and any required endorsements with the same start date.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+          "label": "commercial auto coverages",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+            "checked_at": "2026-12-31T06:25:33.638Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+          "label": "commercial auto quote path",
+          "availability": {
+            "url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+            "checked_at": "2026-12-31T06:25:34.300Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+          "label": "commercial auto FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+            "checked_at": "2026-12-31T06:25:33.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Choose the least expensive proposal that actually accepts your use and meets your loan, contract and state requirements.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+          "label": "commercial auto coverages",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+            "checked_at": "2026-12-31T06:25:33.638Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+          "label": "commercial auto quote path",
+          "availability": {
+            "url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+            "checked_at": "2026-12-31T06:25:34.300Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+          "label": "commercial auto FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+            "checked_at": "2026-12-31T06:25:33.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If the agent cannot confirm a critical exposure in the policy, do not treat a quote as proof of coverage.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+          "label": "commercial auto coverages",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+            "checked_at": "2026-12-31T06:25:33.638Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+          "label": "commercial auto quote path",
+          "availability": {
+            "url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+            "checked_at": "2026-12-31T06:25:34.300Z"
+          }
+        },
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+          "label": "commercial auto FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+            "checked_at": "2026-12-31T06:25:33.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.progressivecommercial.com/commercial-auto-insurance/van-insurance/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/van-insurance/",
+      "checked_at": "2026-12-31T06:25:33.624Z"
+    },
+    {
+      "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/how-much-does-commercial-auto-insurance-cost-on-average",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/how-much-does-commercial-auto-insurance-cost-on-average",
+      "checked_at": "2026-12-31T06:25:33.633Z"
+    },
+    {
+      "url": "https://www.progressivecommercial.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.progressivecommercial.com/",
+      "checked_at": "2026-12-31T06:25:33.957Z"
+    },
+    {
+      "url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.progressivecommercial.com/commercial-auto-insurance/commercial-auto-coverage/",
+      "checked_at": "2026-12-31T06:25:33.638Z"
+    },
+    {
+      "url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.biberk.com/get-a-quote/commercial-auto-insurance-organic",
+      "checked_at": "2026-12-31T06:25:34.300Z"
+    },
+    {
+      "url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.biberk.com/policyholders/resources/faqs/commercial-auto/what-is-commercial-auto-insurance-for-a-small-business",
+      "checked_at": "2026-12-31T06:25:33.822Z"
+    }
+  ]
+}

@@ -1,0 +1,443 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best Document Management Software for Small Businesses in 2027",
+    "slug": "best-document-management-software-for",
+    "source_file": "src/content/posts/best-document-management-software-for.md"
+  },
+  "generated_at": "2026-12-31T06:24:29.980Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 84,
+    "claims_with_source_links": 0,
+    "claims_needing_sources": 84,
+    "source_links_tested": 0,
+    "accessible_source_links": 0,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "These may include customer contracts, invoices, employee records, proposals, purchase orders, policies and financial reports.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Microsoft SharePoint is worth considering for companies that rely on Microsoft 365 and need structured document libraries.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Box offers secure collaboration and content management features, while DocuWare is better suited to businesses that need more advanced document capture and approval workflows.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "In This Guide Document management software compared Detailed software reviews Features to look for Cloud storage vs document management systems How much does document management software cost?",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Software Best for Starting price Key strengths Zoho WorkDrive Budget-conscious small teams $2.50 per user/month, annual billing Team folders, shared storage, permissions and file versioning Google Workspace Businesses using Google tools $7 per user/month, annual commitment Drive, Docs, collaboration and business email Microsoft SharePoint Microsoft 365 businesses $5 per user/month, paid yearly Document libraries, versioning and access controls Box Secure file collaboration Business Starter from $5 per user/month, minimum 3 users Secure sharing, file collaboration and native e-signature features DocuWare Advanced document workflows Typically $30 to $125+ per user/month for Cloud, depending on configuration Document indexing, workflow automation and forms",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Pricing note: Prices are in US dollars and reflect published vendor information available at the time of research.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "DocuWare pricing is configuration-dependent.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Check the vendor's pricing page before purchasing.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "It also includes Zoho's office applications, allowing teams to create and work with documents, spreadsheets and presentations.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Zoho WorkDrive pricing Starter: $2.50 per user/month when billed annually.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Team: $4.50 per user/month when billed annually.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Business: $9 per user/month when billed annually.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Free individual plan: 5 GB of storage.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Paid team plans start at three users.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Starter includes 1 TB of shared team storage for teams of 3 to 10 users.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The Starter plan includes team folders, granular access controls, secure external sharing, activity timelines, unlimited file versions and previews for more than 200 file formats.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Higher plans add capabilities such as file collection, access statistics, expanded storage and more advanced administration.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "What to consider Paid plans require at least three users.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Google Drive is the main file storage and sharing component, while Docs, Sheets and Slides allow employees to create and collaborate on documents.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Employees can work on shared files, manage access permissions and find documents from a centralized location.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Google Workspace pricing Business Starter: $7 per user/month with an annual commitment.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Business Standard: $14 per user/month with an annual commitment.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Business Plus: $22 per user/month with an annual commitment.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Business Starter includes 30 GB of pooled storage per user.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Standard includes 2 TB per user and Plus includes 5 TB per user, with storage pooled across the organization.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Flexible monthly billing costs more than the annual commitment rates.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Google Workspace also offers a 14-day trial.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The actual plan price and promotional offers should be checked on the pricing page when signing up.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Microsoft SharePoint: Best for Businesses Using Microsoft 365",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Microsoft SharePoint is a strong option for businesses that use Microsoft 365 and want more structured ways to organize company documents.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "It supports document libraries, team sites, file sharing, version history and access permissions. &nbsp;",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Employees can collaborate on documents while keeping files within the company's Microsoft environment.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Microsoft SharePoint pricing SharePoint Plan 1: $5 per user/month, paid yearly.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Microsoft 365 Business Standard: $12.50 per user/month, paid yearly.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "SharePoint Plan 1 provides SharePoint features for small and medium-sized businesses.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Business Standard bundles SharePoint with other Microsoft 365 applications and services.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Poorly planned permissions can confuse employees.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Consider SharePoint if: Your business already uses Microsoft 365 and needs structured document libraries, access management and collaboration across departments.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Box offers shared folders, file links, access controls, integrations with Microsoft 365 and Google Workspace, and tools for working with documents.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Its plans also include Box Sign capabilities, although the number of signature requests and advanced features depends on the plan.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Box pricing Business Starter: $5 per user/month, with a minimum of three users.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Business: $15 per user/month, with a minimum of three users.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Box Business Starter includes 100 GB of storage, a 2 GB file upload limit and up to 10 Box Sign signature requests per month.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Box Business includes unlimited storage and unlimited e-signature requests in the listed plan.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "DocuWare pricing DocuWare does not provide one universal price for every business configuration.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Its published pricing guidance says DocuWare Cloud typically costs between $30 and $125+ per user/month, depending on plan tier, user type, number of users and organizational needs.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "A custom quote is required to establish the actual cost.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "What to consider Higher potential cost than basic storage tools.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Custom quote and configuration required.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Centralized document storage Employees should have a clear place to save and retrieve business files.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Search and document retrieval Search should help employees locate documents by name, folder, content or metadata where supported.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "It can also reduce confusion when several employees work on the same file.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Consider whether the system allows multiple employees to edit files without creating several conflicting copies.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Workflow automation Some systems can route documents for approval, notify employees when action is required or automate recurring steps.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "How Much Does Document Management Software Cost?",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Document management software can cost a few dollars per user each month or substantially more for systems with advanced workflow and records management capabilities.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Zoho WorkDrive: Starts at $2.50 per user/month on annual billing, with a three-user minimum for paid team plans.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Google Workspace: Business Starter is $7 per user/month with an annual commitment.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Microsoft SharePoint: Plan 1 is $5 per user/month, paid yearly.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Box: Business Starter is $5 per user/month with a three-user minimum.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "DocuWare: Published Cloud guidance indicates approximately $30 to $125+ per user/month depending on configuration.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Some products include email and office applications, some provide shared team storage, and others are designed for more advanced document workflows.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Other costs to consider Minimum user requirements: A low per-user price may still require several paid licences.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Training: Employees may need time and support to adopt a new filing system.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Before subscribing, calculate the total cost for the number of employees who actually need access.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Also check whether the advertised price assumes annual billing or a promotional offer.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "These might include invoices, contracts, customer records, HR files, proposals, policies, receipts and project documents.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Understand how employees use those documents Ask whether employees mainly need to store and share files or whether they must submit documents for review, approval and recordkeeping.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Review security and access requirements Identify confidential documents and decide which employees should be able to access them.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Check the software you already use If your business already uses Google Workspace or Microsoft 365, their document tools may meet many of your needs.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Compare the complete cost Calculate the price for all required users, storage and add-ons.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Include any implementation or migration costs rather than comparing only the advertised starting price.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Ask employees to retrieve documents without help.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Estimate the number of users and storage required.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Calculate the full cost, including minimum licences.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "SharePoint suits Microsoft 365 environments, Box supports secure collaboration, and DocuWare is more appropriate for advanced document workflows.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "SharePoint can work well for small businesses that use Microsoft 365 and need structured document libraries, version history and access permissions.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Many document management systems include cloud storage or connect to storage services.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Security depends on the provider, subscription plan, configuration and how employees use the system.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Some platforms offer free individual storage plans or trials.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "For many small teams, Zoho WorkDrive is a sensible place to start because it offers shared folders, access controls and file versioning at a relatively low annual starting price.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Microsoft SharePoint is worth considering if your business is built around Microsoft 365 and needs more structured document libraries.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "It is the one your employees can use consistently, that protects the documents your business handles and that solves a real operational problem at a cost your business can justify.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Compare how quickly employees can upload, find, share and recover files before deciding which system to adopt.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    }
+  ],
+  "source_link_checks": []
+}

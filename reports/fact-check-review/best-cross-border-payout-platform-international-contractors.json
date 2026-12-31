@@ -1,0 +1,1152 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": ">-",
+    "slug": "best-cross-border-payout-platform-international-contractors",
+    "source_file": "src/content/posts/best-cross-border-payout-platform-international-contractors.md"
+  },
+  "generated_at": "2026-12-31T06:24:29.978Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 22,
+    "claims_with_source_links": 22,
+    "claims_needing_sources": 0,
+    "source_links_tested": 4,
+    "accessible_source_links": 2,
+    "inaccessible_source_links": 2
+  },
+  "candidates": [
+    {
+      "claim": "When an agency pays designers in Portugal, writers in Canada and developers in Poland, the fee advertised for sending money is not necessarily what each contractor receives.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:24:29.978Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/payer/",
+          "label": "Payoneer's business contractor offering",
+          "availability": {
+            "url": "https://www.payoneer.com/payer/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/payer/",
+            "checked_at": "2026-12-31T06:24:29.430Z"
+          }
+        },
+        {
+          "url": "https://www.deel.com/solutions/payroll/contractors/",
+          "label": "Deel",
+          "availability": {
+            "url": "https://www.deel.com/solutions/payroll/contractors/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.deel.com/solutions/payroll/contractors/",
+            "checked_at": "2026-12-31T06:24:29.379Z"
+          }
+        },
+        {
+          "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+          "label": "Wise's batch payment setup",
+          "availability": {
+            "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "status": 404,
+            "accessible": false,
+            "final_url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "checked_at": "2026-12-31T06:24:29.553Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Currency conversion, local payment methods, settlement delays, tax documentation and classification concerns all affect the operational cost of the relationship.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:24:29.978Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/payer/",
+          "label": "Payoneer's business contractor offering",
+          "availability": {
+            "url": "https://www.payoneer.com/payer/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/payer/",
+            "checked_at": "2026-12-31T06:24:29.430Z"
+          }
+        },
+        {
+          "url": "https://www.deel.com/solutions/payroll/contractors/",
+          "label": "Deel",
+          "availability": {
+            "url": "https://www.deel.com/solutions/payroll/contractors/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.deel.com/solutions/payroll/contractors/",
+            "checked_at": "2026-12-31T06:24:29.379Z"
+          }
+        },
+        {
+          "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+          "label": "Wise's batch payment setup",
+          "availability": {
+            "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "status": 404,
+            "accessible": false,
+            "final_url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "checked_at": "2026-12-31T06:24:29.553Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare transfer services and contractor-management platforms Platform Published approach Best use Wise Business Batch payments via uploaded template; quotes depend on currency, route and payment method Agency with established contracts and finance controls seeking efficient transfers Payoneer Business contractor payouts, recurring payment automation and supported international routes Agencies where contractors already use the network, subject to fees and limits Deel Contractor management starting at $49 per contractor/month; Contractor of Record starting at $325 Teams needing onboarding, contracts, documents and payments in one workflow Source · Wise Business Source · Payoneer Payouts Source · Deel Wise's batch payment setup explains creating multiple transfers from a verified business account using a spreadsheet template.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:24:29.978Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/payer/",
+          "label": "Payoneer's business contractor offering",
+          "availability": {
+            "url": "https://www.payoneer.com/payer/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/payer/",
+            "checked_at": "2026-12-31T06:24:29.430Z"
+          }
+        },
+        {
+          "url": "https://www.deel.com/solutions/payroll/contractors/",
+          "label": "Deel",
+          "availability": {
+            "url": "https://www.deel.com/solutions/payroll/contractors/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.deel.com/solutions/payroll/contractors/",
+            "checked_at": "2026-12-31T06:24:29.379Z"
+          }
+        },
+        {
+          "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+          "label": "Wise's batch payment setup",
+          "availability": {
+            "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "status": 404,
+            "accessible": false,
+            "final_url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "checked_at": "2026-12-31T06:24:29.553Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Each payment still requires correct recipient information, currency and route availability.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:24:29.978Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/payer/",
+          "label": "Payoneer's business contractor offering",
+          "availability": {
+            "url": "https://www.payoneer.com/payer/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/payer/",
+            "checked_at": "2026-12-31T06:24:29.430Z"
+          }
+        },
+        {
+          "url": "https://www.deel.com/solutions/payroll/contractors/",
+          "label": "Deel",
+          "availability": {
+            "url": "https://www.deel.com/solutions/payroll/contractors/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.deel.com/solutions/payroll/contractors/",
+            "checked_at": "2026-12-31T06:24:29.379Z"
+          }
+        },
+        {
+          "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+          "label": "Wise's batch payment setup",
+          "availability": {
+            "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "status": 404,
+            "accessible": false,
+            "final_url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "checked_at": "2026-12-31T06:24:29.553Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare the live quote for both the amount debited and amount received, not only the headline transfer fee.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:24:29.978Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/payer/",
+          "label": "Payoneer's business contractor offering",
+          "availability": {
+            "url": "https://www.payoneer.com/payer/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/payer/",
+            "checked_at": "2026-12-31T06:24:29.430Z"
+          }
+        },
+        {
+          "url": "https://www.deel.com/solutions/payroll/contractors/",
+          "label": "Deel",
+          "availability": {
+            "url": "https://www.deel.com/solutions/payroll/contractors/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.deel.com/solutions/payroll/contractors/",
+            "checked_at": "2026-12-31T06:24:29.379Z"
+          }
+        },
+        {
+          "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+          "label": "Wise's batch payment setup",
+          "availability": {
+            "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "status": 404,
+            "accessible": false,
+            "final_url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "checked_at": "2026-12-31T06:24:29.553Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Request the pricing applicable to your account, including conversion and recipient withdrawal fees.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:24:29.978Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/payer/",
+          "label": "Payoneer's business contractor offering",
+          "availability": {
+            "url": "https://www.payoneer.com/payer/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/payer/",
+            "checked_at": "2026-12-31T06:24:29.430Z"
+          }
+        },
+        {
+          "url": "https://www.deel.com/solutions/payroll/contractors/",
+          "label": "Deel",
+          "availability": {
+            "url": "https://www.deel.com/solutions/payroll/contractors/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.deel.com/solutions/payroll/contractors/",
+            "checked_at": "2026-12-31T06:24:29.379Z"
+          }
+        },
+        {
+          "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+          "label": "Wise's batch payment setup",
+          "availability": {
+            "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "status": 404,
+            "accessible": false,
+            "final_url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "checked_at": "2026-12-31T06:24:29.553Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Deel offers contractor management and a separately priced Contractor of Record service.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:24:29.978Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/payer/",
+          "label": "Payoneer's business contractor offering",
+          "availability": {
+            "url": "https://www.payoneer.com/payer/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/payer/",
+            "checked_at": "2026-12-31T06:24:29.430Z"
+          }
+        },
+        {
+          "url": "https://www.deel.com/solutions/payroll/contractors/",
+          "label": "Deel",
+          "availability": {
+            "url": "https://www.deel.com/solutions/payroll/contractors/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.deel.com/solutions/payroll/contractors/",
+            "checked_at": "2026-12-31T06:24:29.379Z"
+          }
+        },
+        {
+          "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+          "label": "Wise's batch payment setup",
+          "availability": {
+            "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "status": 404,
+            "accessible": false,
+            "final_url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "checked_at": "2026-12-31T06:24:29.553Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Calculate landed contractor payment cost Imagine an agency pays eight contractors $1,500 each monthly, for $12,000 total.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:24:29.978Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/payer/",
+          "label": "Payoneer's business contractor offering",
+          "availability": {
+            "url": "https://www.payoneer.com/payer/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/payer/",
+            "checked_at": "2026-12-31T06:24:29.430Z"
+          }
+        },
+        {
+          "url": "https://www.deel.com/solutions/payroll/contractors/",
+          "label": "Deel",
+          "availability": {
+            "url": "https://www.deel.com/solutions/payroll/contractors/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.deel.com/solutions/payroll/contractors/",
+            "checked_at": "2026-12-31T06:24:29.379Z"
+          }
+        },
+        {
+          "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+          "label": "Wise's batch payment setup",
+          "availability": {
+            "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "status": 404,
+            "accessible": false,
+            "final_url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "checked_at": "2026-12-31T06:24:29.553Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Suppose an actual transfer quote, for illustration only, costs 0.75% of principal before recipient charges.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:24:29.978Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/payer/",
+          "label": "Payoneer's business contractor offering",
+          "availability": {
+            "url": "https://www.payoneer.com/payer/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/payer/",
+            "checked_at": "2026-12-31T06:24:29.430Z"
+          }
+        },
+        {
+          "url": "https://www.deel.com/solutions/payroll/contractors/",
+          "label": "Deel",
+          "availability": {
+            "url": "https://www.deel.com/solutions/payroll/contractors/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.deel.com/solutions/payroll/contractors/",
+            "checked_at": "2026-12-31T06:24:29.379Z"
+          }
+        },
+        {
+          "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+          "label": "Wise's batch payment setup",
+          "availability": {
+            "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "status": 404,
+            "accessible": false,
+            "final_url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "checked_at": "2026-12-31T06:24:29.553Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "On those assumptions, transfer fees are $90 per month.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:24:29.978Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/payer/",
+          "label": "Payoneer's business contractor offering",
+          "availability": {
+            "url": "https://www.payoneer.com/payer/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/payer/",
+            "checked_at": "2026-12-31T06:24:29.430Z"
+          }
+        },
+        {
+          "url": "https://www.deel.com/solutions/payroll/contractors/",
+          "label": "Deel",
+          "availability": {
+            "url": "https://www.deel.com/solutions/payroll/contractors/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.deel.com/solutions/payroll/contractors/",
+            "checked_at": "2026-12-31T06:24:29.379Z"
+          }
+        },
+        {
+          "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+          "label": "Wise's batch payment setup",
+          "availability": {
+            "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "status": 404,
+            "accessible": false,
+            "final_url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "checked_at": "2026-12-31T06:24:29.553Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Eight contractor-management subscriptions at Deel's published starting $49 would cost $392 per month, before payment or other charges.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:24:29.978Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/payer/",
+          "label": "Payoneer's business contractor offering",
+          "availability": {
+            "url": "https://www.payoneer.com/payer/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/payer/",
+            "checked_at": "2026-12-31T06:24:29.430Z"
+          }
+        },
+        {
+          "url": "https://www.deel.com/solutions/payroll/contractors/",
+          "label": "Deel",
+          "availability": {
+            "url": "https://www.deel.com/solutions/payroll/contractors/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.deel.com/solutions/payroll/contractors/",
+            "checked_at": "2026-12-31T06:24:29.379Z"
+          }
+        },
+        {
+          "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+          "label": "Wise's batch payment setup",
+          "availability": {
+            "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "status": 404,
+            "accessible": false,
+            "final_url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "checked_at": "2026-12-31T06:24:29.553Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Those figures are not comparable without considering the service delivered: the former assumption is transfer-only, while the latter can include contractor workflows.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:24:29.978Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/payer/",
+          "label": "Payoneer's business contractor offering",
+          "availability": {
+            "url": "https://www.payoneer.com/payer/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/payer/",
+            "checked_at": "2026-12-31T06:24:29.430Z"
+          }
+        },
+        {
+          "url": "https://www.deel.com/solutions/payroll/contractors/",
+          "label": "Deel",
+          "availability": {
+            "url": "https://www.deel.com/solutions/payroll/contractors/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.deel.com/solutions/payroll/contractors/",
+            "checked_at": "2026-12-31T06:24:29.379Z"
+          }
+        },
+        {
+          "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+          "label": "Wise's batch payment setup",
+          "availability": {
+            "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "status": 404,
+            "accessible": false,
+            "final_url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "checked_at": "2026-12-31T06:24:29.553Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If the contract requires €1,000 net, calculate the total USD debit using the same delivery destination, amount and desired speed across providers.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:24:29.978Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/payer/",
+          "label": "Payoneer's business contractor offering",
+          "availability": {
+            "url": "https://www.payoneer.com/payer/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/payer/",
+            "checked_at": "2026-12-31T06:24:29.430Z"
+          }
+        },
+        {
+          "url": "https://www.deel.com/solutions/payroll/contractors/",
+          "label": "Deel",
+          "availability": {
+            "url": "https://www.deel.com/solutions/payroll/contractors/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.deel.com/solutions/payroll/contractors/",
+            "checked_at": "2026-12-31T06:24:29.379Z"
+          }
+        },
+        {
+          "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+          "label": "Wise's batch payment setup",
+          "availability": {
+            "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "status": 404,
+            "accessible": false,
+            "final_url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "checked_at": "2026-12-31T06:24:29.553Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Reconcile the transfer confirmation, fees, currency conversion and accounting records after settlement.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:24:29.978Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/payer/",
+          "label": "Payoneer's business contractor offering",
+          "availability": {
+            "url": "https://www.payoneer.com/payer/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/payer/",
+            "checked_at": "2026-12-31T06:24:29.430Z"
+          }
+        },
+        {
+          "url": "https://www.deel.com/solutions/payroll/contractors/",
+          "label": "Deel",
+          "availability": {
+            "url": "https://www.deel.com/solutions/payroll/contractors/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.deel.com/solutions/payroll/contractors/",
+            "checked_at": "2026-12-31T06:24:29.379Z"
+          }
+        },
+        {
+          "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+          "label": "Wise's batch payment setup",
+          "availability": {
+            "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "status": 404,
+            "accessible": false,
+            "final_url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "checked_at": "2026-12-31T06:24:29.553Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If a platform's hypothetical reference rate is 100 local currency units for one dollar, and the quoted effective conversion rate is 98.5, converting $1,000 at the latter rate produces 98,500 units rather than 100,000.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:24:29.978Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/payer/",
+          "label": "Payoneer's business contractor offering",
+          "availability": {
+            "url": "https://www.payoneer.com/payer/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/payer/",
+            "checked_at": "2026-12-31T06:24:29.430Z"
+          }
+        },
+        {
+          "url": "https://www.deel.com/solutions/payroll/contractors/",
+          "label": "Deel",
+          "availability": {
+            "url": "https://www.deel.com/solutions/payroll/contractors/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.deel.com/solutions/payroll/contractors/",
+            "checked_at": "2026-12-31T06:24:29.379Z"
+          }
+        },
+        {
+          "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+          "label": "Wise's batch payment setup",
+          "availability": {
+            "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "status": 404,
+            "accessible": false,
+            "final_url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "checked_at": "2026-12-31T06:24:29.553Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If the sending service separately charges $12, total agency cost is $1,012 assuming the fee is paid on top of the transfer.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:24:29.978Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/payer/",
+          "label": "Payoneer's business contractor offering",
+          "availability": {
+            "url": "https://www.payoneer.com/payer/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/payer/",
+            "checked_at": "2026-12-31T06:24:29.430Z"
+          }
+        },
+        {
+          "url": "https://www.deel.com/solutions/payroll/contractors/",
+          "label": "Deel",
+          "availability": {
+            "url": "https://www.deel.com/solutions/payroll/contractors/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.deel.com/solutions/payroll/contractors/",
+            "checked_at": "2026-12-31T06:24:29.379Z"
+          }
+        },
+        {
+          "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+          "label": "Wise's batch payment setup",
+          "availability": {
+            "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "status": 404,
+            "accessible": false,
+            "final_url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "checked_at": "2026-12-31T06:24:29.553Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "This is an illustration of spread and fee mechanics, not a real exchange quote.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:24:29.978Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/payer/",
+          "label": "Payoneer's business contractor offering",
+          "availability": {
+            "url": "https://www.payoneer.com/payer/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/payer/",
+            "checked_at": "2026-12-31T06:24:29.430Z"
+          }
+        },
+        {
+          "url": "https://www.deel.com/solutions/payroll/contractors/",
+          "label": "Deel",
+          "availability": {
+            "url": "https://www.deel.com/solutions/payroll/contractors/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.deel.com/solutions/payroll/contractors/",
+            "checked_at": "2026-12-31T06:24:29.379Z"
+          }
+        },
+        {
+          "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+          "label": "Wise's batch payment setup",
+          "availability": {
+            "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "status": 404,
+            "accessible": false,
+            "final_url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "checked_at": "2026-12-31T06:24:29.553Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Agree whether invoices are denominated in the agency's currency or the beneficiary's currency and who is responsible for applicable transfer costs.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:24:29.978Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/payer/",
+          "label": "Payoneer's business contractor offering",
+          "availability": {
+            "url": "https://www.payoneer.com/payer/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/payer/",
+            "checked_at": "2026-12-31T06:24:29.430Z"
+          }
+        },
+        {
+          "url": "https://www.deel.com/solutions/payroll/contractors/",
+          "label": "Deel",
+          "availability": {
+            "url": "https://www.deel.com/solutions/payroll/contractors/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.deel.com/solutions/payroll/contractors/",
+            "checked_at": "2026-12-31T06:24:29.379Z"
+          }
+        },
+        {
+          "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+          "label": "Wise's batch payment setup",
+          "availability": {
+            "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "status": 404,
+            "accessible": false,
+            "final_url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "checked_at": "2026-12-31T06:24:29.553Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For contractors in the same country, supported payout methods may vary between accounts; confirm local account formats, routing instructions, beneficiary names and any required documentation.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:24:29.978Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/payer/",
+          "label": "Payoneer's business contractor offering",
+          "availability": {
+            "url": "https://www.payoneer.com/payer/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/payer/",
+            "checked_at": "2026-12-31T06:24:29.430Z"
+          }
+        },
+        {
+          "url": "https://www.deel.com/solutions/payroll/contractors/",
+          "label": "Deel",
+          "availability": {
+            "url": "https://www.deel.com/solutions/payroll/contractors/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.deel.com/solutions/payroll/contractors/",
+            "checked_at": "2026-12-31T06:24:29.379Z"
+          }
+        },
+        {
+          "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+          "label": "Wise's batch payment setup",
+          "availability": {
+            "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "status": 404,
+            "accessible": false,
+            "final_url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "checked_at": "2026-12-31T06:24:29.553Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Use the payment reference with the sending provider, record the reported status, and avoid changing the recipient's account details without independent verification.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:24:29.978Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/payer/",
+          "label": "Payoneer's business contractor offering",
+          "availability": {
+            "url": "https://www.payoneer.com/payer/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/payer/",
+            "checked_at": "2026-12-31T06:24:29.430Z"
+          }
+        },
+        {
+          "url": "https://www.deel.com/solutions/payroll/contractors/",
+          "label": "Deel",
+          "availability": {
+            "url": "https://www.deel.com/solutions/payroll/contractors/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.deel.com/solutions/payroll/contractors/",
+            "checked_at": "2026-12-31T06:24:29.379Z"
+          }
+        },
+        {
+          "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+          "label": "Wise's batch payment setup",
+          "availability": {
+            "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "status": 404,
+            "accessible": false,
+            "final_url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "checked_at": "2026-12-31T06:24:29.553Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Include a reasonable processing lead time around regional bank holidays.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:24:29.978Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/payer/",
+          "label": "Payoneer's business contractor offering",
+          "availability": {
+            "url": "https://www.payoneer.com/payer/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/payer/",
+            "checked_at": "2026-12-31T06:24:29.430Z"
+          }
+        },
+        {
+          "url": "https://www.deel.com/solutions/payroll/contractors/",
+          "label": "Deel",
+          "availability": {
+            "url": "https://www.deel.com/solutions/payroll/contractors/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.deel.com/solutions/payroll/contractors/",
+            "checked_at": "2026-12-31T06:24:29.379Z"
+          }
+        },
+        {
+          "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+          "label": "Wise's batch payment setup",
+          "availability": {
+            "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "status": 404,
+            "accessible": false,
+            "final_url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "checked_at": "2026-12-31T06:24:29.553Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Deel is a candidate for centralized contractor workflows and, under a specifically appropriate service agreement, additional classification support.",
+      "evidence_links": [
+        {
+          "url": "https://wise.com/us/business/",
+          "label": "Wise Business",
+          "availability": {
+            "url": "https://wise.com/us/business/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://wise.com/us/business/",
+            "checked_at": "2026-12-31T06:24:29.978Z"
+          }
+        },
+        {
+          "url": "https://www.payoneer.com/payer/",
+          "label": "Payoneer's business contractor offering",
+          "availability": {
+            "url": "https://www.payoneer.com/payer/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.payoneer.com/payer/",
+            "checked_at": "2026-12-31T06:24:29.430Z"
+          }
+        },
+        {
+          "url": "https://www.deel.com/solutions/payroll/contractors/",
+          "label": "Deel",
+          "availability": {
+            "url": "https://www.deel.com/solutions/payroll/contractors/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.deel.com/solutions/payroll/contractors/",
+            "checked_at": "2026-12-31T06:24:29.379Z"
+          }
+        },
+        {
+          "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+          "label": "Wise's batch payment setup",
+          "availability": {
+            "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "status": 404,
+            "accessible": false,
+            "final_url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+            "checked_at": "2026-12-31T06:24:29.553Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://wise.com/us/business/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://wise.com/us/business/",
+      "checked_at": "2026-12-31T06:24:29.978Z"
+    },
+    {
+      "url": "https://www.payoneer.com/payer/",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://www.payoneer.com/payer/",
+      "checked_at": "2026-12-31T06:24:29.430Z"
+    },
+    {
+      "url": "https://www.deel.com/solutions/payroll/contractors/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.deel.com/solutions/payroll/contractors/",
+      "checked_at": "2026-12-31T06:24:29.379Z"
+    },
+    {
+      "url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+      "status": 404,
+      "accessible": false,
+      "final_url": "https://wise.com/help/articles/2663295/how-do-i-make-a-batch-payment",
+      "checked_at": "2026-12-31T06:24:29.553Z"
+    }
+  ]
+}

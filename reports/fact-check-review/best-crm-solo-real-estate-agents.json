@@ -1,0 +1,1434 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best CRM Software for Solo Real Estate Agents",
+    "slug": "best-crm-solo-real-estate-agents",
+    "source_file": "src/content/posts/best-crm-solo-real-estate-agents.md"
+  },
+  "generated_at": "2026-12-31T06:24:29.226Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 19,
+    "claims_with_source_links": 19,
+    "claims_needing_sources": 0,
+    "source_links_tested": 6,
+    "accessible_source_links": 6,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "Best choices for different real estate workflows CRM Best fit Published pricing Follow Up Boss Grow Lead routing, conversations and consistent follow-up $69 monthly per user; optional calling $39/month IXACT Contact Newsletters, past-client outreach and referral marketing $55 monthly or $46.75/month billed annually Wise Agent Real estate contact management and task or transaction workflows Confirm current solo-agent plan and add-ons directly See the vendors' Follow Up Boss plans and IXACT Contact pricing .",
+      "evidence_links": [
+        {
+          "url": "https://www.followupboss.com/pricing",
+          "label": "Follow Up Boss plans",
+          "availability": {
+            "url": "https://www.followupboss.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/pricing",
+            "checked_at": "2026-12-31T06:24:29.030Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+          "label": "IXACT Contact pricing",
+          "availability": {
+            "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "checked_at": "2026-12-31T06:24:29.117Z"
+          }
+        },
+        {
+          "url": "https://www.followupboss.com/",
+          "label": "Follow Up Boss",
+          "availability": {
+            "url": "https://www.followupboss.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/",
+            "checked_at": "2026-12-31T06:24:29.032Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/",
+          "label": "IXACT Contact",
+          "availability": {
+            "url": "https://www.ixactcontact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/",
+            "checked_at": "2026-12-31T06:24:29.066Z"
+          }
+        },
+        {
+          "url": "https://thewiseagent.com/",
+          "label": "Wise Agent",
+          "availability": {
+            "url": "https://thewiseagent.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://thewiseagent.com/",
+            "checked_at": "2026-12-31T06:24:29.114Z"
+          }
+        },
+        {
+          "url": "https://www1.thewiseagent.com/features.asp",
+          "label": "Wise Agent feature overview",
+          "availability": {
+            "url": "https://www1.thewiseagent.com/features.asp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www1.thewiseagent.com/features.asp",
+            "checked_at": "2026-12-31T06:24:29.226Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Follow Up Boss: best for high-intent new leads Source · Follow Up Boss Grow includes tools for organizing leads from multiple sources, follow-up action plans, calendar and email sync, and a mobile app.",
+      "evidence_links": [
+        {
+          "url": "https://www.followupboss.com/pricing",
+          "label": "Follow Up Boss plans",
+          "availability": {
+            "url": "https://www.followupboss.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/pricing",
+            "checked_at": "2026-12-31T06:24:29.030Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+          "label": "IXACT Contact pricing",
+          "availability": {
+            "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "checked_at": "2026-12-31T06:24:29.117Z"
+          }
+        },
+        {
+          "url": "https://www.followupboss.com/",
+          "label": "Follow Up Boss",
+          "availability": {
+            "url": "https://www.followupboss.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/",
+            "checked_at": "2026-12-31T06:24:29.032Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/",
+          "label": "IXACT Contact",
+          "availability": {
+            "url": "https://www.ixactcontact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/",
+            "checked_at": "2026-12-31T06:24:29.066Z"
+          }
+        },
+        {
+          "url": "https://thewiseagent.com/",
+          "label": "Wise Agent",
+          "availability": {
+            "url": "https://thewiseagent.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://thewiseagent.com/",
+            "checked_at": "2026-12-31T06:24:29.114Z"
+          }
+        },
+        {
+          "url": "https://www1.thewiseagent.com/features.asp",
+          "label": "Wise Agent feature overview",
+          "availability": {
+            "url": "https://www1.thewiseagent.com/features.asp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www1.thewiseagent.com/features.asp",
+            "checked_at": "2026-12-31T06:24:29.226Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The optional calling feature raises the advertised monthly cost from $69 to $108 for one agent, before applicable taxes.",
+      "evidence_links": [
+        {
+          "url": "https://www.followupboss.com/pricing",
+          "label": "Follow Up Boss plans",
+          "availability": {
+            "url": "https://www.followupboss.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/pricing",
+            "checked_at": "2026-12-31T06:24:29.030Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+          "label": "IXACT Contact pricing",
+          "availability": {
+            "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "checked_at": "2026-12-31T06:24:29.117Z"
+          }
+        },
+        {
+          "url": "https://www.followupboss.com/",
+          "label": "Follow Up Boss",
+          "availability": {
+            "url": "https://www.followupboss.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/",
+            "checked_at": "2026-12-31T06:24:29.032Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/",
+          "label": "IXACT Contact",
+          "availability": {
+            "url": "https://www.ixactcontact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/",
+            "checked_at": "2026-12-31T06:24:29.066Z"
+          }
+        },
+        {
+          "url": "https://thewiseagent.com/",
+          "label": "Wise Agent",
+          "availability": {
+            "url": "https://thewiseagent.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://thewiseagent.com/",
+            "checked_at": "2026-12-31T06:24:29.114Z"
+          }
+        },
+        {
+          "url": "https://www1.thewiseagent.com/features.asp",
+          "label": "Wise Agent feature overview",
+          "availability": {
+            "url": "https://www1.thewiseagent.com/features.asp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www1.thewiseagent.com/features.asp",
+            "checked_at": "2026-12-31T06:24:29.226Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "IXACT Contact: best for building a referral business Source · IXACT Contact IXACT Contact's published pricing includes integrated CRM and email marketing, automated newsletters, agent website features and mobile access.",
+      "evidence_links": [
+        {
+          "url": "https://www.followupboss.com/pricing",
+          "label": "Follow Up Boss plans",
+          "availability": {
+            "url": "https://www.followupboss.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/pricing",
+            "checked_at": "2026-12-31T06:24:29.030Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+          "label": "IXACT Contact pricing",
+          "availability": {
+            "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "checked_at": "2026-12-31T06:24:29.117Z"
+          }
+        },
+        {
+          "url": "https://www.followupboss.com/",
+          "label": "Follow Up Boss",
+          "availability": {
+            "url": "https://www.followupboss.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/",
+            "checked_at": "2026-12-31T06:24:29.032Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/",
+          "label": "IXACT Contact",
+          "availability": {
+            "url": "https://www.ixactcontact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/",
+            "checked_at": "2026-12-31T06:24:29.066Z"
+          }
+        },
+        {
+          "url": "https://thewiseagent.com/",
+          "label": "Wise Agent",
+          "availability": {
+            "url": "https://thewiseagent.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://thewiseagent.com/",
+            "checked_at": "2026-12-31T06:24:29.114Z"
+          }
+        },
+        {
+          "url": "https://www1.thewiseagent.com/features.asp",
+          "label": "Wise Agent feature overview",
+          "availability": {
+            "url": "https://www1.thewiseagent.com/features.asp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www1.thewiseagent.com/features.asp",
+            "checked_at": "2026-12-31T06:24:29.226Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "That is a practical combination when referrals and repeat clients drive revenue, because the agent can maintain a contact calendar rather than building a separate marketing process.",
+      "evidence_links": [
+        {
+          "url": "https://www.followupboss.com/pricing",
+          "label": "Follow Up Boss plans",
+          "availability": {
+            "url": "https://www.followupboss.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/pricing",
+            "checked_at": "2026-12-31T06:24:29.030Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+          "label": "IXACT Contact pricing",
+          "availability": {
+            "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "checked_at": "2026-12-31T06:24:29.117Z"
+          }
+        },
+        {
+          "url": "https://www.followupboss.com/",
+          "label": "Follow Up Boss",
+          "availability": {
+            "url": "https://www.followupboss.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/",
+            "checked_at": "2026-12-31T06:24:29.032Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/",
+          "label": "IXACT Contact",
+          "availability": {
+            "url": "https://www.ixactcontact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/",
+            "checked_at": "2026-12-31T06:24:29.066Z"
+          }
+        },
+        {
+          "url": "https://thewiseagent.com/",
+          "label": "Wise Agent",
+          "availability": {
+            "url": "https://thewiseagent.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://thewiseagent.com/",
+            "checked_at": "2026-12-31T06:24:29.114Z"
+          }
+        },
+        {
+          "url": "https://www1.thewiseagent.com/features.asp",
+          "label": "Wise Agent feature overview",
+          "availability": {
+            "url": "https://www1.thewiseagent.com/features.asp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www1.thewiseagent.com/features.asp",
+            "checked_at": "2026-12-31T06:24:29.226Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "At $55 monthly, a twelve-month subscription costs $660 before additional expenses.",
+      "evidence_links": [
+        {
+          "url": "https://www.followupboss.com/pricing",
+          "label": "Follow Up Boss plans",
+          "availability": {
+            "url": "https://www.followupboss.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/pricing",
+            "checked_at": "2026-12-31T06:24:29.030Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+          "label": "IXACT Contact pricing",
+          "availability": {
+            "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "checked_at": "2026-12-31T06:24:29.117Z"
+          }
+        },
+        {
+          "url": "https://www.followupboss.com/",
+          "label": "Follow Up Boss",
+          "availability": {
+            "url": "https://www.followupboss.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/",
+            "checked_at": "2026-12-31T06:24:29.032Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/",
+          "label": "IXACT Contact",
+          "availability": {
+            "url": "https://www.ixactcontact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/",
+            "checked_at": "2026-12-31T06:24:29.066Z"
+          }
+        },
+        {
+          "url": "https://thewiseagent.com/",
+          "label": "Wise Agent",
+          "availability": {
+            "url": "https://thewiseagent.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://thewiseagent.com/",
+            "checked_at": "2026-12-31T06:24:29.114Z"
+          }
+        },
+        {
+          "url": "https://www1.thewiseagent.com/features.asp",
+          "label": "Wise Agent feature overview",
+          "availability": {
+            "url": "https://www1.thewiseagent.com/features.asp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www1.thewiseagent.com/features.asp",
+            "checked_at": "2026-12-31T06:24:29.226Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The published yearly plan totals $561, saving $99 if the agent uses the service over the complete commitment.",
+      "evidence_links": [
+        {
+          "url": "https://www.followupboss.com/pricing",
+          "label": "Follow Up Boss plans",
+          "availability": {
+            "url": "https://www.followupboss.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/pricing",
+            "checked_at": "2026-12-31T06:24:29.030Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+          "label": "IXACT Contact pricing",
+          "availability": {
+            "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "checked_at": "2026-12-31T06:24:29.117Z"
+          }
+        },
+        {
+          "url": "https://www.followupboss.com/",
+          "label": "Follow Up Boss",
+          "availability": {
+            "url": "https://www.followupboss.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/",
+            "checked_at": "2026-12-31T06:24:29.032Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/",
+          "label": "IXACT Contact",
+          "availability": {
+            "url": "https://www.ixactcontact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/",
+            "checked_at": "2026-12-31T06:24:29.066Z"
+          }
+        },
+        {
+          "url": "https://thewiseagent.com/",
+          "label": "Wise Agent",
+          "availability": {
+            "url": "https://thewiseagent.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://thewiseagent.com/",
+            "checked_at": "2026-12-31T06:24:29.114Z"
+          }
+        },
+        {
+          "url": "https://www1.thewiseagent.com/features.asp",
+          "label": "Wise Agent feature overview",
+          "availability": {
+            "url": "https://www1.thewiseagent.com/features.asp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www1.thewiseagent.com/features.asp",
+            "checked_at": "2026-12-31T06:24:29.226Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Calculate a realistic cost for the full tool stack.",
+      "evidence_links": [
+        {
+          "url": "https://www.followupboss.com/pricing",
+          "label": "Follow Up Boss plans",
+          "availability": {
+            "url": "https://www.followupboss.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/pricing",
+            "checked_at": "2026-12-31T06:24:29.030Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+          "label": "IXACT Contact pricing",
+          "availability": {
+            "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "checked_at": "2026-12-31T06:24:29.117Z"
+          }
+        },
+        {
+          "url": "https://www.followupboss.com/",
+          "label": "Follow Up Boss",
+          "availability": {
+            "url": "https://www.followupboss.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/",
+            "checked_at": "2026-12-31T06:24:29.032Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/",
+          "label": "IXACT Contact",
+          "availability": {
+            "url": "https://www.ixactcontact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/",
+            "checked_at": "2026-12-31T06:24:29.066Z"
+          }
+        },
+        {
+          "url": "https://thewiseagent.com/",
+          "label": "Wise Agent",
+          "availability": {
+            "url": "https://thewiseagent.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://thewiseagent.com/",
+            "checked_at": "2026-12-31T06:24:29.114Z"
+          }
+        },
+        {
+          "url": "https://www1.thewiseagent.com/features.asp",
+          "label": "Wise Agent feature overview",
+          "availability": {
+            "url": "https://www1.thewiseagent.com/features.asp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www1.thewiseagent.com/features.asp",
+            "checked_at": "2026-12-31T06:24:29.226Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If the CRM costs $108 monthly and a separate newsletter subscription costs $25, total software spending is $133, not simply the CRM's entry price.",
+      "evidence_links": [
+        {
+          "url": "https://www.followupboss.com/pricing",
+          "label": "Follow Up Boss plans",
+          "availability": {
+            "url": "https://www.followupboss.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/pricing",
+            "checked_at": "2026-12-31T06:24:29.030Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+          "label": "IXACT Contact pricing",
+          "availability": {
+            "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "checked_at": "2026-12-31T06:24:29.117Z"
+          }
+        },
+        {
+          "url": "https://www.followupboss.com/",
+          "label": "Follow Up Boss",
+          "availability": {
+            "url": "https://www.followupboss.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/",
+            "checked_at": "2026-12-31T06:24:29.032Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/",
+          "label": "IXACT Contact",
+          "availability": {
+            "url": "https://www.ixactcontact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/",
+            "checked_at": "2026-12-31T06:24:29.066Z"
+          }
+        },
+        {
+          "url": "https://thewiseagent.com/",
+          "label": "Wise Agent",
+          "availability": {
+            "url": "https://thewiseagent.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://thewiseagent.com/",
+            "checked_at": "2026-12-31T06:24:29.114Z"
+          }
+        },
+        {
+          "url": "https://www1.thewiseagent.com/features.asp",
+          "label": "Wise Agent feature overview",
+          "availability": {
+            "url": "https://www1.thewiseagent.com/features.asp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www1.thewiseagent.com/features.asp",
+            "checked_at": "2026-12-31T06:24:29.226Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Add any landing-page or telephone costs.",
+      "evidence_links": [
+        {
+          "url": "https://www.followupboss.com/pricing",
+          "label": "Follow Up Boss plans",
+          "availability": {
+            "url": "https://www.followupboss.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/pricing",
+            "checked_at": "2026-12-31T06:24:29.030Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+          "label": "IXACT Contact pricing",
+          "availability": {
+            "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "checked_at": "2026-12-31T06:24:29.117Z"
+          }
+        },
+        {
+          "url": "https://www.followupboss.com/",
+          "label": "Follow Up Boss",
+          "availability": {
+            "url": "https://www.followupboss.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/",
+            "checked_at": "2026-12-31T06:24:29.032Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/",
+          "label": "IXACT Contact",
+          "availability": {
+            "url": "https://www.ixactcontact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/",
+            "checked_at": "2026-12-31T06:24:29.066Z"
+          }
+        },
+        {
+          "url": "https://thewiseagent.com/",
+          "label": "Wise Agent",
+          "availability": {
+            "url": "https://thewiseagent.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://thewiseagent.com/",
+            "checked_at": "2026-12-31T06:24:29.114Z"
+          }
+        },
+        {
+          "url": "https://www1.thewiseagent.com/features.asp",
+          "label": "Wise Agent feature overview",
+          "availability": {
+            "url": "https://www1.thewiseagent.com/features.asp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www1.thewiseagent.com/features.asp",
+            "checked_at": "2026-12-31T06:24:29.226Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "An agent receives 25 new buyer inquiries and ten seller-referral introductions per month.",
+      "evidence_links": [
+        {
+          "url": "https://www.followupboss.com/pricing",
+          "label": "Follow Up Boss plans",
+          "availability": {
+            "url": "https://www.followupboss.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/pricing",
+            "checked_at": "2026-12-31T06:24:29.030Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+          "label": "IXACT Contact pricing",
+          "availability": {
+            "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "checked_at": "2026-12-31T06:24:29.117Z"
+          }
+        },
+        {
+          "url": "https://www.followupboss.com/",
+          "label": "Follow Up Boss",
+          "availability": {
+            "url": "https://www.followupboss.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/",
+            "checked_at": "2026-12-31T06:24:29.032Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/",
+          "label": "IXACT Contact",
+          "availability": {
+            "url": "https://www.ixactcontact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/",
+            "checked_at": "2026-12-31T06:24:29.066Z"
+          }
+        },
+        {
+          "url": "https://thewiseagent.com/",
+          "label": "Wise Agent",
+          "availability": {
+            "url": "https://thewiseagent.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://thewiseagent.com/",
+            "checked_at": "2026-12-31T06:24:29.114Z"
+          }
+        },
+        {
+          "url": "https://www1.thewiseagent.com/features.asp",
+          "label": "Wise Agent feature overview",
+          "availability": {
+            "url": "https://www1.thewiseagent.com/features.asp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www1.thewiseagent.com/features.asp",
+            "checked_at": "2026-12-31T06:24:29.226Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If all 35 prospects require that full cadence, the new month produces 910 minutes of conversation and note-taking, or just over 15 hours.",
+      "evidence_links": [
+        {
+          "url": "https://www.followupboss.com/pricing",
+          "label": "Follow Up Boss plans",
+          "availability": {
+            "url": "https://www.followupboss.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/pricing",
+            "checked_at": "2026-12-31T06:24:29.030Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+          "label": "IXACT Contact pricing",
+          "availability": {
+            "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "checked_at": "2026-12-31T06:24:29.117Z"
+          }
+        },
+        {
+          "url": "https://www.followupboss.com/",
+          "label": "Follow Up Boss",
+          "availability": {
+            "url": "https://www.followupboss.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/",
+            "checked_at": "2026-12-31T06:24:29.032Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/",
+          "label": "IXACT Contact",
+          "availability": {
+            "url": "https://www.ixactcontact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/",
+            "checked_at": "2026-12-31T06:24:29.066Z"
+          }
+        },
+        {
+          "url": "https://thewiseagent.com/",
+          "label": "Wise Agent",
+          "availability": {
+            "url": "https://thewiseagent.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://thewiseagent.com/",
+            "checked_at": "2026-12-31T06:24:29.114Z"
+          }
+        },
+        {
+          "url": "https://www1.thewiseagent.com/features.asp",
+          "label": "Wise Agent feature overview",
+          "availability": {
+            "url": "https://www1.thewiseagent.com/features.asp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www1.thewiseagent.com/features.asp",
+            "checked_at": "2026-12-31T06:24:29.226Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Measure lead return after subtracting the actual cost of acquisition Use simple cohort reporting rather than attributing every closing to the last message sent.",
+      "evidence_links": [
+        {
+          "url": "https://www.followupboss.com/pricing",
+          "label": "Follow Up Boss plans",
+          "availability": {
+            "url": "https://www.followupboss.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/pricing",
+            "checked_at": "2026-12-31T06:24:29.030Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+          "label": "IXACT Contact pricing",
+          "availability": {
+            "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "checked_at": "2026-12-31T06:24:29.117Z"
+          }
+        },
+        {
+          "url": "https://www.followupboss.com/",
+          "label": "Follow Up Boss",
+          "availability": {
+            "url": "https://www.followupboss.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/",
+            "checked_at": "2026-12-31T06:24:29.032Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/",
+          "label": "IXACT Contact",
+          "availability": {
+            "url": "https://www.ixactcontact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/",
+            "checked_at": "2026-12-31T06:24:29.066Z"
+          }
+        },
+        {
+          "url": "https://thewiseagent.com/",
+          "label": "Wise Agent",
+          "availability": {
+            "url": "https://thewiseagent.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://thewiseagent.com/",
+            "checked_at": "2026-12-31T06:24:29.114Z"
+          }
+        },
+        {
+          "url": "https://www1.thewiseagent.com/features.asp",
+          "label": "Wise Agent feature overview",
+          "availability": {
+            "url": "https://www1.thewiseagent.com/features.asp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www1.thewiseagent.com/features.asp",
+            "checked_at": "2026-12-31T06:24:29.226Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For a hypothetical $500 monthly lead subscription and $108 CRM with calling, the attributable cash outlay for that month is $608.",
+      "evidence_links": [
+        {
+          "url": "https://www.followupboss.com/pricing",
+          "label": "Follow Up Boss plans",
+          "availability": {
+            "url": "https://www.followupboss.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/pricing",
+            "checked_at": "2026-12-31T06:24:29.030Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+          "label": "IXACT Contact pricing",
+          "availability": {
+            "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "checked_at": "2026-12-31T06:24:29.117Z"
+          }
+        },
+        {
+          "url": "https://www.followupboss.com/",
+          "label": "Follow Up Boss",
+          "availability": {
+            "url": "https://www.followupboss.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/",
+            "checked_at": "2026-12-31T06:24:29.032Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/",
+          "label": "IXACT Contact",
+          "availability": {
+            "url": "https://www.ixactcontact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/",
+            "checked_at": "2026-12-31T06:24:29.066Z"
+          }
+        },
+        {
+          "url": "https://thewiseagent.com/",
+          "label": "Wise Agent",
+          "availability": {
+            "url": "https://thewiseagent.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://thewiseagent.com/",
+            "checked_at": "2026-12-31T06:24:29.114Z"
+          }
+        },
+        {
+          "url": "https://www1.thewiseagent.com/features.asp",
+          "label": "Wise Agent feature overview",
+          "availability": {
+            "url": "https://www1.thewiseagent.com/features.asp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www1.thewiseagent.com/features.asp",
+            "checked_at": "2026-12-31T06:24:29.226Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If five genuine appointments came from the purchased channel, acquisition cost per appointment would be $121.60 before agent time or other software.",
+      "evidence_links": [
+        {
+          "url": "https://www.followupboss.com/pricing",
+          "label": "Follow Up Boss plans",
+          "availability": {
+            "url": "https://www.followupboss.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/pricing",
+            "checked_at": "2026-12-31T06:24:29.030Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+          "label": "IXACT Contact pricing",
+          "availability": {
+            "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "checked_at": "2026-12-31T06:24:29.117Z"
+          }
+        },
+        {
+          "url": "https://www.followupboss.com/",
+          "label": "Follow Up Boss",
+          "availability": {
+            "url": "https://www.followupboss.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/",
+            "checked_at": "2026-12-31T06:24:29.032Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/",
+          "label": "IXACT Contact",
+          "availability": {
+            "url": "https://www.ixactcontact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/",
+            "checked_at": "2026-12-31T06:24:29.066Z"
+          }
+        },
+        {
+          "url": "https://thewiseagent.com/",
+          "label": "Wise Agent",
+          "availability": {
+            "url": "https://thewiseagent.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://thewiseagent.com/",
+            "checked_at": "2026-12-31T06:24:29.114Z"
+          }
+        },
+        {
+          "url": "https://www1.thewiseagent.com/features.asp",
+          "label": "Wise Agent feature overview",
+          "availability": {
+            "url": "https://www1.thewiseagent.com/features.asp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www1.thewiseagent.com/features.asp",
+            "checked_at": "2026-12-31T06:24:29.226Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If only two appointments occurred, the same outlay would cost $304 per appointment.",
+      "evidence_links": [
+        {
+          "url": "https://www.followupboss.com/pricing",
+          "label": "Follow Up Boss plans",
+          "availability": {
+            "url": "https://www.followupboss.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/pricing",
+            "checked_at": "2026-12-31T06:24:29.030Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+          "label": "IXACT Contact pricing",
+          "availability": {
+            "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "checked_at": "2026-12-31T06:24:29.117Z"
+          }
+        },
+        {
+          "url": "https://www.followupboss.com/",
+          "label": "Follow Up Boss",
+          "availability": {
+            "url": "https://www.followupboss.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/",
+            "checked_at": "2026-12-31T06:24:29.032Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/",
+          "label": "IXACT Contact",
+          "availability": {
+            "url": "https://www.ixactcontact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/",
+            "checked_at": "2026-12-31T06:24:29.066Z"
+          }
+        },
+        {
+          "url": "https://thewiseagent.com/",
+          "label": "Wise Agent",
+          "availability": {
+            "url": "https://thewiseagent.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://thewiseagent.com/",
+            "checked_at": "2026-12-31T06:24:29.114Z"
+          }
+        },
+        {
+          "url": "https://www1.thewiseagent.com/features.asp",
+          "label": "Wise Agent feature overview",
+          "availability": {
+            "url": "https://www1.thewiseagent.com/features.asp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www1.thewiseagent.com/features.asp",
+            "checked_at": "2026-12-31T06:24:29.226Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Track outcomes over a realistic property-search or listing timeline, not merely in the month when the lead entered the CRM.",
+      "evidence_links": [
+        {
+          "url": "https://www.followupboss.com/pricing",
+          "label": "Follow Up Boss plans",
+          "availability": {
+            "url": "https://www.followupboss.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/pricing",
+            "checked_at": "2026-12-31T06:24:29.030Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+          "label": "IXACT Contact pricing",
+          "availability": {
+            "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "checked_at": "2026-12-31T06:24:29.117Z"
+          }
+        },
+        {
+          "url": "https://www.followupboss.com/",
+          "label": "Follow Up Boss",
+          "availability": {
+            "url": "https://www.followupboss.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/",
+            "checked_at": "2026-12-31T06:24:29.032Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/",
+          "label": "IXACT Contact",
+          "availability": {
+            "url": "https://www.ixactcontact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/",
+            "checked_at": "2026-12-31T06:24:29.066Z"
+          }
+        },
+        {
+          "url": "https://thewiseagent.com/",
+          "label": "Wise Agent",
+          "availability": {
+            "url": "https://thewiseagent.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://thewiseagent.com/",
+            "checked_at": "2026-12-31T06:24:29.114Z"
+          }
+        },
+        {
+          "url": "https://www1.thewiseagent.com/features.asp",
+          "label": "Wise Agent feature overview",
+          "availability": {
+            "url": "https://www1.thewiseagent.com/features.asp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www1.thewiseagent.com/features.asp",
+            "checked_at": "2026-12-31T06:24:29.226Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For relationship nurturing and built-in newsletter tools at a modest cost, compare IXACT Contact.",
+      "evidence_links": [
+        {
+          "url": "https://www.followupboss.com/pricing",
+          "label": "Follow Up Boss plans",
+          "availability": {
+            "url": "https://www.followupboss.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/pricing",
+            "checked_at": "2026-12-31T06:24:29.030Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+          "label": "IXACT Contact pricing",
+          "availability": {
+            "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "checked_at": "2026-12-31T06:24:29.117Z"
+          }
+        },
+        {
+          "url": "https://www.followupboss.com/",
+          "label": "Follow Up Boss",
+          "availability": {
+            "url": "https://www.followupboss.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/",
+            "checked_at": "2026-12-31T06:24:29.032Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/",
+          "label": "IXACT Contact",
+          "availability": {
+            "url": "https://www.ixactcontact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/",
+            "checked_at": "2026-12-31T06:24:29.066Z"
+          }
+        },
+        {
+          "url": "https://thewiseagent.com/",
+          "label": "Wise Agent",
+          "availability": {
+            "url": "https://thewiseagent.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://thewiseagent.com/",
+            "checked_at": "2026-12-31T06:24:29.114Z"
+          }
+        },
+        {
+          "url": "https://www1.thewiseagent.com/features.asp",
+          "label": "Wise Agent feature overview",
+          "availability": {
+            "url": "https://www1.thewiseagent.com/features.asp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www1.thewiseagent.com/features.asp",
+            "checked_at": "2026-12-31T06:24:29.226Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Run a short trial with representative test contacts, check exports and cancellation terms, and choose according to the workflow that generates genuine appointments and client retention.",
+      "evidence_links": [
+        {
+          "url": "https://www.followupboss.com/pricing",
+          "label": "Follow Up Boss plans",
+          "availability": {
+            "url": "https://www.followupboss.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/pricing",
+            "checked_at": "2026-12-31T06:24:29.030Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+          "label": "IXACT Contact pricing",
+          "availability": {
+            "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+            "checked_at": "2026-12-31T06:24:29.117Z"
+          }
+        },
+        {
+          "url": "https://www.followupboss.com/",
+          "label": "Follow Up Boss",
+          "availability": {
+            "url": "https://www.followupboss.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.followupboss.com/",
+            "checked_at": "2026-12-31T06:24:29.032Z"
+          }
+        },
+        {
+          "url": "https://www.ixactcontact.com/",
+          "label": "IXACT Contact",
+          "availability": {
+            "url": "https://www.ixactcontact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ixactcontact.com/",
+            "checked_at": "2026-12-31T06:24:29.066Z"
+          }
+        },
+        {
+          "url": "https://thewiseagent.com/",
+          "label": "Wise Agent",
+          "availability": {
+            "url": "https://thewiseagent.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://thewiseagent.com/",
+            "checked_at": "2026-12-31T06:24:29.114Z"
+          }
+        },
+        {
+          "url": "https://www1.thewiseagent.com/features.asp",
+          "label": "Wise Agent feature overview",
+          "availability": {
+            "url": "https://www1.thewiseagent.com/features.asp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www1.thewiseagent.com/features.asp",
+            "checked_at": "2026-12-31T06:24:29.226Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.followupboss.com/pricing",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.followupboss.com/pricing",
+      "checked_at": "2026-12-31T06:24:29.030Z"
+    },
+    {
+      "url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.ixactcontact.com/real-estate-crm-pricing/",
+      "checked_at": "2026-12-31T06:24:29.117Z"
+    },
+    {
+      "url": "https://www.followupboss.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.followupboss.com/",
+      "checked_at": "2026-12-31T06:24:29.032Z"
+    },
+    {
+      "url": "https://www.ixactcontact.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.ixactcontact.com/",
+      "checked_at": "2026-12-31T06:24:29.066Z"
+    },
+    {
+      "url": "https://thewiseagent.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://thewiseagent.com/",
+      "checked_at": "2026-12-31T06:24:29.114Z"
+    },
+    {
+      "url": "https://www1.thewiseagent.com/features.asp",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www1.thewiseagent.com/features.asp",
+      "checked_at": "2026-12-31T06:24:29.226Z"
+    }
+  ]
+}

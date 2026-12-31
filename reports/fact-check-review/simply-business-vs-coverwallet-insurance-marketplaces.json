@@ -1,0 +1,482 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": ">-",
+    "slug": "simply-business-vs-coverwallet-insurance-marketplaces",
+    "source_file": "src/content/posts/simply-business-vs-coverwallet-insurance-marketplaces.md"
+  },
+  "generated_at": "2026-12-31T06:25:41.036Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 23,
+    "claims_with_source_links": 7,
+    "claims_needing_sources": 16,
+    "source_links_tested": 4,
+    "accessible_source_links": 4,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "Insurance marketplaces can reduce the work involved in sourcing business coverage.",
+      "evidence_links": [
+        {
+          "url": "https://www.simplybusiness.com/about-us/how-simply-business-works/",
+          "label": "Simply Business explains its process",
+          "availability": {
+            "url": "https://www.simplybusiness.com/about-us/how-simply-business-works/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplybusiness.com/about-us/how-simply-business-works/",
+            "checked_at": "2026-12-31T06:25:40.787Z"
+          }
+        },
+        {
+          "url": "https://www.aonaffinity.com/traffic-director-get-started/",
+          "label": "CoverWallet Aon",
+          "availability": {
+            "url": "https://www.aonaffinity.com/traffic-director-get-started/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.aonaffinity.com/traffic-director-get-started/",
+            "checked_at": "2026-12-31T06:25:40.856Z"
+          }
+        },
+        {
+          "url": "https://www.nerdwallet.com/business/insurance/learn/coverwallet-insurance",
+          "label": "NerdWallet's CoverWallet brokerage review",
+          "availability": {
+            "url": "https://www.nerdwallet.com/business/insurance/learn/coverwallet-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nerdwallet.com/business/insurance/learn/coverwallet-insurance",
+            "checked_at": "2026-12-31T06:25:41.036Z"
+          }
+        },
+        {
+          "url": "https://www.simplybusiness.com/",
+          "label": "main insurance page",
+          "availability": {
+            "url": "https://www.simplybusiness.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplybusiness.com/",
+            "checked_at": "2026-12-31T06:25:40.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "That distinction should be checked before relying on old comparison articles or expectations about the number of offers.",
+      "evidence_links": [
+        {
+          "url": "https://www.simplybusiness.com/about-us/how-simply-business-works/",
+          "label": "Simply Business explains its process",
+          "availability": {
+            "url": "https://www.simplybusiness.com/about-us/how-simply-business-works/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplybusiness.com/about-us/how-simply-business-works/",
+            "checked_at": "2026-12-31T06:25:40.787Z"
+          }
+        },
+        {
+          "url": "https://www.aonaffinity.com/traffic-director-get-started/",
+          "label": "CoverWallet Aon",
+          "availability": {
+            "url": "https://www.aonaffinity.com/traffic-director-get-started/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.aonaffinity.com/traffic-director-get-started/",
+            "checked_at": "2026-12-31T06:25:40.856Z"
+          }
+        },
+        {
+          "url": "https://www.nerdwallet.com/business/insurance/learn/coverwallet-insurance",
+          "label": "NerdWallet's CoverWallet brokerage review",
+          "availability": {
+            "url": "https://www.nerdwallet.com/business/insurance/learn/coverwallet-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nerdwallet.com/business/insurance/learn/coverwallet-insurance",
+            "checked_at": "2026-12-31T06:25:41.036Z"
+          }
+        },
+        {
+          "url": "https://www.simplybusiness.com/",
+          "label": "main insurance page",
+          "availability": {
+            "url": "https://www.simplybusiness.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplybusiness.com/",
+            "checked_at": "2026-12-31T06:25:40.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "What the two services actually do Simply Business explains its process as connecting a business with participating insurance companies, giving users the ability to compare suitable quotes, purchase eligible policies and obtain proof of coverage through their account.",
+      "evidence_links": [
+        {
+          "url": "https://www.simplybusiness.com/about-us/how-simply-business-works/",
+          "label": "Simply Business explains its process",
+          "availability": {
+            "url": "https://www.simplybusiness.com/about-us/how-simply-business-works/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplybusiness.com/about-us/how-simply-business-works/",
+            "checked_at": "2026-12-31T06:25:40.787Z"
+          }
+        },
+        {
+          "url": "https://www.aonaffinity.com/traffic-director-get-started/",
+          "label": "CoverWallet Aon",
+          "availability": {
+            "url": "https://www.aonaffinity.com/traffic-director-get-started/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.aonaffinity.com/traffic-director-get-started/",
+            "checked_at": "2026-12-31T06:25:40.856Z"
+          }
+        },
+        {
+          "url": "https://www.nerdwallet.com/business/insurance/learn/coverwallet-insurance",
+          "label": "NerdWallet's CoverWallet brokerage review",
+          "availability": {
+            "url": "https://www.nerdwallet.com/business/insurance/learn/coverwallet-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nerdwallet.com/business/insurance/learn/coverwallet-insurance",
+            "checked_at": "2026-12-31T06:25:41.036Z"
+          }
+        },
+        {
+          "url": "https://www.simplybusiness.com/",
+          "label": "main insurance page",
+          "availability": {
+            "url": "https://www.simplybusiness.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplybusiness.com/",
+            "checked_at": "2026-12-31T06:25:40.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Historical independent coverage such as NerdWallet's CoverWallet brokerage review describes an online multi-insurer model.",
+      "evidence_links": [
+        {
+          "url": "https://www.simplybusiness.com/about-us/how-simply-business-works/",
+          "label": "Simply Business explains its process",
+          "availability": {
+            "url": "https://www.simplybusiness.com/about-us/how-simply-business-works/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplybusiness.com/about-us/how-simply-business-works/",
+            "checked_at": "2026-12-31T06:25:40.787Z"
+          }
+        },
+        {
+          "url": "https://www.aonaffinity.com/traffic-director-get-started/",
+          "label": "CoverWallet Aon",
+          "availability": {
+            "url": "https://www.aonaffinity.com/traffic-director-get-started/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.aonaffinity.com/traffic-director-get-started/",
+            "checked_at": "2026-12-31T06:25:40.856Z"
+          }
+        },
+        {
+          "url": "https://www.nerdwallet.com/business/insurance/learn/coverwallet-insurance",
+          "label": "NerdWallet's CoverWallet brokerage review",
+          "availability": {
+            "url": "https://www.nerdwallet.com/business/insurance/learn/coverwallet-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nerdwallet.com/business/insurance/learn/coverwallet-insurance",
+            "checked_at": "2026-12-31T06:25:41.036Z"
+          }
+        },
+        {
+          "url": "https://www.simplybusiness.com/",
+          "label": "main insurance page",
+          "availability": {
+            "url": "https://www.simplybusiness.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplybusiness.com/",
+            "checked_at": "2026-12-31T06:25:40.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Because that review was originally written in 2022, do not assume the old interface, carrier list, certificate workflow or quote speed are unchanged.",
+      "evidence_links": [
+        {
+          "url": "https://www.simplybusiness.com/about-us/how-simply-business-works/",
+          "label": "Simply Business explains its process",
+          "availability": {
+            "url": "https://www.simplybusiness.com/about-us/how-simply-business-works/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplybusiness.com/about-us/how-simply-business-works/",
+            "checked_at": "2026-12-31T06:25:40.787Z"
+          }
+        },
+        {
+          "url": "https://www.aonaffinity.com/traffic-director-get-started/",
+          "label": "CoverWallet Aon",
+          "availability": {
+            "url": "https://www.aonaffinity.com/traffic-director-get-started/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.aonaffinity.com/traffic-director-get-started/",
+            "checked_at": "2026-12-31T06:25:40.856Z"
+          }
+        },
+        {
+          "url": "https://www.nerdwallet.com/business/insurance/learn/coverwallet-insurance",
+          "label": "NerdWallet's CoverWallet brokerage review",
+          "availability": {
+            "url": "https://www.nerdwallet.com/business/insurance/learn/coverwallet-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nerdwallet.com/business/insurance/learn/coverwallet-insurance",
+            "checked_at": "2026-12-31T06:25:41.036Z"
+          }
+        },
+        {
+          "url": "https://www.simplybusiness.com/",
+          "label": "main insurance page",
+          "availability": {
+            "url": "https://www.simplybusiness.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplybusiness.com/",
+            "checked_at": "2026-12-31T06:25:40.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Need Simply Business CoverWallet route A straightforward small business policy Clear small-business focus with online quote comparison Check current intake and assigned specialist Unusual activities or specialized coverage Review returned insurers or speak to a licensed agent Ask for brokerage access to suitable specialist markets Proof of insurance Online account supports certificate retrieval for eligible purchases Confirm the current process for certificates and amendments Lowest rate Dependent on participating carrier, applicant and coverage Same; no public price guarantees Source · Simply Business Source · CoverWallet Aon How published starting prices can mislead Simply Business publishes examples of monthly starting premiums from its customer population.",
+      "evidence_links": [
+        {
+          "url": "https://www.simplybusiness.com/about-us/how-simply-business-works/",
+          "label": "Simply Business explains its process",
+          "availability": {
+            "url": "https://www.simplybusiness.com/about-us/how-simply-business-works/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplybusiness.com/about-us/how-simply-business-works/",
+            "checked_at": "2026-12-31T06:25:40.787Z"
+          }
+        },
+        {
+          "url": "https://www.aonaffinity.com/traffic-director-get-started/",
+          "label": "CoverWallet Aon",
+          "availability": {
+            "url": "https://www.aonaffinity.com/traffic-director-get-started/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.aonaffinity.com/traffic-director-get-started/",
+            "checked_at": "2026-12-31T06:25:40.856Z"
+          }
+        },
+        {
+          "url": "https://www.nerdwallet.com/business/insurance/learn/coverwallet-insurance",
+          "label": "NerdWallet's CoverWallet brokerage review",
+          "availability": {
+            "url": "https://www.nerdwallet.com/business/insurance/learn/coverwallet-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nerdwallet.com/business/insurance/learn/coverwallet-insurance",
+            "checked_at": "2026-12-31T06:25:41.036Z"
+          }
+        },
+        {
+          "url": "https://www.simplybusiness.com/",
+          "label": "main insurance page",
+          "availability": {
+            "url": "https://www.simplybusiness.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplybusiness.com/",
+            "checked_at": "2026-12-31T06:25:40.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its main insurance page states that general liability estimates from $20.75 per month are based on the tenth percentile of relevant policies sold between July and December 2025.",
+      "evidence_links": [
+        {
+          "url": "https://www.simplybusiness.com/about-us/how-simply-business-works/",
+          "label": "Simply Business explains its process",
+          "availability": {
+            "url": "https://www.simplybusiness.com/about-us/how-simply-business-works/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplybusiness.com/about-us/how-simply-business-works/",
+            "checked_at": "2026-12-31T06:25:40.787Z"
+          }
+        },
+        {
+          "url": "https://www.aonaffinity.com/traffic-director-get-started/",
+          "label": "CoverWallet Aon",
+          "availability": {
+            "url": "https://www.aonaffinity.com/traffic-director-get-started/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.aonaffinity.com/traffic-director-get-started/",
+            "checked_at": "2026-12-31T06:25:40.856Z"
+          }
+        },
+        {
+          "url": "https://www.nerdwallet.com/business/insurance/learn/coverwallet-insurance",
+          "label": "NerdWallet's CoverWallet brokerage review",
+          "availability": {
+            "url": "https://www.nerdwallet.com/business/insurance/learn/coverwallet-insurance",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nerdwallet.com/business/insurance/learn/coverwallet-insurance",
+            "checked_at": "2026-12-31T06:25:41.036Z"
+          }
+        },
+        {
+          "url": "https://www.simplybusiness.com/",
+          "label": "main insurance page",
+          "availability": {
+            "url": "https://www.simplybusiness.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.simplybusiness.com/",
+            "checked_at": "2026-12-31T06:25:40.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Quote A costs $540 per year and covers the stated operations at a $1 million occurrence limit.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Quote B costs $419 per year, but there is an endorsement excluding the installation service responsible for half the contractor's revenue.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Ask the broker to obtain a quote that includes installation and compare its actual annual premium.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Ask these questions when shopping through either broker Which licensed insurer issues each proposal, and what is the agent's relationship to it?",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Are defense costs part of the limit or in addition?",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "What additional premium, tax, broker fee, installment fee or nonrefundable minimum is charged?",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Use one consistent application across both platforms Describe the same entity, locations, annual revenue, payroll, activities, years in business, claims and subcontractor costs to both intermediaries.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Make a single coverage worksheet before starting.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Review the proposed policy forms with a licensed insurance professional if your risk is more complex than standard retail or office activities.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "A certificate of insurance by itself does not change limits or amend exclusions, although it may communicate active coverage to a client.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Illustrative comparison item Proposal A Proposal B Annual premium $780 $840 Annual payment or service fees $60 $0 Total annual cost $840 $840 Deductible and exclusions Obtain policy terms Obtain policy terms Issuing insurer Confirm legal company name Confirm legal company name These made-up numbers demonstrate the method rather than indicate what either marketplace charges.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "A second proposal can have a higher headline premium but the same overall cost.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "If a provider cannot offer the exact coverage you need, document that outcome instead of replacing the missing quote with an estimate.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "For example, a marketplace that returns a general liability quote without the requested professional liability is not necessarily cheaper than one that includes both coverages.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Request equivalent coverage, look past the monthly teaser and compare exclusions.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The marketplace that produces the most suitable, fully explained annual offer for your operations wins the comparison for you.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.simplybusiness.com/about-us/how-simply-business-works/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.simplybusiness.com/about-us/how-simply-business-works/",
+      "checked_at": "2026-12-31T06:25:40.787Z"
+    },
+    {
+      "url": "https://www.aonaffinity.com/traffic-director-get-started/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.aonaffinity.com/traffic-director-get-started/",
+      "checked_at": "2026-12-31T06:25:40.856Z"
+    },
+    {
+      "url": "https://www.nerdwallet.com/business/insurance/learn/coverwallet-insurance",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.nerdwallet.com/business/insurance/learn/coverwallet-insurance",
+      "checked_at": "2026-12-31T06:25:41.036Z"
+    },
+    {
+      "url": "https://www.simplybusiness.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.simplybusiness.com/",
+      "checked_at": "2026-12-31T06:25:40.822Z"
+    }
+  ]
+}

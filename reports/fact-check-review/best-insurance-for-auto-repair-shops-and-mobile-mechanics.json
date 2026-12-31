@@ -1,0 +1,397 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best Commercial Insurance for Auto Repair & Mobile Mechanic Shops",
+    "slug": "best-insurance-for-auto-repair-shops-and-mobile-mechanics",
+    "source_file": "src/content/posts/best-insurance-for-auto-repair-shops-and-mobile-mechanics.md"
+  },
+  "generated_at": "2026-12-31T06:24:38.671Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 19,
+    "claims_with_source_links": 19,
+    "claims_needing_sources": 0,
+    "source_links_tested": 4,
+    "accessible_source_links": 4,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "Ordinary general liability cannot necessarily address these custody and automotive risks, so repair operators should compare specialized garage coverage.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/",
+          "label": "Travelers",
+          "availability": {
+            "url": "https://www.travelers.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/",
+            "checked_at": "2026-12-31T06:24:38.335Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask whether garagekeepers operates on a legal-liability or direct coverage basis, what causes of loss are included and whether there are restrictions on unattended or offsite vehicles.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/",
+          "label": "Travelers",
+          "availability": {
+            "url": "https://www.travelers.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/",
+            "checked_at": "2026-12-31T06:24:38.335Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "It describes the need for multiple coverages, including specialized garage coverage.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/small-business-insurance/auto-repair-mechanics",
+          "label": "Travelers' auto repair shop insurance",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/auto-repair-mechanics",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/auto-repair-mechanics",
+            "checked_at": "2026-12-31T06:24:38.650Z"
+          }
+        },
+        {
+          "url": "https://www.progressivecommercial.com/",
+          "label": "Progressive Commercial",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/",
+            "checked_at": "2026-12-31T06:24:38.671Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "This makes Travelers a relevant company to investigate when a workshop requires a packaged solution as well as customer vehicle protection.",
+      "evidence_links": [
+        {
+          "url": "https://www.travelers.com/small-business-insurance/auto-repair-mechanics",
+          "label": "Travelers' auto repair shop insurance",
+          "availability": {
+            "url": "https://www.travelers.com/small-business-insurance/auto-repair-mechanics",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/small-business-insurance/auto-repair-mechanics",
+            "checked_at": "2026-12-31T06:24:38.650Z"
+          }
+        },
+        {
+          "url": "https://www.progressivecommercial.com/",
+          "label": "Progressive Commercial",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/",
+            "checked_at": "2026-12-31T06:24:38.671Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Progressive Commercial's garage insurance describes coverage for businesses that store, work on or move vehicles belonging to customers.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+          "label": "Progressive Commercial's garage insurance",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+            "checked_at": "2026-12-31T06:24:38.449Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Mobile mechanics should provide the service van details and state whether they perform roadside or home repairs.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+          "label": "Progressive Commercial's garage insurance",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+            "checked_at": "2026-12-31T06:24:38.449Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A service van collision can leave you unable to reach customers; its physical damage policy may not insure all portable diagnostic tools or equipment inside.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+          "label": "Progressive Commercial's garage insurance",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+            "checked_at": "2026-12-31T06:24:38.449Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Match coverage to common incidents Incident Relevant coverage to investigate Customer's parked vehicle damaged in a shop fire Garagekeepers, subject to terms Test-drive collision injures another road user Applicable garage or auto liability Diagnostic scanner stolen from service van Tools and mobile equipment Repair error allegedly causes later damage Completed operations and relevant exclusions Shop employee injured at work Workers' compensation where required Consider direct coverage versus legal liability before a loss Imagine a shop storing a customer's $45,000 vehicle overnight when a fire damages the building and the car.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+          "label": "Progressive Commercial's garage insurance",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+            "checked_at": "2026-12-31T06:24:38.449Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A direct primary option may address covered damage to an insured customer vehicle irrespective of negligence, subject to the form, and direct excess coverage can coordinate differently with existing insurance on the vehicle.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+          "label": "Progressive Commercial's garage insurance",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+            "checked_at": "2026-12-31T06:24:38.449Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Request the actual coverage basis and compare which arrangement matches the promise you make to customers in the repair order.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+          "label": "Progressive Commercial's garage insurance",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+            "checked_at": "2026-12-31T06:24:38.449Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If the garagekeepers deductible is stated per vehicle, four affected cars and a hypothetical $500 per-vehicle deductible create $2,000 of retained deductible before considering any event maximum.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+          "label": "Progressive Commercial's garage insurance",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+            "checked_at": "2026-12-31T06:24:38.449Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If the mechanic accidentally damages the customer's adjacent vehicle while unloading, operations liability may be relevant; the damage to the actual vehicle being repaired needs a separate custody and work coverage assessment.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+          "label": "Progressive Commercial's garage insurance",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+            "checked_at": "2026-12-31T06:24:38.449Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The service vehicle itself needs suitable business auto coverage.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+          "label": "Progressive Commercial's garage insurance",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+            "checked_at": "2026-12-31T06:24:38.449Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Review changing services and shop records Ask the insurer whether your scope includes welding, body work, paint, tires, EV servicing, towing, storage for customers, pickup and delivery, or used-vehicle sales.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+          "label": "Progressive Commercial's garage insurance",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+            "checked_at": "2026-12-31T06:24:38.449Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If a vehicle is damaged, retain photographs and repair records and report the incident under the required notice rules.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+          "label": "Progressive Commercial's garage insurance",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+            "checked_at": "2026-12-31T06:24:38.449Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Separately review employee injury obligations and commercial premises coverage.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+          "label": "Progressive Commercial's garage insurance",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+            "checked_at": "2026-12-31T06:24:38.449Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Suppose a shop can hold six vehicles when fully booked, each worth an illustrative $30,000.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+          "label": "Progressive Commercial's garage insurance",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+            "checked_at": "2026-12-31T06:24:38.449Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A single event could expose the business to $180,000 in vehicle value.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+          "label": "Progressive Commercial's garage insurance",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+            "checked_at": "2026-12-31T06:24:38.449Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For a mobile mechanic, pay particular attention to service territory, portable tools and customer property coverage away from a fixed location.",
+      "evidence_links": [
+        {
+          "url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+          "label": "Progressive Commercial's garage insurance",
+          "availability": {
+            "url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+            "checked_at": "2026-12-31T06:24:38.449Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.travelers.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.travelers.com/",
+      "checked_at": "2026-12-31T06:24:38.335Z"
+    },
+    {
+      "url": "https://www.travelers.com/small-business-insurance/auto-repair-mechanics",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.travelers.com/small-business-insurance/auto-repair-mechanics",
+      "checked_at": "2026-12-31T06:24:38.650Z"
+    },
+    {
+      "url": "https://www.progressivecommercial.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.progressivecommercial.com/",
+      "checked_at": "2026-12-31T06:24:38.671Z"
+    },
+    {
+      "url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.progressivecommercial.com/business-insurance/professions/garage-insurance/",
+      "checked_at": "2026-12-31T06:24:38.449Z"
+    }
+  ]
+}

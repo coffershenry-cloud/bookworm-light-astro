@@ -1,0 +1,2524 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best Applicant Tracking System (ATS) for Small Staffing Agencies",
+    "slug": "best-ats-small-staffing-agencies",
+    "source_file": "src/content/posts/best-ats-small-staffing-agencies.md"
+  },
+  "generated_at": "2026-12-31T06:24:16.779Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 26,
+    "claims_with_source_links": 26,
+    "claims_needing_sources": 0,
+    "source_links_tested": 8,
+    "accessible_source_links": 8,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "Recruiters must find the right candidate, remember which client has seen that candidate, document the feedback, track interviews and eventually connect a placement to revenue.",
+      "evidence_links": [
+        {
+          "url": "https://www.manatal.com/",
+          "label": "Manatal",
+          "availability": {
+            "url": "https://www.manatal.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/",
+            "checked_at": "2026-12-31T06:24:15.351Z"
+          }
+        },
+        {
+          "url": "https://www.manatal.com/lp/recruitment-agencies",
+          "label": "Manatal's recruitment agency plans",
+          "availability": {
+            "url": "https://www.manatal.com/lp/recruitment-agencies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/lp/recruitment-agencies",
+            "checked_at": "2026-12-31T06:24:16.779Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/",
+          "label": "Recruit CRM",
+          "availability": {
+            "url": "https://recruitcrm.io/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/",
+            "checked_at": "2026-12-31T06:24:15.377Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/pricing/",
+          "label": "Recruit CRM's price page",
+          "availability": {
+            "url": "https://recruitcrm.io/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/pricing/",
+            "checked_at": "2026-12-31T06:24:15.378Z"
+          }
+        },
+        {
+          "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+          "label": "Recruit CRM's subscription documentation",
+          "availability": {
+            "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "checked_at": "2026-12-31T06:24:15.800Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/",
+          "label": "Crelate",
+          "availability": {
+            "url": "https://www.crelate.com/",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/",
+            "checked_at": "2026-12-31T06:24:15.596Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/pricing",
+          "label": "Crelate's published plans",
+          "availability": {
+            "url": "https://www.crelate.com/pricing",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/pricing",
+            "checked_at": "2026-12-31T06:24:15.533Z"
+          }
+        },
+        {
+          "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+          "label": "EEOC's guidance on disability and algorithmic hiring tools",
+          "availability": {
+            "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "checked_at": "2026-12-31T06:24:15.730Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "An applicant tracking system (ATS) designed only for an internal human resources department may track vacancies well, yet struggle with business development and candidate ownership across multiple customers.",
+      "evidence_links": [
+        {
+          "url": "https://www.manatal.com/",
+          "label": "Manatal",
+          "availability": {
+            "url": "https://www.manatal.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/",
+            "checked_at": "2026-12-31T06:24:15.351Z"
+          }
+        },
+        {
+          "url": "https://www.manatal.com/lp/recruitment-agencies",
+          "label": "Manatal's recruitment agency plans",
+          "availability": {
+            "url": "https://www.manatal.com/lp/recruitment-agencies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/lp/recruitment-agencies",
+            "checked_at": "2026-12-31T06:24:16.779Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/",
+          "label": "Recruit CRM",
+          "availability": {
+            "url": "https://recruitcrm.io/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/",
+            "checked_at": "2026-12-31T06:24:15.377Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/pricing/",
+          "label": "Recruit CRM's price page",
+          "availability": {
+            "url": "https://recruitcrm.io/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/pricing/",
+            "checked_at": "2026-12-31T06:24:15.378Z"
+          }
+        },
+        {
+          "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+          "label": "Recruit CRM's subscription documentation",
+          "availability": {
+            "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "checked_at": "2026-12-31T06:24:15.800Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/",
+          "label": "Crelate",
+          "availability": {
+            "url": "https://www.crelate.com/",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/",
+            "checked_at": "2026-12-31T06:24:15.596Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/pricing",
+          "label": "Crelate's published plans",
+          "availability": {
+            "url": "https://www.crelate.com/pricing",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/pricing",
+            "checked_at": "2026-12-31T06:24:15.533Z"
+          }
+        },
+        {
+          "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+          "label": "EEOC's guidance on disability and algorithmic hiring tools",
+          "availability": {
+            "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "checked_at": "2026-12-31T06:24:15.730Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare the plans by agency size and work type Platform Published entry pricing Key considerations Manatal $15 per user/month, annual billing Professional plan cap of 15 jobs per account; 10,000 candidates Recruit CRM Pro starts at $95 per user/month, annual billing Candidate and client CRM; usage credits, record allowances and optional features matter Crelate Essentials starts at $85 per user/month, annual billing Recruiting operations; ask about hiring and data-sync costs The pricing figures reflect U.S.-dollar information from the vendors' published pages.",
+      "evidence_links": [
+        {
+          "url": "https://www.manatal.com/",
+          "label": "Manatal",
+          "availability": {
+            "url": "https://www.manatal.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/",
+            "checked_at": "2026-12-31T06:24:15.351Z"
+          }
+        },
+        {
+          "url": "https://www.manatal.com/lp/recruitment-agencies",
+          "label": "Manatal's recruitment agency plans",
+          "availability": {
+            "url": "https://www.manatal.com/lp/recruitment-agencies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/lp/recruitment-agencies",
+            "checked_at": "2026-12-31T06:24:16.779Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/",
+          "label": "Recruit CRM",
+          "availability": {
+            "url": "https://recruitcrm.io/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/",
+            "checked_at": "2026-12-31T06:24:15.377Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/pricing/",
+          "label": "Recruit CRM's price page",
+          "availability": {
+            "url": "https://recruitcrm.io/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/pricing/",
+            "checked_at": "2026-12-31T06:24:15.378Z"
+          }
+        },
+        {
+          "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+          "label": "Recruit CRM's subscription documentation",
+          "availability": {
+            "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "checked_at": "2026-12-31T06:24:15.800Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/",
+          "label": "Crelate",
+          "availability": {
+            "url": "https://www.crelate.com/",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/",
+            "checked_at": "2026-12-31T06:24:15.596Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/pricing",
+          "label": "Crelate's published plans",
+          "availability": {
+            "url": "https://www.crelate.com/pricing",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/pricing",
+            "checked_at": "2026-12-31T06:24:15.533Z"
+          }
+        },
+        {
+          "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+          "label": "EEOC's guidance on disability and algorithmic hiring tools",
+          "availability": {
+            "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "checked_at": "2026-12-31T06:24:15.730Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Confirm which seat types and permissions vendors offer before assuming savings.",
+      "evidence_links": [
+        {
+          "url": "https://www.manatal.com/",
+          "label": "Manatal",
+          "availability": {
+            "url": "https://www.manatal.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/",
+            "checked_at": "2026-12-31T06:24:15.351Z"
+          }
+        },
+        {
+          "url": "https://www.manatal.com/lp/recruitment-agencies",
+          "label": "Manatal's recruitment agency plans",
+          "availability": {
+            "url": "https://www.manatal.com/lp/recruitment-agencies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/lp/recruitment-agencies",
+            "checked_at": "2026-12-31T06:24:16.779Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/",
+          "label": "Recruit CRM",
+          "availability": {
+            "url": "https://recruitcrm.io/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/",
+            "checked_at": "2026-12-31T06:24:15.377Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/pricing/",
+          "label": "Recruit CRM's price page",
+          "availability": {
+            "url": "https://recruitcrm.io/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/pricing/",
+            "checked_at": "2026-12-31T06:24:15.378Z"
+          }
+        },
+        {
+          "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+          "label": "Recruit CRM's subscription documentation",
+          "availability": {
+            "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "checked_at": "2026-12-31T06:24:15.800Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/",
+          "label": "Crelate",
+          "availability": {
+            "url": "https://www.crelate.com/",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/",
+            "checked_at": "2026-12-31T06:24:15.596Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/pricing",
+          "label": "Crelate's published plans",
+          "availability": {
+            "url": "https://www.crelate.com/pricing",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/pricing",
+            "checked_at": "2026-12-31T06:24:15.533Z"
+          }
+        },
+        {
+          "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+          "label": "EEOC's guidance on disability and algorithmic hiring tools",
+          "availability": {
+            "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "checked_at": "2026-12-31T06:24:15.730Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its Professional subscription is $15 per paid user per month on annual billing, with 15 jobs per account and up to 10,000 candidates.",
+      "evidence_links": [
+        {
+          "url": "https://www.manatal.com/",
+          "label": "Manatal",
+          "availability": {
+            "url": "https://www.manatal.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/",
+            "checked_at": "2026-12-31T06:24:15.351Z"
+          }
+        },
+        {
+          "url": "https://www.manatal.com/lp/recruitment-agencies",
+          "label": "Manatal's recruitment agency plans",
+          "availability": {
+            "url": "https://www.manatal.com/lp/recruitment-agencies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/lp/recruitment-agencies",
+            "checked_at": "2026-12-31T06:24:16.779Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/",
+          "label": "Recruit CRM",
+          "availability": {
+            "url": "https://recruitcrm.io/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/",
+            "checked_at": "2026-12-31T06:24:15.377Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/pricing/",
+          "label": "Recruit CRM's price page",
+          "availability": {
+            "url": "https://recruitcrm.io/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/pricing/",
+            "checked_at": "2026-12-31T06:24:15.378Z"
+          }
+        },
+        {
+          "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+          "label": "Recruit CRM's subscription documentation",
+          "availability": {
+            "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "checked_at": "2026-12-31T06:24:15.800Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/",
+          "label": "Crelate",
+          "availability": {
+            "url": "https://www.crelate.com/",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/",
+            "checked_at": "2026-12-31T06:24:15.596Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/pricing",
+          "label": "Crelate's published plans",
+          "availability": {
+            "url": "https://www.crelate.com/pricing",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/pricing",
+            "checked_at": "2026-12-31T06:24:15.533Z"
+          }
+        },
+        {
+          "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+          "label": "EEOC's guidance on disability and algorithmic hiring tools",
+          "availability": {
+            "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "checked_at": "2026-12-31T06:24:15.730Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Enterprise costs $35 per user per month on the same billing basis and removes those job and candidate limits while adding workflow automation.",
+      "evidence_links": [
+        {
+          "url": "https://www.manatal.com/",
+          "label": "Manatal",
+          "availability": {
+            "url": "https://www.manatal.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/",
+            "checked_at": "2026-12-31T06:24:15.351Z"
+          }
+        },
+        {
+          "url": "https://www.manatal.com/lp/recruitment-agencies",
+          "label": "Manatal's recruitment agency plans",
+          "availability": {
+            "url": "https://www.manatal.com/lp/recruitment-agencies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/lp/recruitment-agencies",
+            "checked_at": "2026-12-31T06:24:16.779Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/",
+          "label": "Recruit CRM",
+          "availability": {
+            "url": "https://recruitcrm.io/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/",
+            "checked_at": "2026-12-31T06:24:15.377Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/pricing/",
+          "label": "Recruit CRM's price page",
+          "availability": {
+            "url": "https://recruitcrm.io/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/pricing/",
+            "checked_at": "2026-12-31T06:24:15.378Z"
+          }
+        },
+        {
+          "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+          "label": "Recruit CRM's subscription documentation",
+          "availability": {
+            "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "checked_at": "2026-12-31T06:24:15.800Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/",
+          "label": "Crelate",
+          "availability": {
+            "url": "https://www.crelate.com/",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/",
+            "checked_at": "2026-12-31T06:24:15.596Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/pricing",
+          "label": "Crelate's published plans",
+          "availability": {
+            "url": "https://www.crelate.com/pricing",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/pricing",
+            "checked_at": "2026-12-31T06:24:15.533Z"
+          }
+        },
+        {
+          "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+          "label": "EEOC's guidance on disability and algorithmic hiring tools",
+          "availability": {
+            "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "checked_at": "2026-12-31T06:24:15.730Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Enterprise Plus adds further administrative and integration capabilities at $55 per user per month.",
+      "evidence_links": [
+        {
+          "url": "https://www.manatal.com/",
+          "label": "Manatal",
+          "availability": {
+            "url": "https://www.manatal.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/",
+            "checked_at": "2026-12-31T06:24:15.351Z"
+          }
+        },
+        {
+          "url": "https://www.manatal.com/lp/recruitment-agencies",
+          "label": "Manatal's recruitment agency plans",
+          "availability": {
+            "url": "https://www.manatal.com/lp/recruitment-agencies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/lp/recruitment-agencies",
+            "checked_at": "2026-12-31T06:24:16.779Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/",
+          "label": "Recruit CRM",
+          "availability": {
+            "url": "https://recruitcrm.io/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/",
+            "checked_at": "2026-12-31T06:24:15.377Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/pricing/",
+          "label": "Recruit CRM's price page",
+          "availability": {
+            "url": "https://recruitcrm.io/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/pricing/",
+            "checked_at": "2026-12-31T06:24:15.378Z"
+          }
+        },
+        {
+          "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+          "label": "Recruit CRM's subscription documentation",
+          "availability": {
+            "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "checked_at": "2026-12-31T06:24:15.800Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/",
+          "label": "Crelate",
+          "availability": {
+            "url": "https://www.crelate.com/",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/",
+            "checked_at": "2026-12-31T06:24:15.596Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/pricing",
+          "label": "Crelate's published plans",
+          "availability": {
+            "url": "https://www.crelate.com/pricing",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/pricing",
+            "checked_at": "2026-12-31T06:24:15.533Z"
+          }
+        },
+        {
+          "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+          "label": "EEOC's guidance on disability and algorithmic hiring tools",
+          "availability": {
+            "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "checked_at": "2026-12-31T06:24:15.730Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Professional would cost $45 per month equivalent or $540 annually, while Enterprise would cost $105 per month equivalent or $1,260 annually.",
+      "evidence_links": [
+        {
+          "url": "https://www.manatal.com/",
+          "label": "Manatal",
+          "availability": {
+            "url": "https://www.manatal.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/",
+            "checked_at": "2026-12-31T06:24:15.351Z"
+          }
+        },
+        {
+          "url": "https://www.manatal.com/lp/recruitment-agencies",
+          "label": "Manatal's recruitment agency plans",
+          "availability": {
+            "url": "https://www.manatal.com/lp/recruitment-agencies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/lp/recruitment-agencies",
+            "checked_at": "2026-12-31T06:24:16.779Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/",
+          "label": "Recruit CRM",
+          "availability": {
+            "url": "https://recruitcrm.io/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/",
+            "checked_at": "2026-12-31T06:24:15.377Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/pricing/",
+          "label": "Recruit CRM's price page",
+          "availability": {
+            "url": "https://recruitcrm.io/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/pricing/",
+            "checked_at": "2026-12-31T06:24:15.378Z"
+          }
+        },
+        {
+          "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+          "label": "Recruit CRM's subscription documentation",
+          "availability": {
+            "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "checked_at": "2026-12-31T06:24:15.800Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/",
+          "label": "Crelate",
+          "availability": {
+            "url": "https://www.crelate.com/",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/",
+            "checked_at": "2026-12-31T06:24:15.596Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/pricing",
+          "label": "Crelate's published plans",
+          "availability": {
+            "url": "https://www.crelate.com/pricing",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/pricing",
+            "checked_at": "2026-12-31T06:24:15.533Z"
+          }
+        },
+        {
+          "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+          "label": "EEOC's guidance on disability and algorithmic hiring tools",
+          "availability": {
+            "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "checked_at": "2026-12-31T06:24:15.730Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Recruit CRM: client relationships and placements in the same workflow Source · Recruit CRM Recruit CRM's price page advertises Pro at $95, Business at $135 and Enterprise at $215 per user per month on annual pricing.",
+      "evidence_links": [
+        {
+          "url": "https://www.manatal.com/",
+          "label": "Manatal",
+          "availability": {
+            "url": "https://www.manatal.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/",
+            "checked_at": "2026-12-31T06:24:15.351Z"
+          }
+        },
+        {
+          "url": "https://www.manatal.com/lp/recruitment-agencies",
+          "label": "Manatal's recruitment agency plans",
+          "availability": {
+            "url": "https://www.manatal.com/lp/recruitment-agencies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/lp/recruitment-agencies",
+            "checked_at": "2026-12-31T06:24:16.779Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/",
+          "label": "Recruit CRM",
+          "availability": {
+            "url": "https://recruitcrm.io/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/",
+            "checked_at": "2026-12-31T06:24:15.377Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/pricing/",
+          "label": "Recruit CRM's price page",
+          "availability": {
+            "url": "https://recruitcrm.io/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/pricing/",
+            "checked_at": "2026-12-31T06:24:15.378Z"
+          }
+        },
+        {
+          "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+          "label": "Recruit CRM's subscription documentation",
+          "availability": {
+            "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "checked_at": "2026-12-31T06:24:15.800Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/",
+          "label": "Crelate",
+          "availability": {
+            "url": "https://www.crelate.com/",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/",
+            "checked_at": "2026-12-31T06:24:15.596Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/pricing",
+          "label": "Crelate's published plans",
+          "availability": {
+            "url": "https://www.crelate.com/pricing",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/pricing",
+            "checked_at": "2026-12-31T06:24:15.533Z"
+          }
+        },
+        {
+          "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+          "label": "EEOC's guidance on disability and algorithmic hiring tools",
+          "availability": {
+            "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "checked_at": "2026-12-31T06:24:15.730Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The platform's lower plan includes a client-side hiring manager portal, mailbox and meeting integrations and sourcing tools.",
+      "evidence_links": [
+        {
+          "url": "https://www.manatal.com/",
+          "label": "Manatal",
+          "availability": {
+            "url": "https://www.manatal.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/",
+            "checked_at": "2026-12-31T06:24:15.351Z"
+          }
+        },
+        {
+          "url": "https://www.manatal.com/lp/recruitment-agencies",
+          "label": "Manatal's recruitment agency plans",
+          "availability": {
+            "url": "https://www.manatal.com/lp/recruitment-agencies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/lp/recruitment-agencies",
+            "checked_at": "2026-12-31T06:24:16.779Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/",
+          "label": "Recruit CRM",
+          "availability": {
+            "url": "https://recruitcrm.io/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/",
+            "checked_at": "2026-12-31T06:24:15.377Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/pricing/",
+          "label": "Recruit CRM's price page",
+          "availability": {
+            "url": "https://recruitcrm.io/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/pricing/",
+            "checked_at": "2026-12-31T06:24:15.378Z"
+          }
+        },
+        {
+          "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+          "label": "Recruit CRM's subscription documentation",
+          "availability": {
+            "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "checked_at": "2026-12-31T06:24:15.800Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/",
+          "label": "Crelate",
+          "availability": {
+            "url": "https://www.crelate.com/",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/",
+            "checked_at": "2026-12-31T06:24:15.596Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/pricing",
+          "label": "Crelate's published plans",
+          "availability": {
+            "url": "https://www.crelate.com/pricing",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/pricing",
+            "checked_at": "2026-12-31T06:24:15.533Z"
+          }
+        },
+        {
+          "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+          "label": "EEOC's guidance on disability and algorithmic hiring tools",
+          "availability": {
+            "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "checked_at": "2026-12-31T06:24:15.730Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Published plan allowances include pooled usage credits; activities such as selected data enrichment, AI sourcing and job distribution may consume credits.",
+      "evidence_links": [
+        {
+          "url": "https://www.manatal.com/",
+          "label": "Manatal",
+          "availability": {
+            "url": "https://www.manatal.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/",
+            "checked_at": "2026-12-31T06:24:15.351Z"
+          }
+        },
+        {
+          "url": "https://www.manatal.com/lp/recruitment-agencies",
+          "label": "Manatal's recruitment agency plans",
+          "availability": {
+            "url": "https://www.manatal.com/lp/recruitment-agencies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/lp/recruitment-agencies",
+            "checked_at": "2026-12-31T06:24:16.779Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/",
+          "label": "Recruit CRM",
+          "availability": {
+            "url": "https://recruitcrm.io/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/",
+            "checked_at": "2026-12-31T06:24:15.377Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/pricing/",
+          "label": "Recruit CRM's price page",
+          "availability": {
+            "url": "https://recruitcrm.io/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/pricing/",
+            "checked_at": "2026-12-31T06:24:15.378Z"
+          }
+        },
+        {
+          "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+          "label": "Recruit CRM's subscription documentation",
+          "availability": {
+            "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "checked_at": "2026-12-31T06:24:15.800Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/",
+          "label": "Crelate",
+          "availability": {
+            "url": "https://www.crelate.com/",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/",
+            "checked_at": "2026-12-31T06:24:15.596Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/pricing",
+          "label": "Crelate's published plans",
+          "availability": {
+            "url": "https://www.crelate.com/pricing",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/pricing",
+            "checked_at": "2026-12-31T06:24:15.533Z"
+          }
+        },
+        {
+          "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+          "label": "EEOC's guidance on disability and algorithmic hiring tools",
+          "availability": {
+            "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "checked_at": "2026-12-31T06:24:15.730Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A three-person firm paying the advertised annual Pro rate commits $3,420 for twelve months before extras.",
+      "evidence_links": [
+        {
+          "url": "https://www.manatal.com/",
+          "label": "Manatal",
+          "availability": {
+            "url": "https://www.manatal.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/",
+            "checked_at": "2026-12-31T06:24:15.351Z"
+          }
+        },
+        {
+          "url": "https://www.manatal.com/lp/recruitment-agencies",
+          "label": "Manatal's recruitment agency plans",
+          "availability": {
+            "url": "https://www.manatal.com/lp/recruitment-agencies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/lp/recruitment-agencies",
+            "checked_at": "2026-12-31T06:24:16.779Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/",
+          "label": "Recruit CRM",
+          "availability": {
+            "url": "https://recruitcrm.io/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/",
+            "checked_at": "2026-12-31T06:24:15.377Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/pricing/",
+          "label": "Recruit CRM's price page",
+          "availability": {
+            "url": "https://recruitcrm.io/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/pricing/",
+            "checked_at": "2026-12-31T06:24:15.378Z"
+          }
+        },
+        {
+          "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+          "label": "Recruit CRM's subscription documentation",
+          "availability": {
+            "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "checked_at": "2026-12-31T06:24:15.800Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/",
+          "label": "Crelate",
+          "availability": {
+            "url": "https://www.crelate.com/",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/",
+            "checked_at": "2026-12-31T06:24:15.596Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/pricing",
+          "label": "Crelate's published plans",
+          "availability": {
+            "url": "https://www.crelate.com/pricing",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/pricing",
+            "checked_at": "2026-12-31T06:24:15.533Z"
+          }
+        },
+        {
+          "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+          "label": "EEOC's guidance on disability and algorithmic hiring tools",
+          "availability": {
+            "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "checked_at": "2026-12-31T06:24:15.730Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Business at the advertised rate is $4,860 annually.",
+      "evidence_links": [
+        {
+          "url": "https://www.manatal.com/",
+          "label": "Manatal",
+          "availability": {
+            "url": "https://www.manatal.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/",
+            "checked_at": "2026-12-31T06:24:15.351Z"
+          }
+        },
+        {
+          "url": "https://www.manatal.com/lp/recruitment-agencies",
+          "label": "Manatal's recruitment agency plans",
+          "availability": {
+            "url": "https://www.manatal.com/lp/recruitment-agencies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/lp/recruitment-agencies",
+            "checked_at": "2026-12-31T06:24:16.779Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/",
+          "label": "Recruit CRM",
+          "availability": {
+            "url": "https://recruitcrm.io/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/",
+            "checked_at": "2026-12-31T06:24:15.377Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/pricing/",
+          "label": "Recruit CRM's price page",
+          "availability": {
+            "url": "https://recruitcrm.io/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/pricing/",
+            "checked_at": "2026-12-31T06:24:15.378Z"
+          }
+        },
+        {
+          "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+          "label": "Recruit CRM's subscription documentation",
+          "availability": {
+            "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "checked_at": "2026-12-31T06:24:15.800Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/",
+          "label": "Crelate",
+          "availability": {
+            "url": "https://www.crelate.com/",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/",
+            "checked_at": "2026-12-31T06:24:15.596Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/pricing",
+          "label": "Crelate's published plans",
+          "availability": {
+            "url": "https://www.crelate.com/pricing",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/pricing",
+            "checked_at": "2026-12-31T06:24:15.533Z"
+          }
+        },
+        {
+          "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+          "label": "EEOC's guidance on disability and algorithmic hiring tools",
+          "availability": {
+            "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "checked_at": "2026-12-31T06:24:15.730Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The additional $1,440 needs a specific justification, such as a regular need for advanced team permissions or client-facing branding, rather than an assumption that more features will improve placements.",
+      "evidence_links": [
+        {
+          "url": "https://www.manatal.com/",
+          "label": "Manatal",
+          "availability": {
+            "url": "https://www.manatal.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/",
+            "checked_at": "2026-12-31T06:24:15.351Z"
+          }
+        },
+        {
+          "url": "https://www.manatal.com/lp/recruitment-agencies",
+          "label": "Manatal's recruitment agency plans",
+          "availability": {
+            "url": "https://www.manatal.com/lp/recruitment-agencies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/lp/recruitment-agencies",
+            "checked_at": "2026-12-31T06:24:16.779Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/",
+          "label": "Recruit CRM",
+          "availability": {
+            "url": "https://recruitcrm.io/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/",
+            "checked_at": "2026-12-31T06:24:15.377Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/pricing/",
+          "label": "Recruit CRM's price page",
+          "availability": {
+            "url": "https://recruitcrm.io/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/pricing/",
+            "checked_at": "2026-12-31T06:24:15.378Z"
+          }
+        },
+        {
+          "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+          "label": "Recruit CRM's subscription documentation",
+          "availability": {
+            "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "checked_at": "2026-12-31T06:24:15.800Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/",
+          "label": "Crelate",
+          "availability": {
+            "url": "https://www.crelate.com/",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/",
+            "checked_at": "2026-12-31T06:24:15.596Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/pricing",
+          "label": "Crelate's published plans",
+          "availability": {
+            "url": "https://www.crelate.com/pricing",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/pricing",
+            "checked_at": "2026-12-31T06:24:15.533Z"
+          }
+        },
+        {
+          "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+          "label": "EEOC's guidance on disability and algorithmic hiring tools",
+          "availability": {
+            "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "checked_at": "2026-12-31T06:24:15.730Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Recruit CRM's subscription documentation explains that users can adjust record allowances through data add-ons; make those allowances part of a migration quote rather than assuming every database size is covered.",
+      "evidence_links": [
+        {
+          "url": "https://www.manatal.com/",
+          "label": "Manatal",
+          "availability": {
+            "url": "https://www.manatal.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/",
+            "checked_at": "2026-12-31T06:24:15.351Z"
+          }
+        },
+        {
+          "url": "https://www.manatal.com/lp/recruitment-agencies",
+          "label": "Manatal's recruitment agency plans",
+          "availability": {
+            "url": "https://www.manatal.com/lp/recruitment-agencies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/lp/recruitment-agencies",
+            "checked_at": "2026-12-31T06:24:16.779Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/",
+          "label": "Recruit CRM",
+          "availability": {
+            "url": "https://recruitcrm.io/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/",
+            "checked_at": "2026-12-31T06:24:15.377Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/pricing/",
+          "label": "Recruit CRM's price page",
+          "availability": {
+            "url": "https://recruitcrm.io/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/pricing/",
+            "checked_at": "2026-12-31T06:24:15.378Z"
+          }
+        },
+        {
+          "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+          "label": "Recruit CRM's subscription documentation",
+          "availability": {
+            "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "checked_at": "2026-12-31T06:24:15.800Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/",
+          "label": "Crelate",
+          "availability": {
+            "url": "https://www.crelate.com/",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/",
+            "checked_at": "2026-12-31T06:24:15.596Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/pricing",
+          "label": "Crelate's published plans",
+          "availability": {
+            "url": "https://www.crelate.com/pricing",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/pricing",
+            "checked_at": "2026-12-31T06:24:15.533Z"
+          }
+        },
+        {
+          "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+          "label": "EEOC's guidance on disability and algorithmic hiring tools",
+          "availability": {
+            "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "checked_at": "2026-12-31T06:24:15.730Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A useful direct-hire workflow starts with a client mandate, creates a search assignment, records a candidate's permission to submit, tracks the client interview and logs the agreed placement fee.",
+      "evidence_links": [
+        {
+          "url": "https://www.manatal.com/",
+          "label": "Manatal",
+          "availability": {
+            "url": "https://www.manatal.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/",
+            "checked_at": "2026-12-31T06:24:15.351Z"
+          }
+        },
+        {
+          "url": "https://www.manatal.com/lp/recruitment-agencies",
+          "label": "Manatal's recruitment agency plans",
+          "availability": {
+            "url": "https://www.manatal.com/lp/recruitment-agencies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/lp/recruitment-agencies",
+            "checked_at": "2026-12-31T06:24:16.779Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/",
+          "label": "Recruit CRM",
+          "availability": {
+            "url": "https://recruitcrm.io/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/",
+            "checked_at": "2026-12-31T06:24:15.377Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/pricing/",
+          "label": "Recruit CRM's price page",
+          "availability": {
+            "url": "https://recruitcrm.io/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/pricing/",
+            "checked_at": "2026-12-31T06:24:15.378Z"
+          }
+        },
+        {
+          "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+          "label": "Recruit CRM's subscription documentation",
+          "availability": {
+            "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "checked_at": "2026-12-31T06:24:15.800Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/",
+          "label": "Crelate",
+          "availability": {
+            "url": "https://www.crelate.com/",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/",
+            "checked_at": "2026-12-31T06:24:15.596Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/pricing",
+          "label": "Crelate's published plans",
+          "availability": {
+            "url": "https://www.crelate.com/pricing",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/pricing",
+            "checked_at": "2026-12-31T06:24:15.533Z"
+          }
+        },
+        {
+          "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+          "label": "EEOC's guidance on disability and algorithmic hiring tools",
+          "availability": {
+            "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "checked_at": "2026-12-31T06:24:15.730Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Crelate: recruiting and operational visibility beyond a resume inbox Source · Crelate Crelate's published plans start at $85 per user per month for Essentials with annual billing; Business is advertised at $119 per user per month.",
+      "evidence_links": [
+        {
+          "url": "https://www.manatal.com/",
+          "label": "Manatal",
+          "availability": {
+            "url": "https://www.manatal.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/",
+            "checked_at": "2026-12-31T06:24:15.351Z"
+          }
+        },
+        {
+          "url": "https://www.manatal.com/lp/recruitment-agencies",
+          "label": "Manatal's recruitment agency plans",
+          "availability": {
+            "url": "https://www.manatal.com/lp/recruitment-agencies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/lp/recruitment-agencies",
+            "checked_at": "2026-12-31T06:24:16.779Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/",
+          "label": "Recruit CRM",
+          "availability": {
+            "url": "https://recruitcrm.io/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/",
+            "checked_at": "2026-12-31T06:24:15.377Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/pricing/",
+          "label": "Recruit CRM's price page",
+          "availability": {
+            "url": "https://recruitcrm.io/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/pricing/",
+            "checked_at": "2026-12-31T06:24:15.378Z"
+          }
+        },
+        {
+          "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+          "label": "Recruit CRM's subscription documentation",
+          "availability": {
+            "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "checked_at": "2026-12-31T06:24:15.800Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/",
+          "label": "Crelate",
+          "availability": {
+            "url": "https://www.crelate.com/",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/",
+            "checked_at": "2026-12-31T06:24:15.596Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/pricing",
+          "label": "Crelate's published plans",
+          "availability": {
+            "url": "https://www.crelate.com/pricing",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/pricing",
+            "checked_at": "2026-12-31T06:24:15.533Z"
+          }
+        },
+        {
+          "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+          "label": "EEOC's guidance on disability and algorithmic hiring tools",
+          "availability": {
+            "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "checked_at": "2026-12-31T06:24:15.730Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Crelate Hire is priced per hire, and back-office data-sync fees depend on the volume and frequency of transfers.",
+      "evidence_links": [
+        {
+          "url": "https://www.manatal.com/",
+          "label": "Manatal",
+          "availability": {
+            "url": "https://www.manatal.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/",
+            "checked_at": "2026-12-31T06:24:15.351Z"
+          }
+        },
+        {
+          "url": "https://www.manatal.com/lp/recruitment-agencies",
+          "label": "Manatal's recruitment agency plans",
+          "availability": {
+            "url": "https://www.manatal.com/lp/recruitment-agencies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/lp/recruitment-agencies",
+            "checked_at": "2026-12-31T06:24:16.779Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/",
+          "label": "Recruit CRM",
+          "availability": {
+            "url": "https://recruitcrm.io/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/",
+            "checked_at": "2026-12-31T06:24:15.377Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/pricing/",
+          "label": "Recruit CRM's price page",
+          "availability": {
+            "url": "https://recruitcrm.io/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/pricing/",
+            "checked_at": "2026-12-31T06:24:15.378Z"
+          }
+        },
+        {
+          "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+          "label": "Recruit CRM's subscription documentation",
+          "availability": {
+            "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "checked_at": "2026-12-31T06:24:15.800Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/",
+          "label": "Crelate",
+          "availability": {
+            "url": "https://www.crelate.com/",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/",
+            "checked_at": "2026-12-31T06:24:15.596Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/pricing",
+          "label": "Crelate's published plans",
+          "availability": {
+            "url": "https://www.crelate.com/pricing",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/pricing",
+            "checked_at": "2026-12-31T06:24:15.533Z"
+          }
+        },
+        {
+          "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+          "label": "EEOC's guidance on disability and algorithmic hiring tools",
+          "availability": {
+            "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "checked_at": "2026-12-31T06:24:15.730Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A three-person agency at the Essentials annual rate therefore spends $3,060 annually before any such additions.",
+      "evidence_links": [
+        {
+          "url": "https://www.manatal.com/",
+          "label": "Manatal",
+          "availability": {
+            "url": "https://www.manatal.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/",
+            "checked_at": "2026-12-31T06:24:15.351Z"
+          }
+        },
+        {
+          "url": "https://www.manatal.com/lp/recruitment-agencies",
+          "label": "Manatal's recruitment agency plans",
+          "availability": {
+            "url": "https://www.manatal.com/lp/recruitment-agencies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/lp/recruitment-agencies",
+            "checked_at": "2026-12-31T06:24:16.779Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/",
+          "label": "Recruit CRM",
+          "availability": {
+            "url": "https://recruitcrm.io/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/",
+            "checked_at": "2026-12-31T06:24:15.377Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/pricing/",
+          "label": "Recruit CRM's price page",
+          "availability": {
+            "url": "https://recruitcrm.io/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/pricing/",
+            "checked_at": "2026-12-31T06:24:15.378Z"
+          }
+        },
+        {
+          "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+          "label": "Recruit CRM's subscription documentation",
+          "availability": {
+            "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "checked_at": "2026-12-31T06:24:15.800Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/",
+          "label": "Crelate",
+          "availability": {
+            "url": "https://www.crelate.com/",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/",
+            "checked_at": "2026-12-31T06:24:15.596Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/pricing",
+          "label": "Crelate's published plans",
+          "availability": {
+            "url": "https://www.crelate.com/pricing",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/pricing",
+            "checked_at": "2026-12-31T06:24:15.533Z"
+          }
+        },
+        {
+          "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+          "label": "EEOC's guidance on disability and algorithmic hiring tools",
+          "availability": {
+            "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "checked_at": "2026-12-31T06:24:15.730Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A small agency's full-cost worksheet Imagine three recruiters, 23 open positions, 7,000 historical candidate records and four active customers.",
+      "evidence_links": [
+        {
+          "url": "https://www.manatal.com/",
+          "label": "Manatal",
+          "availability": {
+            "url": "https://www.manatal.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/",
+            "checked_at": "2026-12-31T06:24:15.351Z"
+          }
+        },
+        {
+          "url": "https://www.manatal.com/lp/recruitment-agencies",
+          "label": "Manatal's recruitment agency plans",
+          "availability": {
+            "url": "https://www.manatal.com/lp/recruitment-agencies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/lp/recruitment-agencies",
+            "checked_at": "2026-12-31T06:24:16.779Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/",
+          "label": "Recruit CRM",
+          "availability": {
+            "url": "https://recruitcrm.io/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/",
+            "checked_at": "2026-12-31T06:24:15.377Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/pricing/",
+          "label": "Recruit CRM's price page",
+          "availability": {
+            "url": "https://recruitcrm.io/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/pricing/",
+            "checked_at": "2026-12-31T06:24:15.378Z"
+          }
+        },
+        {
+          "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+          "label": "Recruit CRM's subscription documentation",
+          "availability": {
+            "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "checked_at": "2026-12-31T06:24:15.800Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/",
+          "label": "Crelate",
+          "availability": {
+            "url": "https://www.crelate.com/",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/",
+            "checked_at": "2026-12-31T06:24:15.596Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/pricing",
+          "label": "Crelate's published plans",
+          "availability": {
+            "url": "https://www.crelate.com/pricing",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/pricing",
+            "checked_at": "2026-12-31T06:24:15.533Z"
+          }
+        },
+        {
+          "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+          "label": "EEOC's guidance on disability and algorithmic hiring tools",
+          "availability": {
+            "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "checked_at": "2026-12-31T06:24:15.730Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Professional Manatal will not accommodate those 23 simultaneous jobs under its published allowance; Enterprise at $105/month is the starting comparison.",
+      "evidence_links": [
+        {
+          "url": "https://www.manatal.com/",
+          "label": "Manatal",
+          "availability": {
+            "url": "https://www.manatal.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/",
+            "checked_at": "2026-12-31T06:24:15.351Z"
+          }
+        },
+        {
+          "url": "https://www.manatal.com/lp/recruitment-agencies",
+          "label": "Manatal's recruitment agency plans",
+          "availability": {
+            "url": "https://www.manatal.com/lp/recruitment-agencies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/lp/recruitment-agencies",
+            "checked_at": "2026-12-31T06:24:16.779Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/",
+          "label": "Recruit CRM",
+          "availability": {
+            "url": "https://recruitcrm.io/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/",
+            "checked_at": "2026-12-31T06:24:15.377Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/pricing/",
+          "label": "Recruit CRM's price page",
+          "availability": {
+            "url": "https://recruitcrm.io/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/pricing/",
+            "checked_at": "2026-12-31T06:24:15.378Z"
+          }
+        },
+        {
+          "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+          "label": "Recruit CRM's subscription documentation",
+          "availability": {
+            "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "checked_at": "2026-12-31T06:24:15.800Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/",
+          "label": "Crelate",
+          "availability": {
+            "url": "https://www.crelate.com/",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/",
+            "checked_at": "2026-12-31T06:24:15.596Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/pricing",
+          "label": "Crelate's published plans",
+          "availability": {
+            "url": "https://www.crelate.com/pricing",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/pricing",
+            "checked_at": "2026-12-31T06:24:15.533Z"
+          }
+        },
+        {
+          "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+          "label": "EEOC's guidance on disability and algorithmic hiring tools",
+          "availability": {
+            "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "checked_at": "2026-12-31T06:24:15.730Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Recruit CRM Pro is $285/month, and Crelate Essentials starts at $255/month at the annual rates described above.",
+      "evidence_links": [
+        {
+          "url": "https://www.manatal.com/",
+          "label": "Manatal",
+          "availability": {
+            "url": "https://www.manatal.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/",
+            "checked_at": "2026-12-31T06:24:15.351Z"
+          }
+        },
+        {
+          "url": "https://www.manatal.com/lp/recruitment-agencies",
+          "label": "Manatal's recruitment agency plans",
+          "availability": {
+            "url": "https://www.manatal.com/lp/recruitment-agencies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/lp/recruitment-agencies",
+            "checked_at": "2026-12-31T06:24:16.779Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/",
+          "label": "Recruit CRM",
+          "availability": {
+            "url": "https://recruitcrm.io/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/",
+            "checked_at": "2026-12-31T06:24:15.377Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/pricing/",
+          "label": "Recruit CRM's price page",
+          "availability": {
+            "url": "https://recruitcrm.io/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/pricing/",
+            "checked_at": "2026-12-31T06:24:15.378Z"
+          }
+        },
+        {
+          "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+          "label": "Recruit CRM's subscription documentation",
+          "availability": {
+            "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "checked_at": "2026-12-31T06:24:15.800Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/",
+          "label": "Crelate",
+          "availability": {
+            "url": "https://www.crelate.com/",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/",
+            "checked_at": "2026-12-31T06:24:15.596Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/pricing",
+          "label": "Crelate's published plans",
+          "availability": {
+            "url": "https://www.crelate.com/pricing",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/pricing",
+            "checked_at": "2026-12-31T06:24:15.533Z"
+          }
+        },
+        {
+          "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+          "label": "EEOC's guidance on disability and algorithmic hiring tools",
+          "availability": {
+            "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "checked_at": "2026-12-31T06:24:15.730Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Include one-time costs as well: if cleaning, importing and validating data requires 30 internal employee hours valued at $35/hour, migration labor represents $1,050 even when the vendor's importer is free.",
+      "evidence_links": [
+        {
+          "url": "https://www.manatal.com/",
+          "label": "Manatal",
+          "availability": {
+            "url": "https://www.manatal.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/",
+            "checked_at": "2026-12-31T06:24:15.351Z"
+          }
+        },
+        {
+          "url": "https://www.manatal.com/lp/recruitment-agencies",
+          "label": "Manatal's recruitment agency plans",
+          "availability": {
+            "url": "https://www.manatal.com/lp/recruitment-agencies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/lp/recruitment-agencies",
+            "checked_at": "2026-12-31T06:24:16.779Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/",
+          "label": "Recruit CRM",
+          "availability": {
+            "url": "https://recruitcrm.io/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/",
+            "checked_at": "2026-12-31T06:24:15.377Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/pricing/",
+          "label": "Recruit CRM's price page",
+          "availability": {
+            "url": "https://recruitcrm.io/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/pricing/",
+            "checked_at": "2026-12-31T06:24:15.378Z"
+          }
+        },
+        {
+          "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+          "label": "Recruit CRM's subscription documentation",
+          "availability": {
+            "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "checked_at": "2026-12-31T06:24:15.800Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/",
+          "label": "Crelate",
+          "availability": {
+            "url": "https://www.crelate.com/",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/",
+            "checked_at": "2026-12-31T06:24:15.596Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/pricing",
+          "label": "Crelate's published plans",
+          "availability": {
+            "url": "https://www.crelate.com/pricing",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/pricing",
+            "checked_at": "2026-12-31T06:24:15.533Z"
+          }
+        },
+        {
+          "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+          "label": "EEOC's guidance on disability and algorithmic hiring tools",
+          "availability": {
+            "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "checked_at": "2026-12-31T06:24:15.730Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "List source integration fees, email or SMS usage, job board posting fees, candidate de-duplication and data export costs on separate lines.",
+      "evidence_links": [
+        {
+          "url": "https://www.manatal.com/",
+          "label": "Manatal",
+          "availability": {
+            "url": "https://www.manatal.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/",
+            "checked_at": "2026-12-31T06:24:15.351Z"
+          }
+        },
+        {
+          "url": "https://www.manatal.com/lp/recruitment-agencies",
+          "label": "Manatal's recruitment agency plans",
+          "availability": {
+            "url": "https://www.manatal.com/lp/recruitment-agencies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/lp/recruitment-agencies",
+            "checked_at": "2026-12-31T06:24:16.779Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/",
+          "label": "Recruit CRM",
+          "availability": {
+            "url": "https://recruitcrm.io/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/",
+            "checked_at": "2026-12-31T06:24:15.377Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/pricing/",
+          "label": "Recruit CRM's price page",
+          "availability": {
+            "url": "https://recruitcrm.io/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/pricing/",
+            "checked_at": "2026-12-31T06:24:15.378Z"
+          }
+        },
+        {
+          "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+          "label": "Recruit CRM's subscription documentation",
+          "availability": {
+            "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "checked_at": "2026-12-31T06:24:15.800Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/",
+          "label": "Crelate",
+          "availability": {
+            "url": "https://www.crelate.com/",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/",
+            "checked_at": "2026-12-31T06:24:15.596Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/pricing",
+          "label": "Crelate's published plans",
+          "availability": {
+            "url": "https://www.crelate.com/pricing",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/pricing",
+            "checked_at": "2026-12-31T06:24:15.533Z"
+          }
+        },
+        {
+          "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+          "label": "EEOC's guidance on disability and algorithmic hiring tools",
+          "availability": {
+            "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "checked_at": "2026-12-31T06:24:15.730Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A vendor charging $180 more per month must either provide functionality that otherwise requires another tool or produce enough defensible productivity gains to justify $2,160 more in annual recurring costs.",
+      "evidence_links": [
+        {
+          "url": "https://www.manatal.com/",
+          "label": "Manatal",
+          "availability": {
+            "url": "https://www.manatal.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/",
+            "checked_at": "2026-12-31T06:24:15.351Z"
+          }
+        },
+        {
+          "url": "https://www.manatal.com/lp/recruitment-agencies",
+          "label": "Manatal's recruitment agency plans",
+          "availability": {
+            "url": "https://www.manatal.com/lp/recruitment-agencies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/lp/recruitment-agencies",
+            "checked_at": "2026-12-31T06:24:16.779Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/",
+          "label": "Recruit CRM",
+          "availability": {
+            "url": "https://recruitcrm.io/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/",
+            "checked_at": "2026-12-31T06:24:15.377Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/pricing/",
+          "label": "Recruit CRM's price page",
+          "availability": {
+            "url": "https://recruitcrm.io/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/pricing/",
+            "checked_at": "2026-12-31T06:24:15.378Z"
+          }
+        },
+        {
+          "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+          "label": "Recruit CRM's subscription documentation",
+          "availability": {
+            "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "checked_at": "2026-12-31T06:24:15.800Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/",
+          "label": "Crelate",
+          "availability": {
+            "url": "https://www.crelate.com/",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/",
+            "checked_at": "2026-12-31T06:24:15.596Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/pricing",
+          "label": "Crelate's published plans",
+          "availability": {
+            "url": "https://www.crelate.com/pricing",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/pricing",
+            "checked_at": "2026-12-31T06:24:15.533Z"
+          }
+        },
+        {
+          "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+          "label": "EEOC's guidance on disability and algorithmic hiring tools",
+          "availability": {
+            "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "checked_at": "2026-12-31T06:24:15.730Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Review selection criteria, provide reasonable accommodation procedures where required, restrict sensitive data and ensure qualified human review instead of assuming an automated score is an objective hiring decision.",
+      "evidence_links": [
+        {
+          "url": "https://www.manatal.com/",
+          "label": "Manatal",
+          "availability": {
+            "url": "https://www.manatal.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/",
+            "checked_at": "2026-12-31T06:24:15.351Z"
+          }
+        },
+        {
+          "url": "https://www.manatal.com/lp/recruitment-agencies",
+          "label": "Manatal's recruitment agency plans",
+          "availability": {
+            "url": "https://www.manatal.com/lp/recruitment-agencies",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.manatal.com/lp/recruitment-agencies",
+            "checked_at": "2026-12-31T06:24:16.779Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/",
+          "label": "Recruit CRM",
+          "availability": {
+            "url": "https://recruitcrm.io/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/",
+            "checked_at": "2026-12-31T06:24:15.377Z"
+          }
+        },
+        {
+          "url": "https://recruitcrm.io/pricing/",
+          "label": "Recruit CRM's price page",
+          "availability": {
+            "url": "https://recruitcrm.io/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://recruitcrm.io/pricing/",
+            "checked_at": "2026-12-31T06:24:15.378Z"
+          }
+        },
+        {
+          "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+          "label": "Recruit CRM's subscription documentation",
+          "availability": {
+            "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+            "checked_at": "2026-12-31T06:24:15.800Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/",
+          "label": "Crelate",
+          "availability": {
+            "url": "https://www.crelate.com/",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/",
+            "checked_at": "2026-12-31T06:24:15.596Z"
+          }
+        },
+        {
+          "url": "https://www.crelate.com/pricing",
+          "label": "Crelate's published plans",
+          "availability": {
+            "url": "https://www.crelate.com/pricing",
+            "status": 206,
+            "accessible": true,
+            "final_url": "https://www.crelate.com/pricing",
+            "checked_at": "2026-12-31T06:24:15.533Z"
+          }
+        },
+        {
+          "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+          "label": "EEOC's guidance on disability and algorithmic hiring tools",
+          "availability": {
+            "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+            "checked_at": "2026-12-31T06:24:15.730Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.manatal.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.manatal.com/",
+      "checked_at": "2026-12-31T06:24:15.351Z"
+    },
+    {
+      "url": "https://www.manatal.com/lp/recruitment-agencies",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.manatal.com/lp/recruitment-agencies",
+      "checked_at": "2026-12-31T06:24:16.779Z"
+    },
+    {
+      "url": "https://recruitcrm.io/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://recruitcrm.io/",
+      "checked_at": "2026-12-31T06:24:15.377Z"
+    },
+    {
+      "url": "https://recruitcrm.io/pricing/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://recruitcrm.io/pricing/",
+      "checked_at": "2026-12-31T06:24:15.378Z"
+    },
+    {
+      "url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://help.recruitcrm.io/en/articles/4033085-managing-your-recruit-crm-subscription",
+      "checked_at": "2026-12-31T06:24:15.800Z"
+    },
+    {
+      "url": "https://www.crelate.com/",
+      "status": 206,
+      "accessible": true,
+      "final_url": "https://www.crelate.com/",
+      "checked_at": "2026-12-31T06:24:15.596Z"
+    },
+    {
+      "url": "https://www.crelate.com/pricing",
+      "status": 206,
+      "accessible": true,
+      "final_url": "https://www.crelate.com/pricing",
+      "checked_at": "2026-12-31T06:24:15.533Z"
+    },
+    {
+      "url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.eeoc.gov/sites/default/files/2022-07/ADA%20and%20AI%20Worker%20Tip%20Sheet.pdf",
+      "checked_at": "2026-12-31T06:24:15.730Z"
+    }
+  ]
+}

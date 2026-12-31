@@ -1,0 +1,1866 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best Gym & Studio Management Software for CrossFit Boxes",
+    "slug": "gym-studio-management-software-crossfit-boxes",
+    "source_file": "src/content/posts/gym-studio-management-software-crossfit-boxes.md"
+  },
+  "generated_at": "2026-12-31T06:25:23.822Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 25,
+    "claims_with_source_links": 25,
+    "claims_needing_sources": 0,
+    "source_links_tested": 6,
+    "accessible_source_links": 4,
+    "inaccessible_source_links": 2
+  },
+  "candidates": [
+    {
+      "claim": "The value comes from how reliably the software supports the member journey and coaching schedule.",
+      "evidence_links": [
+        {
+          "url": "https://www.pushpress.com/pricing",
+          "label": "PushPress pricing",
+          "availability": {
+            "url": "https://www.pushpress.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.690Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/blog/wodify-faqs",
+          "label": "Wodify plan guide",
+          "availability": {
+            "url": "https://www.wodify.com/blog/wodify-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/blog/wodify-faqs",
+            "checked_at": "2026-12-31T06:25:23.730Z"
+          }
+        },
+        {
+          "url": "https://www.zenplanner.com/pricing",
+          "label": "Zen Planner pricing",
+          "availability": {
+            "url": "https://www.zenplanner.com/pricing",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://www.zenplanner.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.806Z"
+          }
+        },
+        {
+          "url": "https://www.pushpress.com/",
+          "label": "PushPress",
+          "availability": {
+            "url": "https://www.pushpress.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/",
+            "checked_at": "2026-12-31T06:25:23.750Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+          "label": "functional fitness product information",
+          "availability": {
+            "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "checked_at": "2026-12-31T06:25:23.790Z"
+          }
+        },
+        {
+          "url": "https://zenplanner.com/",
+          "label": "Zen Planner",
+          "availability": {
+            "url": "https://zenplanner.com/",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://zenplanner.com/",
+            "checked_at": "2026-12-31T06:25:23.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "PushPress is especially attractive for a new or smaller gym that wants to compare subscription fees against actual monthly payment volume.",
+      "evidence_links": [
+        {
+          "url": "https://www.pushpress.com/pricing",
+          "label": "PushPress pricing",
+          "availability": {
+            "url": "https://www.pushpress.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.690Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/blog/wodify-faqs",
+          "label": "Wodify plan guide",
+          "availability": {
+            "url": "https://www.wodify.com/blog/wodify-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/blog/wodify-faqs",
+            "checked_at": "2026-12-31T06:25:23.730Z"
+          }
+        },
+        {
+          "url": "https://www.zenplanner.com/pricing",
+          "label": "Zen Planner pricing",
+          "availability": {
+            "url": "https://www.zenplanner.com/pricing",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://www.zenplanner.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.806Z"
+          }
+        },
+        {
+          "url": "https://www.pushpress.com/",
+          "label": "PushPress",
+          "availability": {
+            "url": "https://www.pushpress.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/",
+            "checked_at": "2026-12-31T06:25:23.750Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+          "label": "functional fitness product information",
+          "availability": {
+            "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "checked_at": "2026-12-31T06:25:23.790Z"
+          }
+        },
+        {
+          "url": "https://zenplanner.com/",
+          "label": "Zen Planner",
+          "availability": {
+            "url": "https://zenplanner.com/",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://zenplanner.com/",
+            "checked_at": "2026-12-31T06:25:23.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Published prices and key cost differences Product Published base Additional cost issue PushPress Core Free $0/month US card fee 4.99% + $0.30; ACH 2.89% + $0.30 PushPress Pro $159/month US cards 2.89% + $0.30; ACH 0.79% + $0.30 Wodify Essentials Starts at $99/month per location Confirm payment processing and workflow options Zen Planner Studio Starts at $99/month Pricing scales with active members; payment processing and add-ons may cost extra Sources: PushPress pricing , Wodify plan guide and Zen Planner pricing .",
+      "evidence_links": [
+        {
+          "url": "https://www.pushpress.com/pricing",
+          "label": "PushPress pricing",
+          "availability": {
+            "url": "https://www.pushpress.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.690Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/blog/wodify-faqs",
+          "label": "Wodify plan guide",
+          "availability": {
+            "url": "https://www.wodify.com/blog/wodify-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/blog/wodify-faqs",
+            "checked_at": "2026-12-31T06:25:23.730Z"
+          }
+        },
+        {
+          "url": "https://www.zenplanner.com/pricing",
+          "label": "Zen Planner pricing",
+          "availability": {
+            "url": "https://www.zenplanner.com/pricing",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://www.zenplanner.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.806Z"
+          }
+        },
+        {
+          "url": "https://www.pushpress.com/",
+          "label": "PushPress",
+          "availability": {
+            "url": "https://www.pushpress.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/",
+            "checked_at": "2026-12-31T06:25:23.750Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+          "label": "functional fitness product information",
+          "availability": {
+            "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "checked_at": "2026-12-31T06:25:23.790Z"
+          }
+        },
+        {
+          "url": "https://zenplanner.com/",
+          "label": "Zen Planner",
+          "availability": {
+            "url": "https://zenplanner.com/",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://zenplanner.com/",
+            "checked_at": "2026-12-31T06:25:23.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Verify the subscription, processing, member limits and additional fees in a personalized quote.",
+      "evidence_links": [
+        {
+          "url": "https://www.pushpress.com/pricing",
+          "label": "PushPress pricing",
+          "availability": {
+            "url": "https://www.pushpress.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.690Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/blog/wodify-faqs",
+          "label": "Wodify plan guide",
+          "availability": {
+            "url": "https://www.wodify.com/blog/wodify-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/blog/wodify-faqs",
+            "checked_at": "2026-12-31T06:25:23.730Z"
+          }
+        },
+        {
+          "url": "https://www.zenplanner.com/pricing",
+          "label": "Zen Planner pricing",
+          "availability": {
+            "url": "https://www.zenplanner.com/pricing",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://www.zenplanner.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.806Z"
+          }
+        },
+        {
+          "url": "https://www.pushpress.com/",
+          "label": "PushPress",
+          "availability": {
+            "url": "https://www.pushpress.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/",
+            "checked_at": "2026-12-31T06:25:23.750Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+          "label": "functional fitness product information",
+          "availability": {
+            "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "checked_at": "2026-12-31T06:25:23.790Z"
+          }
+        },
+        {
+          "url": "https://zenplanner.com/",
+          "label": "Zen Planner",
+          "availability": {
+            "url": "https://zenplanner.com/",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://zenplanner.com/",
+            "checked_at": "2026-12-31T06:25:23.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "PushPress: make the processing price part of your decision Source · PushPress PushPress offers membership and gym administration through plans with different platform and payment-processing rates.",
+      "evidence_links": [
+        {
+          "url": "https://www.pushpress.com/pricing",
+          "label": "PushPress pricing",
+          "availability": {
+            "url": "https://www.pushpress.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.690Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/blog/wodify-faqs",
+          "label": "Wodify plan guide",
+          "availability": {
+            "url": "https://www.wodify.com/blog/wodify-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/blog/wodify-faqs",
+            "checked_at": "2026-12-31T06:25:23.730Z"
+          }
+        },
+        {
+          "url": "https://www.zenplanner.com/pricing",
+          "label": "Zen Planner pricing",
+          "availability": {
+            "url": "https://www.zenplanner.com/pricing",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://www.zenplanner.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.806Z"
+          }
+        },
+        {
+          "url": "https://www.pushpress.com/",
+          "label": "PushPress",
+          "availability": {
+            "url": "https://www.pushpress.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/",
+            "checked_at": "2026-12-31T06:25:23.750Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+          "label": "functional fitness product information",
+          "availability": {
+            "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "checked_at": "2026-12-31T06:25:23.790Z"
+          }
+        },
+        {
+          "url": "https://zenplanner.com/",
+          "label": "Zen Planner",
+          "availability": {
+            "url": "https://zenplanner.com/",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://zenplanner.com/",
+            "checked_at": "2026-12-31T06:25:23.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its Free subscription has no monthly platform fee, but its US card and ACH charges are considerably higher than on Pro.",
+      "evidence_links": [
+        {
+          "url": "https://www.pushpress.com/pricing",
+          "label": "PushPress pricing",
+          "availability": {
+            "url": "https://www.pushpress.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.690Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/blog/wodify-faqs",
+          "label": "Wodify plan guide",
+          "availability": {
+            "url": "https://www.wodify.com/blog/wodify-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/blog/wodify-faqs",
+            "checked_at": "2026-12-31T06:25:23.730Z"
+          }
+        },
+        {
+          "url": "https://www.zenplanner.com/pricing",
+          "label": "Zen Planner pricing",
+          "availability": {
+            "url": "https://www.zenplanner.com/pricing",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://www.zenplanner.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.806Z"
+          }
+        },
+        {
+          "url": "https://www.pushpress.com/",
+          "label": "PushPress",
+          "availability": {
+            "url": "https://www.pushpress.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/",
+            "checked_at": "2026-12-31T06:25:23.750Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+          "label": "functional fitness product information",
+          "availability": {
+            "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "checked_at": "2026-12-31T06:25:23.790Z"
+          }
+        },
+        {
+          "url": "https://zenplanner.com/",
+          "label": "Zen Planner",
+          "availability": {
+            "url": "https://zenplanner.com/",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://zenplanner.com/",
+            "checked_at": "2026-12-31T06:25:23.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A new box with only 12 members has different economics from a gym with 130 members.",
+      "evidence_links": [
+        {
+          "url": "https://www.pushpress.com/pricing",
+          "label": "PushPress pricing",
+          "availability": {
+            "url": "https://www.pushpress.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.690Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/blog/wodify-faqs",
+          "label": "Wodify plan guide",
+          "availability": {
+            "url": "https://www.wodify.com/blog/wodify-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/blog/wodify-faqs",
+            "checked_at": "2026-12-31T06:25:23.730Z"
+          }
+        },
+        {
+          "url": "https://www.zenplanner.com/pricing",
+          "label": "Zen Planner pricing",
+          "availability": {
+            "url": "https://www.zenplanner.com/pricing",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://www.zenplanner.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.806Z"
+          }
+        },
+        {
+          "url": "https://www.pushpress.com/",
+          "label": "PushPress",
+          "availability": {
+            "url": "https://www.pushpress.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/",
+            "checked_at": "2026-12-31T06:25:23.750Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+          "label": "functional fitness product information",
+          "availability": {
+            "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "checked_at": "2026-12-31T06:25:23.790Z"
+          }
+        },
+        {
+          "url": "https://zenplanner.com/",
+          "label": "Zen Planner",
+          "availability": {
+            "url": "https://zenplanner.com/",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://zenplanner.com/",
+            "checked_at": "2026-12-31T06:25:23.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Also check which services and support you receive at each tier, the processes for collecting failed payments, and the policies for issuing credits and refunds.",
+      "evidence_links": [
+        {
+          "url": "https://www.pushpress.com/pricing",
+          "label": "PushPress pricing",
+          "availability": {
+            "url": "https://www.pushpress.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.690Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/blog/wodify-faqs",
+          "label": "Wodify plan guide",
+          "availability": {
+            "url": "https://www.wodify.com/blog/wodify-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/blog/wodify-faqs",
+            "checked_at": "2026-12-31T06:25:23.730Z"
+          }
+        },
+        {
+          "url": "https://www.zenplanner.com/pricing",
+          "label": "Zen Planner pricing",
+          "availability": {
+            "url": "https://www.zenplanner.com/pricing",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://www.zenplanner.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.806Z"
+          }
+        },
+        {
+          "url": "https://www.pushpress.com/",
+          "label": "PushPress",
+          "availability": {
+            "url": "https://www.pushpress.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/",
+            "checked_at": "2026-12-31T06:25:23.750Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+          "label": "functional fitness product information",
+          "availability": {
+            "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "checked_at": "2026-12-31T06:25:23.790Z"
+          }
+        },
+        {
+          "url": "https://zenplanner.com/",
+          "label": "Zen Planner",
+          "availability": {
+            "url": "https://zenplanner.com/",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://zenplanner.com/",
+            "checked_at": "2026-12-31T06:25:23.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A typical box might offer a six-week beginner program, unlimited classes for regular members, and a limited-class plan.",
+      "evidence_links": [
+        {
+          "url": "https://www.pushpress.com/pricing",
+          "label": "PushPress pricing",
+          "availability": {
+            "url": "https://www.pushpress.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.690Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/blog/wodify-faqs",
+          "label": "Wodify plan guide",
+          "availability": {
+            "url": "https://www.wodify.com/blog/wodify-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/blog/wodify-faqs",
+            "checked_at": "2026-12-31T06:25:23.730Z"
+          }
+        },
+        {
+          "url": "https://www.zenplanner.com/pricing",
+          "label": "Zen Planner pricing",
+          "availability": {
+            "url": "https://www.zenplanner.com/pricing",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://www.zenplanner.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.806Z"
+          }
+        },
+        {
+          "url": "https://www.pushpress.com/",
+          "label": "PushPress",
+          "availability": {
+            "url": "https://www.pushpress.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/",
+            "checked_at": "2026-12-31T06:25:23.750Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+          "label": "functional fitness product information",
+          "availability": {
+            "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "checked_at": "2026-12-31T06:25:23.790Z"
+          }
+        },
+        {
+          "url": "https://zenplanner.com/",
+          "label": "Zen Planner",
+          "availability": {
+            "url": "https://zenplanner.com/",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://zenplanner.com/",
+            "checked_at": "2026-12-31T06:25:23.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Demonstrate how the member can reserve a session, how a coach records attendance, what happens if the class is full, and whether eligible members can join the waitlist.",
+      "evidence_links": [
+        {
+          "url": "https://www.pushpress.com/pricing",
+          "label": "PushPress pricing",
+          "availability": {
+            "url": "https://www.pushpress.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.690Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/blog/wodify-faqs",
+          "label": "Wodify plan guide",
+          "availability": {
+            "url": "https://www.wodify.com/blog/wodify-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/blog/wodify-faqs",
+            "checked_at": "2026-12-31T06:25:23.730Z"
+          }
+        },
+        {
+          "url": "https://www.zenplanner.com/pricing",
+          "label": "Zen Planner pricing",
+          "availability": {
+            "url": "https://www.zenplanner.com/pricing",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://www.zenplanner.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.806Z"
+          }
+        },
+        {
+          "url": "https://www.pushpress.com/",
+          "label": "PushPress",
+          "availability": {
+            "url": "https://www.pushpress.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/",
+            "checked_at": "2026-12-31T06:25:23.750Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+          "label": "functional fitness product information",
+          "availability": {
+            "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "checked_at": "2026-12-31T06:25:23.790Z"
+          }
+        },
+        {
+          "url": "https://zenplanner.com/",
+          "label": "Zen Planner",
+          "availability": {
+            "url": "https://zenplanner.com/",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://zenplanner.com/",
+            "checked_at": "2026-12-31T06:25:23.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Confirm which plan includes any athlete-facing programming and progress tracking you consider essential.",
+      "evidence_links": [
+        {
+          "url": "https://www.pushpress.com/pricing",
+          "label": "PushPress pricing",
+          "availability": {
+            "url": "https://www.pushpress.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.690Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/blog/wodify-faqs",
+          "label": "Wodify plan guide",
+          "availability": {
+            "url": "https://www.wodify.com/blog/wodify-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/blog/wodify-faqs",
+            "checked_at": "2026-12-31T06:25:23.730Z"
+          }
+        },
+        {
+          "url": "https://www.zenplanner.com/pricing",
+          "label": "Zen Planner pricing",
+          "availability": {
+            "url": "https://www.zenplanner.com/pricing",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://www.zenplanner.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.806Z"
+          }
+        },
+        {
+          "url": "https://www.pushpress.com/",
+          "label": "PushPress",
+          "availability": {
+            "url": "https://www.pushpress.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/",
+            "checked_at": "2026-12-31T06:25:23.750Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+          "label": "functional fitness product information",
+          "availability": {
+            "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "checked_at": "2026-12-31T06:25:23.790Z"
+          }
+        },
+        {
+          "url": "https://zenplanner.com/",
+          "label": "Zen Planner",
+          "availability": {
+            "url": "https://zenplanner.com/",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://zenplanner.com/",
+            "checked_at": "2026-12-31T06:25:23.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Assume the gym processes $10,000/month entirely as 100 card payments at $100 each.",
+      "evidence_links": [
+        {
+          "url": "https://www.pushpress.com/pricing",
+          "label": "PushPress pricing",
+          "availability": {
+            "url": "https://www.pushpress.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.690Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/blog/wodify-faqs",
+          "label": "Wodify plan guide",
+          "availability": {
+            "url": "https://www.wodify.com/blog/wodify-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/blog/wodify-faqs",
+            "checked_at": "2026-12-31T06:25:23.730Z"
+          }
+        },
+        {
+          "url": "https://www.zenplanner.com/pricing",
+          "label": "Zen Planner pricing",
+          "availability": {
+            "url": "https://www.zenplanner.com/pricing",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://www.zenplanner.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.806Z"
+          }
+        },
+        {
+          "url": "https://www.pushpress.com/",
+          "label": "PushPress",
+          "availability": {
+            "url": "https://www.pushpress.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/",
+            "checked_at": "2026-12-31T06:25:23.750Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+          "label": "functional fitness product information",
+          "availability": {
+            "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "checked_at": "2026-12-31T06:25:23.790Z"
+          }
+        },
+        {
+          "url": "https://zenplanner.com/",
+          "label": "Zen Planner",
+          "availability": {
+            "url": "https://zenplanner.com/",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://zenplanner.com/",
+            "checked_at": "2026-12-31T06:25:23.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "On Core Free, the illustrative card processing expense is $499 + $30, or $529.",
+      "evidence_links": [
+        {
+          "url": "https://www.pushpress.com/pricing",
+          "label": "PushPress pricing",
+          "availability": {
+            "url": "https://www.pushpress.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.690Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/blog/wodify-faqs",
+          "label": "Wodify plan guide",
+          "availability": {
+            "url": "https://www.wodify.com/blog/wodify-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/blog/wodify-faqs",
+            "checked_at": "2026-12-31T06:25:23.730Z"
+          }
+        },
+        {
+          "url": "https://www.zenplanner.com/pricing",
+          "label": "Zen Planner pricing",
+          "availability": {
+            "url": "https://www.zenplanner.com/pricing",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://www.zenplanner.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.806Z"
+          }
+        },
+        {
+          "url": "https://www.pushpress.com/",
+          "label": "PushPress",
+          "availability": {
+            "url": "https://www.pushpress.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/",
+            "checked_at": "2026-12-31T06:25:23.750Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+          "label": "functional fitness product information",
+          "availability": {
+            "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "checked_at": "2026-12-31T06:25:23.790Z"
+          }
+        },
+        {
+          "url": "https://zenplanner.com/",
+          "label": "Zen Planner",
+          "availability": {
+            "url": "https://zenplanner.com/",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://zenplanner.com/",
+            "checked_at": "2026-12-31T06:25:23.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "On Pro it is $289 + $30, plus the $159 subscription, totaling $478.",
+      "evidence_links": [
+        {
+          "url": "https://www.pushpress.com/pricing",
+          "label": "PushPress pricing",
+          "availability": {
+            "url": "https://www.pushpress.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.690Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/blog/wodify-faqs",
+          "label": "Wodify plan guide",
+          "availability": {
+            "url": "https://www.wodify.com/blog/wodify-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/blog/wodify-faqs",
+            "checked_at": "2026-12-31T06:25:23.730Z"
+          }
+        },
+        {
+          "url": "https://www.zenplanner.com/pricing",
+          "label": "Zen Planner pricing",
+          "availability": {
+            "url": "https://www.zenplanner.com/pricing",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://www.zenplanner.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.806Z"
+          }
+        },
+        {
+          "url": "https://www.pushpress.com/",
+          "label": "PushPress",
+          "availability": {
+            "url": "https://www.pushpress.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/",
+            "checked_at": "2026-12-31T06:25:23.750Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+          "label": "functional fitness product information",
+          "availability": {
+            "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "checked_at": "2026-12-31T06:25:23.790Z"
+          }
+        },
+        {
+          "url": "https://zenplanner.com/",
+          "label": "Zen Planner",
+          "availability": {
+            "url": "https://zenplanner.com/",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://zenplanner.com/",
+            "checked_at": "2026-12-31T06:25:23.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The paid plan is $51 less in this scenario, even before considering its additional capabilities.",
+      "evidence_links": [
+        {
+          "url": "https://www.pushpress.com/pricing",
+          "label": "PushPress pricing",
+          "availability": {
+            "url": "https://www.pushpress.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.690Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/blog/wodify-faqs",
+          "label": "Wodify plan guide",
+          "availability": {
+            "url": "https://www.wodify.com/blog/wodify-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/blog/wodify-faqs",
+            "checked_at": "2026-12-31T06:25:23.730Z"
+          }
+        },
+        {
+          "url": "https://www.zenplanner.com/pricing",
+          "label": "Zen Planner pricing",
+          "availability": {
+            "url": "https://www.zenplanner.com/pricing",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://www.zenplanner.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.806Z"
+          }
+        },
+        {
+          "url": "https://www.pushpress.com/",
+          "label": "PushPress",
+          "availability": {
+            "url": "https://www.pushpress.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/",
+            "checked_at": "2026-12-31T06:25:23.750Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+          "label": "functional fitness product information",
+          "availability": {
+            "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "checked_at": "2026-12-31T06:25:23.790Z"
+          }
+        },
+        {
+          "url": "https://zenplanner.com/",
+          "label": "Zen Planner",
+          "availability": {
+            "url": "https://zenplanner.com/",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://zenplanner.com/",
+            "checked_at": "2026-12-31T06:25:23.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The percentage-rate difference is 2.10 percentage points for both published card and ACH rates between Free and Pro, and their per-payment charge is the same.",
+      "evidence_links": [
+        {
+          "url": "https://www.pushpress.com/pricing",
+          "label": "PushPress pricing",
+          "availability": {
+            "url": "https://www.pushpress.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.690Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/blog/wodify-faqs",
+          "label": "Wodify plan guide",
+          "availability": {
+            "url": "https://www.wodify.com/blog/wodify-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/blog/wodify-faqs",
+            "checked_at": "2026-12-31T06:25:23.730Z"
+          }
+        },
+        {
+          "url": "https://www.zenplanner.com/pricing",
+          "label": "Zen Planner pricing",
+          "availability": {
+            "url": "https://www.zenplanner.com/pricing",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://www.zenplanner.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.806Z"
+          }
+        },
+        {
+          "url": "https://www.pushpress.com/",
+          "label": "PushPress",
+          "availability": {
+            "url": "https://www.pushpress.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/",
+            "checked_at": "2026-12-31T06:25:23.750Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+          "label": "functional fitness product information",
+          "availability": {
+            "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "checked_at": "2026-12-31T06:25:23.790Z"
+          }
+        },
+        {
+          "url": "https://zenplanner.com/",
+          "label": "Zen Planner",
+          "availability": {
+            "url": "https://zenplanner.com/",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://zenplanner.com/",
+            "checked_at": "2026-12-31T06:25:23.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "In a simplified model, the $159 subscription is offset once processing volume exceeds $159 divided by 0.021, or approximately $7,571.43 monthly.",
+      "evidence_links": [
+        {
+          "url": "https://www.pushpress.com/pricing",
+          "label": "PushPress pricing",
+          "availability": {
+            "url": "https://www.pushpress.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.690Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/blog/wodify-faqs",
+          "label": "Wodify plan guide",
+          "availability": {
+            "url": "https://www.wodify.com/blog/wodify-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/blog/wodify-faqs",
+            "checked_at": "2026-12-31T06:25:23.730Z"
+          }
+        },
+        {
+          "url": "https://www.zenplanner.com/pricing",
+          "label": "Zen Planner pricing",
+          "availability": {
+            "url": "https://www.zenplanner.com/pricing",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://www.zenplanner.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.806Z"
+          }
+        },
+        {
+          "url": "https://www.pushpress.com/",
+          "label": "PushPress",
+          "availability": {
+            "url": "https://www.pushpress.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/",
+            "checked_at": "2026-12-31T06:25:23.750Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+          "label": "functional fitness product information",
+          "availability": {
+            "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "checked_at": "2026-12-31T06:25:23.790Z"
+          }
+        },
+        {
+          "url": "https://zenplanner.com/",
+          "label": "Zen Planner",
+          "availability": {
+            "url": "https://zenplanner.com/",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://zenplanner.com/",
+            "checked_at": "2026-12-31T06:25:23.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Actual pricing, refunds, disputes, payment-method classification and other charges can change the outcome; confirm all conditions.",
+      "evidence_links": [
+        {
+          "url": "https://www.pushpress.com/pricing",
+          "label": "PushPress pricing",
+          "availability": {
+            "url": "https://www.pushpress.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.690Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/blog/wodify-faqs",
+          "label": "Wodify plan guide",
+          "availability": {
+            "url": "https://www.wodify.com/blog/wodify-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/blog/wodify-faqs",
+            "checked_at": "2026-12-31T06:25:23.730Z"
+          }
+        },
+        {
+          "url": "https://www.zenplanner.com/pricing",
+          "label": "Zen Planner pricing",
+          "availability": {
+            "url": "https://www.zenplanner.com/pricing",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://www.zenplanner.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.806Z"
+          }
+        },
+        {
+          "url": "https://www.pushpress.com/",
+          "label": "PushPress",
+          "availability": {
+            "url": "https://www.pushpress.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/",
+            "checked_at": "2026-12-31T06:25:23.750Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+          "label": "functional fitness product information",
+          "availability": {
+            "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "checked_at": "2026-12-31T06:25:23.790Z"
+          }
+        },
+        {
+          "url": "https://zenplanner.com/",
+          "label": "Zen Planner",
+          "availability": {
+            "url": "https://zenplanner.com/",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://zenplanner.com/",
+            "checked_at": "2026-12-31T06:25:23.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Use membership data to evaluate class coverage and cash flow A box needs to separate contracted memberships, actual payments and training attendance.",
+      "evidence_links": [
+        {
+          "url": "https://www.pushpress.com/pricing",
+          "label": "PushPress pricing",
+          "availability": {
+            "url": "https://www.pushpress.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.690Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/blog/wodify-faqs",
+          "label": "Wodify plan guide",
+          "availability": {
+            "url": "https://www.wodify.com/blog/wodify-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/blog/wodify-faqs",
+            "checked_at": "2026-12-31T06:25:23.730Z"
+          }
+        },
+        {
+          "url": "https://www.zenplanner.com/pricing",
+          "label": "Zen Planner pricing",
+          "availability": {
+            "url": "https://www.zenplanner.com/pricing",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://www.zenplanner.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.806Z"
+          }
+        },
+        {
+          "url": "https://www.pushpress.com/",
+          "label": "PushPress",
+          "availability": {
+            "url": "https://www.pushpress.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/",
+            "checked_at": "2026-12-31T06:25:23.750Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+          "label": "functional fitness product information",
+          "availability": {
+            "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "checked_at": "2026-12-31T06:25:23.790Z"
+          }
+        },
+        {
+          "url": "https://zenplanner.com/",
+          "label": "Zen Planner",
+          "availability": {
+            "url": "https://zenplanner.com/",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://zenplanner.com/",
+            "checked_at": "2026-12-31T06:25:23.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Imagine a gym with 90 members paying an average of $130 per month.",
+      "evidence_links": [
+        {
+          "url": "https://www.pushpress.com/pricing",
+          "label": "PushPress pricing",
+          "availability": {
+            "url": "https://www.pushpress.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.690Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/blog/wodify-faqs",
+          "label": "Wodify plan guide",
+          "availability": {
+            "url": "https://www.wodify.com/blog/wodify-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/blog/wodify-faqs",
+            "checked_at": "2026-12-31T06:25:23.730Z"
+          }
+        },
+        {
+          "url": "https://www.zenplanner.com/pricing",
+          "label": "Zen Planner pricing",
+          "availability": {
+            "url": "https://www.zenplanner.com/pricing",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://www.zenplanner.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.806Z"
+          }
+        },
+        {
+          "url": "https://www.pushpress.com/",
+          "label": "PushPress",
+          "availability": {
+            "url": "https://www.pushpress.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/",
+            "checked_at": "2026-12-31T06:25:23.750Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+          "label": "functional fitness product information",
+          "availability": {
+            "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "checked_at": "2026-12-31T06:25:23.790Z"
+          }
+        },
+        {
+          "url": "https://zenplanner.com/",
+          "label": "Zen Planner",
+          "availability": {
+            "url": "https://zenplanner.com/",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://zenplanner.com/",
+            "checked_at": "2026-12-31T06:25:23.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Scheduled membership receipts total $11,700.",
+      "evidence_links": [
+        {
+          "url": "https://www.pushpress.com/pricing",
+          "label": "PushPress pricing",
+          "availability": {
+            "url": "https://www.pushpress.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.690Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/blog/wodify-faqs",
+          "label": "Wodify plan guide",
+          "availability": {
+            "url": "https://www.wodify.com/blog/wodify-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/blog/wodify-faqs",
+            "checked_at": "2026-12-31T06:25:23.730Z"
+          }
+        },
+        {
+          "url": "https://www.zenplanner.com/pricing",
+          "label": "Zen Planner pricing",
+          "availability": {
+            "url": "https://www.zenplanner.com/pricing",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://www.zenplanner.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.806Z"
+          }
+        },
+        {
+          "url": "https://www.pushpress.com/",
+          "label": "PushPress",
+          "availability": {
+            "url": "https://www.pushpress.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/",
+            "checked_at": "2026-12-31T06:25:23.750Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+          "label": "functional fitness product information",
+          "availability": {
+            "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "checked_at": "2026-12-31T06:25:23.790Z"
+          }
+        },
+        {
+          "url": "https://zenplanner.com/",
+          "label": "Zen Planner",
+          "availability": {
+            "url": "https://zenplanner.com/",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://zenplanner.com/",
+            "checked_at": "2026-12-31T06:25:23.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If five of those members' payments fail at that moment, cash collected would be $11,050 before other revenue, payment fees or refunds.",
+      "evidence_links": [
+        {
+          "url": "https://www.pushpress.com/pricing",
+          "label": "PushPress pricing",
+          "availability": {
+            "url": "https://www.pushpress.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.690Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/blog/wodify-faqs",
+          "label": "Wodify plan guide",
+          "availability": {
+            "url": "https://www.wodify.com/blog/wodify-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/blog/wodify-faqs",
+            "checked_at": "2026-12-31T06:25:23.730Z"
+          }
+        },
+        {
+          "url": "https://www.zenplanner.com/pricing",
+          "label": "Zen Planner pricing",
+          "availability": {
+            "url": "https://www.zenplanner.com/pricing",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://www.zenplanner.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.806Z"
+          }
+        },
+        {
+          "url": "https://www.pushpress.com/",
+          "label": "PushPress",
+          "availability": {
+            "url": "https://www.pushpress.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/",
+            "checked_at": "2026-12-31T06:25:23.750Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+          "label": "functional fitness product information",
+          "availability": {
+            "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "checked_at": "2026-12-31T06:25:23.790Z"
+          }
+        },
+        {
+          "url": "https://zenplanner.com/",
+          "label": "Zen Planner",
+          "availability": {
+            "url": "https://zenplanner.com/",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://zenplanner.com/",
+            "checked_at": "2026-12-31T06:25:23.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The outstanding $650 is not cash available to pay staff.",
+      "evidence_links": [
+        {
+          "url": "https://www.pushpress.com/pricing",
+          "label": "PushPress pricing",
+          "availability": {
+            "url": "https://www.pushpress.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.690Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/blog/wodify-faqs",
+          "label": "Wodify plan guide",
+          "availability": {
+            "url": "https://www.wodify.com/blog/wodify-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/blog/wodify-faqs",
+            "checked_at": "2026-12-31T06:25:23.730Z"
+          }
+        },
+        {
+          "url": "https://www.zenplanner.com/pricing",
+          "label": "Zen Planner pricing",
+          "availability": {
+            "url": "https://www.zenplanner.com/pricing",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://www.zenplanner.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.806Z"
+          }
+        },
+        {
+          "url": "https://www.pushpress.com/",
+          "label": "PushPress",
+          "availability": {
+            "url": "https://www.pushpress.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/",
+            "checked_at": "2026-12-31T06:25:23.750Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+          "label": "functional fitness product information",
+          "availability": {
+            "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "checked_at": "2026-12-31T06:25:23.790Z"
+          }
+        },
+        {
+          "url": "https://zenplanner.com/",
+          "label": "Zen Planner",
+          "availability": {
+            "url": "https://zenplanner.com/",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://zenplanner.com/",
+            "checked_at": "2026-12-31T06:25:23.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare whether a waitlist can promptly inform an eligible member when an opening appears, whether the rules are transparent to members and how cancellation exceptions are handled.",
+      "evidence_links": [
+        {
+          "url": "https://www.pushpress.com/pricing",
+          "label": "PushPress pricing",
+          "availability": {
+            "url": "https://www.pushpress.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.690Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/blog/wodify-faqs",
+          "label": "Wodify plan guide",
+          "availability": {
+            "url": "https://www.wodify.com/blog/wodify-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/blog/wodify-faqs",
+            "checked_at": "2026-12-31T06:25:23.730Z"
+          }
+        },
+        {
+          "url": "https://www.zenplanner.com/pricing",
+          "label": "Zen Planner pricing",
+          "availability": {
+            "url": "https://www.zenplanner.com/pricing",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://www.zenplanner.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.806Z"
+          }
+        },
+        {
+          "url": "https://www.pushpress.com/",
+          "label": "PushPress",
+          "availability": {
+            "url": "https://www.pushpress.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/",
+            "checked_at": "2026-12-31T06:25:23.750Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+          "label": "functional fitness product information",
+          "availability": {
+            "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "checked_at": "2026-12-31T06:25:23.790Z"
+          }
+        },
+        {
+          "url": "https://zenplanner.com/",
+          "label": "Zen Planner",
+          "availability": {
+            "url": "https://zenplanner.com/",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://zenplanner.com/",
+            "checked_at": "2026-12-31T06:25:23.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A cost-effective gym-management subscription is one that keeps those two workflows consistent without adding hidden administration.",
+      "evidence_links": [
+        {
+          "url": "https://www.pushpress.com/pricing",
+          "label": "PushPress pricing",
+          "availability": {
+            "url": "https://www.pushpress.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.690Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/blog/wodify-faqs",
+          "label": "Wodify plan guide",
+          "availability": {
+            "url": "https://www.wodify.com/blog/wodify-faqs",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/blog/wodify-faqs",
+            "checked_at": "2026-12-31T06:25:23.730Z"
+          }
+        },
+        {
+          "url": "https://www.zenplanner.com/pricing",
+          "label": "Zen Planner pricing",
+          "availability": {
+            "url": "https://www.zenplanner.com/pricing",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://www.zenplanner.com/pricing",
+            "checked_at": "2026-12-31T06:25:23.806Z"
+          }
+        },
+        {
+          "url": "https://www.pushpress.com/",
+          "label": "PushPress",
+          "availability": {
+            "url": "https://www.pushpress.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pushpress.com/",
+            "checked_at": "2026-12-31T06:25:23.750Z"
+          }
+        },
+        {
+          "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+          "label": "functional fitness product information",
+          "availability": {
+            "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.wodify.com/solutions/crossfit-gym-software",
+            "checked_at": "2026-12-31T06:25:23.790Z"
+          }
+        },
+        {
+          "url": "https://zenplanner.com/",
+          "label": "Zen Planner",
+          "availability": {
+            "url": "https://zenplanner.com/",
+            "status": 429,
+            "accessible": false,
+            "final_url": "https://zenplanner.com/",
+            "checked_at": "2026-12-31T06:25:23.822Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.pushpress.com/pricing",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.pushpress.com/pricing",
+      "checked_at": "2026-12-31T06:25:23.690Z"
+    },
+    {
+      "url": "https://www.wodify.com/blog/wodify-faqs",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.wodify.com/blog/wodify-faqs",
+      "checked_at": "2026-12-31T06:25:23.730Z"
+    },
+    {
+      "url": "https://www.zenplanner.com/pricing",
+      "status": 429,
+      "accessible": false,
+      "final_url": "https://www.zenplanner.com/pricing",
+      "checked_at": "2026-12-31T06:25:23.806Z"
+    },
+    {
+      "url": "https://www.pushpress.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.pushpress.com/",
+      "checked_at": "2026-12-31T06:25:23.750Z"
+    },
+    {
+      "url": "https://www.wodify.com/solutions/crossfit-gym-software",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.wodify.com/solutions/crossfit-gym-software",
+      "checked_at": "2026-12-31T06:25:23.790Z"
+    },
+    {
+      "url": "https://zenplanner.com/",
+      "status": 429,
+      "accessible": false,
+      "final_url": "https://zenplanner.com/",
+      "checked_at": "2026-12-31T06:25:23.822Z"
+    }
+  ]
+}

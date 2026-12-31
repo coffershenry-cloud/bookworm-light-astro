@@ -1,0 +1,794 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "How Much Cash Reserve Should a 5-Employee Service Business Keep?",
+    "slug": "cash-reserve-five-employee-service-business",
+    "source_file": "src/content/posts/cash-reserve-five-employee-service-business.md"
+  },
+  "generated_at": "2026-12-31T06:25:12.718Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 27,
+    "claims_with_source_links": 27,
+    "claims_needing_sources": 0,
+    "source_links_tested": 2,
+    "accessible_source_links": 2,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "A useful reserve target begins with the amount of unavoidable cash outflow and then reflects how reliably the company collects from customers.",
+      "evidence_links": [
+        {
+          "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+          "label": "JPMorganChase Institute's 2025 overview",
+          "availability": {
+            "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "checked_at": "2026-12-31T06:25:12.718Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:12.524Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Include employer payroll taxes and benefits as well as the gross wages that must be paid.",
+      "evidence_links": [
+        {
+          "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+          "label": "JPMorganChase Institute's 2025 overview",
+          "availability": {
+            "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "checked_at": "2026-12-31T06:25:12.718Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:12.524Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If the owner needs recurring distributions to cover personal living expenses, plan for that separately according to the company's entity and tax situation.",
+      "evidence_links": [
+        {
+          "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+          "label": "JPMorganChase Institute's 2025 overview",
+          "availability": {
+            "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "checked_at": "2026-12-31T06:25:12.718Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:12.524Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Expense Monthly amount Wages for five employees $18,000 Employer taxes and benefits $3,600 Rent, utilities and communications $2,000 Insurance and required software $1,200 Vehicle and equipment payments $1,800 Essential supplies $1,400 Total essential monthly outflow $28,000 Using a simple 30-day planning month, essential cash use is approximately $933 a day.",
+      "evidence_links": [
+        {
+          "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+          "label": "JPMorganChase Institute's 2025 overview",
+          "availability": {
+            "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "checked_at": "2026-12-31T06:25:12.718Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:12.524Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A 30-day cushion requires $28,000; a 60-day cushion requires $56,000; a 90-day cushion requires $84,000.",
+      "evidence_links": [
+        {
+          "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+          "label": "JPMorganChase Institute's 2025 overview",
+          "availability": {
+            "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "checked_at": "2026-12-31T06:25:12.718Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:12.524Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Choose a target according to how the business gets paid A company that receives deposits before each job and collects promptly on completion may need a different buffer than a business whose commercial clients pay 60 days after invoice.",
+      "evidence_links": [
+        {
+          "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+          "label": "JPMorganChase Institute's 2025 overview",
+          "availability": {
+            "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "checked_at": "2026-12-31T06:25:12.718Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:12.524Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Map the time between paying employees and receiving the customer's funds.",
+      "evidence_links": [
+        {
+          "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+          "label": "JPMorganChase Institute's 2025 overview",
+          "availability": {
+            "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "checked_at": "2026-12-31T06:25:12.718Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:12.524Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The JPMorganChase Institute's 2025 overview reports that typical small-business cash balances cover approximately two weeks of ordinary outflows without incoming revenue.",
+      "evidence_links": [
+        {
+          "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+          "label": "JPMorganChase Institute's 2025 overview",
+          "availability": {
+            "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "checked_at": "2026-12-31T06:25:12.718Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:12.524Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The hypothetical business above would need around $13,067 for that 14-day period, and a single late invoice could consume most of it.",
+      "evidence_links": [
+        {
+          "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+          "label": "JPMorganChase Institute's 2025 overview",
+          "availability": {
+            "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "checked_at": "2026-12-31T06:25:12.718Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:12.524Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Run a 13-week stress scenario Forecast opening cash and estimated receipts each week.",
+      "evidence_links": [
+        {
+          "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+          "label": "JPMorganChase Institute's 2025 overview",
+          "availability": {
+            "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "checked_at": "2026-12-31T06:25:12.718Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:12.524Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Test the effect of the largest customer paying 30 days late.",
+      "evidence_links": [
+        {
+          "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+          "label": "JPMorganChase Institute's 2025 overview",
+          "availability": {
+            "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "checked_at": "2026-12-31T06:25:12.718Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:12.524Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Then test a slow month and a $5,000 equipment breakdown simultaneously.",
+      "evidence_links": [
+        {
+          "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+          "label": "JPMorganChase Institute's 2025 overview",
+          "availability": {
+            "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "checked_at": "2026-12-31T06:25:12.718Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:12.524Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If a forecast with $56,000 of starting reserves falls to $8,000 after the combined stress, decide whether that remaining amount is acceptable for your specific business.",
+      "evidence_links": [
+        {
+          "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+          "label": "JPMorganChase Institute's 2025 overview",
+          "availability": {
+            "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "checked_at": "2026-12-31T06:25:12.718Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:12.524Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If operating costs routinely exceed receipts, improve margin, customer collection and job pricing.",
+      "evidence_links": [
+        {
+          "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+          "label": "JPMorganChase Institute's 2025 overview",
+          "availability": {
+            "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "checked_at": "2026-12-31T06:25:12.718Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:12.524Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Taxes withheld from employees should never be treated as free operating cash.",
+      "evidence_links": [
+        {
+          "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+          "label": "JPMorganChase Institute's 2025 overview",
+          "availability": {
+            "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "checked_at": "2026-12-31T06:25:12.718Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:12.524Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If a $60,000 bank balance includes $12,000 intended for upcoming tax obligations and $8,000 for a scheduled loan payment, only $40,000 remains before considering additional commitments.",
+      "evidence_links": [
+        {
+          "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+          "label": "JPMorganChase Institute's 2025 overview",
+          "availability": {
+            "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "checked_at": "2026-12-31T06:25:12.718Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:12.524Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A profitable cleaning business might receive a large advance customer deposit for a six-month contract.",
+      "evidence_links": [
+        {
+          "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+          "label": "JPMorganChase Institute's 2025 overview",
+          "availability": {
+            "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "checked_at": "2026-12-31T06:25:12.718Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:12.524Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "In the $28,000 essential monthly outflow example, imagine the company has $65,000 unrestricted in a checking account, $7,000 committed to a supplier delivery and $5,000 for tax liabilities not yet paid.",
+      "evidence_links": [
+        {
+          "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+          "label": "JPMorganChase Institute's 2025 overview",
+          "availability": {
+            "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "checked_at": "2026-12-31T06:25:12.718Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:12.524Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If those are the only immediately committed amounts, unallocated cash totals approximately $53,000, equivalent to 1.89 months of the modeled essential operating expense.",
+      "evidence_links": [
+        {
+          "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+          "label": "JPMorganChase Institute's 2025 overview",
+          "availability": {
+            "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "checked_at": "2026-12-31T06:25:12.718Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:12.524Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The reserve still falls just below a $56,000 two-month target.",
+      "evidence_links": [
+        {
+          "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+          "label": "JPMorganChase Institute's 2025 overview",
+          "availability": {
+            "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "checked_at": "2026-12-31T06:25:12.718Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:12.524Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Build toward the reserve without damaging the business Suppose the company wants to build from $20,000 to a $56,000 operating reserve.",
+      "evidence_links": [
+        {
+          "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+          "label": "JPMorganChase Institute's 2025 overview",
+          "availability": {
+            "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "checked_at": "2026-12-31T06:25:12.718Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:12.524Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The remaining $36,000 divided by a sustainable $3,000 per month from genuine surplus implies a twelve-month build period, assuming no emergency withdrawals.",
+      "evidence_links": [
+        {
+          "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+          "label": "JPMorganChase Institute's 2025 overview",
+          "availability": {
+            "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "checked_at": "2026-12-31T06:25:12.718Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:12.524Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A $1,500 affordable monthly transfer would require 24 months instead.",
+      "evidence_links": [
+        {
+          "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+          "label": "JPMorganChase Institute's 2025 overview",
+          "availability": {
+            "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "checked_at": "2026-12-31T06:25:12.718Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:12.524Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The timeline should not rely on revenue that has not yet been collected or ignore tax liabilities, suppliers, equipment maintenance and reasonable owner compensation.",
+      "evidence_links": [
+        {
+          "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+          "label": "JPMorganChase Institute's 2025 overview",
+          "availability": {
+            "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "checked_at": "2026-12-31T06:25:12.718Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:12.524Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If a slow month prevents the intended contribution, identify the reason and revise the forecast rather than borrowing just to keep the reserve balance on a dashboard.",
+      "evidence_links": [
+        {
+          "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+          "label": "JPMorganChase Institute's 2025 overview",
+          "availability": {
+            "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "checked_at": "2026-12-31T06:25:12.718Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:12.524Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For example, if an equipment breakdown consumes $6,000 from a $56,000 reserve, rebuilding to target at $3,000 per month requires two months, assuming other conditions remain unchanged.",
+      "evidence_links": [
+        {
+          "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+          "label": "JPMorganChase Institute's 2025 overview",
+          "availability": {
+            "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "checked_at": "2026-12-31T06:25:12.718Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:12.524Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Start with the 30-, 60- and 90-day numbers and choose a realistic milestone as the company grows.",
+      "evidence_links": [
+        {
+          "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+          "label": "JPMorganChase Institute's 2025 overview",
+          "availability": {
+            "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+            "checked_at": "2026-12-31T06:25:12.718Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+          "label": "IRS employment tax guidance",
+          "availability": {
+            "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+            "checked_at": "2026-12-31T06:25:12.524Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.jpmorganchase.com/institute/news-events/essentials-about-small-business",
+      "checked_at": "2026-12-31T06:25:12.718Z"
+    },
+    {
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes",
+      "checked_at": "2026-12-31T06:25:12.524Z"
+    }
+  ]
+}

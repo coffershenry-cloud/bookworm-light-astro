@@ -1,0 +1,2231 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": ">-",
+    "slug": "ramp-vs-brex-corporate-card-startups",
+    "source_file": "src/content/posts/ramp-vs-brex-corporate-card-startups.md"
+  },
+  "generated_at": "2026-12-31T06:25:35.793Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 26,
+    "claims_with_source_links": 26,
+    "claims_needing_sources": 0,
+    "source_links_tested": 7,
+    "accessible_source_links": 7,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "A corporate card becomes a financial-control tool when a startup grows from ten employees to fifty.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:35.793Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:35.313Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's pricing page",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.660Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex pricing",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.349Z"
+          }
+        },
+        {
+          "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+          "label": "Ramp's qualification guide",
+          "availability": {
+            "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "checked_at": "2026-12-31T06:25:35.307Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-account-requirements",
+          "label": "Brex describes",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-account-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-account-requirements",
+            "checked_at": "2026-12-31T06:25:35.549Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-credit-limits",
+          "label": "credit-limit guide",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-credit-limits",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-credit-limits",
+            "checked_at": "2026-12-31T06:25:35.680Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "What each platform includes Feature Ramp Brex Entry software tier Free: $0 per user monthly Essentials: $0 per user monthly Advanced software tier Plus: $15 per user monthly plus team-size platform fee; annual discount available Premium: $12 per user monthly Core use Card, spend controls, AP and accounting automation Card, expense policies, travel and accounting integrations Multi-entity workflows Advanced capabilities on Plus or Enterprise Limited entities on Essentials; broader multi-entity functionality on Premium Source · Ramp Source · Brex These are the advertised tiers from Ramp's pricing page and Brex pricing as reviewed in December 2026.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:35.793Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:35.313Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's pricing page",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.660Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex pricing",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.349Z"
+          }
+        },
+        {
+          "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+          "label": "Ramp's qualification guide",
+          "availability": {
+            "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "checked_at": "2026-12-31T06:25:35.307Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-account-requirements",
+          "label": "Brex describes",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-account-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-account-requirements",
+            "checked_at": "2026-12-31T06:25:35.549Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-credit-limits",
+          "label": "credit-limit guide",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-credit-limits",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-credit-limits",
+            "checked_at": "2026-12-31T06:25:35.680Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Neither table represents a credit approval or a complete fee quotation.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:35.793Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:35.313Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's pricing page",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.660Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex pricing",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.349Z"
+          }
+        },
+        {
+          "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+          "label": "Ramp's qualification guide",
+          "availability": {
+            "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "checked_at": "2026-12-31T06:25:35.307Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-account-requirements",
+          "label": "Brex describes",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-account-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-account-requirements",
+            "checked_at": "2026-12-31T06:25:35.549Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-credit-limits",
+          "label": "credit-limit guide",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-credit-limits",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-credit-limits",
+            "checked_at": "2026-12-31T06:25:35.680Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Eligibility and repayment matter more than perks According to Ramp's qualification guide , its US product is designed for registered businesses such as corporations, LLCs and limited partnerships with a qualifying US physical address and primarily US operations.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:35.793Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:35.313Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's pricing page",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.660Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex pricing",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.349Z"
+          }
+        },
+        {
+          "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+          "label": "Ramp's qualification guide",
+          "availability": {
+            "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "checked_at": "2026-12-31T06:25:35.307Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-account-requirements",
+          "label": "Brex describes",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-account-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-account-requirements",
+            "checked_at": "2026-12-31T06:25:35.549Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-credit-limits",
+          "label": "credit-limit guide",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-credit-limits",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-credit-limits",
+            "checked_at": "2026-12-31T06:25:35.680Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ramp also discusses a $25,000 linked-account cash requirement for its 30-day card product; other underwriting arrangements may differ.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:35.793Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:35.313Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's pricing page",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.660Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex pricing",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.349Z"
+          }
+        },
+        {
+          "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+          "label": "Ramp's qualification guide",
+          "availability": {
+            "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "checked_at": "2026-12-31T06:25:35.307Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-account-requirements",
+          "label": "Brex describes",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-account-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-account-requirements",
+            "checked_at": "2026-12-31T06:25:35.549Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-credit-limits",
+          "label": "credit-limit guide",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-credit-limits",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-credit-limits",
+            "checked_at": "2026-12-31T06:25:35.680Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Underwriting can depend on cash and revenue.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:35.793Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:35.313Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's pricing page",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.660Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex pricing",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.349Z"
+          }
+        },
+        {
+          "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+          "label": "Ramp's qualification guide",
+          "availability": {
+            "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "checked_at": "2026-12-31T06:25:35.307Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-account-requirements",
+          "label": "Brex describes",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-account-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-account-requirements",
+            "checked_at": "2026-12-31T06:25:35.549Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-credit-limits",
+          "label": "credit-limit guide",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-credit-limits",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-credit-limits",
+            "checked_at": "2026-12-31T06:25:35.680Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The real cost as headcount expands A 25-person startup using a free tier could have a zero software subscription charge, assuming it qualifies and needs none of the paid features.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:35.793Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:35.313Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's pricing page",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.660Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex pricing",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.349Z"
+          }
+        },
+        {
+          "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+          "label": "Ramp's qualification guide",
+          "availability": {
+            "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "checked_at": "2026-12-31T06:25:35.307Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-account-requirements",
+          "label": "Brex describes",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-account-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-account-requirements",
+            "checked_at": "2026-12-31T06:25:35.549Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-credit-limits",
+          "label": "credit-limit guide",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-credit-limits",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-credit-limits",
+            "checked_at": "2026-12-31T06:25:35.680Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "On the published monthly paid tiers, assigning all 25 people paid seats would imply a $375 Ramp Plus seat charge before its additional platform fee, versus $300 for Brex Premium.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:35.793Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:35.313Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's pricing page",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.660Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex pricing",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.349Z"
+          }
+        },
+        {
+          "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+          "label": "Ramp's qualification guide",
+          "availability": {
+            "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "checked_at": "2026-12-31T06:25:35.307Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-account-requirements",
+          "label": "Brex describes",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-account-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-account-requirements",
+            "checked_at": "2026-12-31T06:25:35.549Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-credit-limits",
+          "label": "credit-limit guide",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-credit-limits",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-credit-limits",
+            "checked_at": "2026-12-31T06:25:35.680Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "At 50 people, those figures become $750 plus the Ramp platform fee and $600, respectively.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:35.793Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:35.313Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's pricing page",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.660Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex pricing",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.349Z"
+          }
+        },
+        {
+          "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+          "label": "Ramp's qualification guide",
+          "availability": {
+            "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "checked_at": "2026-12-31T06:25:35.307Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-account-requirements",
+          "label": "Brex describes",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-account-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-account-requirements",
+            "checked_at": "2026-12-31T06:25:35.549Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-credit-limits",
+          "label": "credit-limit guide",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-credit-limits",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-credit-limits",
+            "checked_at": "2026-12-31T06:25:35.680Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Confirm which employees count as billable users.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:35.793Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:35.313Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's pricing page",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.660Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex pricing",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.349Z"
+          }
+        },
+        {
+          "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+          "label": "Ramp's qualification guide",
+          "availability": {
+            "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "checked_at": "2026-12-31T06:25:35.307Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-account-requirements",
+          "label": "Brex describes",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-account-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-account-requirements",
+            "checked_at": "2026-12-31T06:25:35.549Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-credit-limits",
+          "label": "credit-limit guide",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-credit-limits",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-credit-limits",
+            "checked_at": "2026-12-31T06:25:35.680Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For instance, a company with 40 total employees but only 20 cardholders and five finance reviewers may have a different subscription structure from a company that gives every employee access.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:35.793Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:35.313Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's pricing page",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.660Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex pricing",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.349Z"
+          }
+        },
+        {
+          "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+          "label": "Ramp's qualification guide",
+          "availability": {
+            "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "checked_at": "2026-12-31T06:25:35.307Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-account-requirements",
+          "label": "Brex describes",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-account-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-account-requirements",
+            "checked_at": "2026-12-31T06:25:35.549Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-credit-limits",
+          "label": "credit-limit guide",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-credit-limits",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-credit-limits",
+            "checked_at": "2026-12-31T06:25:35.680Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The correct comparison is the written contract for actual users, not a marketing headline multiplied blindly by total staff.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:35.793Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:35.313Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's pricing page",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.660Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex pricing",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.349Z"
+          }
+        },
+        {
+          "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+          "label": "Ramp's qualification guide",
+          "availability": {
+            "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "checked_at": "2026-12-31T06:25:35.307Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-account-requirements",
+          "label": "Brex describes",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-account-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-account-requirements",
+            "checked_at": "2026-12-31T06:25:35.549Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-credit-limits",
+          "label": "credit-limit guide",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-credit-limits",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-credit-limits",
+            "checked_at": "2026-12-31T06:25:35.680Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Test the month-end process before choosing In a pilot, create a software vendor card with a recurring budget, a sales-travel budget, and a one-off equipment card.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:35.793Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:35.313Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's pricing page",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.660Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex pricing",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.349Z"
+          }
+        },
+        {
+          "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+          "label": "Ramp's qualification guide",
+          "availability": {
+            "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "checked_at": "2026-12-31T06:25:35.307Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-account-requirements",
+          "label": "Brex describes",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-account-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-account-requirements",
+            "checked_at": "2026-12-31T06:25:35.549Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-credit-limits",
+          "label": "credit-limit guide",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-credit-limits",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-credit-limits",
+            "checked_at": "2026-12-31T06:25:35.680Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A startup with $30,000 in monthly software, travel and vendor charges should compare reward value only after running this test.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:35.793Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:35.313Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's pricing page",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.660Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex pricing",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.349Z"
+          }
+        },
+        {
+          "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+          "label": "Ramp's qualification guide",
+          "availability": {
+            "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "checked_at": "2026-12-31T06:25:35.307Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-account-requirements",
+          "label": "Brex describes",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-account-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-account-requirements",
+            "checked_at": "2026-12-31T06:25:35.549Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-credit-limits",
+          "label": "credit-limit guide",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-credit-limits",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-credit-limits",
+            "checked_at": "2026-12-31T06:25:35.680Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A missed $3,000 renewal or 20 hours of administrative time can cost more than a modest difference in reward rates.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:35.793Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:35.313Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's pricing page",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.660Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex pricing",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.349Z"
+          }
+        },
+        {
+          "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+          "label": "Ramp's qualification guide",
+          "availability": {
+            "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "checked_at": "2026-12-31T06:25:35.307Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-account-requirements",
+          "label": "Brex describes",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-account-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-account-requirements",
+            "checked_at": "2026-12-31T06:25:35.549Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-credit-limits",
+          "label": "credit-limit guide",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-credit-limits",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-credit-limits",
+            "checked_at": "2026-12-31T06:25:35.680Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "At 50 employees, the same arrangement can create a budget problem.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:35.793Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:35.313Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's pricing page",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.660Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex pricing",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.349Z"
+          }
+        },
+        {
+          "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+          "label": "Ramp's qualification guide",
+          "availability": {
+            "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "checked_at": "2026-12-31T06:25:35.307Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-account-requirements",
+          "label": "Brex describes",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-account-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-account-requirements",
+            "checked_at": "2026-12-31T06:25:35.549Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-credit-limits",
+          "label": "credit-limit guide",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-credit-limits",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-credit-limits",
+            "checked_at": "2026-12-31T06:25:35.680Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Define cost centers and departments before handing out cards.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:35.793Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:35.313Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's pricing page",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.660Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex pricing",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.349Z"
+          }
+        },
+        {
+          "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+          "label": "Ramp's qualification guide",
+          "availability": {
+            "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "checked_at": "2026-12-31T06:25:35.307Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-account-requirements",
+          "label": "Brex describes",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-account-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-account-requirements",
+            "checked_at": "2026-12-31T06:25:35.549Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-credit-limits",
+          "label": "credit-limit guide",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-credit-limits",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-credit-limits",
+            "checked_at": "2026-12-31T06:25:35.680Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Run a monthly control scenario with a $6,000 engineering software budget, $4,000 of marketing ads and $2,000 of legitimate travel.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:35.793Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:35.313Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's pricing page",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.660Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex pricing",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.349Z"
+          }
+        },
+        {
+          "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+          "label": "Ramp's qualification guide",
+          "availability": {
+            "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "checked_at": "2026-12-31T06:25:35.307Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-account-requirements",
+          "label": "Brex describes",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-account-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-account-requirements",
+            "checked_at": "2026-12-31T06:25:35.549Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-credit-limits",
+          "label": "credit-limit guide",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-credit-limits",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-credit-limits",
+            "checked_at": "2026-12-31T06:25:35.680Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "During the pilot, create an authorized $250 over-budget request and observe whether the manager can grant a documented exception without permanently raising the spend limit.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:35.793Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:35.313Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's pricing page",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.660Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex pricing",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.349Z"
+          }
+        },
+        {
+          "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+          "label": "Ramp's qualification guide",
+          "availability": {
+            "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "checked_at": "2026-12-31T06:25:35.307Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-account-requirements",
+          "label": "Brex describes",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-account-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-account-requirements",
+            "checked_at": "2026-12-31T06:25:35.549Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-credit-limits",
+          "label": "credit-limit guide",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-credit-limits",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-credit-limits",
+            "checked_at": "2026-12-31T06:25:35.680Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Confirm how the accounting team will handle purchases that are refunded the following month and card transactions posted in a different currency.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:35.793Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:35.313Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's pricing page",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.660Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex pricing",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.349Z"
+          }
+        },
+        {
+          "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+          "label": "Ramp's qualification guide",
+          "availability": {
+            "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "checked_at": "2026-12-31T06:25:35.307Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-account-requirements",
+          "label": "Brex describes",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-account-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-account-requirements",
+            "checked_at": "2026-12-31T06:25:35.549Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-credit-limits",
+          "label": "credit-limit guide",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-credit-limits",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-credit-limits",
+            "checked_at": "2026-12-31T06:25:35.680Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Budget for implementation and the finance team's time Assume a controller currently spends 15 hours monthly chasing receipts and another 10 hours preparing card entries.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:35.793Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:35.313Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's pricing page",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.660Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex pricing",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.349Z"
+          }
+        },
+        {
+          "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+          "label": "Ramp's qualification guide",
+          "availability": {
+            "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "checked_at": "2026-12-31T06:25:35.307Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-account-requirements",
+          "label": "Brex describes",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-account-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-account-requirements",
+            "checked_at": "2026-12-31T06:25:35.549Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-credit-limits",
+          "label": "credit-limit guide",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-credit-limits",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-credit-limits",
+            "checked_at": "2026-12-31T06:25:35.680Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If a new automation workflow reduces that total from 25 to 12 hours, the business regains 13 hours.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:35.793Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:35.313Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's pricing page",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.660Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex pricing",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.349Z"
+          }
+        },
+        {
+          "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+          "label": "Ramp's qualification guide",
+          "availability": {
+            "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "checked_at": "2026-12-31T06:25:35.307Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-account-requirements",
+          "label": "Brex describes",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-account-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-account-requirements",
+            "checked_at": "2026-12-31T06:25:35.549Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-credit-limits",
+          "label": "credit-limit guide",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-credit-limits",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-credit-limits",
+            "checked_at": "2026-12-31T06:25:35.680Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "At an illustrative $45 fully loaded hourly labor cost, that represents $585 in monthly capacity, not guaranteed cash savings.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:35.793Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:35.313Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's pricing page",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.660Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex pricing",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.349Z"
+          }
+        },
+        {
+          "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+          "label": "Ramp's qualification guide",
+          "availability": {
+            "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "checked_at": "2026-12-31T06:25:35.307Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-account-requirements",
+          "label": "Brex describes",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-account-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-account-requirements",
+            "checked_at": "2026-12-31T06:25:35.549Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-credit-limits",
+          "label": "credit-limit guide",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-credit-limits",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-credit-limits",
+            "checked_at": "2026-12-31T06:25:35.680Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A paid plan might make economic sense if the additional controls also prevent repeated errors and the value of regained time exceeds its actual cost.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:35.793Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:35.313Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's pricing page",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.660Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex pricing",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.349Z"
+          }
+        },
+        {
+          "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+          "label": "Ramp's qualification guide",
+          "availability": {
+            "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "checked_at": "2026-12-31T06:25:35.307Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-account-requirements",
+          "label": "Brex describes",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-account-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-account-requirements",
+            "checked_at": "2026-12-31T06:25:35.549Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-credit-limits",
+          "label": "credit-limit guide",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-credit-limits",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-credit-limits",
+            "checked_at": "2026-12-31T06:25:35.680Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Confirm what happens if you cannot maintain the required cash balance or if card limits change.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:35.793Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:35.313Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's pricing page",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.660Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex pricing",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.349Z"
+          }
+        },
+        {
+          "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+          "label": "Ramp's qualification guide",
+          "availability": {
+            "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "checked_at": "2026-12-31T06:25:35.307Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-account-requirements",
+          "label": "Brex describes",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-account-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-account-requirements",
+            "checked_at": "2026-12-31T06:25:35.549Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-credit-limits",
+          "label": "credit-limit guide",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-credit-limits",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-credit-limits",
+            "checked_at": "2026-12-31T06:25:35.680Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "In either case, measure card adoption, uncategorized purchases, approval delays, duplicate subscriptions and close time during the first month.",
+      "evidence_links": [
+        {
+          "url": "https://ramp.com/",
+          "label": "Ramp",
+          "availability": {
+            "url": "https://ramp.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/",
+            "checked_at": "2026-12-31T06:25:35.793Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/",
+          "label": "Brex",
+          "availability": {
+            "url": "https://www.brex.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/",
+            "checked_at": "2026-12-31T06:25:35.313Z"
+          }
+        },
+        {
+          "url": "https://ramp.com/pricing",
+          "label": "Ramp's pricing page",
+          "availability": {
+            "url": "https://ramp.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://ramp.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.660Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/pricing",
+          "label": "Brex pricing",
+          "availability": {
+            "url": "https://www.brex.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/pricing",
+            "checked_at": "2026-12-31T06:25:35.349Z"
+          }
+        },
+        {
+          "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+          "label": "Ramp's qualification guide",
+          "availability": {
+            "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+            "checked_at": "2026-12-31T06:25:35.307Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-account-requirements",
+          "label": "Brex describes",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-account-requirements",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-account-requirements",
+            "checked_at": "2026-12-31T06:25:35.549Z"
+          }
+        },
+        {
+          "url": "https://www.brex.com/support/brex-credit-limits",
+          "label": "credit-limit guide",
+          "availability": {
+            "url": "https://www.brex.com/support/brex-credit-limits",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.brex.com/support/brex-credit-limits",
+            "checked_at": "2026-12-31T06:25:35.680Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://ramp.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://ramp.com/",
+      "checked_at": "2026-12-31T06:25:35.793Z"
+    },
+    {
+      "url": "https://www.brex.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.brex.com/",
+      "checked_at": "2026-12-31T06:25:35.313Z"
+    },
+    {
+      "url": "https://ramp.com/pricing",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://ramp.com/pricing",
+      "checked_at": "2026-12-31T06:25:35.660Z"
+    },
+    {
+      "url": "https://www.brex.com/pricing",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.brex.com/pricing",
+      "checked_at": "2026-12-31T06:25:35.349Z"
+    },
+    {
+      "url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://support.ramp.com/applying-and-signing-up-for-ramp-us-based/",
+      "checked_at": "2026-12-31T06:25:35.307Z"
+    },
+    {
+      "url": "https://www.brex.com/support/brex-account-requirements",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.brex.com/support/brex-account-requirements",
+      "checked_at": "2026-12-31T06:25:35.549Z"
+    },
+    {
+      "url": "https://www.brex.com/support/brex-credit-limits",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.brex.com/support/brex-credit-limits",
+      "checked_at": "2026-12-31T06:25:35.680Z"
+    }
+  ]
+}

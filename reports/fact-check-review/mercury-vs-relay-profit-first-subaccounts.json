@@ -1,0 +1,2806 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": ">-",
+    "slug": "mercury-vs-relay-profit-first-subaccounts",
+    "source_file": "src/content/posts/mercury-vs-relay-profit-first-subaccounts.md"
+  },
+  "generated_at": "2026-12-31T06:25:32.115Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 29,
+    "claims_with_source_links": 29,
+    "claims_needing_sources": 0,
+    "source_links_tested": 8,
+    "accessible_source_links": 5,
+    "inaccessible_source_links": 3
+  },
+  "candidates": [
+    {
+      "claim": "Mercury and Relay both let eligible businesses separate operating funds from tax reserves and other cash goals.",
+      "evidence_links": [
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "Mercury's pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:25:31.918Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+          "label": "Relay's plan documentation",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "checked_at": "2026-12-31T06:25:31.938Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:25:31.940Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:25:31.962Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:25:32.115Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account management guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:25:32.025Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "automatic transfer documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:25:32.019Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+          "label": "transfer-rule calculation update",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "checked_at": "2026-12-31T06:25:32.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Mercury versus Relay: the useful differences Feature Mercury business banking Relay Starter Required monthly banking fee None for core banking $0 Additional accounts Additional checking and savings accounts; confirm current allowable count Up to 20 checking and two savings accounts Automation Fixed amount, balance percentages and incoming funds percentages Custom allocation rules and Profit First-oriented setup Domestic ACH Published pricing includes free ACH, including same-day where available Standard ACH included; same-day $1 on Starter Paid plans Advanced subscriptions start at $35/month Grow $30/month; Scale $90 promo, normally $120/month Deposit arrangement Partner bank and sweep network, subject to conditions Partner bank and sweep network, subject to conditions The figures reflect publicly listed terms at the time of review.",
+      "evidence_links": [
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "Mercury's pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:25:31.918Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+          "label": "Relay's plan documentation",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "checked_at": "2026-12-31T06:25:31.938Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:25:31.940Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:25:31.962Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:25:32.115Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account management guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:25:32.025Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "automatic transfer documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:25:32.019Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+          "label": "transfer-rule calculation update",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "checked_at": "2026-12-31T06:25:32.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "See Mercury's pricing and Relay's plan documentation before selecting the service; eligibility, fees and rates can change.",
+      "evidence_links": [
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "Mercury's pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:25:31.918Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+          "label": "Relay's plan documentation",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "checked_at": "2026-12-31T06:25:31.938Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:25:31.940Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:25:31.962Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:25:32.115Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account management guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:25:32.025Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "automatic transfer documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:25:32.019Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+          "label": "transfer-rule calculation update",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "checked_at": "2026-12-31T06:25:32.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Relay Starter permits up to 20 checking accounts, which is plenty even for a business that splits out a few special purposes such as annual insurance, equipment or marketing.",
+      "evidence_links": [
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "Mercury's pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:25:31.918Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+          "label": "Relay's plan documentation",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "checked_at": "2026-12-31T06:25:31.938Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:25:31.940Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:25:31.962Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:25:32.115Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account management guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:25:32.025Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "automatic transfer documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:25:32.019Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+          "label": "transfer-rule calculation update",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "checked_at": "2026-12-31T06:25:32.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Depending on the chosen rules, money can move as eligible receipts arrive or on the defined schedule.",
+      "evidence_links": [
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "Mercury's pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:25:31.918Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+          "label": "Relay's plan documentation",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "checked_at": "2026-12-31T06:25:31.938Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:25:31.940Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:25:31.962Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:25:32.115Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account management guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:25:32.025Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "automatic transfer documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:25:32.019Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+          "label": "transfer-rule calculation update",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "checked_at": "2026-12-31T06:25:32.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Funds required for recurring debits should stay in a checking account that can service them on time.",
+      "evidence_links": [
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "Mercury's pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:25:31.918Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+          "label": "Relay's plan documentation",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "checked_at": "2026-12-31T06:25:31.938Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:25:31.940Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:25:31.962Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:25:32.115Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account management guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:25:32.025Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "automatic transfer documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:25:32.019Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+          "label": "transfer-rule calculation update",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "checked_at": "2026-12-31T06:25:32.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Relay Starter advertises a 1.26% variable savings APY; Grow currently lists 1.99%, and Scale advertises 3.42%, subject to applicable terms.",
+      "evidence_links": [
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "Mercury's pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:25:31.918Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+          "label": "Relay's plan documentation",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "checked_at": "2026-12-31T06:25:31.938Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:25:31.940Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:25:31.962Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:25:32.115Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account management guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:25:32.025Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "automatic transfer documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:25:32.019Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+          "label": "transfer-rule calculation update",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "checked_at": "2026-12-31T06:25:32.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Although the documentation does not give a universal count, the capability is sufficient for businesses that can open their required accounts.",
+      "evidence_links": [
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "Mercury's pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:25:31.918Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+          "label": "Relay's plan documentation",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "checked_at": "2026-12-31T06:25:31.938Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:25:31.940Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:25:31.962Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:25:32.115Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account management guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:25:32.025Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "automatic transfer documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:25:32.019Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+          "label": "transfer-rule calculation update",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "checked_at": "2026-12-31T06:25:32.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Confirm the actual limit and eligibility during setup rather than treating the absence of a number as permission to open unlimited accounts.",
+      "evidence_links": [
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "Mercury's pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:25:31.918Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+          "label": "Relay's plan documentation",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "checked_at": "2026-12-31T06:25:31.938Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:25:31.940Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:25:31.962Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:25:32.115Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account management guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:25:32.025Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "automatic transfer documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:25:32.019Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+          "label": "transfer-rule calculation update",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "checked_at": "2026-12-31T06:25:32.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Mercury's core banking does not charge a required monthly fee or minimum balance, and optional paid subscriptions provide advanced features.",
+      "evidence_links": [
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "Mercury's pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:25:31.918Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+          "label": "Relay's plan documentation",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "checked_at": "2026-12-31T06:25:31.938Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:25:31.940Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:25:31.962Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:25:32.115Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account management guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:25:32.025Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "automatic transfer documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:25:32.019Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+          "label": "transfer-rule calculation update",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "checked_at": "2026-12-31T06:25:32.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "An important technical detail appears in Mercury's May 2026 transfer-rule calculation update : each percentage rule is applied against the starting available balance or total incoming transaction, rather than shrinking the calculation base after each previous percentage rule.",
+      "evidence_links": [
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "Mercury's pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:25:31.918Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+          "label": "Relay's plan documentation",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "checked_at": "2026-12-31T06:25:31.938Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:25:31.940Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:25:31.962Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:25:32.115Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account management guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:25:32.025Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "automatic transfer documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:25:32.019Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+          "label": "transfer-rule calculation update",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "checked_at": "2026-12-31T06:25:32.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Example allocation: compare what the banking rules do Assume a $20,000 settled customer payment needs to be distributed among operating cash (55%), owner compensation (20%), tax reserve (15%), profit (5%) and a contingency fund (5%), based on an independently established budget.",
+      "evidence_links": [
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "Mercury's pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:25:31.918Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+          "label": "Relay's plan documentation",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "checked_at": "2026-12-31T06:25:31.938Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:25:31.940Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:25:31.962Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:25:32.115Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account management guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:25:32.025Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "automatic transfer documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:25:32.019Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+          "label": "transfer-rule calculation update",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "checked_at": "2026-12-31T06:25:32.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The expected balances are $11,000, $4,000, $3,000, $1,000 and $1,000 respectively.",
+      "evidence_links": [
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "Mercury's pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:25:31.918Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+          "label": "Relay's plan documentation",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "checked_at": "2026-12-31T06:25:31.938Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:25:31.940Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:25:31.962Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:25:32.115Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account management guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:25:32.025Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "automatic transfer documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:25:32.019Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+          "label": "transfer-rule calculation update",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "checked_at": "2026-12-31T06:25:32.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If the first four are automatic transfers and the remaining amount stays in the source account, the rules sum correctly to 100%.",
+      "evidence_links": [
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "Mercury's pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:25:31.918Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+          "label": "Relay's plan documentation",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "checked_at": "2026-12-31T06:25:31.938Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:25:31.940Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:25:31.962Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:25:32.115Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account management guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:25:32.025Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "automatic transfer documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:25:32.019Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+          "label": "transfer-rule calculation update",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "checked_at": "2026-12-31T06:25:32.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Suppose a manager accidentally adds another 10% rule.",
+      "evidence_links": [
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "Mercury's pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:25:31.918Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+          "label": "Relay's plan documentation",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "checked_at": "2026-12-31T06:25:31.938Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:25:31.940Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:25:31.962Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:25:32.115Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account management guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:25:32.025Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "automatic transfer documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:25:32.019Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+          "label": "transfer-rule calculation update",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "checked_at": "2026-12-31T06:25:32.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Mercury's updated approach would still calculate each allocation against the original $20,000, so the total requested amount could exceed available funds; some later activity might fail.",
+      "evidence_links": [
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "Mercury's pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:25:31.918Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+          "label": "Relay's plan documentation",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "checked_at": "2026-12-31T06:25:31.938Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:25:31.940Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:25:31.962Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:25:32.115Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account management guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:25:32.025Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "automatic transfer documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:25:32.019Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+          "label": "transfer-rule calculation update",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "checked_at": "2026-12-31T06:25:32.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "What about transaction costs and savings yields?",
+      "evidence_links": [
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "Mercury's pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:25:31.918Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+          "label": "Relay's plan documentation",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "checked_at": "2026-12-31T06:25:31.938Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:25:31.940Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:25:31.962Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:25:32.115Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account management guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:25:32.025Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "automatic transfer documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:25:32.019Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+          "label": "transfer-rule calculation update",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "checked_at": "2026-12-31T06:25:32.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A business making five eligible urgent same-day ACH payments each month would incur $5 at Relay Starter's published $1 fee.",
+      "evidence_links": [
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "Mercury's pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:25:31.918Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+          "label": "Relay's plan documentation",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "checked_at": "2026-12-31T06:25:31.938Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:25:31.940Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:25:31.962Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:25:32.115Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account management guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:25:32.025Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "automatic transfer documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:25:32.019Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+          "label": "transfer-rule calculation update",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "checked_at": "2026-12-31T06:25:32.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Mercury's published fee is $0 for eligible domestic ACH.",
+      "evidence_links": [
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "Mercury's pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:25:31.918Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+          "label": "Relay's plan documentation",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "checked_at": "2026-12-31T06:25:31.938Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:25:31.940Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:25:31.962Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:25:32.115Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account management guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:25:32.025Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "automatic transfer documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:25:32.019Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+          "label": "transfer-rule calculation update",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "checked_at": "2026-12-31T06:25:32.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For routine transfers, both advertise no standard ACH fee under core plans.",
+      "evidence_links": [
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "Mercury's pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:25:31.918Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+          "label": "Relay's plan documentation",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "checked_at": "2026-12-31T06:25:31.938Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:25:31.940Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:25:31.962Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:25:32.115Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account management guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:25:32.025Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "automatic transfer documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:25:32.019Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+          "label": "transfer-rule calculation update",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "checked_at": "2026-12-31T06:25:32.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Relay Grow's added checking count is not an upgrade from Starter's 20; the extra fees buy other features and a higher savings rate.",
+      "evidence_links": [
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "Mercury's pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:25:31.918Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+          "label": "Relay's plan documentation",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "checked_at": "2026-12-31T06:25:31.938Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:25:31.940Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:25:31.962Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:25:32.115Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account management guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:25:32.025Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "automatic transfer documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:25:32.019Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+          "label": "transfer-rule calculation update",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "checked_at": "2026-12-31T06:25:32.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ignoring transaction discounts, its 0.73-percentage-point savings rate difference compared with Starter would require roughly $49,315 held for a full year to offset the $360 annual subscription.",
+      "evidence_links": [
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "Mercury's pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:25:31.918Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+          "label": "Relay's plan documentation",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "checked_at": "2026-12-31T06:25:31.938Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:25:31.940Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:25:31.962Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:25:32.115Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account management guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:25:32.025Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "automatic transfer documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:25:32.019Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+          "label": "transfer-rule calculation update",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "checked_at": "2026-12-31T06:25:32.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "This simple calculation assumes unchanged variable rates, stable balances and eligibility, before tax and compounding details.",
+      "evidence_links": [
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "Mercury's pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:25:31.918Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+          "label": "Relay's plan documentation",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "checked_at": "2026-12-31T06:25:31.938Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:25:31.940Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:25:31.962Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:25:32.115Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account management guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:25:32.025Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "automatic transfer documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:25:32.019Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+          "label": "transfer-rule calculation update",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "checked_at": "2026-12-31T06:25:32.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Implementation questions before moving to either provider Can you open every checking and savings account required by your current financial plan?",
+      "evidence_links": [
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "Mercury's pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:25:31.918Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+          "label": "Relay's plan documentation",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "checked_at": "2026-12-31T06:25:31.938Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:25:31.940Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:25:31.962Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:25:32.115Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account management guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:25:32.025Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "automatic transfer documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:25:32.019Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+          "label": "transfer-rule calculation update",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "checked_at": "2026-12-31T06:25:32.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Check entity and industry eligibility as well.",
+      "evidence_links": [
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "Mercury's pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:25:31.918Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+          "label": "Relay's plan documentation",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "checked_at": "2026-12-31T06:25:31.938Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:25:31.940Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:25:31.962Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:25:32.115Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account management guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:25:32.025Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "automatic transfer documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:25:32.019Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+          "label": "transfer-rule calculation update",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "checked_at": "2026-12-31T06:25:32.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "How will you export statements and validate the bank ledger each month?",
+      "evidence_links": [
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "Mercury's pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:25:31.918Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+          "label": "Relay's plan documentation",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "checked_at": "2026-12-31T06:25:31.938Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:25:31.940Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:25:31.962Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:25:32.115Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account management guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:25:32.025Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "automatic transfer documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:25:32.019Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+          "label": "transfer-rule calculation update",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "checked_at": "2026-12-31T06:25:32.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Read the relevant FDIC and sweep-network disclosures, and do not assume coverage advertised across network banks is universally available to you.",
+      "evidence_links": [
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "Mercury's pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:25:31.918Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+          "label": "Relay's plan documentation",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "checked_at": "2026-12-31T06:25:31.938Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:25:31.940Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:25:31.962Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:25:32.115Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account management guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:25:32.025Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "automatic transfer documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:25:32.019Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+          "label": "transfer-rule calculation update",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "checked_at": "2026-12-31T06:25:32.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Choose Mercury as the leading alternative when its account automation, business eligibility and payments structure match your operating needs more closely.",
+      "evidence_links": [
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "Mercury's pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:25:31.918Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+          "label": "Relay's plan documentation",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "checked_at": "2026-12-31T06:25:31.938Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:25:31.940Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:25:31.962Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:25:32.115Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account management guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:25:32.025Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "automatic transfer documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:25:32.019Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+          "label": "transfer-rule calculation update",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "checked_at": "2026-12-31T06:25:32.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For many solo operators, both core accounts are capable and the cost difference is small; actual workflow suitability and access to cash should decide.",
+      "evidence_links": [
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "Mercury's pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:25:31.918Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+          "label": "Relay's plan documentation",
+          "availability": {
+            "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+            "checked_at": "2026-12-31T06:25:31.938Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:25:31.940Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:25:31.962Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:25:32.115Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account management guide",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:25:32.025Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "automatic transfer documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:25:32.019Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+          "label": "transfer-rule calculation update",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+            "checked_at": "2026-12-31T06:25:32.074Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://mercury.com/pricing",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://mercury.com/pricing",
+      "checked_at": "2026-12-31T06:25:31.918Z"
+    },
+    {
+      "url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://relayfi.com/hc/en-us/articles/35671952781204-Overview-of-Relay-Subscription-Plans/",
+      "checked_at": "2026-12-31T06:25:31.938Z"
+    },
+    {
+      "url": "https://relayfi.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://relayfi.com/",
+      "checked_at": "2026-12-31T06:25:31.940Z"
+    },
+    {
+      "url": "https://relayfi.com/profit-first/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://relayfi.com/profit-first/",
+      "checked_at": "2026-12-31T06:25:31.962Z"
+    },
+    {
+      "url": "https://mercury.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://mercury.com/",
+      "checked_at": "2026-12-31T06:25:32.115Z"
+    },
+    {
+      "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+      "checked_at": "2026-12-31T06:25:32.025Z"
+    },
+    {
+      "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+      "checked_at": "2026-12-31T06:25:32.019Z"
+    },
+    {
+      "url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://support.mercury.com/hc/en-us/articles/49046265554580-How-percentage-based-auto-transfer-rules-are-calculated",
+      "checked_at": "2026-12-31T06:25:32.074Z"
+    }
+  ]
+}

@@ -1,0 +1,971 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best Business Checking Account for Nonprofits & 501(c)(3) Organizations",
+    "slug": "best-business-checking-nonprofits-501c3",
+    "source_file": "src/content/posts/best-business-checking-nonprofits-501c3.md"
+  },
+  "generated_at": "2026-12-31T06:24:20.569Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 26,
+    "claims_with_source_links": 26,
+    "claims_needing_sources": 0,
+    "source_links_tested": 3,
+    "accessible_source_links": 3,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "Charitable organizations often collect revenue in bursts: a fundraising gala, grant installment, year-end donations or a community event.",
+      "evidence_links": [
+        {
+          "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+          "label": "US Bank Nonprofit Checking",
+          "availability": {
+            "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "checked_at": "2026-12-31T06:24:20.569Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A nonprofit checking account should therefore accommodate unusual deposit patterns without imposing a fee every time balances fall.",
+      "evidence_links": [
+        {
+          "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+          "label": "US Bank Nonprofit Checking",
+          "availability": {
+            "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "checked_at": "2026-12-31T06:24:20.569Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A general business account with attractive features is not necessarily available to a 501(c)(3), nor is an account designed for one nonprofit structure suitable for every tax-exempt organization.",
+      "evidence_links": [
+        {
+          "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+          "label": "US Bank Nonprofit Checking",
+          "availability": {
+            "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "checked_at": "2026-12-31T06:24:20.569Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Bank Nonprofit Checking No monthly maintenance fee or minimum balance restriction; 1,800 free transactions and 300 free cash deposit units annually Transaction definition, excess charges, local cash deposit and interest conditions All America Bank Nonprofit Organization Checking No monthly fee or ongoing minimum balance; $50 opening deposit; ten free monthly online bill payments Organization eligibility, deposit access, transaction fees beyond allotment Local community bank or credit union Request written nonprofit account terms Cash collection needs, branch availability, signer changes, dual control, fees Source · US Bank Nonprofit Checking",
+      "evidence_links": [
+        {
+          "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+          "label": "US Bank Nonprofit Checking",
+          "availability": {
+            "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "checked_at": "2026-12-31T06:24:20.569Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Cash deposit units and qualifying transactions follow its pricing disclosures; they are not unlimited.",
+      "evidence_links": [
+        {
+          "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+          "label": "U.S. Bank's nonprofit checking",
+          "availability": {
+            "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "checked_at": "2026-12-31T06:24:20.569Z"
+          }
+        },
+        {
+          "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+          "label": "All America Bank's nonprofit checking page",
+          "availability": {
+            "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "checked_at": "2026-12-31T06:24:20.515Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+          "label": "IRS explains that tax-exempt organizations generally require their own EIN",
+          "availability": {
+            "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "checked_at": "2026-12-31T06:24:20.374Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "All America Bank's nonprofit checking page identifies particular tax-exempt categories and publishes a $50 minimum initial deposit, no maintenance fee or ongoing minimum and ten free online bill-pay transactions monthly, after which it lists a 50-cent per-item charge.",
+      "evidence_links": [
+        {
+          "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+          "label": "U.S. Bank's nonprofit checking",
+          "availability": {
+            "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "checked_at": "2026-12-31T06:24:20.569Z"
+          }
+        },
+        {
+          "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+          "label": "All America Bank's nonprofit checking page",
+          "availability": {
+            "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "checked_at": "2026-12-31T06:24:20.515Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+          "label": "IRS explains that tax-exempt organizations generally require their own EIN",
+          "availability": {
+            "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "checked_at": "2026-12-31T06:24:20.374Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Gather the organization&8217;s formation records, bylaws, EIN, exemption determination where applicable and a signed board resolution naming authorized representatives.",
+      "evidence_links": [
+        {
+          "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+          "label": "U.S. Bank's nonprofit checking",
+          "availability": {
+            "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "checked_at": "2026-12-31T06:24:20.569Z"
+          }
+        },
+        {
+          "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+          "label": "All America Bank's nonprofit checking page",
+          "availability": {
+            "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "checked_at": "2026-12-31T06:24:20.515Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+          "label": "IRS explains that tax-exempt organizations generally require their own EIN",
+          "availability": {
+            "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "checked_at": "2026-12-31T06:24:20.374Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Bank requirements vary with organization type and state.",
+      "evidence_links": [
+        {
+          "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+          "label": "U.S. Bank's nonprofit checking",
+          "availability": {
+            "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "checked_at": "2026-12-31T06:24:20.569Z"
+          }
+        },
+        {
+          "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+          "label": "All America Bank's nonprofit checking page",
+          "availability": {
+            "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "checked_at": "2026-12-31T06:24:20.515Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+          "label": "IRS explains that tax-exempt organizations generally require their own EIN",
+          "availability": {
+            "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "checked_at": "2026-12-31T06:24:20.374Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "When officers rotate, promptly remove old permissions, retrieve physical payment cards and update access according to the bank&8217;s process.",
+      "evidence_links": [
+        {
+          "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+          "label": "U.S. Bank's nonprofit checking",
+          "availability": {
+            "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "checked_at": "2026-12-31T06:24:20.569Z"
+          }
+        },
+        {
+          "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+          "label": "All America Bank's nonprofit checking page",
+          "availability": {
+            "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "checked_at": "2026-12-31T06:24:20.515Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+          "label": "IRS explains that tax-exempt organizations generally require their own EIN",
+          "availability": {
+            "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "checked_at": "2026-12-31T06:24:20.374Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Manage restricted donations separately in accounting records Suppose a community nonprofit raises $30,000, including $18,000 specifically restricted to a summer food-assistance program.",
+      "evidence_links": [
+        {
+          "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+          "label": "U.S. Bank's nonprofit checking",
+          "availability": {
+            "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "checked_at": "2026-12-31T06:24:20.569Z"
+          }
+        },
+        {
+          "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+          "label": "All America Bank's nonprofit checking page",
+          "availability": {
+            "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "checked_at": "2026-12-31T06:24:20.515Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+          "label": "IRS explains that tax-exempt organizations generally require their own EIN",
+          "availability": {
+            "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "checked_at": "2026-12-31T06:24:20.374Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The general checking balance is not $30,000 available for ordinary overhead.",
+      "evidence_links": [
+        {
+          "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+          "label": "U.S. Bank's nonprofit checking",
+          "availability": {
+            "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "checked_at": "2026-12-31T06:24:20.569Z"
+          }
+        },
+        {
+          "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+          "label": "All America Bank's nonprofit checking page",
+          "availability": {
+            "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "checked_at": "2026-12-31T06:24:20.515Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+          "label": "IRS explains that tax-exempt organizations generally require their own EIN",
+          "availability": {
+            "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "checked_at": "2026-12-31T06:24:20.374Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Set up fund accounting or sub-ledgers that reflect the donor restrictions and board-designated reserves accurately, and hold separately titled or purpose-specific bank accounts when required by a grant or policy.",
+      "evidence_links": [
+        {
+          "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+          "label": "U.S. Bank's nonprofit checking",
+          "availability": {
+            "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "checked_at": "2026-12-31T06:24:20.569Z"
+          }
+        },
+        {
+          "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+          "label": "All America Bank's nonprofit checking page",
+          "availability": {
+            "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "checked_at": "2026-12-31T06:24:20.515Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+          "label": "IRS explains that tax-exempt organizations generally require their own EIN",
+          "availability": {
+            "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "checked_at": "2026-12-31T06:24:20.374Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Similarly, when an event sells tickets online, reconcile the gross contribution, ticket revenue, payment charges, refunds and net settlement.",
+      "evidence_links": [
+        {
+          "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+          "label": "U.S. Bank's nonprofit checking",
+          "availability": {
+            "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "checked_at": "2026-12-31T06:24:20.569Z"
+          }
+        },
+        {
+          "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+          "label": "All America Bank's nonprofit checking page",
+          "availability": {
+            "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "checked_at": "2026-12-31T06:24:20.515Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+          "label": "IRS explains that tax-exempt organizations generally require their own EIN",
+          "availability": {
+            "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "checked_at": "2026-12-31T06:24:20.374Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Suppose an event raises $2,300 in cash, $1,800 in checks and $5,500 online before fees.",
+      "evidence_links": [
+        {
+          "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+          "label": "U.S. Bank's nonprofit checking",
+          "availability": {
+            "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "checked_at": "2026-12-31T06:24:20.569Z"
+          }
+        },
+        {
+          "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+          "label": "All America Bank's nonprofit checking page",
+          "availability": {
+            "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "checked_at": "2026-12-31T06:24:20.515Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+          "label": "IRS explains that tax-exempt organizations generally require their own EIN",
+          "availability": {
+            "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "checked_at": "2026-12-31T06:24:20.374Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The bank may show one cash-and-check deposit of $4,100 and a separate electronic settlement for less than $5,500 after processing costs.",
+      "evidence_links": [
+        {
+          "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+          "label": "U.S. Bank's nonprofit checking",
+          "availability": {
+            "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "checked_at": "2026-12-31T06:24:20.569Z"
+          }
+        },
+        {
+          "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+          "label": "All America Bank's nonprofit checking page",
+          "availability": {
+            "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "checked_at": "2026-12-31T06:24:20.515Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+          "label": "IRS explains that tax-exempt organizations generally require their own EIN",
+          "availability": {
+            "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "checked_at": "2026-12-31T06:24:20.374Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Keeping the gross receipts, deposit slips, platform reports and fees distinct in the accounting system helps the organization reconcile the full $9,600 and explain the difference between the reported donations and the actual deposits.",
+      "evidence_links": [
+        {
+          "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+          "label": "U.S. Bank's nonprofit checking",
+          "availability": {
+            "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "checked_at": "2026-12-31T06:24:20.569Z"
+          }
+        },
+        {
+          "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+          "label": "All America Bank's nonprofit checking page",
+          "availability": {
+            "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "checked_at": "2026-12-31T06:24:20.515Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+          "label": "IRS explains that tax-exempt organizations generally require their own EIN",
+          "availability": {
+            "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "checked_at": "2026-12-31T06:24:20.374Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask how the bank supports deposits when different event leads handle cash and checks.",
+      "evidence_links": [
+        {
+          "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+          "label": "U.S. Bank's nonprofit checking",
+          "availability": {
+            "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "checked_at": "2026-12-31T06:24:20.569Z"
+          }
+        },
+        {
+          "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+          "label": "All America Bank's nonprofit checking page",
+          "availability": {
+            "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "checked_at": "2026-12-31T06:24:20.515Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+          "label": "IRS explains that tax-exempt organizations generally require their own EIN",
+          "availability": {
+            "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "checked_at": "2026-12-31T06:24:20.374Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Price the account for a busy event month and a quiet month.",
+      "evidence_links": [
+        {
+          "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+          "label": "U.S. Bank's nonprofit checking",
+          "availability": {
+            "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "checked_at": "2026-12-31T06:24:20.569Z"
+          }
+        },
+        {
+          "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+          "label": "All America Bank's nonprofit checking page",
+          "availability": {
+            "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "checked_at": "2026-12-31T06:24:20.515Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+          "label": "IRS explains that tax-exempt organizations generally require their own EIN",
+          "availability": {
+            "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "checked_at": "2026-12-31T06:24:20.374Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A hypothetical account carrying $15 in monthly fees for nine months and $25 in extra transaction fees during three event months costs $210 under those simplified assumptions.",
+      "evidence_links": [
+        {
+          "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+          "label": "U.S. Bank's nonprofit checking",
+          "availability": {
+            "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "checked_at": "2026-12-31T06:24:20.569Z"
+          }
+        },
+        {
+          "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+          "label": "All America Bank's nonprofit checking page",
+          "availability": {
+            "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "checked_at": "2026-12-31T06:24:20.515Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+          "label": "IRS explains that tax-exempt organizations generally require their own EIN",
+          "availability": {
+            "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "checked_at": "2026-12-31T06:24:20.374Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A competing account with a higher baseline fee might be less expensive if it includes the typical event transaction count or cash deposits.",
+      "evidence_links": [
+        {
+          "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+          "label": "U.S. Bank's nonprofit checking",
+          "availability": {
+            "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "checked_at": "2026-12-31T06:24:20.569Z"
+          }
+        },
+        {
+          "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+          "label": "All America Bank's nonprofit checking page",
+          "availability": {
+            "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "checked_at": "2026-12-31T06:24:20.515Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+          "label": "IRS explains that tax-exempt organizations generally require their own EIN",
+          "availability": {
+            "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "checked_at": "2026-12-31T06:24:20.374Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Gather actual fee and deposit schedules before comparing.",
+      "evidence_links": [
+        {
+          "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+          "label": "U.S. Bank's nonprofit checking",
+          "availability": {
+            "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "checked_at": "2026-12-31T06:24:20.569Z"
+          }
+        },
+        {
+          "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+          "label": "All America Bank's nonprofit checking page",
+          "availability": {
+            "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "checked_at": "2026-12-31T06:24:20.515Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+          "label": "IRS explains that tax-exempt organizations generally require their own EIN",
+          "availability": {
+            "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "checked_at": "2026-12-31T06:24:20.374Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The best account should support accountability and straightforward day-to-day administration, not just a low advertised fee.",
+      "evidence_links": [
+        {
+          "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+          "label": "U.S. Bank's nonprofit checking",
+          "availability": {
+            "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "checked_at": "2026-12-31T06:24:20.569Z"
+          }
+        },
+        {
+          "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+          "label": "All America Bank's nonprofit checking page",
+          "availability": {
+            "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "checked_at": "2026-12-31T06:24:20.515Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+          "label": "IRS explains that tax-exempt organizations generally require their own EIN",
+          "availability": {
+            "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "checked_at": "2026-12-31T06:24:20.374Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Check deposit insurance and seasonal costs Estimate annual transaction count and cash deposit size before comparing a no-monthly-fee account with a paid banking package.",
+      "evidence_links": [
+        {
+          "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+          "label": "U.S. Bank's nonprofit checking",
+          "availability": {
+            "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "checked_at": "2026-12-31T06:24:20.569Z"
+          }
+        },
+        {
+          "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+          "label": "All America Bank's nonprofit checking page",
+          "availability": {
+            "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "checked_at": "2026-12-31T06:24:20.515Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+          "label": "IRS explains that tax-exempt organizations generally require their own EIN",
+          "availability": {
+            "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "checked_at": "2026-12-31T06:24:20.374Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Confirm bank deposit insurance rules with the institution; individual donors and account names do not each create separate coverage for the organization.",
+      "evidence_links": [
+        {
+          "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+          "label": "U.S. Bank's nonprofit checking",
+          "availability": {
+            "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "checked_at": "2026-12-31T06:24:20.569Z"
+          }
+        },
+        {
+          "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+          "label": "All America Bank's nonprofit checking page",
+          "availability": {
+            "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "checked_at": "2026-12-31T06:24:20.515Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+          "label": "IRS explains that tax-exempt organizations generally require their own EIN",
+          "availability": {
+            "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "checked_at": "2026-12-31T06:24:20.374Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Bank offers a useful combination of annual allowances and nonprofit-specific features; All America Bank is worth reviewing for straightforward electronic activity.",
+      "evidence_links": [
+        {
+          "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+          "label": "U.S. Bank's nonprofit checking",
+          "availability": {
+            "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "checked_at": "2026-12-31T06:24:20.569Z"
+          }
+        },
+        {
+          "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+          "label": "All America Bank's nonprofit checking page",
+          "availability": {
+            "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "checked_at": "2026-12-31T06:24:20.515Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+          "label": "IRS explains that tax-exempt organizations generally require their own EIN",
+          "availability": {
+            "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "checked_at": "2026-12-31T06:24:20.374Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Choose after confirming genuine nonprofit eligibility, deposit access and workable board controls rather than relying on the word &8220;free.&8221;",
+      "evidence_links": [
+        {
+          "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+          "label": "U.S. Bank's nonprofit checking",
+          "availability": {
+            "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+            "checked_at": "2026-12-31T06:24:20.569Z"
+          }
+        },
+        {
+          "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+          "label": "All America Bank's nonprofit checking page",
+          "availability": {
+            "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+            "checked_at": "2026-12-31T06:24:20.515Z"
+          }
+        },
+        {
+          "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+          "label": "IRS explains that tax-exempt organizations generally require their own EIN",
+          "availability": {
+            "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+            "checked_at": "2026-12-31T06:24:20.374Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.usbank.com/business-banking/banking-products/business-bank-accounts/business-checking-account/nonprofit-checking-account.html",
+      "checked_at": "2026-12-31T06:24:20.569Z"
+    },
+    {
+      "url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://allamerica.bank/business/banking/checking/nonprofit-organization-checking",
+      "checked_at": "2026-12-31T06:24:20.515Z"
+    },
+    {
+      "url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.irs.gov/charities-non-profits/employer-identification-numbers-for-tax-exempt-organizations",
+      "checked_at": "2026-12-31T06:24:20.374Z"
+    }
+  ]
+}

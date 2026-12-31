@@ -1,0 +1,1434 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best Estimating & Takeoff Software for Residential Remodeling Contractors",
+    "slug": "estimating-takeoff-software-residential-remodeling",
+    "source_file": "src/content/posts/estimating-takeoff-software-residential-remodeling.md"
+  },
+  "generated_at": "2026-12-31T06:25:20.008Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 19,
+    "claims_with_source_links": 19,
+    "claims_needing_sources": 0,
+    "source_links_tested": 6,
+    "accessible_source_links": 5,
+    "inaccessible_source_links": 1
+  },
+  "candidates": [
+    {
+      "claim": "Compare the price of the estimating workflow Product Published starting rate Useful distinction Buildxact Foundation $199/month; $2,030 billed annually Digital quantities, quotations, supplier connection, unlimited users Buildxact Pro $399/month; $4,070 annually Job scheduling and management once projects move beyond estimates STACK Takeoff &amp; Estimate As low as $299/user/month Measurement, quantities, material/labor estimates and plans Source: Buildxact published pricing and STACK pricing .",
+      "evidence_links": [
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact published pricing",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:19.791Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/pricing/",
+          "label": "STACK pricing",
+          "availability": {
+            "url": "https://www.stackct.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/pricing/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:19.805Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+          "label": "remodeling workflow",
+          "availability": {
+            "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "checked_at": "2026-12-31T06:25:20.008Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/",
+          "label": "STACK",
+          "availability": {
+            "url": "https://www.stackct.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+          "label": "licensing guide",
+          "availability": {
+            "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "checked_at": "2026-12-31T06:25:19.981Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A company sending ten quotes each month that needs only three licensed users may value the unlimited-user policy, whereas a sole estimator comparing hundreds of commercial plans may prioritize advanced measurements.",
+      "evidence_links": [
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact published pricing",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:19.791Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/pricing/",
+          "label": "STACK pricing",
+          "availability": {
+            "url": "https://www.stackct.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/pricing/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:19.805Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+          "label": "remodeling workflow",
+          "availability": {
+            "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "checked_at": "2026-12-31T06:25:20.008Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/",
+          "label": "STACK",
+          "availability": {
+            "url": "https://www.stackct.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+          "label": "licensing guide",
+          "availability": {
+            "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "checked_at": "2026-12-31T06:25:19.981Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "STACK: a dedicated measuring and pricing workflow Source · STACK STACK's Takeoff &amp; Estimate tools focus on quantifying plans, estimating materials and labor, and creating proposals.",
+      "evidence_links": [
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact published pricing",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:19.791Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/pricing/",
+          "label": "STACK pricing",
+          "availability": {
+            "url": "https://www.stackct.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/pricing/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:19.805Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+          "label": "remodeling workflow",
+          "availability": {
+            "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "checked_at": "2026-12-31T06:25:20.008Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/",
+          "label": "STACK",
+          "availability": {
+            "url": "https://www.stackct.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+          "label": "licensing guide",
+          "availability": {
+            "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "checked_at": "2026-12-31T06:25:19.981Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask which staff need paid access, particularly employees who only review estimates rather than prepare them.",
+      "evidence_links": [
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact published pricing",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:19.791Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/pricing/",
+          "label": "STACK pricing",
+          "availability": {
+            "url": "https://www.stackct.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/pricing/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:19.805Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+          "label": "remodeling workflow",
+          "availability": {
+            "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "checked_at": "2026-12-31T06:25:20.008Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/",
+          "label": "STACK",
+          "availability": {
+            "url": "https://www.stackct.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+          "label": "licensing guide",
+          "availability": {
+            "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "checked_at": "2026-12-31T06:25:19.981Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Include demolition and disposal, temporary protection, site preparation, installation, subcontractors and unresolved allowances.",
+      "evidence_links": [
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact published pricing",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:19.791Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/pricing/",
+          "label": "STACK pricing",
+          "availability": {
+            "url": "https://www.stackct.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/pricing/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:19.805Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+          "label": "remodeling workflow",
+          "availability": {
+            "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "checked_at": "2026-12-31T06:25:20.008Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/",
+          "label": "STACK",
+          "availability": {
+            "url": "https://www.stackct.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+          "label": "licensing guide",
+          "availability": {
+            "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "checked_at": "2026-12-31T06:25:19.981Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Suppose a kitchen floor has an estimated 360 square feet of tile.",
+      "evidence_links": [
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact published pricing",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:19.791Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/pricing/",
+          "label": "STACK pricing",
+          "availability": {
+            "url": "https://www.stackct.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/pricing/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:19.805Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+          "label": "remodeling workflow",
+          "availability": {
+            "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "checked_at": "2026-12-31T06:25:20.008Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/",
+          "label": "STACK",
+          "availability": {
+            "url": "https://www.stackct.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+          "label": "licensing guide",
+          "availability": {
+            "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "checked_at": "2026-12-31T06:25:19.981Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For a straightforward layout where you assume 10% extra for breakage and cuts, the order is 396 square feet.",
+      "evidence_links": [
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact published pricing",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:19.791Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/pricing/",
+          "label": "STACK pricing",
+          "availability": {
+            "url": "https://www.stackct.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/pricing/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:19.805Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+          "label": "remodeling workflow",
+          "availability": {
+            "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "checked_at": "2026-12-31T06:25:20.008Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/",
+          "label": "STACK",
+          "availability": {
+            "url": "https://www.stackct.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+          "label": "licensing guide",
+          "availability": {
+            "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "checked_at": "2026-12-31T06:25:19.981Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "At $4.80 per square foot the tile material estimate is $1,900.80.",
+      "evidence_links": [
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact published pricing",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:19.791Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/pricing/",
+          "label": "STACK pricing",
+          "availability": {
+            "url": "https://www.stackct.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/pricing/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:19.805Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+          "label": "remodeling workflow",
+          "availability": {
+            "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "checked_at": "2026-12-31T06:25:20.008Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/",
+          "label": "STACK",
+          "availability": {
+            "url": "https://www.stackct.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+          "label": "licensing guide",
+          "availability": {
+            "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "checked_at": "2026-12-31T06:25:19.981Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If other direct costs total $2,500, direct cost is $4,400.80.",
+      "evidence_links": [
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact published pricing",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:19.791Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/pricing/",
+          "label": "STACK pricing",
+          "availability": {
+            "url": "https://www.stackct.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/pricing/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:19.805Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+          "label": "remodeling workflow",
+          "availability": {
+            "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "checked_at": "2026-12-31T06:25:20.008Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/",
+          "label": "STACK",
+          "availability": {
+            "url": "https://www.stackct.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+          "label": "licensing guide",
+          "availability": {
+            "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "checked_at": "2026-12-31T06:25:19.981Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A 25% markup produces a selling price of $5,501, while a 25% gross margin requires about $5,867.73.",
+      "evidence_links": [
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact published pricing",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:19.791Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/pricing/",
+          "label": "STACK pricing",
+          "availability": {
+            "url": "https://www.stackct.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/pricing/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:19.805Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+          "label": "remodeling workflow",
+          "availability": {
+            "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "checked_at": "2026-12-31T06:25:20.008Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/",
+          "label": "STACK",
+          "availability": {
+            "url": "https://www.stackct.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+          "label": "licensing guide",
+          "availability": {
+            "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "checked_at": "2026-12-31T06:25:19.981Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Create a test allowance for 100 square feet of tile priced at $4 per square foot, or $400.",
+      "evidence_links": [
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact published pricing",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:19.791Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/pricing/",
+          "label": "STACK pricing",
+          "availability": {
+            "url": "https://www.stackct.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/pricing/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:19.805Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+          "label": "remodeling workflow",
+          "availability": {
+            "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "checked_at": "2026-12-31T06:25:20.008Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/",
+          "label": "STACK",
+          "availability": {
+            "url": "https://www.stackct.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+          "label": "licensing guide",
+          "availability": {
+            "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "checked_at": "2026-12-31T06:25:19.981Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Suppose the client selects a product costing $6 per square foot.",
+      "evidence_links": [
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact published pricing",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:19.791Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/pricing/",
+          "label": "STACK pricing",
+          "availability": {
+            "url": "https://www.stackct.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/pricing/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:19.805Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+          "label": "remodeling workflow",
+          "availability": {
+            "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "checked_at": "2026-12-31T06:25:20.008Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/",
+          "label": "STACK",
+          "availability": {
+            "url": "https://www.stackct.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+          "label": "licensing guide",
+          "availability": {
+            "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "checked_at": "2026-12-31T06:25:19.981Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Under the same quantity assumption, the material cost difference is $200 before additional waste, tax, freight or agreed markup.",
+      "evidence_links": [
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact published pricing",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:19.791Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/pricing/",
+          "label": "STACK pricing",
+          "availability": {
+            "url": "https://www.stackct.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/pricing/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:19.805Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+          "label": "remodeling workflow",
+          "availability": {
+            "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "checked_at": "2026-12-31T06:25:20.008Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/",
+          "label": "STACK",
+          "availability": {
+            "url": "https://www.stackct.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+          "label": "licensing guide",
+          "availability": {
+            "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "checked_at": "2026-12-31T06:25:19.981Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If there are actually 115 square feet to order, the price needs to be recalculated using the documented scope and quantity.",
+      "evidence_links": [
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact published pricing",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:19.791Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/pricing/",
+          "label": "STACK pricing",
+          "availability": {
+            "url": "https://www.stackct.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/pricing/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:19.805Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+          "label": "remodeling workflow",
+          "availability": {
+            "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "checked_at": "2026-12-31T06:25:20.008Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/",
+          "label": "STACK",
+          "availability": {
+            "url": "https://www.stackct.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+          "label": "licensing guide",
+          "availability": {
+            "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "checked_at": "2026-12-31T06:25:19.981Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare cost libraries, takeoff layers and estimate descriptions as well as the proposal interface.",
+      "evidence_links": [
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact published pricing",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:19.791Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/pricing/",
+          "label": "STACK pricing",
+          "availability": {
+            "url": "https://www.stackct.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/pricing/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:19.805Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+          "label": "remodeling workflow",
+          "availability": {
+            "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "checked_at": "2026-12-31T06:25:20.008Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/",
+          "label": "STACK",
+          "availability": {
+            "url": "https://www.stackct.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+          "label": "licensing guide",
+          "availability": {
+            "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "checked_at": "2026-12-31T06:25:19.981Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask how price updates affect previously accepted proposals, because an updated supplier price on a reusable item must not retroactively change a commitment made months ago.",
+      "evidence_links": [
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact published pricing",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:19.791Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/pricing/",
+          "label": "STACK pricing",
+          "availability": {
+            "url": "https://www.stackct.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/pricing/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:19.805Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+          "label": "remodeling workflow",
+          "availability": {
+            "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "checked_at": "2026-12-31T06:25:20.008Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/",
+          "label": "STACK",
+          "availability": {
+            "url": "https://www.stackct.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+          "label": "licensing guide",
+          "availability": {
+            "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "checked_at": "2026-12-31T06:25:19.981Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "When budgeting software cost, suppose one estimator spends two hours on manual measurement and transcription for each of eight bids per month.",
+      "evidence_links": [
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact published pricing",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:19.791Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/pricing/",
+          "label": "STACK pricing",
+          "availability": {
+            "url": "https://www.stackct.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/pricing/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:19.805Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+          "label": "remodeling workflow",
+          "availability": {
+            "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "checked_at": "2026-12-31T06:25:20.008Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/",
+          "label": "STACK",
+          "availability": {
+            "url": "https://www.stackct.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+          "label": "licensing guide",
+          "availability": {
+            "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "checked_at": "2026-12-31T06:25:19.981Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "At an illustrative internal cost of $45 per hour the labour value is $180 per month.",
+      "evidence_links": [
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact published pricing",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:19.791Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/pricing/",
+          "label": "STACK pricing",
+          "availability": {
+            "url": "https://www.stackct.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/pricing/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:19.805Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+          "label": "remodeling workflow",
+          "availability": {
+            "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "checked_at": "2026-12-31T06:25:20.008Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/",
+          "label": "STACK",
+          "availability": {
+            "url": "https://www.stackct.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+          "label": "licensing guide",
+          "availability": {
+            "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "checked_at": "2026-12-31T06:25:19.981Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For small projects, a good spreadsheet can remain cost-effective; pay for software after demonstrating that it reduces rework or mundane data entry.",
+      "evidence_links": [
+        {
+          "url": "https://www.buildxact.com/us/pricing-sales/",
+          "label": "Buildxact published pricing",
+          "availability": {
+            "url": "https://www.buildxact.com/us/pricing-sales/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/pricing-sales/",
+            "checked_at": "2026-12-31T06:25:19.791Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/pricing/",
+          "label": "STACK pricing",
+          "availability": {
+            "url": "https://www.stackct.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/pricing/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/",
+          "label": "Buildxact",
+          "availability": {
+            "url": "https://www.buildxact.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/",
+            "checked_at": "2026-12-31T06:25:19.805Z"
+          }
+        },
+        {
+          "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+          "label": "remodeling workflow",
+          "availability": {
+            "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+            "checked_at": "2026-12-31T06:25:20.008Z"
+          }
+        },
+        {
+          "url": "https://www.stackct.com/",
+          "label": "STACK",
+          "availability": {
+            "url": "https://www.stackct.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.stackct.com/",
+            "checked_at": "2026-12-31T06:25:19.793Z"
+          }
+        },
+        {
+          "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+          "label": "licensing guide",
+          "availability": {
+            "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+            "checked_at": "2026-12-31T06:25:19.981Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.buildxact.com/us/pricing-sales/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.buildxact.com/us/pricing-sales/",
+      "checked_at": "2026-12-31T06:25:19.791Z"
+    },
+    {
+      "url": "https://www.stackct.com/pricing/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.stackct.com/pricing/",
+      "checked_at": "2026-12-31T06:25:19.793Z"
+    },
+    {
+      "url": "https://www.buildxact.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.buildxact.com/us/",
+      "checked_at": "2026-12-31T06:25:19.805Z"
+    },
+    {
+      "url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.buildxact.com/us/features/remodeling-estimating-software/",
+      "checked_at": "2026-12-31T06:25:20.008Z"
+    },
+    {
+      "url": "https://www.stackct.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.stackct.com/",
+      "checked_at": "2026-12-31T06:25:19.793Z"
+    },
+    {
+      "url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://support.stackct.com/hc/en-us/articles/47652304047763-STACK-Takeoff-Estimate-Licensing-Options-TE",
+      "checked_at": "2026-12-31T06:25:19.981Z"
+    }
+  ]
+}

@@ -1,0 +1,2900 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best Payroll Software for Restaurants With Tipped Hourly Staff",
+    "slug": "best-payroll-software-restaurants-tipped-staff",
+    "source_file": "src/content/posts/best-payroll-software-restaurants-tipped-staff.md"
+  },
+  "generated_at": "2026-12-31T06:24:46.596Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 30,
+    "claims_with_source_links": 30,
+    "claims_needing_sources": 0,
+    "source_links_tested": 8,
+    "accessible_source_links": 4,
+    "inaccessible_source_links": 4
+  },
+  "candidates": [
+    {
+      "claim": "The same employee may work two jobs at different hourly rates, and employees may cross an overtime threshold after a busy weekend.",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/products/payroll",
+          "label": "Toast Payroll",
+          "availability": {
+            "url": "https://pos.toasttab.com/products/payroll",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/products/payroll",
+            "checked_at": "2026-12-31T06:24:46.596Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/pricing/",
+          "label": "7shifts pricing",
+          "availability": {
+            "url": "https://www.7shifts.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/pricing/",
+            "checked_at": "2026-12-31T06:24:46.516Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing",
+          "label": "Gusto plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:46.443Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+          "label": "US payroll offering",
+          "availability": {
+            "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "checked_at": "2026-12-31T06:24:46.504Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:24:46.447Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+          "label": "tip wage and service-charge guidance",
+          "availability": {
+            "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "checked_at": "2026-12-31T06:24:46.551Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+          "label": "U.S. Department of Labor's tipped employee fact sheet",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "checked_at": "2026-12-31T06:24:46.476Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+          "label": "state tipped minimum-wage table",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "checked_at": "2026-12-31T06:24:46.505Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Restaurant payroll software at a glance Provider Published or quoted pricing Ideal workflow Toast Payroll Request restaurant-specific pricing and POS requirements Toast POS hours and tip data flowing into payroll 7shifts Payroll Payroll add-on $39.99 per location/month plus $6 per paid employee/month, on eligible paid plan Integrated scheduling, time and tip management Gusto Simple $49/month plus $6 per person/month General payroll, contractor and employee records, tax filings Confirm the current Toast Payroll offering , 7shifts pricing and Gusto plan comparison .",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/products/payroll",
+          "label": "Toast Payroll",
+          "availability": {
+            "url": "https://pos.toasttab.com/products/payroll",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/products/payroll",
+            "checked_at": "2026-12-31T06:24:46.596Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/pricing/",
+          "label": "7shifts pricing",
+          "availability": {
+            "url": "https://www.7shifts.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/pricing/",
+            "checked_at": "2026-12-31T06:24:46.516Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing",
+          "label": "Gusto plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:46.443Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+          "label": "US payroll offering",
+          "availability": {
+            "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "checked_at": "2026-12-31T06:24:46.504Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:24:46.447Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+          "label": "tip wage and service-charge guidance",
+          "availability": {
+            "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "checked_at": "2026-12-31T06:24:46.551Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+          "label": "U.S. Department of Labor's tipped employee fact sheet",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "checked_at": "2026-12-31T06:24:46.476Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+          "label": "state tipped minimum-wage table",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "checked_at": "2026-12-31T06:24:46.505Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Requirements also differ for multi-state operations, additional locations and local taxes.",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/products/payroll",
+          "label": "Toast Payroll",
+          "availability": {
+            "url": "https://pos.toasttab.com/products/payroll",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/products/payroll",
+            "checked_at": "2026-12-31T06:24:46.596Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/pricing/",
+          "label": "7shifts pricing",
+          "availability": {
+            "url": "https://www.7shifts.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/pricing/",
+            "checked_at": "2026-12-31T06:24:46.516Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing",
+          "label": "Gusto plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:46.443Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+          "label": "US payroll offering",
+          "availability": {
+            "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "checked_at": "2026-12-31T06:24:46.504Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:24:46.447Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+          "label": "tip wage and service-charge guidance",
+          "availability": {
+            "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "checked_at": "2026-12-31T06:24:46.551Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+          "label": "U.S. Department of Labor's tipped employee fact sheet",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "checked_at": "2026-12-31T06:24:46.476Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+          "label": "state tipped minimum-wage table",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "checked_at": "2026-12-31T06:24:46.505Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Check which tip management or payout features require separate fees, how tips are allocated to roles or pools, and how corrections are handled if a manager approves an incorrect record.",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/products/payroll",
+          "label": "Toast Payroll",
+          "availability": {
+            "url": "https://pos.toasttab.com/products/payroll",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/products/payroll",
+            "checked_at": "2026-12-31T06:24:46.596Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/pricing/",
+          "label": "7shifts pricing",
+          "availability": {
+            "url": "https://www.7shifts.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/pricing/",
+            "checked_at": "2026-12-31T06:24:46.516Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing",
+          "label": "Gusto plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:46.443Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+          "label": "US payroll offering",
+          "availability": {
+            "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "checked_at": "2026-12-31T06:24:46.504Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:24:46.447Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+          "label": "tip wage and service-charge guidance",
+          "availability": {
+            "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "checked_at": "2026-12-31T06:24:46.551Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+          "label": "U.S. Department of Labor's tipped employee fact sheet",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "checked_at": "2026-12-31T06:24:46.476Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+          "label": "state tipped minimum-wage table",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "checked_at": "2026-12-31T06:24:46.505Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Request the total recurring and implementation cost in writing.",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/products/payroll",
+          "label": "Toast Payroll",
+          "availability": {
+            "url": "https://pos.toasttab.com/products/payroll",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/products/payroll",
+            "checked_at": "2026-12-31T06:24:46.596Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/pricing/",
+          "label": "7shifts pricing",
+          "availability": {
+            "url": "https://www.7shifts.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/pricing/",
+            "checked_at": "2026-12-31T06:24:46.516Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing",
+          "label": "Gusto plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:46.443Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+          "label": "US payroll offering",
+          "availability": {
+            "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "checked_at": "2026-12-31T06:24:46.504Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:24:46.447Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+          "label": "tip wage and service-charge guidance",
+          "availability": {
+            "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "checked_at": "2026-12-31T06:24:46.551Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+          "label": "U.S. Department of Labor's tipped employee fact sheet",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "checked_at": "2026-12-31T06:24:46.476Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+          "label": "state tipped minimum-wage table",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "checked_at": "2026-12-31T06:24:46.505Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If the restaurant must also change its POS provider to use payroll features, the cost should include hardware, payment processing, contract commitments, employees' training and migration effort.",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/products/payroll",
+          "label": "Toast Payroll",
+          "availability": {
+            "url": "https://pos.toasttab.com/products/payroll",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/products/payroll",
+            "checked_at": "2026-12-31T06:24:46.596Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/pricing/",
+          "label": "7shifts pricing",
+          "availability": {
+            "url": "https://www.7shifts.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/pricing/",
+            "checked_at": "2026-12-31T06:24:46.516Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing",
+          "label": "Gusto plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:46.443Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+          "label": "US payroll offering",
+          "availability": {
+            "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "checked_at": "2026-12-31T06:24:46.504Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:24:46.447Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+          "label": "tip wage and service-charge guidance",
+          "availability": {
+            "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "checked_at": "2026-12-31T06:24:46.551Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+          "label": "U.S. Department of Labor's tipped employee fact sheet",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "checked_at": "2026-12-31T06:24:46.476Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+          "label": "state tipped minimum-wage table",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "checked_at": "2026-12-31T06:24:46.505Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The company states that restaurants can add payroll to eligible paid plans for $39.99 monthly per location plus $6 per employee paid, with certain higher plans combining the services.",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/products/payroll",
+          "label": "Toast Payroll",
+          "availability": {
+            "url": "https://pos.toasttab.com/products/payroll",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/products/payroll",
+            "checked_at": "2026-12-31T06:24:46.596Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/pricing/",
+          "label": "7shifts pricing",
+          "availability": {
+            "url": "https://www.7shifts.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/pricing/",
+            "checked_at": "2026-12-31T06:24:46.516Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing",
+          "label": "Gusto plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:46.443Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+          "label": "US payroll offering",
+          "availability": {
+            "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "checked_at": "2026-12-31T06:24:46.504Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:24:46.447Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+          "label": "tip wage and service-charge guidance",
+          "availability": {
+            "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "checked_at": "2026-12-31T06:24:46.551Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+          "label": "U.S. Department of Labor's tipped employee fact sheet",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "checked_at": "2026-12-31T06:24:46.476Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+          "label": "state tipped minimum-wage table",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "checked_at": "2026-12-31T06:24:46.505Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The relationship between scheduling, payroll and tip management is especially useful when employees work different roles across several shifts.",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/products/payroll",
+          "label": "Toast Payroll",
+          "availability": {
+            "url": "https://pos.toasttab.com/products/payroll",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/products/payroll",
+            "checked_at": "2026-12-31T06:24:46.596Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/pricing/",
+          "label": "7shifts pricing",
+          "availability": {
+            "url": "https://www.7shifts.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/pricing/",
+            "checked_at": "2026-12-31T06:24:46.516Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing",
+          "label": "Gusto plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:46.443Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+          "label": "US payroll offering",
+          "availability": {
+            "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "checked_at": "2026-12-31T06:24:46.504Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:24:46.447Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+          "label": "tip wage and service-charge guidance",
+          "availability": {
+            "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "checked_at": "2026-12-31T06:24:46.551Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+          "label": "U.S. Department of Labor's tipped employee fact sheet",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "checked_at": "2026-12-31T06:24:46.476Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+          "label": "state tipped minimum-wage table",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "checked_at": "2026-12-31T06:24:46.505Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For a restaurant that runs card tips through another provider, integration support is a deciding factor.",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/products/payroll",
+          "label": "Toast Payroll",
+          "availability": {
+            "url": "https://pos.toasttab.com/products/payroll",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/products/payroll",
+            "checked_at": "2026-12-31T06:24:46.596Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/pricing/",
+          "label": "7shifts pricing",
+          "availability": {
+            "url": "https://www.7shifts.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/pricing/",
+            "checked_at": "2026-12-31T06:24:46.516Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing",
+          "label": "Gusto plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:46.443Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+          "label": "US payroll offering",
+          "availability": {
+            "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "checked_at": "2026-12-31T06:24:46.504Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:24:46.447Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+          "label": "tip wage and service-charge guidance",
+          "availability": {
+            "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "checked_at": "2026-12-31T06:24:46.551Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+          "label": "U.S. Department of Labor's tipped employee fact sheet",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "checked_at": "2026-12-31T06:24:46.476Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+          "label": "state tipped minimum-wage table",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "checked_at": "2026-12-31T06:24:46.505Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Suppose one location pays 30 employees in a month.",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/products/payroll",
+          "label": "Toast Payroll",
+          "availability": {
+            "url": "https://pos.toasttab.com/products/payroll",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/products/payroll",
+            "checked_at": "2026-12-31T06:24:46.596Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/pricing/",
+          "label": "7shifts pricing",
+          "availability": {
+            "url": "https://www.7shifts.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/pricing/",
+            "checked_at": "2026-12-31T06:24:46.516Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing",
+          "label": "Gusto plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:46.443Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+          "label": "US payroll offering",
+          "availability": {
+            "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "checked_at": "2026-12-31T06:24:46.504Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:24:46.447Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+          "label": "tip wage and service-charge guidance",
+          "availability": {
+            "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "checked_at": "2026-12-31T06:24:46.551Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+          "label": "U.S. Department of Labor's tipped employee fact sheet",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "checked_at": "2026-12-31T06:24:46.476Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+          "label": "state tipped minimum-wage table",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "checked_at": "2026-12-31T06:24:46.505Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The standalone 7shifts payroll add-on calculation is $39.99 plus $180, or $219.99 per month before the required underlying paid plan and any separate tip management, scheduling or implementation charges.",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/products/payroll",
+          "label": "Toast Payroll",
+          "availability": {
+            "url": "https://pos.toasttab.com/products/payroll",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/products/payroll",
+            "checked_at": "2026-12-31T06:24:46.596Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/pricing/",
+          "label": "7shifts pricing",
+          "availability": {
+            "url": "https://www.7shifts.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/pricing/",
+            "checked_at": "2026-12-31T06:24:46.516Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing",
+          "label": "Gusto plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:46.443Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+          "label": "US payroll offering",
+          "availability": {
+            "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "checked_at": "2026-12-31T06:24:46.504Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:24:46.447Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+          "label": "tip wage and service-charge guidance",
+          "availability": {
+            "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "checked_at": "2026-12-31T06:24:46.551Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+          "label": "U.S. Department of Labor's tipped employee fact sheet",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "checked_at": "2026-12-31T06:24:46.476Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+          "label": "state tipped minimum-wage table",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "checked_at": "2026-12-31T06:24:46.505Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare that with a combined plan and with the fees for software the restaurant will retain.",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/products/payroll",
+          "label": "Toast Payroll",
+          "availability": {
+            "url": "https://pos.toasttab.com/products/payroll",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/products/payroll",
+            "checked_at": "2026-12-31T06:24:46.596Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/pricing/",
+          "label": "7shifts pricing",
+          "availability": {
+            "url": "https://www.7shifts.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/pricing/",
+            "checked_at": "2026-12-31T06:24:46.516Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing",
+          "label": "Gusto plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:46.443Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+          "label": "US payroll offering",
+          "availability": {
+            "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "checked_at": "2026-12-31T06:24:46.504Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:24:46.447Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+          "label": "tip wage and service-charge guidance",
+          "availability": {
+            "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "checked_at": "2026-12-31T06:24:46.551Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+          "label": "U.S. Department of Labor's tipped employee fact sheet",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "checked_at": "2026-12-31T06:24:46.476Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+          "label": "state tipped minimum-wage table",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "checked_at": "2026-12-31T06:24:46.505Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Gusto: best general payroll option for independent restaurants Source · Gusto Gusto offers payroll, tax filing and employee administration, with Simple advertised at $49 monthly plus $6 per person.",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/products/payroll",
+          "label": "Toast Payroll",
+          "availability": {
+            "url": "https://pos.toasttab.com/products/payroll",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/products/payroll",
+            "checked_at": "2026-12-31T06:24:46.596Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/pricing/",
+          "label": "7shifts pricing",
+          "availability": {
+            "url": "https://www.7shifts.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/pricing/",
+            "checked_at": "2026-12-31T06:24:46.516Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing",
+          "label": "Gusto plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:46.443Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+          "label": "US payroll offering",
+          "availability": {
+            "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "checked_at": "2026-12-31T06:24:46.504Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:24:46.447Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+          "label": "tip wage and service-charge guidance",
+          "availability": {
+            "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "checked_at": "2026-12-31T06:24:46.551Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+          "label": "U.S. Department of Labor's tipped employee fact sheet",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "checked_at": "2026-12-31T06:24:46.476Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+          "label": "state tipped minimum-wage table",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "checked_at": "2026-12-31T06:24:46.505Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its tip wage and service-charge guidance distinguishes cash tips already received by employees, tips paid through payroll, and service charges.",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/products/payroll",
+          "label": "Toast Payroll",
+          "availability": {
+            "url": "https://pos.toasttab.com/products/payroll",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/products/payroll",
+            "checked_at": "2026-12-31T06:24:46.596Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/pricing/",
+          "label": "7shifts pricing",
+          "availability": {
+            "url": "https://www.7shifts.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/pricing/",
+            "checked_at": "2026-12-31T06:24:46.516Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing",
+          "label": "Gusto plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:46.443Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+          "label": "US payroll offering",
+          "availability": {
+            "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "checked_at": "2026-12-31T06:24:46.504Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:24:46.447Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+          "label": "tip wage and service-charge guidance",
+          "availability": {
+            "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "checked_at": "2026-12-31T06:24:46.551Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+          "label": "U.S. Department of Labor's tipped employee fact sheet",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "checked_at": "2026-12-31T06:24:46.476Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+          "label": "state tipped minimum-wage table",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "checked_at": "2026-12-31T06:24:46.505Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For a 30-person single-state restaurant, Simple's listed base price and per-person charge total $229 monthly, before any required add-ons.",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/products/payroll",
+          "label": "Toast Payroll",
+          "availability": {
+            "url": "https://pos.toasttab.com/products/payroll",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/products/payroll",
+            "checked_at": "2026-12-31T06:24:46.596Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/pricing/",
+          "label": "7shifts pricing",
+          "availability": {
+            "url": "https://www.7shifts.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/pricing/",
+            "checked_at": "2026-12-31T06:24:46.516Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing",
+          "label": "Gusto plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:46.443Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+          "label": "US payroll offering",
+          "availability": {
+            "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "checked_at": "2026-12-31T06:24:46.504Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:24:46.447Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+          "label": "tip wage and service-charge guidance",
+          "availability": {
+            "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "checked_at": "2026-12-31T06:24:46.551Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+          "label": "U.S. Department of Labor's tipped employee fact sheet",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "checked_at": "2026-12-31T06:24:46.476Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+          "label": "state tipped minimum-wage table",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "checked_at": "2026-12-31T06:24:46.505Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Depending on the plan and employees' work locations, advanced time tracking, HR capabilities, benefits and other tools may raise costs.",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/products/payroll",
+          "label": "Toast Payroll",
+          "availability": {
+            "url": "https://pos.toasttab.com/products/payroll",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/products/payroll",
+            "checked_at": "2026-12-31T06:24:46.596Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/pricing/",
+          "label": "7shifts pricing",
+          "availability": {
+            "url": "https://www.7shifts.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/pricing/",
+            "checked_at": "2026-12-31T06:24:46.516Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing",
+          "label": "Gusto plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:46.443Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+          "label": "US payroll offering",
+          "availability": {
+            "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "checked_at": "2026-12-31T06:24:46.504Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:24:46.447Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+          "label": "tip wage and service-charge guidance",
+          "availability": {
+            "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "checked_at": "2026-12-31T06:24:46.551Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+          "label": "U.S. Department of Labor's tipped employee fact sheet",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "checked_at": "2026-12-31T06:24:46.476Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+          "label": "state tipped minimum-wage table",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "checked_at": "2026-12-31T06:24:46.505Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Comply with applicable tipped-wage rules Under the federal Fair Labor Standards Act, eligible employers may claim a tip credit if statutory conditions are met, including paying the required direct wage, providing required notice and ensuring employees' combined direct wages and qualifying tips meet applicable minimum-wage and overtime requirements.",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/products/payroll",
+          "label": "Toast Payroll",
+          "availability": {
+            "url": "https://pos.toasttab.com/products/payroll",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/products/payroll",
+            "checked_at": "2026-12-31T06:24:46.596Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/pricing/",
+          "label": "7shifts pricing",
+          "availability": {
+            "url": "https://www.7shifts.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/pricing/",
+            "checked_at": "2026-12-31T06:24:46.516Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing",
+          "label": "Gusto plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:46.443Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+          "label": "US payroll offering",
+          "availability": {
+            "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "checked_at": "2026-12-31T06:24:46.504Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:24:46.447Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+          "label": "tip wage and service-charge guidance",
+          "availability": {
+            "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "checked_at": "2026-12-31T06:24:46.551Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+          "label": "U.S. Department of Labor's tipped employee fact sheet",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "checked_at": "2026-12-31T06:24:46.476Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+          "label": "state tipped minimum-wage table",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "checked_at": "2026-12-31T06:24:46.505Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its state tipped minimum-wage table illustrates why the exact state and work location matter: some jurisdictions prohibit applying a tip credit to meet the state minimum wage, and local rules may be more protective.",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/products/payroll",
+          "label": "Toast Payroll",
+          "availability": {
+            "url": "https://pos.toasttab.com/products/payroll",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/products/payroll",
+            "checked_at": "2026-12-31T06:24:46.596Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/pricing/",
+          "label": "7shifts pricing",
+          "availability": {
+            "url": "https://www.7shifts.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/pricing/",
+            "checked_at": "2026-12-31T06:24:46.516Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing",
+          "label": "Gusto plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:46.443Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+          "label": "US payroll offering",
+          "availability": {
+            "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "checked_at": "2026-12-31T06:24:46.504Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:24:46.447Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+          "label": "tip wage and service-charge guidance",
+          "availability": {
+            "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "checked_at": "2026-12-31T06:24:46.551Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+          "label": "U.S. Department of Labor's tipped employee fact sheet",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "checked_at": "2026-12-31T06:24:46.476Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+          "label": "state tipped minimum-wage table",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "checked_at": "2026-12-31T06:24:46.505Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For illustration, assume an employer in a hypothetical location can lawfully use the general federal $2.13 direct wage against the $7.25 minimum wage for a qualifying tipped employee.",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/products/payroll",
+          "label": "Toast Payroll",
+          "availability": {
+            "url": "https://pos.toasttab.com/products/payroll",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/products/payroll",
+            "checked_at": "2026-12-31T06:24:46.596Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/pricing/",
+          "label": "7shifts pricing",
+          "availability": {
+            "url": "https://www.7shifts.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/pricing/",
+            "checked_at": "2026-12-31T06:24:46.516Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing",
+          "label": "Gusto plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:46.443Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+          "label": "US payroll offering",
+          "availability": {
+            "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "checked_at": "2026-12-31T06:24:46.504Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:24:46.447Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+          "label": "tip wage and service-charge guidance",
+          "availability": {
+            "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "checked_at": "2026-12-31T06:24:46.551Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+          "label": "U.S. Department of Labor's tipped employee fact sheet",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "checked_at": "2026-12-31T06:24:46.476Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+          "label": "state tipped minimum-wage table",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "checked_at": "2026-12-31T06:24:46.505Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The employee works 30 eligible hours, with no overtime, direct wages of $63.90 and qualifying tips of $120.",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/products/payroll",
+          "label": "Toast Payroll",
+          "availability": {
+            "url": "https://pos.toasttab.com/products/payroll",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/products/payroll",
+            "checked_at": "2026-12-31T06:24:46.596Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/pricing/",
+          "label": "7shifts pricing",
+          "availability": {
+            "url": "https://www.7shifts.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/pricing/",
+            "checked_at": "2026-12-31T06:24:46.516Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing",
+          "label": "Gusto plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:46.443Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+          "label": "US payroll offering",
+          "availability": {
+            "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "checked_at": "2026-12-31T06:24:46.504Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:24:46.447Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+          "label": "tip wage and service-charge guidance",
+          "availability": {
+            "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "checked_at": "2026-12-31T06:24:46.551Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+          "label": "U.S. Department of Labor's tipped employee fact sheet",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "checked_at": "2026-12-31T06:24:46.476Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+          "label": "state tipped minimum-wage table",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "checked_at": "2026-12-31T06:24:46.505Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The required combined minimum is $217.50.",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/products/payroll",
+          "label": "Toast Payroll",
+          "availability": {
+            "url": "https://pos.toasttab.com/products/payroll",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/products/payroll",
+            "checked_at": "2026-12-31T06:24:46.596Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/pricing/",
+          "label": "7shifts pricing",
+          "availability": {
+            "url": "https://www.7shifts.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/pricing/",
+            "checked_at": "2026-12-31T06:24:46.516Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing",
+          "label": "Gusto plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:46.443Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+          "label": "US payroll offering",
+          "availability": {
+            "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "checked_at": "2026-12-31T06:24:46.504Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:24:46.447Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+          "label": "tip wage and service-charge guidance",
+          "availability": {
+            "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "checked_at": "2026-12-31T06:24:46.551Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+          "label": "U.S. Department of Labor's tipped employee fact sheet",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "checked_at": "2026-12-31T06:24:46.476Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+          "label": "state tipped minimum-wage table",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "checked_at": "2026-12-31T06:24:46.505Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The employee's total of $183.90 is short by $33.60, and the employer must make up the difference.",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/products/payroll",
+          "label": "Toast Payroll",
+          "availability": {
+            "url": "https://pos.toasttab.com/products/payroll",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/products/payroll",
+            "checked_at": "2026-12-31T06:24:46.596Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/pricing/",
+          "label": "7shifts pricing",
+          "availability": {
+            "url": "https://www.7shifts.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/pricing/",
+            "checked_at": "2026-12-31T06:24:46.516Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing",
+          "label": "Gusto plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:46.443Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+          "label": "US payroll offering",
+          "availability": {
+            "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "checked_at": "2026-12-31T06:24:46.504Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:24:46.447Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+          "label": "tip wage and service-charge guidance",
+          "availability": {
+            "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "checked_at": "2026-12-31T06:24:46.551Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+          "label": "U.S. Department of Labor's tipped employee fact sheet",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "checked_at": "2026-12-31T06:24:46.476Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+          "label": "state tipped minimum-wage table",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "checked_at": "2026-12-31T06:24:46.505Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Overtime must be separately calculated under the applicable law.",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/products/payroll",
+          "label": "Toast Payroll",
+          "availability": {
+            "url": "https://pos.toasttab.com/products/payroll",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/products/payroll",
+            "checked_at": "2026-12-31T06:24:46.596Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/pricing/",
+          "label": "7shifts pricing",
+          "availability": {
+            "url": "https://www.7shifts.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/pricing/",
+            "checked_at": "2026-12-31T06:24:46.516Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing",
+          "label": "Gusto plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:46.443Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+          "label": "US payroll offering",
+          "availability": {
+            "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "checked_at": "2026-12-31T06:24:46.504Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:24:46.447Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+          "label": "tip wage and service-charge guidance",
+          "availability": {
+            "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "checked_at": "2026-12-31T06:24:46.551Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+          "label": "U.S. Department of Labor's tipped employee fact sheet",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "checked_at": "2026-12-31T06:24:46.476Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+          "label": "state tipped minimum-wage table",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "checked_at": "2026-12-31T06:24:46.505Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A common mistake is multiplying a reduced tipped direct cash wage by 1.5 and treating that as the entire overtime obligation.",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/products/payroll",
+          "label": "Toast Payroll",
+          "availability": {
+            "url": "https://pos.toasttab.com/products/payroll",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/products/payroll",
+            "checked_at": "2026-12-31T06:24:46.596Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/pricing/",
+          "label": "7shifts pricing",
+          "availability": {
+            "url": "https://www.7shifts.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/pricing/",
+            "checked_at": "2026-12-31T06:24:46.516Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing",
+          "label": "Gusto plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:46.443Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+          "label": "US payroll offering",
+          "availability": {
+            "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "checked_at": "2026-12-31T06:24:46.504Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:24:46.447Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+          "label": "tip wage and service-charge guidance",
+          "availability": {
+            "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "checked_at": "2026-12-31T06:24:46.551Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+          "label": "U.S. Department of Labor's tipped employee fact sheet",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "checked_at": "2026-12-31T06:24:46.476Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+          "label": "state tipped minimum-wage table",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "checked_at": "2026-12-31T06:24:46.505Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Multiple job rates, different workweeks and state-level overtime laws can add complexity.",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/products/payroll",
+          "label": "Toast Payroll",
+          "availability": {
+            "url": "https://pos.toasttab.com/products/payroll",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/products/payroll",
+            "checked_at": "2026-12-31T06:24:46.596Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/pricing/",
+          "label": "7shifts pricing",
+          "availability": {
+            "url": "https://www.7shifts.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/pricing/",
+            "checked_at": "2026-12-31T06:24:46.516Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing",
+          "label": "Gusto plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:46.443Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+          "label": "US payroll offering",
+          "availability": {
+            "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "checked_at": "2026-12-31T06:24:46.504Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:24:46.447Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+          "label": "tip wage and service-charge guidance",
+          "availability": {
+            "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "checked_at": "2026-12-31T06:24:46.551Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+          "label": "U.S. Department of Labor's tipped employee fact sheet",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "checked_at": "2026-12-31T06:24:46.476Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+          "label": "state tipped minimum-wage table",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "checked_at": "2026-12-31T06:24:46.505Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Meanwhile, a tip pool must satisfy the rules applicable to that business: federal law generally prohibits owners, managers and supervisors from keeping other employees' tips.",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/products/payroll",
+          "label": "Toast Payroll",
+          "availability": {
+            "url": "https://pos.toasttab.com/products/payroll",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/products/payroll",
+            "checked_at": "2026-12-31T06:24:46.596Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/pricing/",
+          "label": "7shifts pricing",
+          "availability": {
+            "url": "https://www.7shifts.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/pricing/",
+            "checked_at": "2026-12-31T06:24:46.516Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing",
+          "label": "Gusto plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:46.443Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+          "label": "US payroll offering",
+          "availability": {
+            "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "checked_at": "2026-12-31T06:24:46.504Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:24:46.447Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+          "label": "tip wage and service-charge guidance",
+          "availability": {
+            "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "checked_at": "2026-12-31T06:24:46.551Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+          "label": "U.S. Department of Labor's tipped employee fact sheet",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "checked_at": "2026-12-31T06:24:46.476Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+          "label": "state tipped minimum-wage table",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "checked_at": "2026-12-31T06:24:46.505Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Keep copies of required records and employee communications under your applicable retention policy.",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/products/payroll",
+          "label": "Toast Payroll",
+          "availability": {
+            "url": "https://pos.toasttab.com/products/payroll",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/products/payroll",
+            "checked_at": "2026-12-31T06:24:46.596Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/pricing/",
+          "label": "7shifts pricing",
+          "availability": {
+            "url": "https://www.7shifts.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/pricing/",
+            "checked_at": "2026-12-31T06:24:46.516Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing",
+          "label": "Gusto plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:46.443Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+          "label": "US payroll offering",
+          "availability": {
+            "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "checked_at": "2026-12-31T06:24:46.504Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:24:46.447Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+          "label": "tip wage and service-charge guidance",
+          "availability": {
+            "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "checked_at": "2026-12-31T06:24:46.551Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+          "label": "U.S. Department of Labor's tipped employee fact sheet",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "checked_at": "2026-12-31T06:24:46.476Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+          "label": "state tipped minimum-wage table",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "checked_at": "2026-12-31T06:24:46.505Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "List every earnings category used in your restaurant, including reported cash tips, paycheck tips, distributed service charges and overtime.",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/products/payroll",
+          "label": "Toast Payroll",
+          "availability": {
+            "url": "https://pos.toasttab.com/products/payroll",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/products/payroll",
+            "checked_at": "2026-12-31T06:24:46.596Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/pricing/",
+          "label": "7shifts pricing",
+          "availability": {
+            "url": "https://www.7shifts.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/pricing/",
+            "checked_at": "2026-12-31T06:24:46.516Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing",
+          "label": "Gusto plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:46.443Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+          "label": "US payroll offering",
+          "availability": {
+            "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "checked_at": "2026-12-31T06:24:46.504Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:24:46.447Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+          "label": "tip wage and service-charge guidance",
+          "availability": {
+            "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "checked_at": "2026-12-31T06:24:46.551Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+          "label": "U.S. Department of Labor's tipped employee fact sheet",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "checked_at": "2026-12-31T06:24:46.476Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+          "label": "state tipped minimum-wage table",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "checked_at": "2026-12-31T06:24:46.505Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Obtain a complete price showing payroll, scheduling, POS integration, tip management, benefits and support fees.",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/products/payroll",
+          "label": "Toast Payroll",
+          "availability": {
+            "url": "https://pos.toasttab.com/products/payroll",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/products/payroll",
+            "checked_at": "2026-12-31T06:24:46.596Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/pricing/",
+          "label": "7shifts pricing",
+          "availability": {
+            "url": "https://www.7shifts.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/pricing/",
+            "checked_at": "2026-12-31T06:24:46.516Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing",
+          "label": "Gusto plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:46.443Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+          "label": "US payroll offering",
+          "availability": {
+            "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "checked_at": "2026-12-31T06:24:46.504Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:24:46.447Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+          "label": "tip wage and service-charge guidance",
+          "availability": {
+            "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "checked_at": "2026-12-31T06:24:46.551Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+          "label": "U.S. Department of Labor's tipped employee fact sheet",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "checked_at": "2026-12-31T06:24:46.476Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+          "label": "state tipped minimum-wage table",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "checked_at": "2026-12-31T06:24:46.505Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Choose based on the system that gives managers an auditable view of actual hours and tip earnings, employees accurate wages and the restaurant accurate reporting.",
+      "evidence_links": [
+        {
+          "url": "https://pos.toasttab.com/products/payroll",
+          "label": "Toast Payroll",
+          "availability": {
+            "url": "https://pos.toasttab.com/products/payroll",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://pos.toasttab.com/products/payroll",
+            "checked_at": "2026-12-31T06:24:46.596Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/pricing/",
+          "label": "7shifts pricing",
+          "availability": {
+            "url": "https://www.7shifts.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/pricing/",
+            "checked_at": "2026-12-31T06:24:46.516Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/product/pricing",
+          "label": "Gusto plan comparison",
+          "availability": {
+            "url": "https://gusto.com/product/pricing",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/product/pricing",
+            "checked_at": "2026-12-31T06:24:46.443Z"
+          }
+        },
+        {
+          "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+          "label": "US payroll offering",
+          "availability": {
+            "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+            "checked_at": "2026-12-31T06:24:46.504Z"
+          }
+        },
+        {
+          "url": "https://gusto.com/",
+          "label": "Gusto",
+          "availability": {
+            "url": "https://gusto.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://gusto.com/",
+            "checked_at": "2026-12-31T06:24:46.447Z"
+          }
+        },
+        {
+          "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+          "label": "tip wage and service-charge guidance",
+          "availability": {
+            "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+            "checked_at": "2026-12-31T06:24:46.551Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+          "label": "U.S. Department of Labor's tipped employee fact sheet",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+            "checked_at": "2026-12-31T06:24:46.476Z"
+          }
+        },
+        {
+          "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+          "label": "state tipped minimum-wage table",
+          "availability": {
+            "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+            "checked_at": "2026-12-31T06:24:46.505Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://pos.toasttab.com/products/payroll",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://pos.toasttab.com/products/payroll",
+      "checked_at": "2026-12-31T06:24:46.596Z"
+    },
+    {
+      "url": "https://www.7shifts.com/pricing/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.7shifts.com/pricing/",
+      "checked_at": "2026-12-31T06:24:46.516Z"
+    },
+    {
+      "url": "https://gusto.com/product/pricing",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://gusto.com/product/pricing",
+      "checked_at": "2026-12-31T06:24:46.443Z"
+    },
+    {
+      "url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.7shifts.com/ppc/payroll-scheduling-software/",
+      "checked_at": "2026-12-31T06:24:46.504Z"
+    },
+    {
+      "url": "https://gusto.com/",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://gusto.com/",
+      "checked_at": "2026-12-31T06:24:46.447Z"
+    },
+    {
+      "url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://support.gusto.com/article/112472520100000/manage-tip-wages-distributed-service-charges-and-tip-credits-in-gusto-for-admins",
+      "checked_at": "2026-12-31T06:24:46.551Z"
+    },
+    {
+      "url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.dol.gov/agencies/whd/fact-sheets/15-tipped-employees-FLSA",
+      "checked_at": "2026-12-31T06:24:46.476Z"
+    },
+    {
+      "url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.dol.gov/agencies/whd/state/minimum-wage/tipped",
+      "checked_at": "2026-12-31T06:24:46.505Z"
+    }
+  ]
+}

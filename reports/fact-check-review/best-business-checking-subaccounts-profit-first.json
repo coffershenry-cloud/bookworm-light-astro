@@ -1,0 +1,4248 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best Business Checking Account With Sub-Accounts for Profit First Budgeting",
+    "slug": "best-business-checking-subaccounts-profit-first",
+    "source_file": "src/content/posts/best-business-checking-subaccounts-profit-first.md"
+  },
+  "generated_at": "2026-12-31T06:24:21.283Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 30,
+    "claims_with_source_links": 30,
+    "claims_needing_sources": 0,
+    "source_links_tested": 12,
+    "accessible_source_links": 10,
+    "inaccessible_source_links": 2
+  },
+  "candidates": [
+    {
+      "claim": "Relay is the strongest starting point if the method is central to your financial workflow because its no-cost plan includes many checking accounts and customizable allocations.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:20.659Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First product page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:24:20.658Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/pricing/",
+          "label": "Relay's pricing page",
+          "availability": {
+            "url": "https://relayfi.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/pricing/",
+            "checked_at": "2026-12-31T06:24:20.716Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:20.778Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account-management documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:24:20.819Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "auto-transfer rules",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:24:20.823Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:24:20.857Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:24:20.821Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine's plans",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:24:20.894Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:24:20.960Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:24:21.050Z"
+          }
+        },
+        {
+          "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+          "label": "FDIC's insurance guide",
+          "availability": {
+            "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "checked_at": "2026-12-31T06:24:21.283Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Mercury combines separate account numbers with useful automation for eligible businesses.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:20.659Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First product page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:24:20.658Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/pricing/",
+          "label": "Relay's pricing page",
+          "availability": {
+            "url": "https://relayfi.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/pricing/",
+            "checked_at": "2026-12-31T06:24:20.716Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:20.778Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account-management documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:24:20.819Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "auto-transfer rules",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:24:20.823Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:24:20.857Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:24:20.821Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine's plans",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:24:20.894Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:24:20.960Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:24:21.050Z"
+          }
+        },
+        {
+          "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+          "label": "FDIC's insurance guide",
+          "availability": {
+            "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "checked_at": "2026-12-31T06:24:21.283Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Four ways to separate your business money Platform Published base account options Best fit Relay Starter $0/month; up to 20 checking accounts and two savings accounts Profit First setup with numerous dedicated checking accounts Mercury No required monthly banking fee; additional checking and savings accounts available Eligible companies needing separate routing details and flexible automatic transfers Bluevine Standard $0/month; main checking plus up to five sub-accounts Businesses wishing to earn conditional checking interest while allocating expenses Novo No monthly checking fee; up to 20 internal Reserves Owner-operated firms needing simple envelopes without managing many bank accounts All these are financial technology platforms with banking services delivered through partner institutions.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:20.659Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First product page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:24:20.658Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/pricing/",
+          "label": "Relay's pricing page",
+          "availability": {
+            "url": "https://relayfi.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/pricing/",
+            "checked_at": "2026-12-31T06:24:20.716Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:20.778Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account-management documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:24:20.819Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "auto-transfer rules",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:24:20.823Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:24:20.857Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:24:20.821Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine's plans",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:24:20.894Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:24:20.960Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:24:21.050Z"
+          }
+        },
+        {
+          "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+          "label": "FDIC's insurance guide",
+          "availability": {
+            "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "checked_at": "2026-12-31T06:24:21.283Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Check current eligibility, account agreements, deposit coverage and money movement rules before opening an account.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:20.659Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First product page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:24:20.658Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/pricing/",
+          "label": "Relay's pricing page",
+          "availability": {
+            "url": "https://relayfi.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/pricing/",
+            "checked_at": "2026-12-31T06:24:20.716Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:20.778Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account-management documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:24:20.819Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "auto-transfer rules",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:24:20.823Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:24:20.857Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:24:20.821Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine's plans",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:24:20.894Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:24:20.960Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:24:21.050Z"
+          }
+        },
+        {
+          "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+          "label": "FDIC's insurance guide",
+          "availability": {
+            "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "checked_at": "2026-12-31T06:24:21.283Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "On Relay's pricing page , Starter includes up to 20 checking accounts, no mandatory monthly subscription and built-in spending controls.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:20.659Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First product page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:24:20.658Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/pricing/",
+          "label": "Relay's pricing page",
+          "availability": {
+            "url": "https://relayfi.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/pricing/",
+            "checked_at": "2026-12-31T06:24:20.716Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:20.778Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account-management documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:24:20.819Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "auto-transfer rules",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:24:20.823Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:24:20.857Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:24:20.821Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine's plans",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:24:20.894Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:24:20.960Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:24:21.050Z"
+          }
+        },
+        {
+          "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+          "label": "FDIC's insurance guide",
+          "availability": {
+            "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "checked_at": "2026-12-31T06:24:21.283Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The Grow plan is $30 a month and Scale has an advertised limited-time $90 monthly price (normally $120).",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:20.659Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First product page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:24:20.658Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/pricing/",
+          "label": "Relay's pricing page",
+          "availability": {
+            "url": "https://relayfi.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/pricing/",
+            "checked_at": "2026-12-31T06:24:20.716Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:20.778Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account-management documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:24:20.819Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "auto-transfer rules",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:24:20.823Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:24:20.857Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:24:20.821Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine's plans",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:24:20.894Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:24:20.960Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:24:21.050Z"
+          }
+        },
+        {
+          "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+          "label": "FDIC's insurance guide",
+          "availability": {
+            "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "checked_at": "2026-12-31T06:24:21.283Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Scale extends the checking account count to 50; Grow still provides up to 20.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:20.659Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First product page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:24:20.658Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/pricing/",
+          "label": "Relay's pricing page",
+          "availability": {
+            "url": "https://relayfi.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/pricing/",
+            "checked_at": "2026-12-31T06:24:20.716Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:20.778Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account-management documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:24:20.819Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "auto-transfer rules",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:24:20.823Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:24:20.857Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:24:20.821Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine's plans",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:24:20.894Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:24:20.960Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:24:21.050Z"
+          }
+        },
+        {
+          "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+          "label": "FDIC's insurance guide",
+          "availability": {
+            "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "checked_at": "2026-12-31T06:24:21.283Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "That means the free tier may already offer more than enough divisions for a typical consulting or service business.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:20.659Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First product page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:24:20.658Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/pricing/",
+          "label": "Relay's pricing page",
+          "availability": {
+            "url": "https://relayfi.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/pricing/",
+            "checked_at": "2026-12-31T06:24:20.716Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:20.778Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account-management documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:24:20.819Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "auto-transfer rules",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:24:20.823Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:24:20.857Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:24:20.821Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine's plans",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:24:20.894Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:24:20.960Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:24:21.050Z"
+          }
+        },
+        {
+          "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+          "label": "FDIC's insurance guide",
+          "availability": {
+            "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "checked_at": "2026-12-31T06:24:21.283Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Mercury: useful for an incorporated, digitally operated business Source · Mercury Mercury's account-management documentation shows that eligible admins can add checking and savings accounts, assign nicknames and copy their individual account details.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:20.659Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First product page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:24:20.658Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/pricing/",
+          "label": "Relay's pricing page",
+          "availability": {
+            "url": "https://relayfi.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/pricing/",
+            "checked_at": "2026-12-31T06:24:20.716Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:20.778Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account-management documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:24:20.819Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "auto-transfer rules",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:24:20.823Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:24:20.857Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:24:20.821Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine's plans",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:24:20.894Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:24:20.960Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:24:21.050Z"
+          }
+        },
+        {
+          "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+          "label": "FDIC's insurance guide",
+          "availability": {
+            "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "checked_at": "2026-12-31T06:24:21.283Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The product also supports scheduled or incoming-fund transfer automation through auto-transfer rules .",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:20.659Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First product page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:24:20.658Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/pricing/",
+          "label": "Relay's pricing page",
+          "availability": {
+            "url": "https://relayfi.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/pricing/",
+            "checked_at": "2026-12-31T06:24:20.716Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:20.778Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account-management documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:24:20.819Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "auto-transfer rules",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:24:20.823Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:24:20.857Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:24:20.821Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine's plans",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:24:20.894Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:24:20.960Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:24:21.050Z"
+          }
+        },
+        {
+          "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+          "label": "FDIC's insurance guide",
+          "availability": {
+            "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "checked_at": "2026-12-31T06:24:21.283Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its published pricing lists business banking without mandatory monthly account fees or minimum balances.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:20.659Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First product page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:24:20.658Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/pricing/",
+          "label": "Relay's pricing page",
+          "availability": {
+            "url": "https://relayfi.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/pricing/",
+            "checked_at": "2026-12-31T06:24:20.716Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:20.778Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account-management documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:24:20.819Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "auto-transfer rules",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:24:20.823Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:24:20.857Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:24:20.821Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine's plans",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:24:20.894Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:24:20.960Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:24:21.050Z"
+          }
+        },
+        {
+          "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+          "label": "FDIC's insurance guide",
+          "availability": {
+            "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "checked_at": "2026-12-31T06:24:21.283Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Advanced workflows may have a subscription fee.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:20.659Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First product page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:24:20.658Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/pricing/",
+          "label": "Relay's pricing page",
+          "availability": {
+            "url": "https://relayfi.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/pricing/",
+            "checked_at": "2026-12-31T06:24:20.716Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:20.778Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account-management documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:24:20.819Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "auto-transfer rules",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:24:20.823Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:24:20.857Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:24:20.821Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine's plans",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:24:20.894Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:24:20.960Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:24:21.050Z"
+          }
+        },
+        {
+          "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+          "label": "FDIC's insurance guide",
+          "availability": {
+            "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "checked_at": "2026-12-31T06:24:21.283Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Mercury works especially well where distinct accounts must receive particular payments or support virtual debit cards.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:20.659Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First product page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:24:20.658Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/pricing/",
+          "label": "Relay's pricing page",
+          "availability": {
+            "url": "https://relayfi.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/pricing/",
+            "checked_at": "2026-12-31T06:24:20.716Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:20.778Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account-management documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:24:20.819Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "auto-transfer rules",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:24:20.823Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:24:20.857Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:24:20.821Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine's plans",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:24:20.894Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:24:20.960Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:24:21.050Z"
+          }
+        },
+        {
+          "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+          "label": "FDIC's insurance guide",
+          "availability": {
+            "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "checked_at": "2026-12-31T06:24:21.283Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its eligibility criteria need reviewing before you move the business's primary account, particularly if your business type or operating geography is uncommon.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:20.659Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First product page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:24:20.658Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/pricing/",
+          "label": "Relay's pricing page",
+          "availability": {
+            "url": "https://relayfi.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/pricing/",
+            "checked_at": "2026-12-31T06:24:20.716Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:20.778Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account-management documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:24:20.819Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "auto-transfer rules",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:24:20.823Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:24:20.857Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:24:20.821Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine's plans",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:24:20.894Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:24:20.960Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:24:21.050Z"
+          }
+        },
+        {
+          "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+          "label": "FDIC's insurance guide",
+          "availability": {
+            "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "checked_at": "2026-12-31T06:24:21.283Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Bluevine: combine compartments with potential checking interest Source · Bluevine Bluevine's plans give Standard customers up to five extra sub-accounts, Plus customers up to ten and Premier customers up to 50.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:20.659Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First product page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:24:20.658Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/pricing/",
+          "label": "Relay's pricing page",
+          "availability": {
+            "url": "https://relayfi.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/pricing/",
+            "checked_at": "2026-12-31T06:24:20.716Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:20.778Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account-management documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:24:20.819Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "auto-transfer rules",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:24:20.823Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:24:20.857Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:24:20.821Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine's plans",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:24:20.894Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:24:20.960Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:24:21.050Z"
+          }
+        },
+        {
+          "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+          "label": "FDIC's insurance guide",
+          "availability": {
+            "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "checked_at": "2026-12-31T06:24:21.283Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Standard has no monthly fee and an advertised 1.30% annual percentage yield (APY), subject to monthly activity and a $250,000 eligible balance cap.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:20.659Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First product page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:24:20.658Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/pricing/",
+          "label": "Relay's pricing page",
+          "availability": {
+            "url": "https://relayfi.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/pricing/",
+            "checked_at": "2026-12-31T06:24:20.716Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:20.778Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account-management documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:24:20.819Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "auto-transfer rules",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:24:20.823Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:24:20.857Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:24:20.821Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine's plans",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:24:20.894Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:24:20.960Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:24:21.050Z"
+          }
+        },
+        {
+          "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+          "label": "FDIC's insurance guide",
+          "availability": {
+            "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "checked_at": "2026-12-31T06:24:21.283Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Plus costs $30 monthly and advertises 1.75% APY for balances up to $250,000; Premier costs $95 monthly and advertises 3.30% APY on eligible total balances.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:20.659Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First product page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:24:20.658Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/pricing/",
+          "label": "Relay's pricing page",
+          "availability": {
+            "url": "https://relayfi.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/pricing/",
+            "checked_at": "2026-12-31T06:24:20.716Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:20.778Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account-management documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:24:20.819Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "auto-transfer rules",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:24:20.823Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:24:20.857Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:24:20.821Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine's plans",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:24:20.894Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:24:20.960Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:24:21.050Z"
+          }
+        },
+        {
+          "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+          "label": "FDIC's insurance guide",
+          "availability": {
+            "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "checked_at": "2026-12-31T06:24:21.283Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Both paid fees can be waived if the published balance and debit-card spending requirements are satisfied.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:20.659Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First product page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:24:20.658Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/pricing/",
+          "label": "Relay's pricing page",
+          "availability": {
+            "url": "https://relayfi.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/pricing/",
+            "checked_at": "2026-12-31T06:24:20.716Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:20.778Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account-management documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:24:20.819Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "auto-transfer rules",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:24:20.823Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:24:20.857Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:24:20.821Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine's plans",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:24:20.894Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:24:20.960Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:24:21.050Z"
+          }
+        },
+        {
+          "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+          "label": "FDIC's insurance guide",
+          "availability": {
+            "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "checked_at": "2026-12-31T06:24:21.283Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Eligible balances across the sub-accounts are taken together under the plan's applicable rules.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:20.659Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First product page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:24:20.658Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/pricing/",
+          "label": "Relay's pricing page",
+          "availability": {
+            "url": "https://relayfi.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/pricing/",
+            "checked_at": "2026-12-31T06:24:20.716Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:20.778Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account-management documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:24:20.819Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "auto-transfer rules",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:24:20.823Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:24:20.857Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:24:20.821Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine's plans",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:24:20.894Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:24:20.960Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:24:21.050Z"
+          }
+        },
+        {
+          "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+          "label": "FDIC's insurance guide",
+          "availability": {
+            "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "checked_at": "2026-12-31T06:24:21.283Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Novo: simple internal envelopes for day-to-day planning Source · Novo Novo Reserves supports up to 20 separate budget categories, automatic allocations from deposits and payments directly from individual Reserves through supported methods.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:20.659Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First product page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:24:20.658Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/pricing/",
+          "label": "Relay's pricing page",
+          "availability": {
+            "url": "https://relayfi.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/pricing/",
+            "checked_at": "2026-12-31T06:24:20.716Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:20.778Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account-management documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:24:20.819Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "auto-transfer rules",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:24:20.823Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:24:20.857Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:24:20.821Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine's plans",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:24:20.894Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:24:20.960Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:24:21.050Z"
+          }
+        },
+        {
+          "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+          "label": "FDIC's insurance guide",
+          "availability": {
+            "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "checked_at": "2026-12-31T06:24:21.283Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "That matters because Reserves are not the same as opening 20 bank checking accounts with a dedicated routing and account number for every budget.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:20.659Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First product page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:24:20.658Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/pricing/",
+          "label": "Relay's pricing page",
+          "availability": {
+            "url": "https://relayfi.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/pricing/",
+            "checked_at": "2026-12-31T06:24:20.716Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:20.778Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account-management documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:24:20.819Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "auto-transfer rules",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:24:20.823Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:24:20.857Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:24:20.821Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine's plans",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:24:20.894Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:24:20.960Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:24:21.050Z"
+          }
+        },
+        {
+          "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+          "label": "FDIC's insurance guide",
+          "availability": {
+            "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "checked_at": "2026-12-31T06:24:21.283Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Novo offers the internal segmentation many solo business owners actually need without adding multiple bank statements to their monthly reconciliation.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:20.659Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First product page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:24:20.658Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/pricing/",
+          "label": "Relay's pricing page",
+          "availability": {
+            "url": "https://relayfi.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/pricing/",
+            "checked_at": "2026-12-31T06:24:20.716Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:20.778Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account-management documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:24:20.819Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "auto-transfer rules",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:24:20.823Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:24:20.857Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:24:20.821Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine's plans",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:24:20.894Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:24:20.960Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:24:21.050Z"
+          }
+        },
+        {
+          "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+          "label": "FDIC's insurance guide",
+          "availability": {
+            "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "checked_at": "2026-12-31T06:24:21.283Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Build a realistic allocation plan Imagine a service business receives a $12,000 client payment.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:20.659Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First product page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:24:20.658Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/pricing/",
+          "label": "Relay's pricing page",
+          "availability": {
+            "url": "https://relayfi.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/pricing/",
+            "checked_at": "2026-12-31T06:24:20.716Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:20.778Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account-management documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:24:20.819Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "auto-transfer rules",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:24:20.823Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:24:20.857Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:24:20.821Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine's plans",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:24:20.894Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:24:20.960Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:24:21.050Z"
+          }
+        },
+        {
+          "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+          "label": "FDIC's insurance guide",
+          "availability": {
+            "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "checked_at": "2026-12-31T06:24:21.283Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "After accounting for amounts held for others or otherwise unavailable for general allocation, it decides to distribute an illustrative $12,000 as follows: Purpose Example percentage Amount Operating expenses 50% $6,000 Owner compensation 25% $3,000 Tax reserve 15% $1,800 Profit reserve 5% $600 Unexpected costs 5% $600 Total 100% $12,000 This is an arithmetic illustration, not a recommended split.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:20.659Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First product page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:24:20.658Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/pricing/",
+          "label": "Relay's pricing page",
+          "availability": {
+            "url": "https://relayfi.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/pricing/",
+            "checked_at": "2026-12-31T06:24:20.716Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:20.778Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account-management documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:24:20.819Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "auto-transfer rules",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:24:20.823Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:24:20.857Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:24:20.821Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine's plans",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:24:20.894Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:24:20.960Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:24:21.050Z"
+          }
+        },
+        {
+          "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+          "label": "FDIC's insurance guide",
+          "availability": {
+            "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "checked_at": "2026-12-31T06:24:21.283Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Moving $600 into a profit reserve is an internal transfer, not $600 of additional revenue or a new business expense.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:20.659Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First product page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:24:20.658Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/pricing/",
+          "label": "Relay's pricing page",
+          "availability": {
+            "url": "https://relayfi.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/pricing/",
+            "checked_at": "2026-12-31T06:24:20.716Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:20.778Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account-management documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:24:20.819Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "auto-transfer rules",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:24:20.823Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:24:20.857Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:24:20.821Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine's plans",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:24:20.894Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:24:20.960Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:24:21.050Z"
+          }
+        },
+        {
+          "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+          "label": "FDIC's insurance guide",
+          "availability": {
+            "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "checked_at": "2026-12-31T06:24:21.283Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Separate cash is not unlimited deposit insurance Opening several checking accounts under the same company does not by itself multiply its FDIC coverage.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:20.659Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First product page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:24:20.658Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/pricing/",
+          "label": "Relay's pricing page",
+          "availability": {
+            "url": "https://relayfi.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/pricing/",
+            "checked_at": "2026-12-31T06:24:20.716Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:20.778Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account-management documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:24:20.819Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "auto-transfer rules",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:24:20.823Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:24:20.857Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:24:20.821Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine's plans",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:24:20.894Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:24:20.960Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:24:21.050Z"
+          }
+        },
+        {
+          "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+          "label": "FDIC's insurance guide",
+          "availability": {
+            "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "checked_at": "2026-12-31T06:24:21.283Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Some platforms use multi-bank sweep networks, subject to eligibility, recordkeeping and other deposits the owner has at those institutions.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:20.659Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First product page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:24:20.658Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/pricing/",
+          "label": "Relay's pricing page",
+          "availability": {
+            "url": "https://relayfi.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/pricing/",
+            "checked_at": "2026-12-31T06:24:20.716Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:20.778Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account-management documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:24:20.819Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "auto-transfer rules",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:24:20.823Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:24:20.857Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:24:20.821Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine's plans",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:24:20.894Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:24:20.960Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:24:21.050Z"
+          }
+        },
+        {
+          "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+          "label": "FDIC's insurance guide",
+          "availability": {
+            "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "checked_at": "2026-12-31T06:24:21.283Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Final recommendation Relay's free Starter tier is a natural shortlist leader for an owner adopting Profit First because it directly supports the account and automation structure.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:20.659Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First product page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:24:20.658Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/pricing/",
+          "label": "Relay's pricing page",
+          "availability": {
+            "url": "https://relayfi.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/pricing/",
+            "checked_at": "2026-12-31T06:24:20.716Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:20.778Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account-management documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:24:20.819Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "auto-transfer rules",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:24:20.823Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:24:20.857Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:24:20.821Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine's plans",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:24:20.894Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:24:20.960Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:24:21.050Z"
+          }
+        },
+        {
+          "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+          "label": "FDIC's insurance guide",
+          "availability": {
+            "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "checked_at": "2026-12-31T06:24:21.283Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Mercury is a good comparison for eligible companies that value integrated banking workflows.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:20.659Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First product page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:24:20.658Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/pricing/",
+          "label": "Relay's pricing page",
+          "availability": {
+            "url": "https://relayfi.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/pricing/",
+            "checked_at": "2026-12-31T06:24:20.716Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:20.778Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account-management documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:24:20.819Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "auto-transfer rules",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:24:20.823Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:24:20.857Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:24:20.821Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine's plans",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:24:20.894Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:24:20.960Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:24:21.050Z"
+          }
+        },
+        {
+          "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+          "label": "FDIC's insurance guide",
+          "availability": {
+            "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "checked_at": "2026-12-31T06:24:21.283Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Bluevine is especially worth considering where eligible cash holdings can earn interest, and Novo can simplify a lean firm's internal cash allocation.",
+      "evidence_links": [
+        {
+          "url": "https://relayfi.com/",
+          "label": "Relay",
+          "availability": {
+            "url": "https://relayfi.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/",
+            "checked_at": "2026-12-31T06:24:20.659Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/profit-first/",
+          "label": "Relay's Profit First product page",
+          "availability": {
+            "url": "https://relayfi.com/profit-first/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/profit-first/",
+            "checked_at": "2026-12-31T06:24:20.658Z"
+          }
+        },
+        {
+          "url": "https://relayfi.com/pricing/",
+          "label": "Relay's pricing page",
+          "availability": {
+            "url": "https://relayfi.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://relayfi.com/pricing/",
+            "checked_at": "2026-12-31T06:24:20.716Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/",
+          "label": "Mercury",
+          "availability": {
+            "url": "https://mercury.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/",
+            "checked_at": "2026-12-31T06:24:20.778Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+          "label": "Mercury's account-management documentation",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+            "checked_at": "2026-12-31T06:24:20.819Z"
+          }
+        },
+        {
+          "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+          "label": "auto-transfer rules",
+          "availability": {
+            "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+            "checked_at": "2026-12-31T06:24:20.823Z"
+          }
+        },
+        {
+          "url": "https://mercury.com/pricing",
+          "label": "pricing",
+          "availability": {
+            "url": "https://mercury.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://mercury.com/pricing",
+            "checked_at": "2026-12-31T06:24:20.857Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/",
+          "label": "Bluevine",
+          "availability": {
+            "url": "https://www.bluevine.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/",
+            "checked_at": "2026-12-31T06:24:20.821Z"
+          }
+        },
+        {
+          "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+          "label": "Bluevine's plans",
+          "availability": {
+            "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+            "checked_at": "2026-12-31T06:24:20.894Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/",
+          "label": "Novo",
+          "availability": {
+            "url": "https://www.novo.co/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/",
+            "checked_at": "2026-12-31T06:24:20.960Z"
+          }
+        },
+        {
+          "url": "https://www.novo.co/business-checking/reserves",
+          "label": "Novo Reserves",
+          "availability": {
+            "url": "https://www.novo.co/business-checking/reserves",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.novo.co/business-checking/reserves",
+            "checked_at": "2026-12-31T06:24:21.050Z"
+          }
+        },
+        {
+          "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+          "label": "FDIC's insurance guide",
+          "availability": {
+            "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+            "checked_at": "2026-12-31T06:24:21.283Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://relayfi.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://relayfi.com/",
+      "checked_at": "2026-12-31T06:24:20.659Z"
+    },
+    {
+      "url": "https://relayfi.com/profit-first/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://relayfi.com/profit-first/",
+      "checked_at": "2026-12-31T06:24:20.658Z"
+    },
+    {
+      "url": "https://relayfi.com/pricing/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://relayfi.com/pricing/",
+      "checked_at": "2026-12-31T06:24:20.716Z"
+    },
+    {
+      "url": "https://mercury.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://mercury.com/",
+      "checked_at": "2026-12-31T06:24:20.778Z"
+    },
+    {
+      "url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://support.mercury.com/hc/en-us/articles/30471120801300-Managing-checking-and-savings-accounts",
+      "checked_at": "2026-12-31T06:24:20.819Z"
+    },
+    {
+      "url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://support.mercury.com/hc/en-us/articles/28768212621332-Setting-up-auto-transfer-rules",
+      "checked_at": "2026-12-31T06:24:20.823Z"
+    },
+    {
+      "url": "https://mercury.com/pricing",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://mercury.com/pricing",
+      "checked_at": "2026-12-31T06:24:20.857Z"
+    },
+    {
+      "url": "https://www.bluevine.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.bluevine.com/",
+      "checked_at": "2026-12-31T06:24:20.821Z"
+    },
+    {
+      "url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.bluevine.com/business-checking/plans-and-pricing",
+      "checked_at": "2026-12-31T06:24:20.894Z"
+    },
+    {
+      "url": "https://www.novo.co/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.novo.co/",
+      "checked_at": "2026-12-31T06:24:20.960Z"
+    },
+    {
+      "url": "https://www.novo.co/business-checking/reserves",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.novo.co/business-checking/reserves",
+      "checked_at": "2026-12-31T06:24:21.050Z"
+    },
+    {
+      "url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.fdic.gov/resources/deposit-insurance/diguidebankers/documents/general-principles.pdf",
+      "checked_at": "2026-12-31T06:24:21.283Z"
+    }
+  ]
+}

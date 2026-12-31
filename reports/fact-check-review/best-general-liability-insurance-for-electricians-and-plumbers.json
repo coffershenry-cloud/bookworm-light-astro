@@ -1,0 +1,928 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best General Liability Insurance for Electrical & Plumbing Contractors",
+    "slug": "best-general-liability-insurance-for-electricians-and-plumbers",
+    "source_file": "src/content/posts/best-general-liability-insurance-for-electricians-and-plumbers.md"
+  },
+  "generated_at": "2026-12-31T06:24:35.826Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 27,
+    "claims_with_source_links": 27,
+    "claims_needing_sources": 0,
+    "source_links_tested": 7,
+    "accessible_source_links": 4,
+    "inaccessible_source_links": 3
+  },
+  "candidates": [
+    {
+      "claim": "Thimble is worth investigating for eligible contractors seeking flexibility, including some project-based insurance, although short-term coverage needs careful scrutiny for completed work.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/business/electrician-insurance/",
+          "label": "electrician insurance page",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/electrician-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/electrician-insurance/",
+            "checked_at": "2026-12-31T06:24:35.826Z"
+          }
+        },
+        {
+          "url": "https://www.nextinsurance.com/business/plumbers-insurance/",
+          "label": "plumber insurance page",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/plumbers-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/plumbers-insurance/",
+            "checked_at": "2026-12-31T06:24:35.797Z"
+          }
+        },
+        {
+          "url": "https://www.nextinsurance.com/",
+          "label": "ERGO NEXT",
+          "availability": {
+            "url": "https://www.nextinsurance.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/",
+            "checked_at": "2026-12-31T06:24:35.721Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare providers and trade-specific public prices Provider Published material Best fit to investigate ERGO NEXT: electricians $37/month starting GL price; $94/month published median Routine eligible electrical contractors seeking an annual policy and optional equipment lines ERGO NEXT: plumbers $77/month starting GL price; $220/month published median Eligible plumbing businesses offering residential or commercial work Thimble Project, monthly and annual-duration insurance options, depending on eligibility Eligible firms needing flexible scheduling; verify ongoing completed-operations protection Independent specialist broker Pricing and carrier availability on application Contractor risks requiring specialty endorsements or more complex underwriting ERGO NEXT's electrician insurance page and plumber insurance page report the figures above from active policies as of November 2026.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/business/electrician-insurance/",
+          "label": "electrician insurance page",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/electrician-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/electrician-insurance/",
+            "checked_at": "2026-12-31T06:24:35.826Z"
+          }
+        },
+        {
+          "url": "https://www.nextinsurance.com/business/plumbers-insurance/",
+          "label": "plumber insurance page",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/plumbers-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/plumbers-insurance/",
+            "checked_at": "2026-12-31T06:24:35.797Z"
+          }
+        },
+        {
+          "url": "https://www.nextinsurance.com/",
+          "label": "ERGO NEXT",
+          "availability": {
+            "url": "https://www.nextinsurance.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/",
+            "checked_at": "2026-12-31T06:24:35.721Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "In annualized terms, the electrician median is $1,128 and the plumber median is $2,640, but this does not predict the difference a specific company would pay.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/business/electrician-insurance/",
+          "label": "electrician insurance page",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/electrician-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/electrician-insurance/",
+            "checked_at": "2026-12-31T06:24:35.826Z"
+          }
+        },
+        {
+          "url": "https://www.nextinsurance.com/business/plumbers-insurance/",
+          "label": "plumber insurance page",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/plumbers-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/plumbers-insurance/",
+            "checked_at": "2026-12-31T06:24:35.797Z"
+          }
+        },
+        {
+          "url": "https://www.nextinsurance.com/",
+          "label": "ERGO NEXT",
+          "availability": {
+            "url": "https://www.nextinsurance.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/",
+            "checked_at": "2026-12-31T06:24:35.721Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "What a good general liability policy should address Premises and operations coverage is important when a customer trips over a cord, a technician accidentally damages finished flooring while working, or an extension ladder damages a neighboring vehicle.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/business/electrician-insurance/",
+          "label": "electrician insurance page",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/electrician-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/electrician-insurance/",
+            "checked_at": "2026-12-31T06:24:35.826Z"
+          }
+        },
+        {
+          "url": "https://www.nextinsurance.com/business/plumbers-insurance/",
+          "label": "plumber insurance page",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/plumbers-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/plumbers-insurance/",
+            "checked_at": "2026-12-31T06:24:35.797Z"
+          }
+        },
+        {
+          "url": "https://www.nextinsurance.com/",
+          "label": "ERGO NEXT",
+          "availability": {
+            "url": "https://www.nextinsurance.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/",
+            "checked_at": "2026-12-31T06:24:35.721Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Completed operations coverage addresses certain bodily injury or property damage allegations arising after the contractor has finished work.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/business/electrician-insurance/",
+          "label": "electrician insurance page",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/electrician-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/electrician-insurance/",
+            "checked_at": "2026-12-31T06:24:35.826Z"
+          }
+        },
+        {
+          "url": "https://www.nextinsurance.com/business/plumbers-insurance/",
+          "label": "plumber insurance page",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/plumbers-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/plumbers-insurance/",
+            "checked_at": "2026-12-31T06:24:35.797Z"
+          }
+        },
+        {
+          "url": "https://www.nextinsurance.com/",
+          "label": "ERGO NEXT",
+          "availability": {
+            "url": "https://www.nextinsurance.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/",
+            "checked_at": "2026-12-31T06:24:35.721Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Examples could include water damage from a repaired pipe or resulting property damage from a defective electrical installation, depending on the insured cause, exclusions and the facts.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/business/electrician-insurance/",
+          "label": "electrician insurance page",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/electrician-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/electrician-insurance/",
+            "checked_at": "2026-12-31T06:24:35.826Z"
+          }
+        },
+        {
+          "url": "https://www.nextinsurance.com/business/plumbers-insurance/",
+          "label": "plumber insurance page",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/plumbers-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/plumbers-insurance/",
+            "checked_at": "2026-12-31T06:24:35.797Z"
+          }
+        },
+        {
+          "url": "https://www.nextinsurance.com/",
+          "label": "ERGO NEXT",
+          "availability": {
+            "url": "https://www.nextinsurance.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/",
+            "checked_at": "2026-12-31T06:24:35.721Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "An insurer may exclude the cost to correct your own faulty work or replace your own product.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/business/electrician-insurance/",
+          "label": "electrician insurance page",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/electrician-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/electrician-insurance/",
+            "checked_at": "2026-12-31T06:24:35.826Z"
+          }
+        },
+        {
+          "url": "https://www.nextinsurance.com/business/plumbers-insurance/",
+          "label": "plumber insurance page",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/plumbers-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/plumbers-insurance/",
+            "checked_at": "2026-12-31T06:24:35.797Z"
+          }
+        },
+        {
+          "url": "https://www.nextinsurance.com/",
+          "label": "ERGO NEXT",
+          "availability": {
+            "url": "https://www.nextinsurance.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/",
+            "checked_at": "2026-12-31T06:24:35.721Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If a fitting installed for $400 fails and water damages $24,000 of cabinetry and flooring, the underlying general liability policy might distinguish the correction of your work from resulting harm.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/business/electrician-insurance/",
+          "label": "electrician insurance page",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/electrician-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/electrician-insurance/",
+            "checked_at": "2026-12-31T06:24:35.826Z"
+          }
+        },
+        {
+          "url": "https://www.nextinsurance.com/business/plumbers-insurance/",
+          "label": "plumber insurance page",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/plumbers-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/plumbers-insurance/",
+            "checked_at": "2026-12-31T06:24:35.797Z"
+          }
+        },
+        {
+          "url": "https://www.nextinsurance.com/",
+          "label": "ERGO NEXT",
+          "availability": {
+            "url": "https://www.nextinsurance.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/",
+            "checked_at": "2026-12-31T06:24:35.721Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If your business plans systems, designs installation methods or accepts a design-build contract, consider contractors' errors and omissions coverage.",
+      "evidence_links": [
+        {
+          "url": "https://www.nextinsurance.com/business/electrician-insurance/",
+          "label": "electrician insurance page",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/electrician-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/electrician-insurance/",
+            "checked_at": "2026-12-31T06:24:35.826Z"
+          }
+        },
+        {
+          "url": "https://www.nextinsurance.com/business/plumbers-insurance/",
+          "label": "plumber insurance page",
+          "availability": {
+            "url": "https://www.nextinsurance.com/business/plumbers-insurance/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/business/plumbers-insurance/",
+            "checked_at": "2026-12-31T06:24:35.797Z"
+          }
+        },
+        {
+          "url": "https://www.nextinsurance.com/",
+          "label": "ERGO NEXT",
+          "availability": {
+            "url": "https://www.nextinsurance.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nextinsurance.com/",
+            "checked_at": "2026-12-31T06:24:35.721Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The provider's electrical and plumbing pages describe offerings that can include general liability, tools and equipment, workers' compensation, commercial property and other eligible coverages.",
+      "evidence_links": [
+        {
+          "url": "https://assets-prod.nextinsurance.com/resources/contractors-coverage-guide",
+          "label": "public contractor program guide",
+          "availability": {
+            "url": "https://assets-prod.nextinsurance.com/resources/contractors-coverage-guide",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://assets-prod.nextinsurance.com/resources/contractors-coverage-guide",
+            "checked_at": "2026-12-31T06:24:35.598Z"
+          }
+        },
+        {
+          "url": "https://www.thimble.com/",
+          "label": "Thimble",
+          "availability": {
+            "url": "https://www.thimble.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/",
+            "checked_at": "2026-12-31T06:24:35.614Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "ERGO NEXT's public contractor program guide illustrates underwriting restrictions and potential general liability enhancements, while noting that availability varies by trade and state.",
+      "evidence_links": [
+        {
+          "url": "https://assets-prod.nextinsurance.com/resources/contractors-coverage-guide",
+          "label": "public contractor program guide",
+          "availability": {
+            "url": "https://assets-prod.nextinsurance.com/resources/contractors-coverage-guide",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://assets-prod.nextinsurance.com/resources/contractors-coverage-guide",
+            "checked_at": "2026-12-31T06:24:35.598Z"
+          }
+        },
+        {
+          "url": "https://www.thimble.com/",
+          "label": "Thimble",
+          "availability": {
+            "url": "https://www.thimble.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/",
+            "checked_at": "2026-12-31T06:24:35.614Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Thimble provides dedicated information for electricians and plumbers and advertises coverage over different durations for eligible operations.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+          "label": "electricians",
+          "availability": {
+            "url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+            "checked_at": "2026-12-31T06:24:35.666Z"
+          }
+        },
+        {
+          "url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+          "label": "plumbers",
+          "availability": {
+            "url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+            "checked_at": "2026-12-31T06:24:35.787Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A plumber or electrician who performs jobs year-round, however, should examine whether shorter policy periods leave a material gap for later damage.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+          "label": "electricians",
+          "availability": {
+            "url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+            "checked_at": "2026-12-31T06:24:35.666Z"
+          }
+        },
+        {
+          "url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+          "label": "plumbers",
+          "availability": {
+            "url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+            "checked_at": "2026-12-31T06:24:35.787Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Other policy terms and local law can also affect timing.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+          "label": "electricians",
+          "availability": {
+            "url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+            "checked_at": "2026-12-31T06:24:35.666Z"
+          }
+        },
+        {
+          "url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+          "label": "plumbers",
+          "availability": {
+            "url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+            "checked_at": "2026-12-31T06:24:35.787Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask directly whether the policy includes completed operations, what happens after expiration, and how ongoing annual insurance handles prior work.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+          "label": "electricians",
+          "availability": {
+            "url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+            "checked_at": "2026-12-31T06:24:35.666Z"
+          }
+        },
+        {
+          "url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+          "label": "plumbers",
+          "availability": {
+            "url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+            "checked_at": "2026-12-31T06:24:35.787Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Subcontracting: clarify permitted activities, certificate retention, written agreements, required insurance limits and rules for hiring uninsured subcontractors.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+          "label": "electricians",
+          "availability": {
+            "url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+            "checked_at": "2026-12-31T06:24:35.666Z"
+          }
+        },
+        {
+          "url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+          "label": "plumbers",
+          "availability": {
+            "url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+            "checked_at": "2026-12-31T06:24:35.787Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Professional and environmental coverage: consider design-related allegations or pollution exposures, including work that encounters asbestos or mold.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+          "label": "electricians",
+          "availability": {
+            "url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+            "checked_at": "2026-12-31T06:24:35.666Z"
+          }
+        },
+        {
+          "url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+          "label": "plumbers",
+          "availability": {
+            "url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+            "checked_at": "2026-12-31T06:24:35.787Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Do not infer coverage from general liability.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+          "label": "electricians",
+          "availability": {
+            "url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+            "checked_at": "2026-12-31T06:24:35.666Z"
+          }
+        },
+        {
+          "url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+          "label": "plumbers",
+          "availability": {
+            "url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+            "checked_at": "2026-12-31T06:24:35.787Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Request a quote that can survive a claim review Prepare annual gross receipts, payroll, years of experience, trade licensing details, subcontractor spending, residential versus commercial ratios, maximum project size, full list of operations and claims history.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+          "label": "electricians",
+          "availability": {
+            "url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+            "checked_at": "2026-12-31T06:24:35.666Z"
+          }
+        },
+        {
+          "url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+          "label": "plumbers",
+          "availability": {
+            "url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+            "checked_at": "2026-12-31T06:24:35.787Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Review requirements from the responsible state or local licensing and permit authorities.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+          "label": "electricians",
+          "availability": {
+            "url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+            "checked_at": "2026-12-31T06:24:35.666Z"
+          }
+        },
+        {
+          "url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+          "label": "plumbers",
+          "availability": {
+            "url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+            "checked_at": "2026-12-31T06:24:35.787Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If you work across state boundaries, identify every territory where you perform jobs.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+          "label": "electricians",
+          "availability": {
+            "url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+            "checked_at": "2026-12-31T06:24:35.666Z"
+          }
+        },
+        {
+          "url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+          "label": "plumbers",
+          "availability": {
+            "url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+            "checked_at": "2026-12-31T06:24:35.787Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Suppose two otherwise comparable annual proposals cost $1,500 and $2,100.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+          "label": "electricians",
+          "availability": {
+            "url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+            "checked_at": "2026-12-31T06:24:35.666Z"
+          }
+        },
+        {
+          "url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+          "label": "plumbers",
+          "availability": {
+            "url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+            "checked_at": "2026-12-31T06:24:35.787Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The cheaper policy excludes one substantial operation that generates 30% of the firm's revenue, and the more expensive one covers it subject to its stated terms.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+          "label": "electricians",
+          "availability": {
+            "url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+            "checked_at": "2026-12-31T06:24:35.666Z"
+          }
+        },
+        {
+          "url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+          "label": "plumbers",
+          "availability": {
+            "url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+            "checked_at": "2026-12-31T06:24:35.787Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Saving $600 on premium is not meaningful if a major business operation sits outside the insurance.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+          "label": "electricians",
+          "availability": {
+            "url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+            "checked_at": "2026-12-31T06:24:35.666Z"
+          }
+        },
+        {
+          "url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+          "label": "plumbers",
+          "availability": {
+            "url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+            "checked_at": "2026-12-31T06:24:35.787Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare the accepted risks, not merely monthly costs.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+          "label": "electricians",
+          "availability": {
+            "url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+            "checked_at": "2026-12-31T06:24:35.666Z"
+          }
+        },
+        {
+          "url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+          "label": "plumbers",
+          "availability": {
+            "url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+            "checked_at": "2026-12-31T06:24:35.787Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For routine eligible service work, start with ERGO NEXT and an independent quote, and consider flexible Thimble coverage if the coverage period actually matches the risk.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+          "label": "electricians",
+          "availability": {
+            "url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+            "checked_at": "2026-12-31T06:24:35.666Z"
+          }
+        },
+        {
+          "url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+          "label": "plumbers",
+          "availability": {
+            "url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+            "checked_at": "2026-12-31T06:24:35.787Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The best policy is one that covers the work you genuinely perform long enough to address eligible completed-operations exposure.",
+      "evidence_links": [
+        {
+          "url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+          "label": "electricians",
+          "availability": {
+            "url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+            "checked_at": "2026-12-31T06:24:35.666Z"
+          }
+        },
+        {
+          "url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+          "label": "plumbers",
+          "availability": {
+            "url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+            "checked_at": "2026-12-31T06:24:35.787Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.nextinsurance.com/business/electrician-insurance/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.nextinsurance.com/business/electrician-insurance/",
+      "checked_at": "2026-12-31T06:24:35.826Z"
+    },
+    {
+      "url": "https://www.nextinsurance.com/business/plumbers-insurance/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.nextinsurance.com/business/plumbers-insurance/",
+      "checked_at": "2026-12-31T06:24:35.797Z"
+    },
+    {
+      "url": "https://www.nextinsurance.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.nextinsurance.com/",
+      "checked_at": "2026-12-31T06:24:35.721Z"
+    },
+    {
+      "url": "https://assets-prod.nextinsurance.com/resources/contractors-coverage-guide",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://assets-prod.nextinsurance.com/resources/contractors-coverage-guide",
+      "checked_at": "2026-12-31T06:24:35.598Z"
+    },
+    {
+      "url": "https://www.thimble.com/",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://www.thimble.com/",
+      "checked_at": "2026-12-31T06:24:35.614Z"
+    },
+    {
+      "url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://www.thimble.com/industry/contractors-business-insurance/electrician",
+      "checked_at": "2026-12-31T06:24:35.666Z"
+    },
+    {
+      "url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://www.thimble.com/industry/contractors-business-insurance/plumber",
+      "checked_at": "2026-12-31T06:24:35.787Z"
+    }
+  ]
+}

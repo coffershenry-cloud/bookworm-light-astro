@@ -1,0 +1,2646 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best Email Marketing Platform for Paid Newsletter Creators",
+    "slug": "email-marketing-platform-paid-newsletter-creators",
+    "source_file": "src/content/posts/email-marketing-platform-paid-newsletter-creators.md"
+  },
+  "generated_at": "2026-12-31T06:25:19.209Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 31,
+    "claims_with_source_links": 31,
+    "claims_needing_sources": 0,
+    "source_links_tested": 7,
+    "accessible_source_links": 2,
+    "inaccessible_source_links": 5
+  },
+  "candidates": [
+    {
+      "claim": "A paid newsletter is both an editorial product and a recurring-revenue business.",
+      "evidence_links": [
+        {
+          "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+          "label": "Kit Free plan",
+          "availability": {
+            "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "checked_at": "2026-12-31T06:25:18.878Z"
+          }
+        },
+        {
+          "url": "https://kit.com/features/commerce/paid-newsletter",
+          "label": "Kit paid newsletter fees",
+          "availability": {
+            "url": "https://kit.com/features/commerce/paid-newsletter",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/features/commerce/paid-newsletter",
+            "checked_at": "2026-12-31T06:25:18.893Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/pricing",
+          "label": "beehiiv pricing",
+          "availability": {
+            "url": "https://www.beehiiv.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/pricing",
+            "checked_at": "2026-12-31T06:25:19.209Z"
+          }
+        },
+        {
+          "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+          "label": "Substack fee explanation",
+          "availability": {
+            "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "checked_at": "2026-12-31T06:25:18.991Z"
+          }
+        },
+        {
+          "url": "https://kit.com/",
+          "label": "Kit",
+          "availability": {
+            "url": "https://kit.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/",
+            "checked_at": "2026-12-31T06:25:18.889Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/",
+          "label": "beehiiv",
+          "availability": {
+            "url": "https://www.beehiiv.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/",
+            "checked_at": "2026-12-31T06:25:19.133Z"
+          }
+        },
+        {
+          "url": "https://substack.com/",
+          "label": "Substack",
+          "availability": {
+            "url": "https://substack.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://substack.com/",
+            "checked_at": "2026-12-31T06:25:18.975Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its platform must reliably deliver the right editions to members, keep track of who pays, support free-to-paid upgrades and provide a realistic path to moving the audience if the business changes direction.",
+      "evidence_links": [
+        {
+          "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+          "label": "Kit Free plan",
+          "availability": {
+            "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "checked_at": "2026-12-31T06:25:18.878Z"
+          }
+        },
+        {
+          "url": "https://kit.com/features/commerce/paid-newsletter",
+          "label": "Kit paid newsletter fees",
+          "availability": {
+            "url": "https://kit.com/features/commerce/paid-newsletter",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/features/commerce/paid-newsletter",
+            "checked_at": "2026-12-31T06:25:18.893Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/pricing",
+          "label": "beehiiv pricing",
+          "availability": {
+            "url": "https://www.beehiiv.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/pricing",
+            "checked_at": "2026-12-31T06:25:19.209Z"
+          }
+        },
+        {
+          "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+          "label": "Substack fee explanation",
+          "availability": {
+            "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "checked_at": "2026-12-31T06:25:18.991Z"
+          }
+        },
+        {
+          "url": "https://kit.com/",
+          "label": "Kit",
+          "availability": {
+            "url": "https://kit.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/",
+            "checked_at": "2026-12-31T06:25:18.889Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/",
+          "label": "beehiiv",
+          "availability": {
+            "url": "https://www.beehiiv.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/",
+            "checked_at": "2026-12-31T06:25:19.133Z"
+          }
+        },
+        {
+          "url": "https://substack.com/",
+          "label": "Substack",
+          "availability": {
+            "url": "https://substack.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://substack.com/",
+            "checked_at": "2026-12-31T06:25:18.975Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A free platform can become surprisingly expensive once paid revenue grows.",
+      "evidence_links": [
+        {
+          "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+          "label": "Kit Free plan",
+          "availability": {
+            "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "checked_at": "2026-12-31T06:25:18.878Z"
+          }
+        },
+        {
+          "url": "https://kit.com/features/commerce/paid-newsletter",
+          "label": "Kit paid newsletter fees",
+          "availability": {
+            "url": "https://kit.com/features/commerce/paid-newsletter",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/features/commerce/paid-newsletter",
+            "checked_at": "2026-12-31T06:25:18.893Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/pricing",
+          "label": "beehiiv pricing",
+          "availability": {
+            "url": "https://www.beehiiv.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/pricing",
+            "checked_at": "2026-12-31T06:25:19.209Z"
+          }
+        },
+        {
+          "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+          "label": "Substack fee explanation",
+          "availability": {
+            "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "checked_at": "2026-12-31T06:25:18.991Z"
+          }
+        },
+        {
+          "url": "https://kit.com/",
+          "label": "Kit",
+          "availability": {
+            "url": "https://kit.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/",
+            "checked_at": "2026-12-31T06:25:18.889Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/",
+          "label": "beehiiv",
+          "availability": {
+            "url": "https://www.beehiiv.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/",
+            "checked_at": "2026-12-31T06:25:19.133Z"
+          }
+        },
+        {
+          "url": "https://substack.com/",
+          "label": "Substack",
+          "availability": {
+            "url": "https://substack.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://substack.com/",
+            "checked_at": "2026-12-31T06:25:18.975Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Substack offers a convenient way to launch a paid publication and tap its reading network, but its percentage fee becomes important as the subscription base increases.",
+      "evidence_links": [
+        {
+          "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+          "label": "Kit Free plan",
+          "availability": {
+            "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "checked_at": "2026-12-31T06:25:18.878Z"
+          }
+        },
+        {
+          "url": "https://kit.com/features/commerce/paid-newsletter",
+          "label": "Kit paid newsletter fees",
+          "availability": {
+            "url": "https://kit.com/features/commerce/paid-newsletter",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/features/commerce/paid-newsletter",
+            "checked_at": "2026-12-31T06:25:18.893Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/pricing",
+          "label": "beehiiv pricing",
+          "availability": {
+            "url": "https://www.beehiiv.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/pricing",
+            "checked_at": "2026-12-31T06:25:19.209Z"
+          }
+        },
+        {
+          "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+          "label": "Substack fee explanation",
+          "availability": {
+            "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "checked_at": "2026-12-31T06:25:18.991Z"
+          }
+        },
+        {
+          "url": "https://kit.com/",
+          "label": "Kit",
+          "availability": {
+            "url": "https://kit.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/",
+            "checked_at": "2026-12-31T06:25:18.889Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/",
+          "label": "beehiiv",
+          "availability": {
+            "url": "https://www.beehiiv.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/",
+            "checked_at": "2026-12-31T06:25:19.133Z"
+          }
+        },
+        {
+          "url": "https://substack.com/",
+          "label": "Substack",
+          "availability": {
+            "url": "https://substack.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://substack.com/",
+            "checked_at": "2026-12-31T06:25:18.975Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare the economics, not just the entry price Platform Pricing approach Strong use case Kit Free email plan up to 10,000 subscribers; $0.6 per $100 paid revenue platform fee, plus payment processing Email automation, segmentation and other creator products beehiiv Free and paid platform tiers; 0% platform share of paid subscriptions on supported plans; payment fees still apply Newsletter publishing and audience growth Substack Free to publish; 10% of paid subscription revenue plus Stripe charges Low setup burden and newsletter-centric publishing Read the current Kit Free plan , Kit paid newsletter fees , beehiiv pricing and Substack fee explanation for exact eligibility and terms.",
+      "evidence_links": [
+        {
+          "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+          "label": "Kit Free plan",
+          "availability": {
+            "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "checked_at": "2026-12-31T06:25:18.878Z"
+          }
+        },
+        {
+          "url": "https://kit.com/features/commerce/paid-newsletter",
+          "label": "Kit paid newsletter fees",
+          "availability": {
+            "url": "https://kit.com/features/commerce/paid-newsletter",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/features/commerce/paid-newsletter",
+            "checked_at": "2026-12-31T06:25:18.893Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/pricing",
+          "label": "beehiiv pricing",
+          "availability": {
+            "url": "https://www.beehiiv.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/pricing",
+            "checked_at": "2026-12-31T06:25:19.209Z"
+          }
+        },
+        {
+          "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+          "label": "Substack fee explanation",
+          "availability": {
+            "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "checked_at": "2026-12-31T06:25:18.991Z"
+          }
+        },
+        {
+          "url": "https://kit.com/",
+          "label": "Kit",
+          "availability": {
+            "url": "https://kit.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/",
+            "checked_at": "2026-12-31T06:25:18.889Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/",
+          "label": "beehiiv",
+          "availability": {
+            "url": "https://www.beehiiv.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/",
+            "checked_at": "2026-12-31T06:25:19.133Z"
+          }
+        },
+        {
+          "url": "https://substack.com/",
+          "label": "Substack",
+          "availability": {
+            "url": "https://substack.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://substack.com/",
+            "checked_at": "2026-12-31T06:25:18.975Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Kit: best for a creator business with multiple revenue streams Source · Kit Kit's paid newsletter service can distinguish a free reader from a paid member, allowing a creator to send subscriber-specific editions.",
+      "evidence_links": [
+        {
+          "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+          "label": "Kit Free plan",
+          "availability": {
+            "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "checked_at": "2026-12-31T06:25:18.878Z"
+          }
+        },
+        {
+          "url": "https://kit.com/features/commerce/paid-newsletter",
+          "label": "Kit paid newsletter fees",
+          "availability": {
+            "url": "https://kit.com/features/commerce/paid-newsletter",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/features/commerce/paid-newsletter",
+            "checked_at": "2026-12-31T06:25:18.893Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/pricing",
+          "label": "beehiiv pricing",
+          "availability": {
+            "url": "https://www.beehiiv.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/pricing",
+            "checked_at": "2026-12-31T06:25:19.209Z"
+          }
+        },
+        {
+          "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+          "label": "Substack fee explanation",
+          "availability": {
+            "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "checked_at": "2026-12-31T06:25:18.991Z"
+          }
+        },
+        {
+          "url": "https://kit.com/",
+          "label": "Kit",
+          "availability": {
+            "url": "https://kit.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/",
+            "checked_at": "2026-12-31T06:25:18.889Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/",
+          "label": "beehiiv",
+          "availability": {
+            "url": "https://www.beehiiv.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/",
+            "checked_at": "2026-12-31T06:25:19.133Z"
+          }
+        },
+        {
+          "url": "https://substack.com/",
+          "label": "Substack",
+          "availability": {
+            "url": "https://substack.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://substack.com/",
+            "checked_at": "2026-12-31T06:25:18.975Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its forms, landing pages and automation tools are helpful when you want to offer a free email course, introduce a newsletter and invite readers to purchase another product at a later time.",
+      "evidence_links": [
+        {
+          "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+          "label": "Kit Free plan",
+          "availability": {
+            "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "checked_at": "2026-12-31T06:25:18.878Z"
+          }
+        },
+        {
+          "url": "https://kit.com/features/commerce/paid-newsletter",
+          "label": "Kit paid newsletter fees",
+          "availability": {
+            "url": "https://kit.com/features/commerce/paid-newsletter",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/features/commerce/paid-newsletter",
+            "checked_at": "2026-12-31T06:25:18.893Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/pricing",
+          "label": "beehiiv pricing",
+          "availability": {
+            "url": "https://www.beehiiv.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/pricing",
+            "checked_at": "2026-12-31T06:25:19.209Z"
+          }
+        },
+        {
+          "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+          "label": "Substack fee explanation",
+          "availability": {
+            "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "checked_at": "2026-12-31T06:25:18.991Z"
+          }
+        },
+        {
+          "url": "https://kit.com/",
+          "label": "Kit",
+          "availability": {
+            "url": "https://kit.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/",
+            "checked_at": "2026-12-31T06:25:18.889Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/",
+          "label": "beehiiv",
+          "availability": {
+            "url": "https://www.beehiiv.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/",
+            "checked_at": "2026-12-31T06:25:19.133Z"
+          }
+        },
+        {
+          "url": "https://substack.com/",
+          "label": "Substack",
+          "availability": {
+            "url": "https://substack.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://substack.com/",
+            "checked_at": "2026-12-31T06:25:18.975Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Decide which tasks require a paid software tier before estimating the business cost.",
+      "evidence_links": [
+        {
+          "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+          "label": "Kit Free plan",
+          "availability": {
+            "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "checked_at": "2026-12-31T06:25:18.878Z"
+          }
+        },
+        {
+          "url": "https://kit.com/features/commerce/paid-newsletter",
+          "label": "Kit paid newsletter fees",
+          "availability": {
+            "url": "https://kit.com/features/commerce/paid-newsletter",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/features/commerce/paid-newsletter",
+            "checked_at": "2026-12-31T06:25:18.893Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/pricing",
+          "label": "beehiiv pricing",
+          "availability": {
+            "url": "https://www.beehiiv.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/pricing",
+            "checked_at": "2026-12-31T06:25:19.209Z"
+          }
+        },
+        {
+          "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+          "label": "Substack fee explanation",
+          "availability": {
+            "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "checked_at": "2026-12-31T06:25:18.991Z"
+          }
+        },
+        {
+          "url": "https://kit.com/",
+          "label": "Kit",
+          "availability": {
+            "url": "https://kit.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/",
+            "checked_at": "2026-12-31T06:25:18.889Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/",
+          "label": "beehiiv",
+          "availability": {
+            "url": "https://www.beehiiv.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/",
+            "checked_at": "2026-12-31T06:25:19.133Z"
+          }
+        },
+        {
+          "url": "https://substack.com/",
+          "label": "Substack",
+          "availability": {
+            "url": "https://substack.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://substack.com/",
+            "checked_at": "2026-12-31T06:25:18.975Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A free audience list with basic broadcasts may not support the automation and collaborative workflows you need.",
+      "evidence_links": [
+        {
+          "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+          "label": "Kit Free plan",
+          "availability": {
+            "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "checked_at": "2026-12-31T06:25:18.878Z"
+          }
+        },
+        {
+          "url": "https://kit.com/features/commerce/paid-newsletter",
+          "label": "Kit paid newsletter fees",
+          "availability": {
+            "url": "https://kit.com/features/commerce/paid-newsletter",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/features/commerce/paid-newsletter",
+            "checked_at": "2026-12-31T06:25:18.893Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/pricing",
+          "label": "beehiiv pricing",
+          "availability": {
+            "url": "https://www.beehiiv.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/pricing",
+            "checked_at": "2026-12-31T06:25:19.209Z"
+          }
+        },
+        {
+          "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+          "label": "Substack fee explanation",
+          "availability": {
+            "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "checked_at": "2026-12-31T06:25:18.991Z"
+          }
+        },
+        {
+          "url": "https://kit.com/",
+          "label": "Kit",
+          "availability": {
+            "url": "https://kit.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/",
+            "checked_at": "2026-12-31T06:25:18.889Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/",
+          "label": "beehiiv",
+          "availability": {
+            "url": "https://www.beehiiv.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/",
+            "checked_at": "2026-12-31T06:25:19.133Z"
+          }
+        },
+        {
+          "url": "https://substack.com/",
+          "label": "Substack",
+          "availability": {
+            "url": "https://substack.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://substack.com/",
+            "checked_at": "2026-12-31T06:25:18.975Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its pricing page states that beehiiv does not take a percentage of paid newsletter subscription revenue.",
+      "evidence_links": [
+        {
+          "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+          "label": "Kit Free plan",
+          "availability": {
+            "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "checked_at": "2026-12-31T06:25:18.878Z"
+          }
+        },
+        {
+          "url": "https://kit.com/features/commerce/paid-newsletter",
+          "label": "Kit paid newsletter fees",
+          "availability": {
+            "url": "https://kit.com/features/commerce/paid-newsletter",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/features/commerce/paid-newsletter",
+            "checked_at": "2026-12-31T06:25:18.893Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/pricing",
+          "label": "beehiiv pricing",
+          "availability": {
+            "url": "https://www.beehiiv.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/pricing",
+            "checked_at": "2026-12-31T06:25:19.209Z"
+          }
+        },
+        {
+          "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+          "label": "Substack fee explanation",
+          "availability": {
+            "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "checked_at": "2026-12-31T06:25:18.991Z"
+          }
+        },
+        {
+          "url": "https://kit.com/",
+          "label": "Kit",
+          "availability": {
+            "url": "https://kit.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/",
+            "checked_at": "2026-12-31T06:25:18.889Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/",
+          "label": "beehiiv",
+          "availability": {
+            "url": "https://www.beehiiv.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/",
+            "checked_at": "2026-12-31T06:25:19.133Z"
+          }
+        },
+        {
+          "url": "https://substack.com/",
+          "label": "Substack",
+          "availability": {
+            "url": "https://substack.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://substack.com/",
+            "checked_at": "2026-12-31T06:25:18.975Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "That does not eliminate transaction fees, and it does not mean every monetization feature is included in the free plan.",
+      "evidence_links": [
+        {
+          "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+          "label": "Kit Free plan",
+          "availability": {
+            "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "checked_at": "2026-12-31T06:25:18.878Z"
+          }
+        },
+        {
+          "url": "https://kit.com/features/commerce/paid-newsletter",
+          "label": "Kit paid newsletter fees",
+          "availability": {
+            "url": "https://kit.com/features/commerce/paid-newsletter",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/features/commerce/paid-newsletter",
+            "checked_at": "2026-12-31T06:25:18.893Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/pricing",
+          "label": "beehiiv pricing",
+          "availability": {
+            "url": "https://www.beehiiv.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/pricing",
+            "checked_at": "2026-12-31T06:25:19.209Z"
+          }
+        },
+        {
+          "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+          "label": "Substack fee explanation",
+          "availability": {
+            "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "checked_at": "2026-12-31T06:25:18.991Z"
+          }
+        },
+        {
+          "url": "https://kit.com/",
+          "label": "Kit",
+          "availability": {
+            "url": "https://kit.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/",
+            "checked_at": "2026-12-31T06:25:18.889Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/",
+          "label": "beehiiv",
+          "availability": {
+            "url": "https://www.beehiiv.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/",
+            "checked_at": "2026-12-31T06:25:19.133Z"
+          }
+        },
+        {
+          "url": "https://substack.com/",
+          "label": "Substack",
+          "availability": {
+            "url": "https://substack.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://substack.com/",
+            "checked_at": "2026-12-31T06:25:18.975Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Use the live plan calculator for your list size and confirm which current tier supports paid content, custom branding, audience segmentation and advertising.",
+      "evidence_links": [
+        {
+          "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+          "label": "Kit Free plan",
+          "availability": {
+            "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "checked_at": "2026-12-31T06:25:18.878Z"
+          }
+        },
+        {
+          "url": "https://kit.com/features/commerce/paid-newsletter",
+          "label": "Kit paid newsletter fees",
+          "availability": {
+            "url": "https://kit.com/features/commerce/paid-newsletter",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/features/commerce/paid-newsletter",
+            "checked_at": "2026-12-31T06:25:18.893Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/pricing",
+          "label": "beehiiv pricing",
+          "availability": {
+            "url": "https://www.beehiiv.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/pricing",
+            "checked_at": "2026-12-31T06:25:19.209Z"
+          }
+        },
+        {
+          "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+          "label": "Substack fee explanation",
+          "availability": {
+            "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "checked_at": "2026-12-31T06:25:18.991Z"
+          }
+        },
+        {
+          "url": "https://kit.com/",
+          "label": "Kit",
+          "availability": {
+            "url": "https://kit.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/",
+            "checked_at": "2026-12-31T06:25:18.889Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/",
+          "label": "beehiiv",
+          "availability": {
+            "url": "https://www.beehiiv.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/",
+            "checked_at": "2026-12-31T06:25:19.133Z"
+          }
+        },
+        {
+          "url": "https://substack.com/",
+          "label": "Substack",
+          "availability": {
+            "url": "https://substack.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://substack.com/",
+            "checked_at": "2026-12-31T06:25:18.975Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Substack: easy launch, significant percentage fee at scale Source · Substack Substack charges no subscription to write and send free posts, making it accessible to a writer who does not yet know whether readers will pay.",
+      "evidence_links": [
+        {
+          "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+          "label": "Kit Free plan",
+          "availability": {
+            "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "checked_at": "2026-12-31T06:25:18.878Z"
+          }
+        },
+        {
+          "url": "https://kit.com/features/commerce/paid-newsletter",
+          "label": "Kit paid newsletter fees",
+          "availability": {
+            "url": "https://kit.com/features/commerce/paid-newsletter",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/features/commerce/paid-newsletter",
+            "checked_at": "2026-12-31T06:25:18.893Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/pricing",
+          "label": "beehiiv pricing",
+          "availability": {
+            "url": "https://www.beehiiv.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/pricing",
+            "checked_at": "2026-12-31T06:25:19.209Z"
+          }
+        },
+        {
+          "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+          "label": "Substack fee explanation",
+          "availability": {
+            "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "checked_at": "2026-12-31T06:25:18.991Z"
+          }
+        },
+        {
+          "url": "https://kit.com/",
+          "label": "Kit",
+          "availability": {
+            "url": "https://kit.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/",
+            "checked_at": "2026-12-31T06:25:18.889Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/",
+          "label": "beehiiv",
+          "availability": {
+            "url": "https://www.beehiiv.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/",
+            "checked_at": "2026-12-31T06:25:19.133Z"
+          }
+        },
+        {
+          "url": "https://substack.com/",
+          "label": "Substack",
+          "availability": {
+            "url": "https://substack.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://substack.com/",
+            "checked_at": "2026-12-31T06:25:18.975Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its published platform fee is 10% of paid subscriptions, which is separate from Stripe processing.",
+      "evidence_links": [
+        {
+          "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+          "label": "Kit Free plan",
+          "availability": {
+            "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "checked_at": "2026-12-31T06:25:18.878Z"
+          }
+        },
+        {
+          "url": "https://kit.com/features/commerce/paid-newsletter",
+          "label": "Kit paid newsletter fees",
+          "availability": {
+            "url": "https://kit.com/features/commerce/paid-newsletter",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/features/commerce/paid-newsletter",
+            "checked_at": "2026-12-31T06:25:18.893Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/pricing",
+          "label": "beehiiv pricing",
+          "availability": {
+            "url": "https://www.beehiiv.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/pricing",
+            "checked_at": "2026-12-31T06:25:19.209Z"
+          }
+        },
+        {
+          "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+          "label": "Substack fee explanation",
+          "availability": {
+            "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "checked_at": "2026-12-31T06:25:18.991Z"
+          }
+        },
+        {
+          "url": "https://kit.com/",
+          "label": "Kit",
+          "availability": {
+            "url": "https://kit.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/",
+            "checked_at": "2026-12-31T06:25:18.889Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/",
+          "label": "beehiiv",
+          "availability": {
+            "url": "https://www.beehiiv.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/",
+            "checked_at": "2026-12-31T06:25:19.133Z"
+          }
+        },
+        {
+          "url": "https://substack.com/",
+          "label": "Substack",
+          "availability": {
+            "url": "https://substack.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://substack.com/",
+            "checked_at": "2026-12-31T06:25:18.975Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If a reader pays $10, a $1 platform fee applies, before card and any applicable recurring-billing charges.",
+      "evidence_links": [
+        {
+          "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+          "label": "Kit Free plan",
+          "availability": {
+            "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "checked_at": "2026-12-31T06:25:18.878Z"
+          }
+        },
+        {
+          "url": "https://kit.com/features/commerce/paid-newsletter",
+          "label": "Kit paid newsletter fees",
+          "availability": {
+            "url": "https://kit.com/features/commerce/paid-newsletter",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/features/commerce/paid-newsletter",
+            "checked_at": "2026-12-31T06:25:18.893Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/pricing",
+          "label": "beehiiv pricing",
+          "availability": {
+            "url": "https://www.beehiiv.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/pricing",
+            "checked_at": "2026-12-31T06:25:19.209Z"
+          }
+        },
+        {
+          "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+          "label": "Substack fee explanation",
+          "availability": {
+            "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "checked_at": "2026-12-31T06:25:18.991Z"
+          }
+        },
+        {
+          "url": "https://kit.com/",
+          "label": "Kit",
+          "availability": {
+            "url": "https://kit.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/",
+            "checked_at": "2026-12-31T06:25:18.889Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/",
+          "label": "beehiiv",
+          "availability": {
+            "url": "https://www.beehiiv.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/",
+            "checked_at": "2026-12-31T06:25:19.133Z"
+          }
+        },
+        {
+          "url": "https://substack.com/",
+          "label": "Substack",
+          "availability": {
+            "url": "https://substack.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://substack.com/",
+            "checked_at": "2026-12-31T06:25:18.975Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "It becomes less attractive if most subscribers arrive independently through your own website and the platform percentage offers little incremental value.",
+      "evidence_links": [
+        {
+          "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+          "label": "Kit Free plan",
+          "availability": {
+            "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "checked_at": "2026-12-31T06:25:18.878Z"
+          }
+        },
+        {
+          "url": "https://kit.com/features/commerce/paid-newsletter",
+          "label": "Kit paid newsletter fees",
+          "availability": {
+            "url": "https://kit.com/features/commerce/paid-newsletter",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/features/commerce/paid-newsletter",
+            "checked_at": "2026-12-31T06:25:18.893Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/pricing",
+          "label": "beehiiv pricing",
+          "availability": {
+            "url": "https://www.beehiiv.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/pricing",
+            "checked_at": "2026-12-31T06:25:19.209Z"
+          }
+        },
+        {
+          "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+          "label": "Substack fee explanation",
+          "availability": {
+            "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "checked_at": "2026-12-31T06:25:18.991Z"
+          }
+        },
+        {
+          "url": "https://kit.com/",
+          "label": "Kit",
+          "availability": {
+            "url": "https://kit.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/",
+            "checked_at": "2026-12-31T06:25:18.889Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/",
+          "label": "beehiiv",
+          "availability": {
+            "url": "https://www.beehiiv.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/",
+            "checked_at": "2026-12-31T06:25:19.133Z"
+          }
+        },
+        {
+          "url": "https://substack.com/",
+          "label": "Substack",
+          "availability": {
+            "url": "https://substack.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://substack.com/",
+            "checked_at": "2026-12-31T06:25:18.975Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Work out the breakeven before you migrate Suppose a publication has 180 members paying $10/month, or $1,800 gross subscription revenue.",
+      "evidence_links": [
+        {
+          "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+          "label": "Kit Free plan",
+          "availability": {
+            "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "checked_at": "2026-12-31T06:25:18.878Z"
+          }
+        },
+        {
+          "url": "https://kit.com/features/commerce/paid-newsletter",
+          "label": "Kit paid newsletter fees",
+          "availability": {
+            "url": "https://kit.com/features/commerce/paid-newsletter",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/features/commerce/paid-newsletter",
+            "checked_at": "2026-12-31T06:25:18.893Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/pricing",
+          "label": "beehiiv pricing",
+          "availability": {
+            "url": "https://www.beehiiv.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/pricing",
+            "checked_at": "2026-12-31T06:25:19.209Z"
+          }
+        },
+        {
+          "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+          "label": "Substack fee explanation",
+          "availability": {
+            "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "checked_at": "2026-12-31T06:25:18.991Z"
+          }
+        },
+        {
+          "url": "https://kit.com/",
+          "label": "Kit",
+          "availability": {
+            "url": "https://kit.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/",
+            "checked_at": "2026-12-31T06:25:18.889Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/",
+          "label": "beehiiv",
+          "availability": {
+            "url": "https://www.beehiiv.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/",
+            "checked_at": "2026-12-31T06:25:19.133Z"
+          }
+        },
+        {
+          "url": "https://substack.com/",
+          "label": "Substack",
+          "availability": {
+            "url": "https://substack.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://substack.com/",
+            "checked_at": "2026-12-31T06:25:18.975Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Substack's platform portion would be $180.",
+      "evidence_links": [
+        {
+          "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+          "label": "Kit Free plan",
+          "availability": {
+            "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "checked_at": "2026-12-31T06:25:18.878Z"
+          }
+        },
+        {
+          "url": "https://kit.com/features/commerce/paid-newsletter",
+          "label": "Kit paid newsletter fees",
+          "availability": {
+            "url": "https://kit.com/features/commerce/paid-newsletter",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/features/commerce/paid-newsletter",
+            "checked_at": "2026-12-31T06:25:18.893Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/pricing",
+          "label": "beehiiv pricing",
+          "availability": {
+            "url": "https://www.beehiiv.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/pricing",
+            "checked_at": "2026-12-31T06:25:19.209Z"
+          }
+        },
+        {
+          "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+          "label": "Substack fee explanation",
+          "availability": {
+            "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "checked_at": "2026-12-31T06:25:18.991Z"
+          }
+        },
+        {
+          "url": "https://kit.com/",
+          "label": "Kit",
+          "availability": {
+            "url": "https://kit.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/",
+            "checked_at": "2026-12-31T06:25:18.889Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/",
+          "label": "beehiiv",
+          "availability": {
+            "url": "https://www.beehiiv.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/",
+            "checked_at": "2026-12-31T06:25:19.133Z"
+          }
+        },
+        {
+          "url": "https://substack.com/",
+          "label": "Substack",
+          "availability": {
+            "url": "https://substack.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://substack.com/",
+            "checked_at": "2026-12-31T06:25:18.975Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Kit's 0.6% platform portion would be $10.80.",
+      "evidence_links": [
+        {
+          "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+          "label": "Kit Free plan",
+          "availability": {
+            "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "checked_at": "2026-12-31T06:25:18.878Z"
+          }
+        },
+        {
+          "url": "https://kit.com/features/commerce/paid-newsletter",
+          "label": "Kit paid newsletter fees",
+          "availability": {
+            "url": "https://kit.com/features/commerce/paid-newsletter",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/features/commerce/paid-newsletter",
+            "checked_at": "2026-12-31T06:25:18.893Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/pricing",
+          "label": "beehiiv pricing",
+          "availability": {
+            "url": "https://www.beehiiv.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/pricing",
+            "checked_at": "2026-12-31T06:25:19.209Z"
+          }
+        },
+        {
+          "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+          "label": "Substack fee explanation",
+          "availability": {
+            "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "checked_at": "2026-12-31T06:25:18.991Z"
+          }
+        },
+        {
+          "url": "https://kit.com/",
+          "label": "Kit",
+          "availability": {
+            "url": "https://kit.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/",
+            "checked_at": "2026-12-31T06:25:18.889Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/",
+          "label": "beehiiv",
+          "availability": {
+            "url": "https://www.beehiiv.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/",
+            "checked_at": "2026-12-31T06:25:19.133Z"
+          }
+        },
+        {
+          "url": "https://substack.com/",
+          "label": "Substack",
+          "availability": {
+            "url": "https://substack.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://substack.com/",
+            "checked_at": "2026-12-31T06:25:18.975Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Comparing the platform amounts alone gives a $169.20 difference; the real comparison must also account for any monthly Kit subscription, payment processing, taxes, billing charges and functionality.",
+      "evidence_links": [
+        {
+          "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+          "label": "Kit Free plan",
+          "availability": {
+            "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "checked_at": "2026-12-31T06:25:18.878Z"
+          }
+        },
+        {
+          "url": "https://kit.com/features/commerce/paid-newsletter",
+          "label": "Kit paid newsletter fees",
+          "availability": {
+            "url": "https://kit.com/features/commerce/paid-newsletter",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/features/commerce/paid-newsletter",
+            "checked_at": "2026-12-31T06:25:18.893Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/pricing",
+          "label": "beehiiv pricing",
+          "availability": {
+            "url": "https://www.beehiiv.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/pricing",
+            "checked_at": "2026-12-31T06:25:19.209Z"
+          }
+        },
+        {
+          "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+          "label": "Substack fee explanation",
+          "availability": {
+            "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "checked_at": "2026-12-31T06:25:18.991Z"
+          }
+        },
+        {
+          "url": "https://kit.com/",
+          "label": "Kit",
+          "availability": {
+            "url": "https://kit.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/",
+            "checked_at": "2026-12-31T06:25:18.889Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/",
+          "label": "beehiiv",
+          "availability": {
+            "url": "https://www.beehiiv.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/",
+            "checked_at": "2026-12-31T06:25:19.133Z"
+          }
+        },
+        {
+          "url": "https://substack.com/",
+          "label": "Substack",
+          "availability": {
+            "url": "https://substack.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://substack.com/",
+            "checked_at": "2026-12-31T06:25:18.975Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If a beehiiv plan meeting the requirements cost less than $180 each month, its percentage-free approach could offer lower platform charges in this scenario.",
+      "evidence_links": [
+        {
+          "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+          "label": "Kit Free plan",
+          "availability": {
+            "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "checked_at": "2026-12-31T06:25:18.878Z"
+          }
+        },
+        {
+          "url": "https://kit.com/features/commerce/paid-newsletter",
+          "label": "Kit paid newsletter fees",
+          "availability": {
+            "url": "https://kit.com/features/commerce/paid-newsletter",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/features/commerce/paid-newsletter",
+            "checked_at": "2026-12-31T06:25:18.893Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/pricing",
+          "label": "beehiiv pricing",
+          "availability": {
+            "url": "https://www.beehiiv.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/pricing",
+            "checked_at": "2026-12-31T06:25:19.209Z"
+          }
+        },
+        {
+          "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+          "label": "Substack fee explanation",
+          "availability": {
+            "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "checked_at": "2026-12-31T06:25:18.991Z"
+          }
+        },
+        {
+          "url": "https://kit.com/",
+          "label": "Kit",
+          "availability": {
+            "url": "https://kit.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/",
+            "checked_at": "2026-12-31T06:25:18.889Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/",
+          "label": "beehiiv",
+          "availability": {
+            "url": "https://www.beehiiv.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/",
+            "checked_at": "2026-12-31T06:25:19.133Z"
+          }
+        },
+        {
+          "url": "https://substack.com/",
+          "label": "Substack",
+          "availability": {
+            "url": "https://substack.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://substack.com/",
+            "checked_at": "2026-12-31T06:25:18.975Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Imagine a newsletter with 150 paid monthly members at $12 and another 50 members who paid $100 for a year.",
+      "evidence_links": [
+        {
+          "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+          "label": "Kit Free plan",
+          "availability": {
+            "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "checked_at": "2026-12-31T06:25:18.878Z"
+          }
+        },
+        {
+          "url": "https://kit.com/features/commerce/paid-newsletter",
+          "label": "Kit paid newsletter fees",
+          "availability": {
+            "url": "https://kit.com/features/commerce/paid-newsletter",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/features/commerce/paid-newsletter",
+            "checked_at": "2026-12-31T06:25:18.893Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/pricing",
+          "label": "beehiiv pricing",
+          "availability": {
+            "url": "https://www.beehiiv.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/pricing",
+            "checked_at": "2026-12-31T06:25:19.209Z"
+          }
+        },
+        {
+          "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+          "label": "Substack fee explanation",
+          "availability": {
+            "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "checked_at": "2026-12-31T06:25:18.991Z"
+          }
+        },
+        {
+          "url": "https://kit.com/",
+          "label": "Kit",
+          "availability": {
+            "url": "https://kit.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/",
+            "checked_at": "2026-12-31T06:25:18.889Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/",
+          "label": "beehiiv",
+          "availability": {
+            "url": "https://www.beehiiv.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/",
+            "checked_at": "2026-12-31T06:25:19.133Z"
+          }
+        },
+        {
+          "url": "https://substack.com/",
+          "label": "Substack",
+          "availability": {
+            "url": "https://substack.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://substack.com/",
+            "checked_at": "2026-12-31T06:25:18.975Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Monthly cash receipts from the monthly members are $1,800, while the annual subscriptions might produce $5,000 in the month they are sold.",
+      "evidence_links": [
+        {
+          "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+          "label": "Kit Free plan",
+          "availability": {
+            "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "checked_at": "2026-12-31T06:25:18.878Z"
+          }
+        },
+        {
+          "url": "https://kit.com/features/commerce/paid-newsletter",
+          "label": "Kit paid newsletter fees",
+          "availability": {
+            "url": "https://kit.com/features/commerce/paid-newsletter",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/features/commerce/paid-newsletter",
+            "checked_at": "2026-12-31T06:25:18.893Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/pricing",
+          "label": "beehiiv pricing",
+          "availability": {
+            "url": "https://www.beehiiv.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/pricing",
+            "checked_at": "2026-12-31T06:25:19.209Z"
+          }
+        },
+        {
+          "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+          "label": "Substack fee explanation",
+          "availability": {
+            "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "checked_at": "2026-12-31T06:25:18.991Z"
+          }
+        },
+        {
+          "url": "https://kit.com/",
+          "label": "Kit",
+          "availability": {
+            "url": "https://kit.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/",
+            "checked_at": "2026-12-31T06:25:18.889Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/",
+          "label": "beehiiv",
+          "availability": {
+            "url": "https://www.beehiiv.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/",
+            "checked_at": "2026-12-31T06:25:19.133Z"
+          }
+        },
+        {
+          "url": "https://substack.com/",
+          "label": "Substack",
+          "availability": {
+            "url": "https://substack.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://substack.com/",
+            "checked_at": "2026-12-31T06:25:18.975Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The annual subscriptions contribute about $416.67 a month when spread evenly over twelve months for this simple revenue-planning example, but payments arrive at different times.",
+      "evidence_links": [
+        {
+          "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+          "label": "Kit Free plan",
+          "availability": {
+            "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "checked_at": "2026-12-31T06:25:18.878Z"
+          }
+        },
+        {
+          "url": "https://kit.com/features/commerce/paid-newsletter",
+          "label": "Kit paid newsletter fees",
+          "availability": {
+            "url": "https://kit.com/features/commerce/paid-newsletter",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/features/commerce/paid-newsletter",
+            "checked_at": "2026-12-31T06:25:18.893Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/pricing",
+          "label": "beehiiv pricing",
+          "availability": {
+            "url": "https://www.beehiiv.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/pricing",
+            "checked_at": "2026-12-31T06:25:19.209Z"
+          }
+        },
+        {
+          "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+          "label": "Substack fee explanation",
+          "availability": {
+            "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "checked_at": "2026-12-31T06:25:18.991Z"
+          }
+        },
+        {
+          "url": "https://kit.com/",
+          "label": "Kit",
+          "availability": {
+            "url": "https://kit.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/",
+            "checked_at": "2026-12-31T06:25:18.889Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/",
+          "label": "beehiiv",
+          "availability": {
+            "url": "https://www.beehiiv.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/",
+            "checked_at": "2026-12-31T06:25:19.133Z"
+          }
+        },
+        {
+          "url": "https://substack.com/",
+          "label": "Substack",
+          "availability": {
+            "url": "https://substack.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://substack.com/",
+            "checked_at": "2026-12-31T06:25:18.975Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A platform percentage charged on annual receipts can produce a large one-month deduction.",
+      "evidence_links": [
+        {
+          "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+          "label": "Kit Free plan",
+          "availability": {
+            "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "checked_at": "2026-12-31T06:25:18.878Z"
+          }
+        },
+        {
+          "url": "https://kit.com/features/commerce/paid-newsletter",
+          "label": "Kit paid newsletter fees",
+          "availability": {
+            "url": "https://kit.com/features/commerce/paid-newsletter",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/features/commerce/paid-newsletter",
+            "checked_at": "2026-12-31T06:25:18.893Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/pricing",
+          "label": "beehiiv pricing",
+          "availability": {
+            "url": "https://www.beehiiv.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/pricing",
+            "checked_at": "2026-12-31T06:25:19.209Z"
+          }
+        },
+        {
+          "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+          "label": "Substack fee explanation",
+          "availability": {
+            "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "checked_at": "2026-12-31T06:25:18.991Z"
+          }
+        },
+        {
+          "url": "https://kit.com/",
+          "label": "Kit",
+          "availability": {
+            "url": "https://kit.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/",
+            "checked_at": "2026-12-31T06:25:18.889Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/",
+          "label": "beehiiv",
+          "availability": {
+            "url": "https://www.beehiiv.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/",
+            "checked_at": "2026-12-31T06:25:19.133Z"
+          }
+        },
+        {
+          "url": "https://substack.com/",
+          "label": "Substack",
+          "availability": {
+            "url": "https://substack.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://substack.com/",
+            "checked_at": "2026-12-31T06:25:18.975Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Before comparing platforms, build a small subscriber ledger that includes payment date, product, renewal date, status, free-to-paid conversion and failed-payment or refund events.",
+      "evidence_links": [
+        {
+          "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+          "label": "Kit Free plan",
+          "availability": {
+            "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "checked_at": "2026-12-31T06:25:18.878Z"
+          }
+        },
+        {
+          "url": "https://kit.com/features/commerce/paid-newsletter",
+          "label": "Kit paid newsletter fees",
+          "availability": {
+            "url": "https://kit.com/features/commerce/paid-newsletter",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/features/commerce/paid-newsletter",
+            "checked_at": "2026-12-31T06:25:18.893Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/pricing",
+          "label": "beehiiv pricing",
+          "availability": {
+            "url": "https://www.beehiiv.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/pricing",
+            "checked_at": "2026-12-31T06:25:19.209Z"
+          }
+        },
+        {
+          "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+          "label": "Substack fee explanation",
+          "availability": {
+            "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "checked_at": "2026-12-31T06:25:18.991Z"
+          }
+        },
+        {
+          "url": "https://kit.com/",
+          "label": "Kit",
+          "availability": {
+            "url": "https://kit.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/",
+            "checked_at": "2026-12-31T06:25:18.889Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/",
+          "label": "beehiiv",
+          "availability": {
+            "url": "https://www.beehiiv.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/",
+            "checked_at": "2026-12-31T06:25:19.133Z"
+          }
+        },
+        {
+          "url": "https://substack.com/",
+          "label": "Substack",
+          "availability": {
+            "url": "https://substack.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://substack.com/",
+            "checked_at": "2026-12-31T06:25:18.975Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Account for taxes, currencies, discounts and payment fees in separate fields.",
+      "evidence_links": [
+        {
+          "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+          "label": "Kit Free plan",
+          "availability": {
+            "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "checked_at": "2026-12-31T06:25:18.878Z"
+          }
+        },
+        {
+          "url": "https://kit.com/features/commerce/paid-newsletter",
+          "label": "Kit paid newsletter fees",
+          "availability": {
+            "url": "https://kit.com/features/commerce/paid-newsletter",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/features/commerce/paid-newsletter",
+            "checked_at": "2026-12-31T06:25:18.893Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/pricing",
+          "label": "beehiiv pricing",
+          "availability": {
+            "url": "https://www.beehiiv.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/pricing",
+            "checked_at": "2026-12-31T06:25:19.209Z"
+          }
+        },
+        {
+          "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+          "label": "Substack fee explanation",
+          "availability": {
+            "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "checked_at": "2026-12-31T06:25:18.991Z"
+          }
+        },
+        {
+          "url": "https://kit.com/",
+          "label": "Kit",
+          "availability": {
+            "url": "https://kit.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/",
+            "checked_at": "2026-12-31T06:25:18.889Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/",
+          "label": "beehiiv",
+          "availability": {
+            "url": "https://www.beehiiv.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/",
+            "checked_at": "2026-12-31T06:25:19.133Z"
+          }
+        },
+        {
+          "url": "https://substack.com/",
+          "label": "Substack",
+          "availability": {
+            "url": "https://substack.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://substack.com/",
+            "checked_at": "2026-12-31T06:25:18.975Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Do not treat every email recipient as a paying customer or every initial annual payment as indefinitely recurring revenue.",
+      "evidence_links": [
+        {
+          "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+          "label": "Kit Free plan",
+          "availability": {
+            "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "checked_at": "2026-12-31T06:25:18.878Z"
+          }
+        },
+        {
+          "url": "https://kit.com/features/commerce/paid-newsletter",
+          "label": "Kit paid newsletter fees",
+          "availability": {
+            "url": "https://kit.com/features/commerce/paid-newsletter",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/features/commerce/paid-newsletter",
+            "checked_at": "2026-12-31T06:25:18.893Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/pricing",
+          "label": "beehiiv pricing",
+          "availability": {
+            "url": "https://www.beehiiv.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/pricing",
+            "checked_at": "2026-12-31T06:25:19.209Z"
+          }
+        },
+        {
+          "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+          "label": "Substack fee explanation",
+          "availability": {
+            "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "checked_at": "2026-12-31T06:25:18.991Z"
+          }
+        },
+        {
+          "url": "https://kit.com/",
+          "label": "Kit",
+          "availability": {
+            "url": "https://kit.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/",
+            "checked_at": "2026-12-31T06:25:18.889Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/",
+          "label": "beehiiv",
+          "availability": {
+            "url": "https://www.beehiiv.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/",
+            "checked_at": "2026-12-31T06:25:19.133Z"
+          }
+        },
+        {
+          "url": "https://substack.com/",
+          "label": "Substack",
+          "availability": {
+            "url": "https://substack.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://substack.com/",
+            "checked_at": "2026-12-31T06:25:18.975Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A professional accountant can advise on appropriate revenue recognition for your actual business.",
+      "evidence_links": [
+        {
+          "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+          "label": "Kit Free plan",
+          "availability": {
+            "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "checked_at": "2026-12-31T06:25:18.878Z"
+          }
+        },
+        {
+          "url": "https://kit.com/features/commerce/paid-newsletter",
+          "label": "Kit paid newsletter fees",
+          "availability": {
+            "url": "https://kit.com/features/commerce/paid-newsletter",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/features/commerce/paid-newsletter",
+            "checked_at": "2026-12-31T06:25:18.893Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/pricing",
+          "label": "beehiiv pricing",
+          "availability": {
+            "url": "https://www.beehiiv.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/pricing",
+            "checked_at": "2026-12-31T06:25:19.209Z"
+          }
+        },
+        {
+          "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+          "label": "Substack fee explanation",
+          "availability": {
+            "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "checked_at": "2026-12-31T06:25:18.991Z"
+          }
+        },
+        {
+          "url": "https://kit.com/",
+          "label": "Kit",
+          "availability": {
+            "url": "https://kit.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/",
+            "checked_at": "2026-12-31T06:25:18.889Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/",
+          "label": "beehiiv",
+          "availability": {
+            "url": "https://www.beehiiv.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/",
+            "checked_at": "2026-12-31T06:25:19.133Z"
+          }
+        },
+        {
+          "url": "https://substack.com/",
+          "label": "Substack",
+          "availability": {
+            "url": "https://substack.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://substack.com/",
+            "checked_at": "2026-12-31T06:25:18.975Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask vendors how they support upgrade and downgrade flows, expiring promotions, gifts, paid archives and trial periods.",
+      "evidence_links": [
+        {
+          "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+          "label": "Kit Free plan",
+          "availability": {
+            "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "checked_at": "2026-12-31T06:25:18.878Z"
+          }
+        },
+        {
+          "url": "https://kit.com/features/commerce/paid-newsletter",
+          "label": "Kit paid newsletter fees",
+          "availability": {
+            "url": "https://kit.com/features/commerce/paid-newsletter",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/features/commerce/paid-newsletter",
+            "checked_at": "2026-12-31T06:25:18.893Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/pricing",
+          "label": "beehiiv pricing",
+          "availability": {
+            "url": "https://www.beehiiv.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/pricing",
+            "checked_at": "2026-12-31T06:25:19.209Z"
+          }
+        },
+        {
+          "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+          "label": "Substack fee explanation",
+          "availability": {
+            "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "checked_at": "2026-12-31T06:25:18.991Z"
+          }
+        },
+        {
+          "url": "https://kit.com/",
+          "label": "Kit",
+          "availability": {
+            "url": "https://kit.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/",
+            "checked_at": "2026-12-31T06:25:18.889Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/",
+          "label": "beehiiv",
+          "availability": {
+            "url": "https://www.beehiiv.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/",
+            "checked_at": "2026-12-31T06:25:19.133Z"
+          }
+        },
+        {
+          "url": "https://substack.com/",
+          "label": "Substack",
+          "availability": {
+            "url": "https://substack.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://substack.com/",
+            "checked_at": "2026-12-31T06:25:18.975Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Choose Kit for a wider creator-led business, compare beehiiv when the publication itself is the core product, and use Substack when ease of entry and its reader network justify the revenue share.",
+      "evidence_links": [
+        {
+          "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+          "label": "Kit Free plan",
+          "availability": {
+            "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+            "checked_at": "2026-12-31T06:25:18.878Z"
+          }
+        },
+        {
+          "url": "https://kit.com/features/commerce/paid-newsletter",
+          "label": "Kit paid newsletter fees",
+          "availability": {
+            "url": "https://kit.com/features/commerce/paid-newsletter",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/features/commerce/paid-newsletter",
+            "checked_at": "2026-12-31T06:25:18.893Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/pricing",
+          "label": "beehiiv pricing",
+          "availability": {
+            "url": "https://www.beehiiv.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/pricing",
+            "checked_at": "2026-12-31T06:25:19.209Z"
+          }
+        },
+        {
+          "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+          "label": "Substack fee explanation",
+          "availability": {
+            "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+            "checked_at": "2026-12-31T06:25:18.991Z"
+          }
+        },
+        {
+          "url": "https://kit.com/",
+          "label": "Kit",
+          "availability": {
+            "url": "https://kit.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://kit.com/",
+            "checked_at": "2026-12-31T06:25:18.889Z"
+          }
+        },
+        {
+          "url": "https://www.beehiiv.com/",
+          "label": "beehiiv",
+          "availability": {
+            "url": "https://www.beehiiv.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.beehiiv.com/",
+            "checked_at": "2026-12-31T06:25:19.133Z"
+          }
+        },
+        {
+          "url": "https://substack.com/",
+          "label": "Substack",
+          "availability": {
+            "url": "https://substack.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://substack.com/",
+            "checked_at": "2026-12-31T06:25:18.975Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://help.kit.com/en/articles/16627071-the-kit-free-plan",
+      "checked_at": "2026-12-31T06:25:18.878Z"
+    },
+    {
+      "url": "https://kit.com/features/commerce/paid-newsletter",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://kit.com/features/commerce/paid-newsletter",
+      "checked_at": "2026-12-31T06:25:18.893Z"
+    },
+    {
+      "url": "https://www.beehiiv.com/pricing",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.beehiiv.com/pricing",
+      "checked_at": "2026-12-31T06:25:19.209Z"
+    },
+    {
+      "url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://support.substack.com/hc/en-us/articles/360037607131-How-much-does-Substack-cost",
+      "checked_at": "2026-12-31T06:25:18.991Z"
+    },
+    {
+      "url": "https://kit.com/",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://kit.com/",
+      "checked_at": "2026-12-31T06:25:18.889Z"
+    },
+    {
+      "url": "https://www.beehiiv.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.beehiiv.com/",
+      "checked_at": "2026-12-31T06:25:19.133Z"
+    },
+    {
+      "url": "https://substack.com/",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://substack.com/",
+      "checked_at": "2026-12-31T06:25:18.975Z"
+    }
+  ]
+}

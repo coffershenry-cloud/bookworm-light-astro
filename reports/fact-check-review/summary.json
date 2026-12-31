@@ -1,0 +1,1894 @@
+{
+  "generated_at": "2026-12-31T06:25:46.788Z",
+  "system": "InkGlobe Independent Evidence Review",
+  "total_articles": 198,
+  "reports_prepared": 156,
+  "drafts_skipped": 42,
+  "errors": 0,
+  "results": [
+    {
+      "status": "prepared",
+      "file": "src/content/posts/10-best-plumbing-estimating-and-quoting-software-for-plumbers-in-2027.md",
+      "report": "reports/fact-check-review/10-best-plumbing-estimating-and-quoting-software-for-plumbers-in-2027.json",
+      "candidate_claims": 96,
+      "claims_with_source_links": 96,
+      "claims_needing_sources": 0,
+      "source_links_tested": 10,
+      "accessible_source_links": 10,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/4-best-business-automation-software-for.md",
+      "report": "reports/fact-check-review/4-best-business-automation-software-for.json",
+      "candidate_claims": 64,
+      "claims_with_source_links": 64,
+      "claims_needing_sources": 0,
+      "source_links_tested": 9,
+      "accessible_source_links": 8,
+      "inaccessible_source_links": 1
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/5-best-password-managers-for-small.md",
+      "report": "reports/fact-check-review/5-best-password-managers-for-small.json",
+      "candidate_claims": 97,
+      "claims_with_source_links": 97,
+      "claims_needing_sources": 0,
+      "source_links_tested": 14,
+      "accessible_source_links": 12,
+      "inaccessible_source_links": 2
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/50000-business-line-of-credit-cost.md",
+      "report": "reports/fact-check-review/50000-business-line-of-credit-cost.json",
+      "candidate_claims": 34,
+      "claims_with_source_links": 34,
+      "claims_needing_sources": 0,
+      "source_links_tested": 4,
+      "accessible_source_links": 4,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/accounting-software-truckers-owner-operators.md",
+      "report": "reports/fact-check-review/accounting-software-truckers-owner-operators.json",
+      "candidate_claims": 26,
+      "claims_with_source_links": 26,
+      "claims_needing_sources": 0,
+      "source_links_tested": 6,
+      "accessible_source_links": 6,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/amazon-seller-product-liability-insurance-cost.md"
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/amex-blue-business-cash-vs-spark-cash-plus.md",
+      "report": "reports/fact-check-review/amex-blue-business-cash-vs-spark-cash-plus.json",
+      "candidate_claims": 25,
+      "claims_with_source_links": 25,
+      "claims_needing_sources": 0,
+      "source_links_tested": 2,
+      "accessible_source_links": 2,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-accounting-software-for-small.md",
+      "report": "reports/fact-check-review/best-accounting-software-for-small.json",
+      "candidate_claims": 89,
+      "claims_with_source_links": 89,
+      "claims_needing_sources": 0,
+      "source_links_tested": 6,
+      "accessible_source_links": 5,
+      "inaccessible_source_links": 1
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-accounts-receivable-invoicing-b2b-wholesalers.md",
+      "report": "reports/fact-check-review/best-accounts-receivable-invoicing-b2b-wholesalers.json",
+      "candidate_claims": 19,
+      "claims_with_source_links": 19,
+      "claims_needing_sources": 0,
+      "source_links_tested": 6,
+      "accessible_source_links": 5,
+      "inaccessible_source_links": 1
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-ach-payment-processor-property-managers-rent.md",
+      "report": "reports/fact-check-review/best-ach-payment-processor-property-managers-rent.json",
+      "candidate_claims": 34,
+      "claims_with_source_links": 34,
+      "claims_needing_sources": 0,
+      "source_links_tested": 9,
+      "accessible_source_links": 9,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-appointment-scheduling-software.md",
+      "report": "reports/fact-check-review/best-appointment-scheduling-software.json",
+      "candidate_claims": 118,
+      "claims_with_source_links": 118,
+      "claims_needing_sources": 0,
+      "source_links_tested": 6,
+      "accessible_source_links": 6,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-ats-small-staffing-agencies.md",
+      "report": "reports/fact-check-review/best-ats-small-staffing-agencies.json",
+      "candidate_claims": 26,
+      "claims_with_source_links": 26,
+      "claims_needing_sources": 0,
+      "source_links_tested": 8,
+      "accessible_source_links": 8,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-bank-account-real-estate-multiple-llcs.md",
+      "report": "reports/fact-check-review/best-bank-account-real-estate-multiple-llcs.json",
+      "candidate_claims": 14,
+      "claims_with_source_links": 7,
+      "claims_needing_sources": 7,
+      "source_links_tested": 6,
+      "accessible_source_links": 5,
+      "inaccessible_source_links": 1
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-booking-software-mobile-auto-detailing.md",
+      "report": "reports/fact-check-review/best-booking-software-mobile-auto-detailing.json",
+      "candidate_claims": 27,
+      "claims_with_source_links": 27,
+      "claims_needing_sources": 0,
+      "source_links_tested": 7,
+      "accessible_source_links": 7,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-bookkeeping-tax-prep-s-corp-consultants.md",
+      "report": "reports/fact-check-review/best-bookkeeping-tax-prep-s-corp-consultants.json",
+      "candidate_claims": 30,
+      "claims_with_source_links": 30,
+      "claims_needing_sources": 0,
+      "source_links_tested": 8,
+      "accessible_source_links": 7,
+      "inaccessible_source_links": 1
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/best-bop-insurance-for-brick-and-mortar-coffee-shops.md"
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-business-bank-account-for-1099-independent-contractors-with-zero-minimums.md",
+      "report": "reports/fact-check-review/best-business-bank-account-for-1099-independent-contractors-with-zero-minimums.json",
+      "candidate_claims": 26,
+      "claims_with_source_links": 26,
+      "claims_needing_sources": 0,
+      "source_links_tested": 3,
+      "accessible_source_links": 3,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-business-checking-account-for-non-us-residents-with-a-us-llc.md",
+      "report": "reports/fact-check-review/best-business-checking-account-for-non-us-residents-with-a-us-llc.json",
+      "candidate_claims": 28,
+      "claims_with_source_links": 28,
+      "claims_needing_sources": 0,
+      "source_links_tested": 4,
+      "accessible_source_links": 4,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-business-checking-accounts-with-no.md",
+      "report": "reports/fact-check-review/best-business-checking-accounts-with-no.json",
+      "candidate_claims": 85,
+      "claims_with_source_links": 85,
+      "claims_needing_sources": 0,
+      "source_links_tested": 6,
+      "accessible_source_links": 6,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-business-checking-nonprofits-501c3.md",
+      "report": "reports/fact-check-review/best-business-checking-nonprofits-501c3.json",
+      "candidate_claims": 26,
+      "claims_with_source_links": 26,
+      "claims_needing_sources": 0,
+      "source_links_tested": 3,
+      "accessible_source_links": 3,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-business-checking-subaccounts-profit-first.md",
+      "report": "reports/fact-check-review/best-business-checking-subaccounts-profit-first.json",
+      "candidate_claims": 30,
+      "claims_with_source_links": 30,
+      "claims_needing_sources": 0,
+      "source_links_tested": 12,
+      "accessible_source_links": 10,
+      "inaccessible_source_links": 2
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-business-credit-card-paid-ads-google-meta.md",
+      "report": "reports/fact-check-review/best-business-credit-card-paid-ads-google-meta.json",
+      "candidate_claims": 28,
+      "claims_with_source_links": 28,
+      "claims_needing_sources": 0,
+      "source_links_tested": 3,
+      "accessible_source_links": 3,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-business-credit-cards-with-no.md",
+      "report": "reports/fact-check-review/best-business-credit-cards-with-no.json",
+      "candidate_claims": 116,
+      "claims_with_source_links": 116,
+      "claims_needing_sources": 0,
+      "source_links_tested": 7,
+      "accessible_source_links": 6,
+      "inaccessible_source_links": 1
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-business-credit-monitoring.md",
+      "report": "reports/fact-check-review/best-business-credit-monitoring.json",
+      "candidate_claims": 113,
+      "claims_with_source_links": 0,
+      "claims_needing_sources": 113,
+      "source_links_tested": 0,
+      "accessible_source_links": 0,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-business-line-of-credit-for-seasonal-landscaping-snow-removal-companies.md",
+      "report": "reports/fact-check-review/best-business-line-of-credit-for-seasonal-landscaping-snow-removal-companies.json",
+      "candidate_claims": 35,
+      "claims_with_source_links": 35,
+      "claims_needing_sources": 0,
+      "source_links_tested": 6,
+      "accessible_source_links": 6,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-business-lines-of-credit-for-small.md",
+      "report": "reports/fact-check-review/best-business-lines-of-credit-for-small.json",
+      "candidate_claims": 132,
+      "claims_with_source_links": 0,
+      "claims_needing_sources": 132,
+      "source_links_tested": 0,
+      "accessible_source_links": 0,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-business-owners-policy-bop.md",
+      "report": "reports/fact-check-review/best-business-owners-policy-bop.json",
+      "candidate_claims": 134,
+      "claims_with_source_links": 134,
+      "claims_needing_sources": 0,
+      "source_links_tested": 5,
+      "accessible_source_links": 5,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-business-savings-accounts-for.md",
+      "report": "reports/fact-check-review/best-business-savings-accounts-for.json",
+      "candidate_claims": 129,
+      "claims_with_source_links": 129,
+      "claims_needing_sources": 0,
+      "source_links_tested": 6,
+      "accessible_source_links": 6,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-checking-accounts-with-no-monthly.md",
+      "report": "reports/fact-check-review/best-checking-accounts-with-no-monthly.json",
+      "candidate_claims": 81,
+      "claims_with_source_links": 81,
+      "claims_needing_sources": 0,
+      "source_links_tested": 12,
+      "accessible_source_links": 9,
+      "inaccessible_source_links": 3
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-commercial-auto-insurance-cargo-vans-couriers.md",
+      "report": "reports/fact-check-review/best-commercial-auto-insurance-cargo-vans-couriers.json",
+      "candidate_claims": 28,
+      "claims_with_source_links": 28,
+      "claims_needing_sources": 0,
+      "source_links_tested": 10,
+      "accessible_source_links": 10,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-commercial-auto-insurance.md",
+      "report": "reports/fact-check-review/best-commercial-auto-insurance.json",
+      "candidate_claims": 107,
+      "claims_with_source_links": 0,
+      "claims_needing_sources": 107,
+      "source_links_tested": 0,
+      "accessible_source_links": 0,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-commercial-property-insurance.md",
+      "report": "reports/fact-check-review/best-commercial-property-insurance.json",
+      "candidate_claims": 138,
+      "claims_with_source_links": 138,
+      "claims_needing_sources": 0,
+      "source_links_tested": 5,
+      "accessible_source_links": 4,
+      "inaccessible_source_links": 1
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/best-commercial-truck-insurance-for-new-authority-owner-operators.md"
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-contractors-insurance-for-painters-drywallers-and-flooring-installers.md",
+      "report": "reports/fact-check-review/best-contractors-insurance-for-painters-drywallers-and-flooring-installers.json",
+      "candidate_claims": 18,
+      "claims_with_source_links": 18,
+      "claims_needing_sources": 0,
+      "source_links_tested": 4,
+      "accessible_source_links": 2,
+      "inaccessible_source_links": 2
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/best-cottage-food-and-home-bakery-liability-insurance.md"
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-crm-software-for-small-businesses.md",
+      "report": "reports/fact-check-review/best-crm-software-for-small-businesses.json",
+      "candidate_claims": 97,
+      "claims_with_source_links": 6,
+      "claims_needing_sources": 91,
+      "source_links_tested": 5,
+      "accessible_source_links": 4,
+      "inaccessible_source_links": 1
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-crm-solo-real-estate-agents.md",
+      "report": "reports/fact-check-review/best-crm-solo-real-estate-agents.json",
+      "candidate_claims": 19,
+      "claims_with_source_links": 19,
+      "claims_needing_sources": 0,
+      "source_links_tested": 6,
+      "accessible_source_links": 6,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-cross-border-payout-platform-international-contractors.md",
+      "report": "reports/fact-check-review/best-cross-border-payout-platform-international-contractors.json",
+      "candidate_claims": 22,
+      "claims_with_source_links": 22,
+      "claims_needing_sources": 0,
+      "source_links_tested": 4,
+      "accessible_source_links": 2,
+      "inaccessible_source_links": 2
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/best-cyber-insurance-for-saas-and-e-commerce-businesses.md"
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/best-dando-and-cyber-insurance-for-seed-funded-tech-startups.md"
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/best-daycare-insurance-for-centers-and-in-home-childcare.md"
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-document-management-software-for.md",
+      "report": "reports/fact-check-review/best-document-management-software-for.json",
+      "candidate_claims": 84,
+      "claims_with_source_links": 0,
+      "claims_needing_sources": 84,
+      "source_links_tested": 0,
+      "accessible_source_links": 0,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-e-signature-software-for-small.md",
+      "report": "reports/fact-check-review/best-e-signature-software-for-small.json",
+      "candidate_claims": 71,
+      "claims_with_source_links": 2,
+      "claims_needing_sources": 69,
+      "source_links_tested": 2,
+      "accessible_source_links": 2,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/best-eando-insurance-for-graphic-designers-and-copywriters.md"
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-eando-insurance-for-solo-real-estate-brokers.md",
+      "report": "reports/fact-check-review/best-eando-insurance-for-solo-real-estate-brokers.json",
+      "candidate_claims": 35,
+      "claims_with_source_links": 35,
+      "claims_needing_sources": 0,
+      "source_links_tested": 3,
+      "accessible_source_links": 3,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-ecommerce-platforms-for-small.md",
+      "report": "reports/fact-check-review/best-ecommerce-platforms-for-small.json",
+      "candidate_claims": 104,
+      "claims_with_source_links": 104,
+      "claims_needing_sources": 0,
+      "source_links_tested": 5,
+      "accessible_source_links": 5,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-email-marketing-software-for-small.md",
+      "report": "reports/fact-check-review/best-email-marketing-software-for-small.json",
+      "candidate_claims": 108,
+      "claims_with_source_links": 108,
+      "claims_needing_sources": 0,
+      "source_links_tested": 12,
+      "accessible_source_links": 11,
+      "inaccessible_source_links": 1
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/best-endpoint-protection-for-small-businesses-with-5-25-devices.md"
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/best-eo-insurance-independent-it-consultants.md"
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-equipment-financing-heavy-construction-excavation.md",
+      "report": "reports/fact-check-review/best-equipment-financing-heavy-construction-excavation.json",
+      "candidate_claims": 25,
+      "claims_with_source_links": 25,
+      "claims_needing_sources": 0,
+      "source_links_tested": 3,
+      "accessible_source_links": 2,
+      "inaccessible_source_links": 1
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-escrow-milestone-payments-web-development-agencies.md",
+      "report": "reports/fact-check-review/best-escrow-milestone-payments-web-development-agencies.json",
+      "candidate_claims": 17,
+      "claims_with_source_links": 17,
+      "claims_needing_sources": 0,
+      "source_links_tested": 7,
+      "accessible_source_links": 4,
+      "inaccessible_source_links": 3
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-event-and-vendor-liability-insurance-for-wedding-photographers.md",
+      "report": "reports/fact-check-review/best-event-and-vendor-liability-insurance-for-wedding-photographers.json",
+      "candidate_claims": 22,
+      "claims_with_source_links": 22,
+      "claims_needing_sources": 0,
+      "source_links_tested": 4,
+      "accessible_source_links": 3,
+      "inaccessible_source_links": 1
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-expense-management-software-for.md",
+      "report": "reports/fact-check-review/best-expense-management-software-for.json",
+      "candidate_claims": 123,
+      "claims_with_source_links": 2,
+      "claims_needing_sources": 121,
+      "source_links_tested": 2,
+      "accessible_source_links": 2,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-field-service-software-small-hvac-crews.md",
+      "report": "reports/fact-check-review/best-field-service-software-small-hvac-crews.json",
+      "candidate_claims": 27,
+      "claims_with_source_links": 27,
+      "claims_needing_sources": 0,
+      "source_links_tested": 7,
+      "accessible_source_links": 6,
+      "inaccessible_source_links": 1
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/best-food-truck-and-mobile-catering-trailer-insurance.md"
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-free-accounting-software-for-small.md",
+      "report": "reports/fact-check-review/best-free-accounting-software-for-small.json",
+      "candidate_claims": 67,
+      "claims_with_source_links": 67,
+      "claims_needing_sources": 0,
+      "source_links_tested": 9,
+      "accessible_source_links": 9,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-free-crm-software-for-small.md",
+      "report": "reports/fact-check-review/best-free-crm-software-for-small.json",
+      "candidate_claims": 80,
+      "claims_with_source_links": 0,
+      "claims_needing_sources": 80,
+      "source_links_tested": 0,
+      "accessible_source_links": 0,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-fuel-fleet-credit-card-for-independent-trucking-owner-operators.md",
+      "report": "reports/fact-check-review/best-fuel-fleet-credit-card-for-independent-trucking-owner-operators.json",
+      "candidate_claims": 25,
+      "claims_with_source_links": 25,
+      "claims_needing_sources": 0,
+      "source_links_tested": 2,
+      "accessible_source_links": 2,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/best-general-liability-inland-marine-lawn-care-tree-trimming.md"
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/best-general-liability-insurance-for-1099-handymen.md"
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-general-liability-insurance-for-electricians-and-plumbers.md",
+      "report": "reports/fact-check-review/best-general-liability-insurance-for-electricians-and-plumbers.json",
+      "candidate_claims": 27,
+      "claims_with_source_links": 27,
+      "claims_needing_sources": 0,
+      "source_links_tested": 7,
+      "accessible_source_links": 4,
+      "inaccessible_source_links": 3
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/best-general-liability-insurance-for-house-cleaning-businesses.md"
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-general-liability-insurance.md",
+      "report": "reports/fact-check-review/best-general-liability-insurance.json",
+      "candidate_claims": 154,
+      "claims_with_source_links": 154,
+      "claims_needing_sources": 0,
+      "source_links_tested": 5,
+      "accessible_source_links": 3,
+      "inaccessible_source_links": 2
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-help-desk-software-for-small.md",
+      "report": "reports/fact-check-review/best-help-desk-software-for-small.json",
+      "candidate_claims": 184,
+      "claims_with_source_links": 184,
+      "claims_needing_sources": 0,
+      "source_links_tested": 5,
+      "accessible_source_links": 5,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-high-yield-business-checking-account-for-cash-heavy-e-commerce-brands.md",
+      "report": "reports/fact-check-review/best-high-yield-business-checking-account-for-cash-heavy-e-commerce-brands.json",
+      "candidate_claims": 28,
+      "claims_with_source_links": 28,
+      "claims_needing_sources": 0,
+      "source_links_tested": 3,
+      "accessible_source_links": 3,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-hr-software-for-small-businesses.md",
+      "report": "reports/fact-check-review/best-hr-software-for-small-businesses.json",
+      "candidate_claims": 117,
+      "claims_with_source_links": 1,
+      "claims_needing_sources": 116,
+      "source_links_tested": 1,
+      "accessible_source_links": 1,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/best-inland-marine-insurance-for-video-production-and-drones.md"
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-insurance-for-auto-repair-shops-and-mobile-mechanics.md",
+      "report": "reports/fact-check-review/best-insurance-for-auto-repair-shops-and-mobile-mechanics.json",
+      "candidate_claims": 19,
+      "claims_with_source_links": 19,
+      "claims_needing_sources": 0,
+      "source_links_tested": 4,
+      "accessible_source_links": 4,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-inventory-management-software-for.md",
+      "report": "reports/fact-check-review/best-inventory-management-software-for.json",
+      "candidate_claims": 78,
+      "claims_with_source_links": 78,
+      "claims_needing_sources": 0,
+      "source_links_tested": 12,
+      "accessible_source_links": 12,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-inventory-software-multi-warehouse-amazon-fba.md",
+      "report": "reports/fact-check-review/best-inventory-software-multi-warehouse-amazon-fba.json",
+      "candidate_claims": 35,
+      "claims_with_source_links": 35,
+      "claims_needing_sources": 0,
+      "source_links_tested": 8,
+      "accessible_source_links": 7,
+      "inaccessible_source_links": 1
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-invoice-factoring-freight-brokers-trucking-fleets.md",
+      "report": "reports/fact-check-review/best-invoice-factoring-freight-brokers-trucking-fleets.json",
+      "candidate_claims": 24,
+      "claims_with_source_links": 24,
+      "claims_needing_sources": 0,
+      "source_links_tested": 5,
+      "accessible_source_links": 5,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-invoicing-software-for-small.md",
+      "report": "reports/fact-check-review/best-invoicing-software-for-small.json",
+      "candidate_claims": 107,
+      "claims_with_source_links": 107,
+      "claims_needing_sources": 0,
+      "source_links_tested": 5,
+      "accessible_source_links": 4,
+      "inaccessible_source_links": 1
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-liability-insurance-for-independent-personal-trainers.md",
+      "report": "reports/fact-check-review/best-liability-insurance-for-independent-personal-trainers.json",
+      "candidate_claims": 19,
+      "claims_with_source_links": 19,
+      "claims_needing_sources": 0,
+      "source_links_tested": 3,
+      "accessible_source_links": 3,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-liability-insurance-for-pressure-washing-and-window-cleaning.md",
+      "report": "reports/fact-check-review/best-liability-insurance-for-pressure-washing-and-window-cleaning.json",
+      "candidate_claims": 22,
+      "claims_with_source_links": 22,
+      "claims_needing_sources": 0,
+      "source_links_tested": 4,
+      "accessible_source_links": 2,
+      "inaccessible_source_links": 2
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/best-liquor-liability-and-bop-insurance-for-bars-and-taprooms.md"
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-merchant-account-for-high-ticket-coaching-consulting-businesses.md",
+      "report": "reports/fact-check-review/best-merchant-account-for-high-ticket-coaching-consulting-businesses.json",
+      "candidate_claims": 25,
+      "claims_with_source_links": 25,
+      "claims_needing_sources": 0,
+      "source_links_tested": 7,
+      "accessible_source_links": 7,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-mobile-card-reader-pos-processing-for-farmers-market-pop-up-vendors.md",
+      "report": "reports/fact-check-review/best-mobile-card-reader-pos-processing-for-farmers-market-pop-up-vendors.json",
+      "candidate_claims": 23,
+      "claims_with_source_links": 23,
+      "claims_needing_sources": 0,
+      "source_links_tested": 7,
+      "accessible_source_links": 6,
+      "inaccessible_source_links": 1
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-multi-currency-business-account-for-amazon-fba-international-importers.md",
+      "report": "reports/fact-check-review/best-multi-currency-business-account-for-amazon-fba-international-importers.json",
+      "candidate_claims": 27,
+      "claims_with_source_links": 27,
+      "claims_needing_sources": 0,
+      "source_links_tested": 3,
+      "accessible_source_links": 2,
+      "inaccessible_source_links": 1
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-password-managers-for-small.md",
+      "report": "reports/fact-check-review/best-password-managers-for-small.json",
+      "candidate_claims": 125,
+      "claims_with_source_links": 125,
+      "claims_needing_sources": 0,
+      "source_links_tested": 5,
+      "accessible_source_links": 4,
+      "inaccessible_source_links": 1
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-payment-processors-for-small.md",
+      "report": "reports/fact-check-review/best-payment-processors-for-small.json",
+      "candidate_claims": 106,
+      "claims_with_source_links": 106,
+      "claims_needing_sources": 0,
+      "source_links_tested": 5,
+      "accessible_source_links": 5,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-payroll-software-for-small.md",
+      "report": "reports/fact-check-review/best-payroll-software-for-small.json",
+      "candidate_claims": 98,
+      "claims_with_source_links": 98,
+      "claims_needing_sources": 0,
+      "source_links_tested": 16,
+      "accessible_source_links": 13,
+      "inaccessible_source_links": 3
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-payroll-software-restaurants-tipped-staff.md",
+      "report": "reports/fact-check-review/best-payroll-software-restaurants-tipped-staff.json",
+      "candidate_claims": 30,
+      "claims_with_source_links": 30,
+      "claims_needing_sources": 0,
+      "source_links_tested": 8,
+      "accessible_source_links": 4,
+      "inaccessible_source_links": 4
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-pet-care-business-insurance-for.md",
+      "report": "reports/fact-check-review/best-pet-care-business-insurance-for.json",
+      "candidate_claims": 105,
+      "claims_with_source_links": 105,
+      "claims_needing_sources": 0,
+      "source_links_tested": 8,
+      "accessible_source_links": 7,
+      "inaccessible_source_links": 1
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-pos-food-trucks-offline-mode.md",
+      "report": "reports/fact-check-review/best-pos-food-trucks-offline-mode.json",
+      "candidate_claims": 24,
+      "claims_with_source_links": 17,
+      "claims_needing_sources": 7,
+      "source_links_tested": 10,
+      "accessible_source_links": 7,
+      "inaccessible_source_links": 3
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-practice-management-software-solo-immigration-lawyers.md",
+      "report": "reports/fact-check-review/best-practice-management-software-solo-immigration-lawyers.json",
+      "candidate_claims": 18,
+      "claims_with_source_links": 18,
+      "claims_needing_sources": 0,
+      "source_links_tested": 8,
+      "accessible_source_links": 5,
+      "inaccessible_source_links": 3
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/best-product-liability-insurance-for-amazon-fba-sellers.md"
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-professional-liability-insurance.md",
+      "report": "reports/fact-check-review/best-professional-liability-insurance.json",
+      "candidate_claims": 110,
+      "claims_with_source_links": 110,
+      "claims_needing_sources": 0,
+      "source_links_tested": 5,
+      "accessible_source_links": 4,
+      "inaccessible_source_links": 1
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-project-management-small-creative-agencies.md",
+      "report": "reports/fact-check-review/best-project-management-small-creative-agencies.json",
+      "candidate_claims": 20,
+      "claims_with_source_links": 20,
+      "claims_needing_sources": 0,
+      "source_links_tested": 8,
+      "accessible_source_links": 7,
+      "inaccessible_source_links": 1
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-project-management-software-for.md",
+      "report": "reports/fact-check-review/best-project-management-software-for.json",
+      "candidate_claims": 133,
+      "claims_with_source_links": 133,
+      "claims_needing_sources": 0,
+      "source_links_tested": 6,
+      "accessible_source_links": 6,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-same-day-funding-restaurant-business-loans.md",
+      "report": "reports/fact-check-review/best-same-day-funding-restaurant-business-loans.json",
+      "candidate_claims": 26,
+      "claims_with_source_links": 26,
+      "claims_needing_sources": 0,
+      "source_links_tested": 5,
+      "accessible_source_links": 5,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-sba-7a-lenders-buy-existing-service-business.md",
+      "report": "reports/fact-check-review/best-sba-7a-lenders-buy-existing-service-business.json",
+      "candidate_claims": 27,
+      "claims_with_source_links": 27,
+      "claims_needing_sources": 0,
+      "source_links_tested": 4,
+      "accessible_source_links": 4,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-seo-tools-for-small-businesses-in.md",
+      "report": "reports/fact-check-review/best-seo-tools-for-small-businesses-in.json",
+      "candidate_claims": 72,
+      "claims_with_source_links": 72,
+      "claims_needing_sources": 0,
+      "source_links_tested": 11,
+      "accessible_source_links": 9,
+      "inaccessible_source_links": 2
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-travel-insurance-for-seniors-over.md",
+      "report": "reports/fact-check-review/best-travel-insurance-for-seniors-over.json",
+      "candidate_claims": 101,
+      "claims_with_source_links": 101,
+      "claims_needing_sources": 0,
+      "source_links_tested": 5,
+      "accessible_source_links": 5,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-virtual-corporate-card-remote-agencies.md",
+      "report": "reports/fact-check-review/best-virtual-corporate-card-remote-agencies.json",
+      "candidate_claims": 20,
+      "claims_with_source_links": 20,
+      "claims_needing_sources": 0,
+      "source_links_tested": 5,
+      "accessible_source_links": 5,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-website-builders-for-small.md",
+      "report": "reports/fact-check-review/best-website-builders-for-small.json",
+      "candidate_claims": 150,
+      "claims_with_source_links": 150,
+      "claims_needing_sources": 0,
+      "source_links_tested": 6,
+      "accessible_source_links": 5,
+      "inaccessible_source_links": 1
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/best-workers-compensation-insurance-roofers.md"
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-workers-compensation-insurance.md",
+      "report": "reports/fact-check-review/best-workers-compensation-insurance.json",
+      "candidate_claims": 104,
+      "claims_with_source_links": 2,
+      "claims_needing_sources": 102,
+      "source_links_tested": 5,
+      "accessible_source_links": 5,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/best-working-capital-loans-retail-inventory-restocking.md",
+      "report": "reports/fact-check-review/best-working-capital-loans-retail-inventory-restocking.json",
+      "candidate_claims": 24,
+      "claims_with_source_links": 24,
+      "claims_needing_sources": 0,
+      "source_links_tested": 7,
+      "accessible_source_links": 7,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/biberk-vs-hartford-general-liability-llc-quotes.md",
+      "report": "reports/fact-check-review/biberk-vs-hartford-general-liability-llc-quotes.json",
+      "candidate_claims": 27,
+      "claims_with_source_links": 27,
+      "claims_needing_sources": 0,
+      "source_links_tested": 4,
+      "accessible_source_links": 4,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/bill-vs-melio-accounts-payable.md",
+      "report": "reports/fact-check-review/bill-vs-melio-accounts-payable.json",
+      "candidate_claims": 24,
+      "claims_with_source_links": 24,
+      "claims_needing_sources": 0,
+      "source_links_tested": 4,
+      "accessible_source_links": 4,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/bluevine-vs-novo-business-checking-apy-ach-reserves.md",
+      "report": "reports/fact-check-review/bluevine-vs-novo-business-checking-apy-ach-reserves.json",
+      "candidate_claims": 34,
+      "claims_with_source_links": 34,
+      "claims_needing_sources": 0,
+      "source_links_tested": 11,
+      "accessible_source_links": 11,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/business-checking-account-fees-explained.md",
+      "report": "reports/fact-check-review/business-checking-account-fees-explained.json",
+      "candidate_claims": 125,
+      "claims_with_source_links": 0,
+      "claims_needing_sources": 125,
+      "source_links_tested": 0,
+      "accessible_source_links": 0,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/business-checking-account-fees.md",
+      "report": "reports/fact-check-review/business-checking-account-fees.json",
+      "candidate_claims": 136,
+      "claims_with_source_links": 136,
+      "claims_needing_sources": 0,
+      "source_links_tested": 6,
+      "accessible_source_links": 6,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/business-owners-policy-vs-general.md",
+      "report": "reports/fact-check-review/business-owners-policy-vs-general.json",
+      "candidate_claims": 72,
+      "claims_with_source_links": 72,
+      "claims_needing_sources": 0,
+      "source_links_tested": 5,
+      "accessible_source_links": 4,
+      "inaccessible_source_links": 1
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/business-password-manager-pricing-what.md",
+      "report": "reports/fact-check-review/business-password-manager-pricing-what.json",
+      "candidate_claims": 110,
+      "claims_with_source_links": 110,
+      "claims_needing_sources": 0,
+      "source_links_tested": 9,
+      "accessible_source_links": 8,
+      "inaccessible_source_links": 1
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/buy-now-pay-later-vs-credit-cards-which.md",
+      "report": "reports/fact-check-review/buy-now-pay-later-vs-credit-cards-which.json",
+      "candidate_claims": 72,
+      "claims_with_source_links": 72,
+      "claims_needing_sources": 0,
+      "source_links_tested": 8,
+      "accessible_source_links": 7,
+      "inaccessible_source_links": 1
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/calendly-vs-acuity-scheduling-for-paid-coaching-calls.md"
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/cash-reserve-five-employee-service-business.md",
+      "report": "reports/fact-check-review/cash-reserve-five-employee-service-business.json",
+      "candidate_claims": 27,
+      "claims_with_source_links": 27,
+      "claims_needing_sources": 0,
+      "source_links_tested": 2,
+      "accessible_source_links": 2,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/chase-vs-bank-of-america-business-cash-deposits.md",
+      "report": "reports/fact-check-review/chase-vs-bank-of-america-business-cash-deposits.json",
+      "candidate_claims": 31,
+      "claims_with_source_links": 31,
+      "claims_needing_sources": 0,
+      "source_links_tested": 3,
+      "accessible_source_links": 2,
+      "inaccessible_source_links": 1
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/client-portal-software-bookkeeping-tax-firms.md",
+      "report": "reports/fact-check-review/client-portal-software-bookkeeping-tax-firms.json",
+      "candidate_claims": 19,
+      "claims_with_source_links": 19,
+      "claims_needing_sources": 0,
+      "source_links_tested": 7,
+      "accessible_source_links": 4,
+      "inaccessible_source_links": 3
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/clio-vs-mycase-for-small-family-law-firms.md"
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/cna-vs-travelers-warehouse-commercial-property-insurance.md",
+      "report": "reports/fact-check-review/cna-vs-travelers-warehouse-commercial-property-insurance.json",
+      "candidate_claims": 25,
+      "claims_with_source_links": 25,
+      "claims_needing_sources": 0,
+      "source_links_tested": 8,
+      "accessible_source_links": 8,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/commercial-auto-insurance-cost-cargo-van.md",
+      "report": "reports/fact-check-review/commercial-auto-insurance-cost-cargo-van.json",
+      "candidate_claims": 33,
+      "claims_with_source_links": 33,
+      "claims_needing_sources": 0,
+      "source_links_tested": 6,
+      "accessible_source_links": 6,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/commercial-auto-insurance-vs-personal.md",
+      "report": "reports/fact-check-review/commercial-auto-insurance-vs-personal.json",
+      "candidate_claims": 114,
+      "claims_with_source_links": 8,
+      "claims_needing_sources": 106,
+      "source_links_tested": 8,
+      "accessible_source_links": 8,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/commercial-property-insurance-cost-for.md",
+      "report": "reports/fact-check-review/commercial-property-insurance-cost-for.json",
+      "candidate_claims": 117,
+      "claims_with_source_links": 117,
+      "claims_needing_sources": 0,
+      "source_links_tested": 4,
+      "accessible_source_links": 4,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/construction-project-management-custom-home-builders.md",
+      "report": "reports/fact-check-review/construction-project-management-custom-home-builders.json",
+      "candidate_claims": 17,
+      "claims_with_source_links": 17,
+      "claims_needing_sources": 0,
+      "source_links_tested": 8,
+      "accessible_source_links": 8,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/cut-unused-saas-licenses-before-annual-auto-renewal.md"
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/dispatch-fleet-tracking-software-hotshot-trucking.md",
+      "report": "reports/fact-check-review/dispatch-fleet-tracking-software-hotshot-trucking.json",
+      "candidate_claims": 21,
+      "claims_with_source_links": 21,
+      "claims_needing_sources": 0,
+      "source_links_tested": 7,
+      "accessible_source_links": 7,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/does-pet-insurance-cover-pre-existing.md",
+      "report": "reports/fact-check-review/does-pet-insurance-cover-pre-existing.json",
+      "candidate_claims": 33,
+      "claims_with_source_links": 0,
+      "claims_needing_sources": 33,
+      "source_links_tested": 0,
+      "accessible_source_links": 0,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/does-travel-insurance-cover-pre.md",
+      "report": "reports/fact-check-review/does-travel-insurance-cover-pre.json",
+      "candidate_claims": 85,
+      "claims_with_source_links": 85,
+      "claims_needing_sources": 0,
+      "source_links_tested": 8,
+      "accessible_source_links": 7,
+      "inaccessible_source_links": 1
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/does-travel-insurance-cover-winter.md",
+      "report": "reports/fact-check-review/does-travel-insurance-cover-winter.json",
+      "candidate_claims": 67,
+      "claims_with_source_links": 67,
+      "claims_needing_sources": 0,
+      "source_links_tested": 7,
+      "accessible_source_links": 5,
+      "inaccessible_source_links": 2
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/ehr-software-solo-therapists.md",
+      "report": "reports/fact-check-review/ehr-software-solo-therapists.json",
+      "candidate_claims": 22,
+      "claims_with_source_links": 22,
+      "claims_needing_sources": 0,
+      "source_links_tested": 9,
+      "accessible_source_links": 6,
+      "inaccessible_source_links": 3
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/email-marketing-platform-paid-newsletter-creators.md",
+      "report": "reports/fact-check-review/email-marketing-platform-paid-newsletter-creators.json",
+      "candidate_claims": 31,
+      "claims_with_source_links": 31,
+      "claims_needing_sources": 0,
+      "source_links_tested": 7,
+      "accessible_source_links": 2,
+      "inaccessible_source_links": 5
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/embroker-vs-vouch-startup-insurance.md",
+      "report": "reports/fact-check-review/embroker-vs-vouch-startup-insurance.json",
+      "candidate_claims": 27,
+      "claims_with_source_links": 27,
+      "claims_needing_sources": 0,
+      "source_links_tested": 8,
+      "accessible_source_links": 8,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/estimating-takeoff-software-residential-remodeling.md",
+      "report": "reports/fact-check-review/estimating-takeoff-software-residential-remodeling.json",
+      "candidate_claims": 19,
+      "claims_with_source_links": 19,
+      "claims_needing_sources": 0,
+      "source_links_tested": 6,
+      "accessible_source_links": 5,
+      "inaccessible_source_links": 1
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/event-venue-management-software-wedding-planners.md",
+      "report": "reports/fact-check-review/event-venue-management-software-wedding-planners.json",
+      "candidate_claims": 18,
+      "claims_with_source_links": 18,
+      "claims_needing_sources": 0,
+      "source_links_tested": 6,
+      "accessible_source_links": 6,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/finance-small-business-best-business.md",
+      "report": "reports/fact-check-review/finance-small-business-best-business.json",
+      "candidate_claims": 141,
+      "claims_with_source_links": 141,
+      "claims_needing_sources": 0,
+      "source_links_tested": 6,
+      "accessible_source_links": 6,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/flip-vs-next-mobile-food-vendor-insurance.md",
+      "report": "reports/fact-check-review/flip-vs-next-mobile-food-vendor-insurance.json",
+      "candidate_claims": 20,
+      "claims_with_source_links": 20,
+      "claims_needing_sources": 0,
+      "source_links_tested": 5,
+      "accessible_source_links": 5,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/food-truck-insurance-cost-per-month-full-coverage.md"
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/free-vs-paid-invoicing-software-what-579002764539047787.md",
+      "report": "reports/fact-check-review/free-vs-paid-invoicing-software-what-579002764539047787.json",
+      "candidate_claims": 92,
+      "claims_with_source_links": 92,
+      "claims_needing_sources": 0,
+      "source_links_tested": 10,
+      "accessible_source_links": 9,
+      "inaccessible_source_links": 1
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/free-vs-paid-invoicing-software-what.md",
+      "report": "reports/fact-check-review/free-vs-paid-invoicing-software-what.json",
+      "candidate_claims": 81,
+      "claims_with_source_links": 81,
+      "claims_needing_sources": 0,
+      "source_links_tested": 4,
+      "accessible_source_links": 4,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/fundbox-vs-bluevine-credit-line-apr-fees.md",
+      "report": "reports/fact-check-review/fundbox-vs-bluevine-credit-line-apr-fees.json",
+      "candidate_claims": 37,
+      "claims_with_source_links": 37,
+      "claims_needing_sources": 0,
+      "source_links_tested": 8,
+      "accessible_source_links": 8,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/geico-vs-progressive-box-dump-truck-insurance.md",
+      "report": "reports/fact-check-review/geico-vs-progressive-box-dump-truck-insurance.json",
+      "candidate_claims": 25,
+      "claims_with_source_links": 25,
+      "claims_needing_sources": 0,
+      "source_links_tested": 7,
+      "accessible_source_links": 7,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/general-liability-insurance-vs.md",
+      "report": "reports/fact-check-review/general-liability-insurance-vs.json",
+      "candidate_claims": 96,
+      "claims_with_source_links": 0,
+      "claims_needing_sources": 96,
+      "source_links_tested": 0,
+      "accessible_source_links": 0,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/general-liability-vs-professional.md",
+      "report": "reports/fact-check-review/general-liability-vs-professional.json",
+      "candidate_claims": 37,
+      "claims_with_source_links": 0,
+      "claims_needing_sources": 37,
+      "source_links_tested": 0,
+      "accessible_source_links": 0,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/gusto-vs-adp-run-payroll-costs.md",
+      "report": "reports/fact-check-review/gusto-vs-adp-run-payroll-costs.json",
+      "candidate_claims": 30,
+      "claims_with_source_links": 30,
+      "claims_needing_sources": 0,
+      "source_links_tested": 8,
+      "accessible_source_links": 5,
+      "inaccessible_source_links": 3
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/gusto-vs-rippling-remote-startups-multistate-payroll.md"
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/gym-studio-management-software-crossfit-boxes.md",
+      "report": "reports/fact-check-review/gym-studio-management-software-crossfit-boxes.json",
+      "candidate_claims": 25,
+      "claims_with_source_links": 25,
+      "claims_needing_sources": 0,
+      "source_links_tested": 6,
+      "accessible_source_links": 4,
+      "inaccessible_source_links": 2
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/handyman-general-liability-insurance-cost.md"
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/hartford-vs-travelers-retail-bop-insurance.md",
+      "report": "reports/fact-check-review/hartford-vs-travelers-retail-bop-insurance.json",
+      "candidate_claims": 27,
+      "claims_with_source_links": 27,
+      "claims_needing_sources": 0,
+      "source_links_tested": 6,
+      "accessible_source_links": 6,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/hipaa-compliant-telehealth-video-and-scheduling-for-solo-providers.md"
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/hiscox-vs-chubb-b2b-consultants-professional-liability.md",
+      "report": "reports/fact-check-review/hiscox-vs-chubb-b2b-consultants-professional-liability.json",
+      "candidate_claims": 20,
+      "claims_with_source_links": 20,
+      "claims_needing_sources": 0,
+      "source_links_tested": 5,
+      "accessible_source_links": 2,
+      "inaccessible_source_links": 3
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/how-accurate-are-ai-content-detectors.md",
+      "report": "reports/fact-check-review/how-accurate-are-ai-content-detectors.json",
+      "candidate_claims": 49,
+      "claims_with_source_links": 6,
+      "claims_needing_sources": 43,
+      "source_links_tested": 6,
+      "accessible_source_links": 5,
+      "inaccessible_source_links": 1
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/how-much-does-pet-insurance-cost.md",
+      "report": "reports/fact-check-review/how-much-does-pet-insurance-cost.json",
+      "candidate_claims": 61,
+      "claims_with_source_links": 61,
+      "claims_needing_sources": 0,
+      "source_links_tested": 1,
+      "accessible_source_links": 1,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/how-much-does-small-business-insurance-6195491189123514183.md",
+      "report": "reports/fact-check-review/how-much-does-small-business-insurance-6195491189123514183.json",
+      "candidate_claims": 70,
+      "claims_with_source_links": 0,
+      "claims_needing_sources": 70,
+      "source_links_tested": 0,
+      "accessible_source_links": 0,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/how-much-does-small-business-insurance.md",
+      "report": "reports/fact-check-review/how-much-does-small-business-insurance.json",
+      "candidate_claims": 132,
+      "claims_with_source_links": 132,
+      "claims_needing_sources": 0,
+      "source_links_tested": 7,
+      "accessible_source_links": 6,
+      "inaccessible_source_links": 1
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/how-much-does-toast-pos-cost-for-a-coffee-shop.md"
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/how-much-does-workers-compensation.md",
+      "report": "reports/fact-check-review/how-much-does-workers-compensation.json",
+      "candidate_claims": 149,
+      "claims_with_source_links": 149,
+      "claims_needing_sources": 0,
+      "source_links_tested": 10,
+      "accessible_source_links": 9,
+      "inaccessible_source_links": 1
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/how-small-businesses-can-simplify-vendor-payments.md",
+      "report": "reports/fact-check-review/how-small-businesses-can-simplify-vendor-payments.json",
+      "candidate_claims": 72,
+      "claims_with_source_links": 72,
+      "claims_needing_sources": 0,
+      "source_links_tested": 4,
+      "accessible_source_links": 4,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/how-to-automate-repetitive-tasks-in.md",
+      "report": "reports/fact-check-review/how-to-automate-repetitive-tasks-in.json",
+      "candidate_claims": 71,
+      "claims_with_source_links": 4,
+      "claims_needing_sources": 67,
+      "source_links_tested": 7,
+      "accessible_source_links": 7,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/how-to-build-business-credit-for-small.md",
+      "report": "reports/fact-check-review/how-to-build-business-credit-for-small.json",
+      "candidate_claims": 60,
+      "claims_with_source_links": 2,
+      "claims_needing_sources": 58,
+      "source_links_tested": 1,
+      "accessible_source_links": 0,
+      "inaccessible_source_links": 1
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/how-to-choose-right-payroll-software.md",
+      "report": "reports/fact-check-review/how-to-choose-right-payroll-software.json",
+      "candidate_claims": 38,
+      "claims_with_source_links": 38,
+      "claims_needing_sources": 0,
+      "source_links_tested": 1,
+      "accessible_source_links": 1,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/how-to-find-right-keywords-for-your.md",
+      "report": "reports/fact-check-review/how-to-find-right-keywords-for-your.json",
+      "candidate_claims": 30,
+      "claims_with_source_links": 30,
+      "claims_needing_sources": 0,
+      "source_links_tested": 1,
+      "accessible_source_links": 1,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/how-to-get-certificate-of-insurance-coi.md",
+      "report": "reports/fact-check-review/how-to-get-certificate-of-insurance-coi.json",
+      "candidate_claims": 87,
+      "claims_with_source_links": 87,
+      "claims_needing_sources": 0,
+      "source_links_tested": 4,
+      "accessible_source_links": 4,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/how-to-get-small-business-loan-in-2026.md",
+      "report": "reports/fact-check-review/how-to-get-small-business-loan-in-2026.json",
+      "candidate_claims": 121,
+      "claims_with_source_links": 3,
+      "claims_needing_sources": 118,
+      "source_links_tested": 2,
+      "accessible_source_links": 2,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/how-to-improve-your-google-rankings.md",
+      "report": "reports/fact-check-review/how-to-improve-your-google-rankings.json",
+      "candidate_claims": 51,
+      "claims_with_source_links": 6,
+      "claims_needing_sources": 45,
+      "source_links_tested": 2,
+      "accessible_source_links": 2,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/how-to-keep-track-of-business-expenses.md",
+      "report": "reports/fact-check-review/how-to-keep-track-of-business-expenses.json",
+      "candidate_claims": 25,
+      "claims_with_source_links": 25,
+      "claims_needing_sources": 0,
+      "source_links_tested": 1,
+      "accessible_source_links": 1,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/how-to-open-business-bank-account.md",
+      "report": "reports/fact-check-review/how-to-open-business-bank-account.json",
+      "candidate_claims": 68,
+      "claims_with_source_links": 68,
+      "claims_needing_sources": 0,
+      "source_links_tested": 4,
+      "accessible_source_links": 4,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/how-to-switch-payroll-providers-mid-year-safely.md"
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/hubspot-sales-hub-pricing-with-onboarding-and-seats.md"
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/hubspot-vs-pipedrive-b2b-cold-outbound.md"
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/jobber-vs-housecall-pro-solo-plumbers-electricians.md"
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/klaviyo-vs-mailchimp-for-15-000-contacts-cost-and-roi.md"
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/lower-workers-comp-audit-bills-1099-subcontractors.md"
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/merchant-cash-advance-vs-term-loan-payback.md",
+      "report": "reports/fact-check-review/merchant-cash-advance-vs-term-loan-payback.json",
+      "candidate_claims": 35,
+      "claims_with_source_links": 35,
+      "claims_needing_sources": 0,
+      "source_links_tested": 2,
+      "accessible_source_links": 2,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/mercury-vs-relay-profit-first-subaccounts.md",
+      "report": "reports/fact-check-review/mercury-vs-relay-profit-first-subaccounts.json",
+      "candidate_claims": 29,
+      "claims_with_source_links": 29,
+      "claims_needing_sources": 0,
+      "source_links_tested": 8,
+      "accessible_source_links": 5,
+      "inaccessible_source_links": 3
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/move-from-spreadsheets-to-a-real-estate-crm-in-a-weekend.md"
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/new-trucking-authority-commercial-auto-insurance-rates.md"
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/next-vs-hiscox-solo-contractor-insurance-price-comparison.md",
+      "report": "reports/fact-check-review/next-vs-hiscox-solo-contractor-insurance-price-comparison.json",
+      "candidate_claims": 29,
+      "claims_with_source_links": 29,
+      "claims_needing_sources": 0,
+      "source_links_tested": 6,
+      "accessible_source_links": 3,
+      "inaccessible_source_links": 3
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/payment-processing-fees-explained-what.md",
+      "report": "reports/fact-check-review/payment-processing-fees-explained-what.json",
+      "candidate_claims": 140,
+      "claims_with_source_links": 140,
+      "claims_needing_sources": 0,
+      "source_links_tested": 3,
+      "accessible_source_links": 3,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/pie-vs-liberty-mutual-construction-workers-comp.md",
+      "report": "reports/fact-check-review/pie-vs-liberty-mutual-construction-workers-comp.json",
+      "candidate_claims": 32,
+      "claims_with_source_links": 32,
+      "claims_needing_sources": 0,
+      "source_links_tested": 7,
+      "accessible_source_links": 7,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/progressive-vs-biberk-commercial-auto-work-vans.md",
+      "report": "reports/fact-check-review/progressive-vs-biberk-commercial-auto-work-vans.json",
+      "candidate_claims": 23,
+      "claims_with_source_links": 23,
+      "claims_needing_sources": 0,
+      "source_links_tested": 6,
+      "accessible_source_links": 6,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/property-management-software-landlords-5-20-units.md",
+      "report": "reports/fact-check-review/property-management-software-landlords-5-20-units.json",
+      "candidate_claims": 23,
+      "claims_with_source_links": 23,
+      "claims_needing_sources": 0,
+      "source_links_tested": 9,
+      "accessible_source_links": 9,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/ramp-vs-brex-corporate-card-startups.md",
+      "report": "reports/fact-check-review/ramp-vs-brex-corporate-card-startups.json",
+      "candidate_claims": 26,
+      "claims_with_source_links": 26,
+      "claims_needing_sources": 0,
+      "source_links_tested": 7,
+      "accessible_source_links": 7,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/route-optimization-software-lawn-care-landscaping.md",
+      "report": "reports/fact-check-review/route-optimization-software-lawn-care-landscaping.json",
+      "candidate_claims": 27,
+      "claims_with_source_links": 27,
+      "claims_needing_sources": 0,
+      "source_links_tested": 4,
+      "accessible_source_links": 4,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/salesforce-pricing-for-a-10-person-b2b-sales-team.md"
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/salon-barbershop-booking-app-no-show-fee-protection.md",
+      "report": "reports/fact-check-review/salon-barbershop-booking-app-no-show-fee-protection.json",
+      "candidate_claims": 25,
+      "claims_with_source_links": 25,
+      "claims_needing_sources": 0,
+      "source_links_tested": 5,
+      "accessible_source_links": 4,
+      "inaccessible_source_links": 1
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/separate-personal-business-finances-irs-records.md",
+      "report": "reports/fact-check-review/separate-personal-business-finances-irs-records.json",
+      "candidate_claims": 21,
+      "claims_with_source_links": 21,
+      "claims_needing_sources": 0,
+      "source_links_tested": 4,
+      "accessible_source_links": 4,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/servicetitan-cost-for-a-5-truck-hvac-business.md"
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/servicetitan-vs-workiz-for-appliance-repair-shops.md"
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/shopify-helpdesk-software-under-10000-orders.md",
+      "report": "reports/fact-check-review/shopify-helpdesk-software-under-10000-orders.json",
+      "candidate_claims": 26,
+      "claims_with_source_links": 26,
+      "claims_needing_sources": 0,
+      "source_links_tested": 6,
+      "accessible_source_links": 6,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/shopify-payments-vs-authorize-net-high-risk.md",
+      "report": "reports/fact-check-review/shopify-payments-vs-authorize-net-high-risk.json",
+      "candidate_claims": 26,
+      "claims_with_source_links": 26,
+      "claims_needing_sources": 0,
+      "source_links_tested": 6,
+      "accessible_source_links": 6,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/simply-business-vs-coverwallet-insurance-marketplaces.md",
+      "report": "reports/fact-check-review/simply-business-vs-coverwallet-insurance-marketplaces.json",
+      "candidate_claims": 23,
+      "claims_with_source_links": 7,
+      "claims_needing_sources": 16,
+      "source_links_tested": 4,
+      "accessible_source_links": 4,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/small-business-year-end-tax-preparation.md",
+      "report": "reports/fact-check-review/small-business-year-end-tax-preparation.json",
+      "candidate_claims": 125,
+      "claims_with_source_links": 125,
+      "claims_needing_sources": 0,
+      "source_links_tested": 8,
+      "accessible_source_links": 8,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/state-farm-vs-progressive-small-business-fleet-insurance.md",
+      "report": "reports/fact-check-review/state-farm-vs-progressive-small-business-fleet-insurance.json",
+      "candidate_claims": 23,
+      "claims_with_source_links": 23,
+      "claims_needing_sources": 0,
+      "source_links_tested": 5,
+      "accessible_source_links": 5,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/subcontractor-insurance-exclusions-general-liability-claims.md"
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/the-best-free-software-stack-for-a-solo-consultant.md"
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/thimble-vs-bunker-short-term-contractor-insurance.md",
+      "report": "reports/fact-check-review/thimble-vs-bunker-short-term-contractor-insurance.json",
+      "candidate_claims": 25,
+      "claims_with_source_links": 25,
+      "claims_needing_sources": 0,
+      "source_links_tested": 6,
+      "accessible_source_links": 2,
+      "inaccessible_source_links": 4
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/time-tracking-invoicing-software-fractional-cfos.md",
+      "report": "reports/fact-check-review/time-tracking-invoicing-software-fractional-cfos.json",
+      "candidate_claims": 17,
+      "claims_with_source_links": 5,
+      "claims_needing_sources": 12,
+      "source_links_tested": 4,
+      "accessible_source_links": 4,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/to-manage-cash-flow-in-growing-business.md",
+      "report": "reports/fact-check-review/to-manage-cash-flow-in-growing-business.json",
+      "candidate_claims": 30,
+      "claims_with_source_links": 30,
+      "claims_needing_sources": 0,
+      "source_links_tested": 1,
+      "accessible_source_links": 1,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/toast-vs-square-restaurants-hardware-processing-cost.md"
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/voip-phone-system-remote-sales-teams-under-10-reps.md",
+      "report": "reports/fact-check-review/voip-phone-system-remote-sales-teams-under-10-reps.json",
+      "candidate_claims": 20,
+      "claims_with_source_links": 20,
+      "claims_needing_sources": 0,
+      "source_links_tested": 6,
+      "accessible_source_links": 6,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/website-builder-vs-ecommerce-platform.md",
+      "report": "reports/fact-check-review/website-builder-vs-ecommerce-platform.json",
+      "candidate_claims": 60,
+      "claims_with_source_links": 60,
+      "claims_needing_sources": 0,
+      "source_links_tested": 7,
+      "accessible_source_links": 7,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/what-does-cyber-liability-insurance.md",
+      "report": "reports/fact-check-review/what-does-cyber-liability-insurance.json",
+      "candidate_claims": 123,
+      "claims_with_source_links": 123,
+      "claims_needing_sources": 0,
+      "source_links_tested": 6,
+      "accessible_source_links": 4,
+      "inaccessible_source_links": 2
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/where-should-you-keep-your-savings-in.md",
+      "report": "reports/fact-check-review/where-should-you-keep-your-savings-in.json",
+      "candidate_claims": 29,
+      "claims_with_source_links": 0,
+      "claims_needing_sources": 29,
+      "source_links_tested": 0,
+      "accessible_source_links": 0,
+      "inaccessible_source_links": 0
+    },
+    {
+      "status": "prepared",
+      "file": "src/content/posts/wise-vs-payoneer-freelancer-currency-conversion.md",
+      "report": "reports/fact-check-review/wise-vs-payoneer-freelancer-currency-conversion.json",
+      "candidate_claims": 33,
+      "claims_with_source_links": 33,
+      "claims_needing_sources": 0,
+      "source_links_tested": 6,
+      "accessible_source_links": 3,
+      "inaccessible_source_links": 3
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/workers-comp-cost-per-100-payroll-construction-trade.md"
+    },
+    {
+      "status": "draft_skipped",
+      "file": "/home/runner/work/bookworm-light-astro/bookworm-light-astro/src/content/posts/zendesk-vs-gorgias-best-helpdesk-for-dtc-brands.md"
+    }
+  ]
+}

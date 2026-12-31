@@ -1,0 +1,3657 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best ACH Payment Processor for Property Managers Collecting Monthly Rent",
+    "slug": "best-ach-payment-processor-property-managers-rent",
+    "source_file": "src/content/posts/best-ach-payment-processor-property-managers-rent.md"
+  },
+  "generated_at": "2026-12-31T06:24:14.803Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 34,
+    "claims_with_source_links": 34,
+    "claims_needing_sources": 0,
+    "source_links_tested": 9,
+    "accessible_source_links": 9,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "A property manager receiving rent for 100 units faces a very different problem from a merchant accepting card payments at a shop.",
+      "evidence_links": [
+        {
+          "url": "https://www.rentecdirect.com/",
+          "label": "Rentec Direct",
+          "availability": {
+            "url": "https://www.rentecdirect.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.rentecdirect.com/",
+            "checked_at": "2026-12-31T06:24:14.469Z"
+          }
+        },
+        {
+          "url": "https://rentecdirect.com/pricing",
+          "label": "Rentec Direct's pricing page",
+          "availability": {
+            "url": "https://rentecdirect.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rentecdirect.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.415Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/",
+          "label": "Buildium",
+          "availability": {
+            "url": "https://www.buildium.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/",
+            "checked_at": "2026-12-31T06:24:14.526Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/pricing/",
+          "label": "Buildium's pricing page",
+          "availability": {
+            "url": "https://www.buildium.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.527Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:24:14.652Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/",
+          "label": "AppFolio",
+          "availability": {
+            "url": "https://www.appfolio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/",
+            "checked_at": "2026-12-31T06:24:14.753Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing/",
+          "label": "TenantCloud's plan page",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.663Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/pricing",
+          "label": "AppFolio Core",
+          "availability": {
+            "url": "https://www.appfolio.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.782Z"
+          }
+        },
+        {
+          "url": "https://www.nacha.org/content/consumer-payments",
+          "label": "Nacha's consumer payment overview",
+          "availability": {
+            "url": "https://www.nacha.org/content/consumer-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nacha.org/content/consumer-payments",
+            "checked_at": "2026-12-31T06:24:14.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Rentec Direct is a strong shortlist candidate for managers who want integrated rent collection with transparent ACH economics; Buildium deserves comparison for broader property operations and tiered transaction fees.",
+      "evidence_links": [
+        {
+          "url": "https://www.rentecdirect.com/",
+          "label": "Rentec Direct",
+          "availability": {
+            "url": "https://www.rentecdirect.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.rentecdirect.com/",
+            "checked_at": "2026-12-31T06:24:14.469Z"
+          }
+        },
+        {
+          "url": "https://rentecdirect.com/pricing",
+          "label": "Rentec Direct's pricing page",
+          "availability": {
+            "url": "https://rentecdirect.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rentecdirect.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.415Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/",
+          "label": "Buildium",
+          "availability": {
+            "url": "https://www.buildium.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/",
+            "checked_at": "2026-12-31T06:24:14.526Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/pricing/",
+          "label": "Buildium's pricing page",
+          "availability": {
+            "url": "https://www.buildium.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.527Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:24:14.652Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/",
+          "label": "AppFolio",
+          "availability": {
+            "url": "https://www.appfolio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/",
+            "checked_at": "2026-12-31T06:24:14.753Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing/",
+          "label": "TenantCloud's plan page",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.663Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/pricing",
+          "label": "AppFolio Core",
+          "availability": {
+            "url": "https://www.appfolio.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.782Z"
+          }
+        },
+        {
+          "url": "https://www.nacha.org/content/consumer-payments",
+          "label": "Nacha's consumer payment overview",
+          "availability": {
+            "url": "https://www.nacha.org/content/consumer-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nacha.org/content/consumer-payments",
+            "checked_at": "2026-12-31T06:24:14.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare these property-specific payment platforms Provider Published ACH or software pricing Why property managers may choose it Rentec Direct Pro/PM one included incoming ACH per active property monthly; $0.50 excess; Starter $2 per incoming ACH Property and tenant ledgers, owner ACH payments and manager-focused trust accounting Buildium Essential $2.35 incoming EFT; Growth $1.35; Premium first 12 months free, then $0.60; $0.99 outgoing EFT Broader accounting, maintenance and leasing workflows with plan-dependent costs TenantCloud Free and paid plans; Business starts at $100/month; confirm current tenant ACH fee Online rent collection with configurable plans AppFolio Core Advertised from $1.49/unit/month; 50-unit minimum and minimum spend; request payment quote More comprehensive residential portfolio operations Rates and plan inclusions here come from current posted provider documentation rather than assumed negotiated quotes.",
+      "evidence_links": [
+        {
+          "url": "https://www.rentecdirect.com/",
+          "label": "Rentec Direct",
+          "availability": {
+            "url": "https://www.rentecdirect.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.rentecdirect.com/",
+            "checked_at": "2026-12-31T06:24:14.469Z"
+          }
+        },
+        {
+          "url": "https://rentecdirect.com/pricing",
+          "label": "Rentec Direct's pricing page",
+          "availability": {
+            "url": "https://rentecdirect.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rentecdirect.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.415Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/",
+          "label": "Buildium",
+          "availability": {
+            "url": "https://www.buildium.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/",
+            "checked_at": "2026-12-31T06:24:14.526Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/pricing/",
+          "label": "Buildium's pricing page",
+          "availability": {
+            "url": "https://www.buildium.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.527Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:24:14.652Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/",
+          "label": "AppFolio",
+          "availability": {
+            "url": "https://www.appfolio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/",
+            "checked_at": "2026-12-31T06:24:14.753Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing/",
+          "label": "TenantCloud's plan page",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.663Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/pricing",
+          "label": "AppFolio Core",
+          "availability": {
+            "url": "https://www.appfolio.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.782Z"
+          }
+        },
+        {
+          "url": "https://www.nacha.org/content/consumer-payments",
+          "label": "Nacha's consumer payment overview",
+          "availability": {
+            "url": "https://www.nacha.org/content/consumer-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nacha.org/content/consumer-payments",
+            "checked_at": "2026-12-31T06:24:14.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Prices do not include all software, setup, return, screening, card or other possible costs.",
+      "evidence_links": [
+        {
+          "url": "https://www.rentecdirect.com/",
+          "label": "Rentec Direct",
+          "availability": {
+            "url": "https://www.rentecdirect.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.rentecdirect.com/",
+            "checked_at": "2026-12-31T06:24:14.469Z"
+          }
+        },
+        {
+          "url": "https://rentecdirect.com/pricing",
+          "label": "Rentec Direct's pricing page",
+          "availability": {
+            "url": "https://rentecdirect.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rentecdirect.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.415Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/",
+          "label": "Buildium",
+          "availability": {
+            "url": "https://www.buildium.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/",
+            "checked_at": "2026-12-31T06:24:14.526Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/pricing/",
+          "label": "Buildium's pricing page",
+          "availability": {
+            "url": "https://www.buildium.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.527Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:24:14.652Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/",
+          "label": "AppFolio",
+          "availability": {
+            "url": "https://www.appfolio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/",
+            "checked_at": "2026-12-31T06:24:14.753Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing/",
+          "label": "TenantCloud's plan page",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.663Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/pricing",
+          "label": "AppFolio Core",
+          "availability": {
+            "url": "https://www.appfolio.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.782Z"
+          }
+        },
+        {
+          "url": "https://www.nacha.org/content/consumer-payments",
+          "label": "Nacha's consumer payment overview",
+          "availability": {
+            "url": "https://www.nacha.org/content/consumer-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nacha.org/content/consumer-payments",
+            "checked_at": "2026-12-31T06:24:14.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Rentec Direct: attractive ACH economics for recurring monthly collections Source · Rentec Direct Rentec Direct's pricing page describes fair-use incoming ACH terms for Pro and PM with one included incoming payment per active property per month and excess payments at $0.50 each.",
+      "evidence_links": [
+        {
+          "url": "https://www.rentecdirect.com/",
+          "label": "Rentec Direct",
+          "availability": {
+            "url": "https://www.rentecdirect.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.rentecdirect.com/",
+            "checked_at": "2026-12-31T06:24:14.469Z"
+          }
+        },
+        {
+          "url": "https://rentecdirect.com/pricing",
+          "label": "Rentec Direct's pricing page",
+          "availability": {
+            "url": "https://rentecdirect.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rentecdirect.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.415Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/",
+          "label": "Buildium",
+          "availability": {
+            "url": "https://www.buildium.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/",
+            "checked_at": "2026-12-31T06:24:14.526Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/pricing/",
+          "label": "Buildium's pricing page",
+          "availability": {
+            "url": "https://www.buildium.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.527Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:24:14.652Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/",
+          "label": "AppFolio",
+          "availability": {
+            "url": "https://www.appfolio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/",
+            "checked_at": "2026-12-31T06:24:14.753Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing/",
+          "label": "TenantCloud's plan page",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.663Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/pricing",
+          "label": "AppFolio Core",
+          "availability": {
+            "url": "https://www.appfolio.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.782Z"
+          }
+        },
+        {
+          "url": "https://www.nacha.org/content/consumer-payments",
+          "label": "Nacha's consumer payment overview",
+          "availability": {
+            "url": "https://www.nacha.org/content/consumer-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nacha.org/content/consumer-payments",
+            "checked_at": "2026-12-31T06:24:14.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Starter charges $2 per incoming ACH.",
+      "evidence_links": [
+        {
+          "url": "https://www.rentecdirect.com/",
+          "label": "Rentec Direct",
+          "availability": {
+            "url": "https://www.rentecdirect.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.rentecdirect.com/",
+            "checked_at": "2026-12-31T06:24:14.469Z"
+          }
+        },
+        {
+          "url": "https://rentecdirect.com/pricing",
+          "label": "Rentec Direct's pricing page",
+          "availability": {
+            "url": "https://rentecdirect.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rentecdirect.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.415Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/",
+          "label": "Buildium",
+          "availability": {
+            "url": "https://www.buildium.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/",
+            "checked_at": "2026-12-31T06:24:14.526Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/pricing/",
+          "label": "Buildium's pricing page",
+          "availability": {
+            "url": "https://www.buildium.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.527Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:24:14.652Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/",
+          "label": "AppFolio",
+          "availability": {
+            "url": "https://www.appfolio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/",
+            "checked_at": "2026-12-31T06:24:14.753Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing/",
+          "label": "TenantCloud's plan page",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.663Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/pricing",
+          "label": "AppFolio Core",
+          "availability": {
+            "url": "https://www.appfolio.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.782Z"
+          }
+        },
+        {
+          "url": "https://www.nacha.org/content/consumer-payments",
+          "label": "Nacha's consumer payment overview",
+          "availability": {
+            "url": "https://www.nacha.org/content/consumer-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nacha.org/content/consumer-payments",
+            "checked_at": "2026-12-31T06:24:14.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Pro and PM outgoing ACH is posted at $0.50, and a new bank account verification is listed at $0.50.",
+      "evidence_links": [
+        {
+          "url": "https://www.rentecdirect.com/",
+          "label": "Rentec Direct",
+          "availability": {
+            "url": "https://www.rentecdirect.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.rentecdirect.com/",
+            "checked_at": "2026-12-31T06:24:14.469Z"
+          }
+        },
+        {
+          "url": "https://rentecdirect.com/pricing",
+          "label": "Rentec Direct's pricing page",
+          "availability": {
+            "url": "https://rentecdirect.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rentecdirect.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.415Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/",
+          "label": "Buildium",
+          "availability": {
+            "url": "https://www.buildium.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/",
+            "checked_at": "2026-12-31T06:24:14.526Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/pricing/",
+          "label": "Buildium's pricing page",
+          "availability": {
+            "url": "https://www.buildium.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.527Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:24:14.652Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/",
+          "label": "AppFolio",
+          "availability": {
+            "url": "https://www.appfolio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/",
+            "checked_at": "2026-12-31T06:24:14.753Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing/",
+          "label": "TenantCloud's plan page",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.663Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/pricing",
+          "label": "AppFolio Core",
+          "availability": {
+            "url": "https://www.appfolio.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.782Z"
+          }
+        },
+        {
+          "url": "https://www.nacha.org/content/consumer-payments",
+          "label": "Nacha's consumer payment overview",
+          "availability": {
+            "url": "https://www.nacha.org/content/consumer-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nacha.org/content/consumer-payments",
+            "checked_at": "2026-12-31T06:24:14.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Some older descriptions refer more broadly to free ACH; the more detailed fair-use schedule is the prudent basis for a current cost comparison.",
+      "evidence_links": [
+        {
+          "url": "https://www.rentecdirect.com/",
+          "label": "Rentec Direct",
+          "availability": {
+            "url": "https://www.rentecdirect.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.rentecdirect.com/",
+            "checked_at": "2026-12-31T06:24:14.469Z"
+          }
+        },
+        {
+          "url": "https://rentecdirect.com/pricing",
+          "label": "Rentec Direct's pricing page",
+          "availability": {
+            "url": "https://rentecdirect.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rentecdirect.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.415Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/",
+          "label": "Buildium",
+          "availability": {
+            "url": "https://www.buildium.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/",
+            "checked_at": "2026-12-31T06:24:14.526Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/pricing/",
+          "label": "Buildium's pricing page",
+          "availability": {
+            "url": "https://www.buildium.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.527Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:24:14.652Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/",
+          "label": "AppFolio",
+          "availability": {
+            "url": "https://www.appfolio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/",
+            "checked_at": "2026-12-31T06:24:14.753Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing/",
+          "label": "TenantCloud's plan page",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.663Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/pricing",
+          "label": "AppFolio Core",
+          "availability": {
+            "url": "https://www.appfolio.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.782Z"
+          }
+        },
+        {
+          "url": "https://www.nacha.org/content/consumer-payments",
+          "label": "Nacha's consumer payment overview",
+          "availability": {
+            "url": "https://www.nacha.org/content/consumer-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nacha.org/content/consumer-payments",
+            "checked_at": "2026-12-31T06:24:14.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "PM is designed for managers acting on behalf of property owners and offers trust-accounting features.",
+      "evidence_links": [
+        {
+          "url": "https://www.rentecdirect.com/",
+          "label": "Rentec Direct",
+          "availability": {
+            "url": "https://www.rentecdirect.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.rentecdirect.com/",
+            "checked_at": "2026-12-31T06:24:14.469Z"
+          }
+        },
+        {
+          "url": "https://rentecdirect.com/pricing",
+          "label": "Rentec Direct's pricing page",
+          "availability": {
+            "url": "https://rentecdirect.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rentecdirect.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.415Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/",
+          "label": "Buildium",
+          "availability": {
+            "url": "https://www.buildium.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/",
+            "checked_at": "2026-12-31T06:24:14.526Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/pricing/",
+          "label": "Buildium's pricing page",
+          "availability": {
+            "url": "https://www.buildium.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.527Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:24:14.652Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/",
+          "label": "AppFolio",
+          "availability": {
+            "url": "https://www.appfolio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/",
+            "checked_at": "2026-12-31T06:24:14.753Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing/",
+          "label": "TenantCloud's plan page",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.663Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/pricing",
+          "label": "AppFolio Core",
+          "availability": {
+            "url": "https://www.appfolio.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.782Z"
+          }
+        },
+        {
+          "url": "https://www.nacha.org/content/consumer-payments",
+          "label": "Nacha's consumer payment overview",
+          "availability": {
+            "url": "https://www.nacha.org/content/consumer-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nacha.org/content/consumer-payments",
+            "checked_at": "2026-12-31T06:24:14.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Buildium: useful when collections must connect to the broader workflow Source · Buildium Buildium's pricing page lists Essential from $65 a month, Growth from $202 and Premium from $420.",
+      "evidence_links": [
+        {
+          "url": "https://www.rentecdirect.com/",
+          "label": "Rentec Direct",
+          "availability": {
+            "url": "https://www.rentecdirect.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.rentecdirect.com/",
+            "checked_at": "2026-12-31T06:24:14.469Z"
+          }
+        },
+        {
+          "url": "https://rentecdirect.com/pricing",
+          "label": "Rentec Direct's pricing page",
+          "availability": {
+            "url": "https://rentecdirect.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rentecdirect.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.415Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/",
+          "label": "Buildium",
+          "availability": {
+            "url": "https://www.buildium.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/",
+            "checked_at": "2026-12-31T06:24:14.526Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/pricing/",
+          "label": "Buildium's pricing page",
+          "availability": {
+            "url": "https://www.buildium.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.527Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:24:14.652Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/",
+          "label": "AppFolio",
+          "availability": {
+            "url": "https://www.appfolio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/",
+            "checked_at": "2026-12-31T06:24:14.753Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing/",
+          "label": "TenantCloud's plan page",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.663Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/pricing",
+          "label": "AppFolio Core",
+          "availability": {
+            "url": "https://www.appfolio.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.782Z"
+          }
+        },
+        {
+          "url": "https://www.nacha.org/content/consumer-payments",
+          "label": "Nacha's consumer payment overview",
+          "availability": {
+            "url": "https://www.nacha.org/content/consumer-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nacha.org/content/consumer-payments",
+            "checked_at": "2026-12-31T06:24:14.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Incoming EFT fees are $2.35, $1.35 and, for Premium after the introductory first-year inclusion, $0.60 respectively.",
+      "evidence_links": [
+        {
+          "url": "https://www.rentecdirect.com/",
+          "label": "Rentec Direct",
+          "availability": {
+            "url": "https://www.rentecdirect.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.rentecdirect.com/",
+            "checked_at": "2026-12-31T06:24:14.469Z"
+          }
+        },
+        {
+          "url": "https://rentecdirect.com/pricing",
+          "label": "Rentec Direct's pricing page",
+          "availability": {
+            "url": "https://rentecdirect.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rentecdirect.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.415Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/",
+          "label": "Buildium",
+          "availability": {
+            "url": "https://www.buildium.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/",
+            "checked_at": "2026-12-31T06:24:14.526Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/pricing/",
+          "label": "Buildium's pricing page",
+          "availability": {
+            "url": "https://www.buildium.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.527Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:24:14.652Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/",
+          "label": "AppFolio",
+          "availability": {
+            "url": "https://www.appfolio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/",
+            "checked_at": "2026-12-31T06:24:14.753Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing/",
+          "label": "TenantCloud's plan page",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.663Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/pricing",
+          "label": "AppFolio Core",
+          "availability": {
+            "url": "https://www.appfolio.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.782Z"
+          }
+        },
+        {
+          "url": "https://www.nacha.org/content/consumer-payments",
+          "label": "Nacha's consumer payment overview",
+          "availability": {
+            "url": "https://www.nacha.org/content/consumer-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nacha.org/content/consumer-payments",
+            "checked_at": "2026-12-31T06:24:14.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its setup schedule charges $99 per bank account at Essential, includes ten bank accounts at Growth and 100 at Premium, and charges $99 for additional accounts beyond the allowance.",
+      "evidence_links": [
+        {
+          "url": "https://www.rentecdirect.com/",
+          "label": "Rentec Direct",
+          "availability": {
+            "url": "https://www.rentecdirect.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.rentecdirect.com/",
+            "checked_at": "2026-12-31T06:24:14.469Z"
+          }
+        },
+        {
+          "url": "https://rentecdirect.com/pricing",
+          "label": "Rentec Direct's pricing page",
+          "availability": {
+            "url": "https://rentecdirect.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rentecdirect.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.415Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/",
+          "label": "Buildium",
+          "availability": {
+            "url": "https://www.buildium.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/",
+            "checked_at": "2026-12-31T06:24:14.526Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/pricing/",
+          "label": "Buildium's pricing page",
+          "availability": {
+            "url": "https://www.buildium.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.527Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:24:14.652Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/",
+          "label": "AppFolio",
+          "availability": {
+            "url": "https://www.appfolio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/",
+            "checked_at": "2026-12-31T06:24:14.753Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing/",
+          "label": "TenantCloud's plan page",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.663Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/pricing",
+          "label": "AppFolio Core",
+          "availability": {
+            "url": "https://www.appfolio.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.782Z"
+          }
+        },
+        {
+          "url": "https://www.nacha.org/content/consumer-payments",
+          "label": "Nacha's consumer payment overview",
+          "availability": {
+            "url": "https://www.nacha.org/content/consumer-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nacha.org/content/consumer-payments",
+            "checked_at": "2026-12-31T06:24:14.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "These setup fees matter for a property manager using separate accounts for several clients or legally required fund arrangements.",
+      "evidence_links": [
+        {
+          "url": "https://www.rentecdirect.com/",
+          "label": "Rentec Direct",
+          "availability": {
+            "url": "https://www.rentecdirect.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.rentecdirect.com/",
+            "checked_at": "2026-12-31T06:24:14.469Z"
+          }
+        },
+        {
+          "url": "https://rentecdirect.com/pricing",
+          "label": "Rentec Direct's pricing page",
+          "availability": {
+            "url": "https://rentecdirect.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rentecdirect.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.415Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/",
+          "label": "Buildium",
+          "availability": {
+            "url": "https://www.buildium.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/",
+            "checked_at": "2026-12-31T06:24:14.526Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/pricing/",
+          "label": "Buildium's pricing page",
+          "availability": {
+            "url": "https://www.buildium.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.527Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:24:14.652Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/",
+          "label": "AppFolio",
+          "availability": {
+            "url": "https://www.appfolio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/",
+            "checked_at": "2026-12-31T06:24:14.753Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing/",
+          "label": "TenantCloud's plan page",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.663Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/pricing",
+          "label": "AppFolio Core",
+          "availability": {
+            "url": "https://www.appfolio.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.782Z"
+          }
+        },
+        {
+          "url": "https://www.nacha.org/content/consumer-payments",
+          "label": "Nacha's consumer payment overview",
+          "availability": {
+            "url": "https://www.nacha.org/content/consumer-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nacha.org/content/consumer-payments",
+            "checked_at": "2026-12-31T06:24:14.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A manager already using a compatible Buildium plan should compare the cost of adding or improving integrated ePay rather than switching all property records just to get a lower per-payment fee.",
+      "evidence_links": [
+        {
+          "url": "https://www.rentecdirect.com/",
+          "label": "Rentec Direct",
+          "availability": {
+            "url": "https://www.rentecdirect.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.rentecdirect.com/",
+            "checked_at": "2026-12-31T06:24:14.469Z"
+          }
+        },
+        {
+          "url": "https://rentecdirect.com/pricing",
+          "label": "Rentec Direct's pricing page",
+          "availability": {
+            "url": "https://rentecdirect.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rentecdirect.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.415Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/",
+          "label": "Buildium",
+          "availability": {
+            "url": "https://www.buildium.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/",
+            "checked_at": "2026-12-31T06:24:14.526Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/pricing/",
+          "label": "Buildium's pricing page",
+          "availability": {
+            "url": "https://www.buildium.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.527Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:24:14.652Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/",
+          "label": "AppFolio",
+          "availability": {
+            "url": "https://www.appfolio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/",
+            "checked_at": "2026-12-31T06:24:14.753Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing/",
+          "label": "TenantCloud's plan page",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.663Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/pricing",
+          "label": "AppFolio Core",
+          "availability": {
+            "url": "https://www.appfolio.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.782Z"
+          }
+        },
+        {
+          "url": "https://www.nacha.org/content/consumer-payments",
+          "label": "Nacha's consumer payment overview",
+          "availability": {
+            "url": "https://www.nacha.org/content/consumer-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nacha.org/content/consumer-payments",
+            "checked_at": "2026-12-31T06:24:14.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "TenantCloud and AppFolio: compare total portfolio fit Source · TenantCloud Source · AppFolio TenantCloud's plan page advertises a free tier and paid options, with the Business tier starting at $100 a month for management functionality including owner tools and reconciliation.",
+      "evidence_links": [
+        {
+          "url": "https://www.rentecdirect.com/",
+          "label": "Rentec Direct",
+          "availability": {
+            "url": "https://www.rentecdirect.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.rentecdirect.com/",
+            "checked_at": "2026-12-31T06:24:14.469Z"
+          }
+        },
+        {
+          "url": "https://rentecdirect.com/pricing",
+          "label": "Rentec Direct's pricing page",
+          "availability": {
+            "url": "https://rentecdirect.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rentecdirect.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.415Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/",
+          "label": "Buildium",
+          "availability": {
+            "url": "https://www.buildium.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/",
+            "checked_at": "2026-12-31T06:24:14.526Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/pricing/",
+          "label": "Buildium's pricing page",
+          "availability": {
+            "url": "https://www.buildium.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.527Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:24:14.652Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/",
+          "label": "AppFolio",
+          "availability": {
+            "url": "https://www.appfolio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/",
+            "checked_at": "2026-12-31T06:24:14.753Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing/",
+          "label": "TenantCloud's plan page",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.663Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/pricing",
+          "label": "AppFolio Core",
+          "availability": {
+            "url": "https://www.appfolio.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.782Z"
+          }
+        },
+        {
+          "url": "https://www.nacha.org/content/consumer-payments",
+          "label": "Nacha's consumer payment overview",
+          "availability": {
+            "url": "https://www.nacha.org/content/consumer-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nacha.org/content/consumer-payments",
+            "checked_at": "2026-12-31T06:24:14.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "It supports ACH along with other payment methods.",
+      "evidence_links": [
+        {
+          "url": "https://www.rentecdirect.com/",
+          "label": "Rentec Direct",
+          "availability": {
+            "url": "https://www.rentecdirect.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.rentecdirect.com/",
+            "checked_at": "2026-12-31T06:24:14.469Z"
+          }
+        },
+        {
+          "url": "https://rentecdirect.com/pricing",
+          "label": "Rentec Direct's pricing page",
+          "availability": {
+            "url": "https://rentecdirect.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rentecdirect.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.415Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/",
+          "label": "Buildium",
+          "availability": {
+            "url": "https://www.buildium.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/",
+            "checked_at": "2026-12-31T06:24:14.526Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/pricing/",
+          "label": "Buildium's pricing page",
+          "availability": {
+            "url": "https://www.buildium.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.527Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:24:14.652Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/",
+          "label": "AppFolio",
+          "availability": {
+            "url": "https://www.appfolio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/",
+            "checked_at": "2026-12-31T06:24:14.753Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing/",
+          "label": "TenantCloud's plan page",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.663Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/pricing",
+          "label": "AppFolio Core",
+          "availability": {
+            "url": "https://www.appfolio.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.782Z"
+          }
+        },
+        {
+          "url": "https://www.nacha.org/content/consumer-payments",
+          "label": "Nacha's consumer payment overview",
+          "availability": {
+            "url": "https://www.nacha.org/content/consumer-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nacha.org/content/consumer-payments",
+            "checked_at": "2026-12-31T06:24:14.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its exact merchant and tenant-side transaction fees, the plan's pricing cadence and payout rules should be confirmed before selecting it.",
+      "evidence_links": [
+        {
+          "url": "https://www.rentecdirect.com/",
+          "label": "Rentec Direct",
+          "availability": {
+            "url": "https://www.rentecdirect.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.rentecdirect.com/",
+            "checked_at": "2026-12-31T06:24:14.469Z"
+          }
+        },
+        {
+          "url": "https://rentecdirect.com/pricing",
+          "label": "Rentec Direct's pricing page",
+          "availability": {
+            "url": "https://rentecdirect.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rentecdirect.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.415Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/",
+          "label": "Buildium",
+          "availability": {
+            "url": "https://www.buildium.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/",
+            "checked_at": "2026-12-31T06:24:14.526Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/pricing/",
+          "label": "Buildium's pricing page",
+          "availability": {
+            "url": "https://www.buildium.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.527Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:24:14.652Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/",
+          "label": "AppFolio",
+          "availability": {
+            "url": "https://www.appfolio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/",
+            "checked_at": "2026-12-31T06:24:14.753Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing/",
+          "label": "TenantCloud's plan page",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.663Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/pricing",
+          "label": "AppFolio Core",
+          "availability": {
+            "url": "https://www.appfolio.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.782Z"
+          }
+        },
+        {
+          "url": "https://www.nacha.org/content/consumer-payments",
+          "label": "Nacha's consumer payment overview",
+          "availability": {
+            "url": "https://www.nacha.org/content/consumer-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nacha.org/content/consumer-payments",
+            "checked_at": "2026-12-31T06:24:14.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "AppFolio Core lists a starting price of $1.49 per unit per month, with at least 50 units and a minimum spend.",
+      "evidence_links": [
+        {
+          "url": "https://www.rentecdirect.com/",
+          "label": "Rentec Direct",
+          "availability": {
+            "url": "https://www.rentecdirect.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.rentecdirect.com/",
+            "checked_at": "2026-12-31T06:24:14.469Z"
+          }
+        },
+        {
+          "url": "https://rentecdirect.com/pricing",
+          "label": "Rentec Direct's pricing page",
+          "availability": {
+            "url": "https://rentecdirect.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rentecdirect.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.415Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/",
+          "label": "Buildium",
+          "availability": {
+            "url": "https://www.buildium.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/",
+            "checked_at": "2026-12-31T06:24:14.526Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/pricing/",
+          "label": "Buildium's pricing page",
+          "availability": {
+            "url": "https://www.buildium.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.527Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:24:14.652Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/",
+          "label": "AppFolio",
+          "availability": {
+            "url": "https://www.appfolio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/",
+            "checked_at": "2026-12-31T06:24:14.753Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing/",
+          "label": "TenantCloud's plan page",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.663Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/pricing",
+          "label": "AppFolio Core",
+          "availability": {
+            "url": "https://www.appfolio.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.782Z"
+          }
+        },
+        {
+          "url": "https://www.nacha.org/content/consumer-payments",
+          "label": "Nacha's consumer payment overview",
+          "availability": {
+            "url": "https://www.nacha.org/content/consumer-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nacha.org/content/consumer-payments",
+            "checked_at": "2026-12-31T06:24:14.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "It is particularly sensible to include in a shortlist for managers already seeking unified portfolio operations, rather than choosing it for a fee calculation based on an unverified ACH rate.",
+      "evidence_links": [
+        {
+          "url": "https://www.rentecdirect.com/",
+          "label": "Rentec Direct",
+          "availability": {
+            "url": "https://www.rentecdirect.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.rentecdirect.com/",
+            "checked_at": "2026-12-31T06:24:14.469Z"
+          }
+        },
+        {
+          "url": "https://rentecdirect.com/pricing",
+          "label": "Rentec Direct's pricing page",
+          "availability": {
+            "url": "https://rentecdirect.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rentecdirect.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.415Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/",
+          "label": "Buildium",
+          "availability": {
+            "url": "https://www.buildium.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/",
+            "checked_at": "2026-12-31T06:24:14.526Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/pricing/",
+          "label": "Buildium's pricing page",
+          "availability": {
+            "url": "https://www.buildium.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.527Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:24:14.652Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/",
+          "label": "AppFolio",
+          "availability": {
+            "url": "https://www.appfolio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/",
+            "checked_at": "2026-12-31T06:24:14.753Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing/",
+          "label": "TenantCloud's plan page",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.663Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/pricing",
+          "label": "AppFolio Core",
+          "availability": {
+            "url": "https://www.appfolio.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.782Z"
+          }
+        },
+        {
+          "url": "https://www.nacha.org/content/consumer-payments",
+          "label": "Nacha's consumer payment overview",
+          "availability": {
+            "url": "https://www.nacha.org/content/consumer-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nacha.org/content/consumer-payments",
+            "checked_at": "2026-12-31T06:24:14.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Illustrative cost model for a 100-unit portfolio Consider 100 active properties or qualifying units, each paying rent once per month through ACH, plus 20 monthly owner payouts.",
+      "evidence_links": [
+        {
+          "url": "https://www.rentecdirect.com/",
+          "label": "Rentec Direct",
+          "availability": {
+            "url": "https://www.rentecdirect.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.rentecdirect.com/",
+            "checked_at": "2026-12-31T06:24:14.469Z"
+          }
+        },
+        {
+          "url": "https://rentecdirect.com/pricing",
+          "label": "Rentec Direct's pricing page",
+          "availability": {
+            "url": "https://rentecdirect.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rentecdirect.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.415Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/",
+          "label": "Buildium",
+          "availability": {
+            "url": "https://www.buildium.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/",
+            "checked_at": "2026-12-31T06:24:14.526Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/pricing/",
+          "label": "Buildium's pricing page",
+          "availability": {
+            "url": "https://www.buildium.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.527Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:24:14.652Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/",
+          "label": "AppFolio",
+          "availability": {
+            "url": "https://www.appfolio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/",
+            "checked_at": "2026-12-31T06:24:14.753Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing/",
+          "label": "TenantCloud's plan page",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.663Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/pricing",
+          "label": "AppFolio Core",
+          "availability": {
+            "url": "https://www.appfolio.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.782Z"
+          }
+        },
+        {
+          "url": "https://www.nacha.org/content/consumer-payments",
+          "label": "Nacha's consumer payment overview",
+          "availability": {
+            "url": "https://www.nacha.org/content/consumer-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nacha.org/content/consumer-payments",
+            "checked_at": "2026-12-31T06:24:14.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Under the posted Rentec Pro/PM fair-use approach, 100 qualifying incoming transfers could be included, and 20 outgoing ACH payments at $0.50 total $10.",
+      "evidence_links": [
+        {
+          "url": "https://www.rentecdirect.com/",
+          "label": "Rentec Direct",
+          "availability": {
+            "url": "https://www.rentecdirect.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.rentecdirect.com/",
+            "checked_at": "2026-12-31T06:24:14.469Z"
+          }
+        },
+        {
+          "url": "https://rentecdirect.com/pricing",
+          "label": "Rentec Direct's pricing page",
+          "availability": {
+            "url": "https://rentecdirect.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rentecdirect.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.415Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/",
+          "label": "Buildium",
+          "availability": {
+            "url": "https://www.buildium.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/",
+            "checked_at": "2026-12-31T06:24:14.526Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/pricing/",
+          "label": "Buildium's pricing page",
+          "availability": {
+            "url": "https://www.buildium.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.527Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:24:14.652Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/",
+          "label": "AppFolio",
+          "availability": {
+            "url": "https://www.appfolio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/",
+            "checked_at": "2026-12-31T06:24:14.753Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing/",
+          "label": "TenantCloud's plan page",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.663Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/pricing",
+          "label": "AppFolio Core",
+          "availability": {
+            "url": "https://www.appfolio.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.782Z"
+          }
+        },
+        {
+          "url": "https://www.nacha.org/content/consumer-payments",
+          "label": "Nacha's consumer payment overview",
+          "availability": {
+            "url": "https://www.nacha.org/content/consumer-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nacha.org/content/consumer-payments",
+            "checked_at": "2026-12-31T06:24:14.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Under Buildium Essential, 100 incoming transfers at $2.35 and 20 outgoing transfers at $0.99 total $254.80.",
+      "evidence_links": [
+        {
+          "url": "https://www.rentecdirect.com/",
+          "label": "Rentec Direct",
+          "availability": {
+            "url": "https://www.rentecdirect.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.rentecdirect.com/",
+            "checked_at": "2026-12-31T06:24:14.469Z"
+          }
+        },
+        {
+          "url": "https://rentecdirect.com/pricing",
+          "label": "Rentec Direct's pricing page",
+          "availability": {
+            "url": "https://rentecdirect.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rentecdirect.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.415Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/",
+          "label": "Buildium",
+          "availability": {
+            "url": "https://www.buildium.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/",
+            "checked_at": "2026-12-31T06:24:14.526Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/pricing/",
+          "label": "Buildium's pricing page",
+          "availability": {
+            "url": "https://www.buildium.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.527Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:24:14.652Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/",
+          "label": "AppFolio",
+          "availability": {
+            "url": "https://www.appfolio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/",
+            "checked_at": "2026-12-31T06:24:14.753Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing/",
+          "label": "TenantCloud's plan page",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.663Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/pricing",
+          "label": "AppFolio Core",
+          "availability": {
+            "url": "https://www.appfolio.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.782Z"
+          }
+        },
+        {
+          "url": "https://www.nacha.org/content/consumer-payments",
+          "label": "Nacha's consumer payment overview",
+          "availability": {
+            "url": "https://www.nacha.org/content/consumer-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nacha.org/content/consumer-payments",
+            "checked_at": "2026-12-31T06:24:14.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Growth yields $154.80, while Premium after the introductory year yields $79.80.",
+      "evidence_links": [
+        {
+          "url": "https://www.rentecdirect.com/",
+          "label": "Rentec Direct",
+          "availability": {
+            "url": "https://www.rentecdirect.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.rentecdirect.com/",
+            "checked_at": "2026-12-31T06:24:14.469Z"
+          }
+        },
+        {
+          "url": "https://rentecdirect.com/pricing",
+          "label": "Rentec Direct's pricing page",
+          "availability": {
+            "url": "https://rentecdirect.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rentecdirect.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.415Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/",
+          "label": "Buildium",
+          "availability": {
+            "url": "https://www.buildium.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/",
+            "checked_at": "2026-12-31T06:24:14.526Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/pricing/",
+          "label": "Buildium's pricing page",
+          "availability": {
+            "url": "https://www.buildium.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.527Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:24:14.652Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/",
+          "label": "AppFolio",
+          "availability": {
+            "url": "https://www.appfolio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/",
+            "checked_at": "2026-12-31T06:24:14.753Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing/",
+          "label": "TenantCloud's plan page",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.663Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/pricing",
+          "label": "AppFolio Core",
+          "availability": {
+            "url": "https://www.appfolio.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.782Z"
+          }
+        },
+        {
+          "url": "https://www.nacha.org/content/consumer-payments",
+          "label": "Nacha's consumer payment overview",
+          "availability": {
+            "url": "https://www.nacha.org/content/consumer-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nacha.org/content/consumer-payments",
+            "checked_at": "2026-12-31T06:24:14.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "These examples exclude the subscription, setup and return costs, and may not represent how a particular property manager's agreement defines each billable unit.",
+      "evidence_links": [
+        {
+          "url": "https://www.rentecdirect.com/",
+          "label": "Rentec Direct",
+          "availability": {
+            "url": "https://www.rentecdirect.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.rentecdirect.com/",
+            "checked_at": "2026-12-31T06:24:14.469Z"
+          }
+        },
+        {
+          "url": "https://rentecdirect.com/pricing",
+          "label": "Rentec Direct's pricing page",
+          "availability": {
+            "url": "https://rentecdirect.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rentecdirect.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.415Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/",
+          "label": "Buildium",
+          "availability": {
+            "url": "https://www.buildium.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/",
+            "checked_at": "2026-12-31T06:24:14.526Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/pricing/",
+          "label": "Buildium's pricing page",
+          "availability": {
+            "url": "https://www.buildium.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.527Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:24:14.652Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/",
+          "label": "AppFolio",
+          "availability": {
+            "url": "https://www.appfolio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/",
+            "checked_at": "2026-12-31T06:24:14.753Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing/",
+          "label": "TenantCloud's plan page",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.663Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/pricing",
+          "label": "AppFolio Core",
+          "availability": {
+            "url": "https://www.appfolio.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.782Z"
+          }
+        },
+        {
+          "url": "https://www.nacha.org/content/consumer-payments",
+          "label": "Nacha's consumer payment overview",
+          "availability": {
+            "url": "https://www.nacha.org/content/consumer-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nacha.org/content/consumer-payments",
+            "checked_at": "2026-12-31T06:24:14.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If the same 100 tenants pay $1,400 rent each by card at a 2.95% fee, the illustrative charge is $4,130.",
+      "evidence_links": [
+        {
+          "url": "https://www.rentecdirect.com/",
+          "label": "Rentec Direct",
+          "availability": {
+            "url": "https://www.rentecdirect.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.rentecdirect.com/",
+            "checked_at": "2026-12-31T06:24:14.469Z"
+          }
+        },
+        {
+          "url": "https://rentecdirect.com/pricing",
+          "label": "Rentec Direct's pricing page",
+          "availability": {
+            "url": "https://rentecdirect.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rentecdirect.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.415Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/",
+          "label": "Buildium",
+          "availability": {
+            "url": "https://www.buildium.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/",
+            "checked_at": "2026-12-31T06:24:14.526Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/pricing/",
+          "label": "Buildium's pricing page",
+          "availability": {
+            "url": "https://www.buildium.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.527Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:24:14.652Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/",
+          "label": "AppFolio",
+          "availability": {
+            "url": "https://www.appfolio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/",
+            "checked_at": "2026-12-31T06:24:14.753Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing/",
+          "label": "TenantCloud's plan page",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.663Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/pricing",
+          "label": "AppFolio Core",
+          "availability": {
+            "url": "https://www.appfolio.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.782Z"
+          }
+        },
+        {
+          "url": "https://www.nacha.org/content/consumer-payments",
+          "label": "Nacha's consumer payment overview",
+          "availability": {
+            "url": "https://www.nacha.org/content/consumer-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nacha.org/content/consumer-payments",
+            "checked_at": "2026-12-31T06:24:14.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "That is not necessarily the manager's own expense; some contracts allocate fees to the payer.",
+      "evidence_links": [
+        {
+          "url": "https://www.rentecdirect.com/",
+          "label": "Rentec Direct",
+          "availability": {
+            "url": "https://www.rentecdirect.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.rentecdirect.com/",
+            "checked_at": "2026-12-31T06:24:14.469Z"
+          }
+        },
+        {
+          "url": "https://rentecdirect.com/pricing",
+          "label": "Rentec Direct's pricing page",
+          "availability": {
+            "url": "https://rentecdirect.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rentecdirect.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.415Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/",
+          "label": "Buildium",
+          "availability": {
+            "url": "https://www.buildium.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/",
+            "checked_at": "2026-12-31T06:24:14.526Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/pricing/",
+          "label": "Buildium's pricing page",
+          "availability": {
+            "url": "https://www.buildium.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.527Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:24:14.652Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/",
+          "label": "AppFolio",
+          "availability": {
+            "url": "https://www.appfolio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/",
+            "checked_at": "2026-12-31T06:24:14.753Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing/",
+          "label": "TenantCloud's plan page",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.663Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/pricing",
+          "label": "AppFolio Core",
+          "availability": {
+            "url": "https://www.appfolio.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.782Z"
+          }
+        },
+        {
+          "url": "https://www.nacha.org/content/consumer-payments",
+          "label": "Nacha's consumer payment overview",
+          "availability": {
+            "url": "https://www.nacha.org/content/consumer-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nacha.org/content/consumer-payments",
+            "checked_at": "2026-12-31T06:24:14.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The magnitude illustrates why a property manager should offer transparent low-cost bank payment options when permissible.",
+      "evidence_links": [
+        {
+          "url": "https://www.rentecdirect.com/",
+          "label": "Rentec Direct",
+          "availability": {
+            "url": "https://www.rentecdirect.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.rentecdirect.com/",
+            "checked_at": "2026-12-31T06:24:14.469Z"
+          }
+        },
+        {
+          "url": "https://rentecdirect.com/pricing",
+          "label": "Rentec Direct's pricing page",
+          "availability": {
+            "url": "https://rentecdirect.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rentecdirect.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.415Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/",
+          "label": "Buildium",
+          "availability": {
+            "url": "https://www.buildium.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/",
+            "checked_at": "2026-12-31T06:24:14.526Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/pricing/",
+          "label": "Buildium's pricing page",
+          "availability": {
+            "url": "https://www.buildium.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.527Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:24:14.652Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/",
+          "label": "AppFolio",
+          "availability": {
+            "url": "https://www.appfolio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/",
+            "checked_at": "2026-12-31T06:24:14.753Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing/",
+          "label": "TenantCloud's plan page",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.663Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/pricing",
+          "label": "AppFolio Core",
+          "availability": {
+            "url": "https://www.appfolio.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.782Z"
+          }
+        },
+        {
+          "url": "https://www.nacha.org/content/consumer-payments",
+          "label": "Nacha's consumer payment overview",
+          "availability": {
+            "url": "https://www.nacha.org/content/consumer-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nacha.org/content/consumer-payments",
+            "checked_at": "2026-12-31T06:24:14.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Before passing any fee to tenants, confirm the lease, state and local requirements and processor rules.",
+      "evidence_links": [
+        {
+          "url": "https://www.rentecdirect.com/",
+          "label": "Rentec Direct",
+          "availability": {
+            "url": "https://www.rentecdirect.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.rentecdirect.com/",
+            "checked_at": "2026-12-31T06:24:14.469Z"
+          }
+        },
+        {
+          "url": "https://rentecdirect.com/pricing",
+          "label": "Rentec Direct's pricing page",
+          "availability": {
+            "url": "https://rentecdirect.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rentecdirect.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.415Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/",
+          "label": "Buildium",
+          "availability": {
+            "url": "https://www.buildium.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/",
+            "checked_at": "2026-12-31T06:24:14.526Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/pricing/",
+          "label": "Buildium's pricing page",
+          "availability": {
+            "url": "https://www.buildium.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.527Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:24:14.652Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/",
+          "label": "AppFolio",
+          "availability": {
+            "url": "https://www.appfolio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/",
+            "checked_at": "2026-12-31T06:24:14.753Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing/",
+          "label": "TenantCloud's plan page",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.663Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/pricing",
+          "label": "AppFolio Core",
+          "availability": {
+            "url": "https://www.appfolio.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.782Z"
+          }
+        },
+        {
+          "url": "https://www.nacha.org/content/consumer-payments",
+          "label": "Nacha's consumer payment overview",
+          "availability": {
+            "url": "https://www.nacha.org/content/consumer-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nacha.org/content/consumer-payments",
+            "checked_at": "2026-12-31T06:24:14.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Keep tenant funds and management-company funds properly separated as applicable; confirm state-specific requirements before configuring bank accounts.",
+      "evidence_links": [
+        {
+          "url": "https://www.rentecdirect.com/",
+          "label": "Rentec Direct",
+          "availability": {
+            "url": "https://www.rentecdirect.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.rentecdirect.com/",
+            "checked_at": "2026-12-31T06:24:14.469Z"
+          }
+        },
+        {
+          "url": "https://rentecdirect.com/pricing",
+          "label": "Rentec Direct's pricing page",
+          "availability": {
+            "url": "https://rentecdirect.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rentecdirect.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.415Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/",
+          "label": "Buildium",
+          "availability": {
+            "url": "https://www.buildium.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/",
+            "checked_at": "2026-12-31T06:24:14.526Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/pricing/",
+          "label": "Buildium's pricing page",
+          "availability": {
+            "url": "https://www.buildium.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.527Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:24:14.652Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/",
+          "label": "AppFolio",
+          "availability": {
+            "url": "https://www.appfolio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/",
+            "checked_at": "2026-12-31T06:24:14.753Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing/",
+          "label": "TenantCloud's plan page",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.663Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/pricing",
+          "label": "AppFolio Core",
+          "availability": {
+            "url": "https://www.appfolio.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.782Z"
+          }
+        },
+        {
+          "url": "https://www.nacha.org/content/consumer-payments",
+          "label": "Nacha's consumer payment overview",
+          "availability": {
+            "url": "https://www.nacha.org/content/consumer-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nacha.org/content/consumer-payments",
+            "checked_at": "2026-12-31T06:24:14.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ensure credits and partial payments are applied according to policy rather than arbitrary account adjustments.",
+      "evidence_links": [
+        {
+          "url": "https://www.rentecdirect.com/",
+          "label": "Rentec Direct",
+          "availability": {
+            "url": "https://www.rentecdirect.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.rentecdirect.com/",
+            "checked_at": "2026-12-31T06:24:14.469Z"
+          }
+        },
+        {
+          "url": "https://rentecdirect.com/pricing",
+          "label": "Rentec Direct's pricing page",
+          "availability": {
+            "url": "https://rentecdirect.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rentecdirect.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.415Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/",
+          "label": "Buildium",
+          "availability": {
+            "url": "https://www.buildium.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/",
+            "checked_at": "2026-12-31T06:24:14.526Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/pricing/",
+          "label": "Buildium's pricing page",
+          "availability": {
+            "url": "https://www.buildium.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.527Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:24:14.652Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/",
+          "label": "AppFolio",
+          "availability": {
+            "url": "https://www.appfolio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/",
+            "checked_at": "2026-12-31T06:24:14.753Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing/",
+          "label": "TenantCloud's plan page",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.663Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/pricing",
+          "label": "AppFolio Core",
+          "availability": {
+            "url": "https://www.appfolio.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.782Z"
+          }
+        },
+        {
+          "url": "https://www.nacha.org/content/consumer-payments",
+          "label": "Nacha's consumer payment overview",
+          "availability": {
+            "url": "https://www.nacha.org/content/consumer-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nacha.org/content/consumer-payments",
+            "checked_at": "2026-12-31T06:24:14.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A deposit net of processing fees is not necessarily identical to gross rent collected; identify fees and adjustments explicitly so reported rent remains correct.",
+      "evidence_links": [
+        {
+          "url": "https://www.rentecdirect.com/",
+          "label": "Rentec Direct",
+          "availability": {
+            "url": "https://www.rentecdirect.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.rentecdirect.com/",
+            "checked_at": "2026-12-31T06:24:14.469Z"
+          }
+        },
+        {
+          "url": "https://rentecdirect.com/pricing",
+          "label": "Rentec Direct's pricing page",
+          "availability": {
+            "url": "https://rentecdirect.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rentecdirect.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.415Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/",
+          "label": "Buildium",
+          "availability": {
+            "url": "https://www.buildium.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/",
+            "checked_at": "2026-12-31T06:24:14.526Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/pricing/",
+          "label": "Buildium's pricing page",
+          "availability": {
+            "url": "https://www.buildium.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.527Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:24:14.652Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/",
+          "label": "AppFolio",
+          "availability": {
+            "url": "https://www.appfolio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/",
+            "checked_at": "2026-12-31T06:24:14.753Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing/",
+          "label": "TenantCloud's plan page",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.663Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/pricing",
+          "label": "AppFolio Core",
+          "availability": {
+            "url": "https://www.appfolio.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.782Z"
+          }
+        },
+        {
+          "url": "https://www.nacha.org/content/consumer-payments",
+          "label": "Nacha's consumer payment overview",
+          "availability": {
+            "url": "https://www.nacha.org/content/consumer-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nacha.org/content/consumer-payments",
+            "checked_at": "2026-12-31T06:24:14.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Rentec Direct deserves an early comparison for property managers prioritizing low-cost recurring ACH integrated with owner and tenant records.",
+      "evidence_links": [
+        {
+          "url": "https://www.rentecdirect.com/",
+          "label": "Rentec Direct",
+          "availability": {
+            "url": "https://www.rentecdirect.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.rentecdirect.com/",
+            "checked_at": "2026-12-31T06:24:14.469Z"
+          }
+        },
+        {
+          "url": "https://rentecdirect.com/pricing",
+          "label": "Rentec Direct's pricing page",
+          "availability": {
+            "url": "https://rentecdirect.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rentecdirect.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.415Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/",
+          "label": "Buildium",
+          "availability": {
+            "url": "https://www.buildium.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/",
+            "checked_at": "2026-12-31T06:24:14.526Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/pricing/",
+          "label": "Buildium's pricing page",
+          "availability": {
+            "url": "https://www.buildium.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.527Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:24:14.652Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/",
+          "label": "AppFolio",
+          "availability": {
+            "url": "https://www.appfolio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/",
+            "checked_at": "2026-12-31T06:24:14.753Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing/",
+          "label": "TenantCloud's plan page",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.663Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/pricing",
+          "label": "AppFolio Core",
+          "availability": {
+            "url": "https://www.appfolio.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.782Z"
+          }
+        },
+        {
+          "url": "https://www.nacha.org/content/consumer-payments",
+          "label": "Nacha's consumer payment overview",
+          "availability": {
+            "url": "https://www.nacha.org/content/consumer-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nacha.org/content/consumer-payments",
+            "checked_at": "2026-12-31T06:24:14.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Buildium is a strong alternative when its leasing, accounting and operational suite justifies the plan and payment costs.",
+      "evidence_links": [
+        {
+          "url": "https://www.rentecdirect.com/",
+          "label": "Rentec Direct",
+          "availability": {
+            "url": "https://www.rentecdirect.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.rentecdirect.com/",
+            "checked_at": "2026-12-31T06:24:14.469Z"
+          }
+        },
+        {
+          "url": "https://rentecdirect.com/pricing",
+          "label": "Rentec Direct's pricing page",
+          "availability": {
+            "url": "https://rentecdirect.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rentecdirect.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.415Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/",
+          "label": "Buildium",
+          "availability": {
+            "url": "https://www.buildium.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/",
+            "checked_at": "2026-12-31T06:24:14.526Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/pricing/",
+          "label": "Buildium's pricing page",
+          "availability": {
+            "url": "https://www.buildium.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.527Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:24:14.652Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/",
+          "label": "AppFolio",
+          "availability": {
+            "url": "https://www.appfolio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/",
+            "checked_at": "2026-12-31T06:24:14.753Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing/",
+          "label": "TenantCloud's plan page",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.663Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/pricing",
+          "label": "AppFolio Core",
+          "availability": {
+            "url": "https://www.appfolio.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.782Z"
+          }
+        },
+        {
+          "url": "https://www.nacha.org/content/consumer-payments",
+          "label": "Nacha's consumer payment overview",
+          "availability": {
+            "url": "https://www.nacha.org/content/consumer-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nacha.org/content/consumer-payments",
+            "checked_at": "2026-12-31T06:24:14.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask each provider to model your real unit count, account structure and volume of incoming and outgoing transfers; never select a platform by advertised ACH cost alone.",
+      "evidence_links": [
+        {
+          "url": "https://www.rentecdirect.com/",
+          "label": "Rentec Direct",
+          "availability": {
+            "url": "https://www.rentecdirect.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.rentecdirect.com/",
+            "checked_at": "2026-12-31T06:24:14.469Z"
+          }
+        },
+        {
+          "url": "https://rentecdirect.com/pricing",
+          "label": "Rentec Direct's pricing page",
+          "availability": {
+            "url": "https://rentecdirect.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://rentecdirect.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.415Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/",
+          "label": "Buildium",
+          "availability": {
+            "url": "https://www.buildium.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/",
+            "checked_at": "2026-12-31T06:24:14.526Z"
+          }
+        },
+        {
+          "url": "https://www.buildium.com/pricing/",
+          "label": "Buildium's pricing page",
+          "availability": {
+            "url": "https://www.buildium.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.buildium.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.527Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/",
+          "label": "TenantCloud",
+          "availability": {
+            "url": "https://www.tenantcloud.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/",
+            "checked_at": "2026-12-31T06:24:14.652Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/",
+          "label": "AppFolio",
+          "availability": {
+            "url": "https://www.appfolio.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/",
+            "checked_at": "2026-12-31T06:24:14.753Z"
+          }
+        },
+        {
+          "url": "https://www.tenantcloud.com/pricing/",
+          "label": "TenantCloud's plan page",
+          "availability": {
+            "url": "https://www.tenantcloud.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.tenantcloud.com/pricing/",
+            "checked_at": "2026-12-31T06:24:14.663Z"
+          }
+        },
+        {
+          "url": "https://www.appfolio.com/pricing",
+          "label": "AppFolio Core",
+          "availability": {
+            "url": "https://www.appfolio.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.appfolio.com/pricing",
+            "checked_at": "2026-12-31T06:24:14.782Z"
+          }
+        },
+        {
+          "url": "https://www.nacha.org/content/consumer-payments",
+          "label": "Nacha's consumer payment overview",
+          "availability": {
+            "url": "https://www.nacha.org/content/consumer-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.nacha.org/content/consumer-payments",
+            "checked_at": "2026-12-31T06:24:14.803Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.rentecdirect.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.rentecdirect.com/",
+      "checked_at": "2026-12-31T06:24:14.469Z"
+    },
+    {
+      "url": "https://rentecdirect.com/pricing",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://rentecdirect.com/pricing",
+      "checked_at": "2026-12-31T06:24:14.415Z"
+    },
+    {
+      "url": "https://www.buildium.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.buildium.com/",
+      "checked_at": "2026-12-31T06:24:14.526Z"
+    },
+    {
+      "url": "https://www.buildium.com/pricing/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.buildium.com/pricing/",
+      "checked_at": "2026-12-31T06:24:14.527Z"
+    },
+    {
+      "url": "https://www.tenantcloud.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.tenantcloud.com/",
+      "checked_at": "2026-12-31T06:24:14.652Z"
+    },
+    {
+      "url": "https://www.appfolio.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.appfolio.com/",
+      "checked_at": "2026-12-31T06:24:14.753Z"
+    },
+    {
+      "url": "https://www.tenantcloud.com/pricing/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.tenantcloud.com/pricing/",
+      "checked_at": "2026-12-31T06:24:14.663Z"
+    },
+    {
+      "url": "https://www.appfolio.com/pricing",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.appfolio.com/pricing",
+      "checked_at": "2026-12-31T06:24:14.782Z"
+    },
+    {
+      "url": "https://www.nacha.org/content/consumer-payments",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.nacha.org/content/consumer-payments",
+      "checked_at": "2026-12-31T06:24:14.803Z"
+    }
+  ]
+}

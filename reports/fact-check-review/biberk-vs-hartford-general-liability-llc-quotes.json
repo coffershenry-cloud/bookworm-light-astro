@@ -1,0 +1,1039 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "BiBERK vs. The Hartford: Real General Liability Quotes for LLCs Compared",
+    "slug": "biberk-vs-hartford-general-liability-llc-quotes",
+    "source_file": "src/content/posts/biberk-vs-hartford-general-liability-llc-quotes.md"
+  },
+  "generated_at": "2026-12-31T06:25:08.388Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 27,
+    "claims_with_source_links": 27,
+    "claims_needing_sources": 0,
+    "source_links_tested": 4,
+    "accessible_source_links": 4,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "An LLC structure can help organize a company's legal liabilities, but it does not pay the cost of defending the business against a lawsuit or replace a damaged customer's property.",
+      "evidence_links": [
+        {
+          "url": "https://www.thehartford.com/",
+          "label": "The Hartford",
+          "availability": {
+            "url": "https://www.thehartford.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/",
+            "checked_at": "2026-12-31T06:25:08.234Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Their public pricing information is useful, but it is not a set of personalized quotes for one LLC.",
+      "evidence_links": [
+        {
+          "url": "https://www.thehartford.com/",
+          "label": "The Hartford",
+          "availability": {
+            "url": "https://www.thehartford.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/",
+            "checked_at": "2026-12-31T06:25:08.234Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "What the two companies actually publish about price Provider Public pricing evidence How to interpret it biBERK Policies start below $30 per month Advertised starting level, not the average of all clients The Hartford About $68 a month or $810 per year on average Carrier-reported average for its small business customers Source · The Hartford",
+      "evidence_links": [
+        {
+          "url": "https://www.thehartford.com/",
+          "label": "The Hartford",
+          "availability": {
+            "url": "https://www.thehartford.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/",
+            "checked_at": "2026-12-31T06:25:08.234Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The biBERK general liability pricing FAQ notes that industry, number of employees, size and location influence the amount paid.",
+      "evidence_links": [
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+          "label": "biBERK general liability pricing FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.388Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+          "label": "The Hartford's general liability cost page",
+          "availability": {
+            "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "checked_at": "2026-12-31T06:25:08.241Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+          "label": "LLC insurance cost guidance",
+          "availability": {
+            "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.349Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The Hartford's general liability cost page reports an average of about $68 monthly and $810 annually.",
+      "evidence_links": [
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+          "label": "biBERK general liability pricing FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.388Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+          "label": "The Hartford's general liability cost page",
+          "availability": {
+            "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "checked_at": "2026-12-31T06:25:08.241Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+          "label": "LLC insurance cost guidance",
+          "availability": {
+            "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.349Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A minimum and an average are fundamentally different statistics.",
+      "evidence_links": [
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+          "label": "biBERK general liability pricing FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.388Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+          "label": "The Hartford's general liability cost page",
+          "availability": {
+            "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "checked_at": "2026-12-31T06:25:08.241Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+          "label": "LLC insurance cost guidance",
+          "availability": {
+            "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.349Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "It would be misleading to conclude from these advertised figures that biBERK saves an LLC $38 per month.",
+      "evidence_links": [
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+          "label": "biBERK general liability pricing FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.388Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+          "label": "The Hartford's general liability cost page",
+          "availability": {
+            "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "checked_at": "2026-12-31T06:25:08.241Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+          "label": "LLC insurance cost guidance",
+          "availability": {
+            "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.349Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Coverage needs vary more than the legal structure Imagine three LLCs.",
+      "evidence_links": [
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+          "label": "biBERK general liability pricing FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.388Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+          "label": "The Hartford's general liability cost page",
+          "availability": {
+            "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "checked_at": "2026-12-31T06:25:08.241Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+          "label": "LLC insurance cost guidance",
+          "availability": {
+            "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.349Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A cleaning service works in customers' homes every day and may accidentally damage property.",
+      "evidence_links": [
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+          "label": "biBERK general liability pricing FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.388Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+          "label": "The Hartford's general liability cost page",
+          "availability": {
+            "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "checked_at": "2026-12-31T06:25:08.241Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+          "label": "LLC insurance cost guidance",
+          "availability": {
+            "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.349Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The consultancy may need professional liability; the cleaning firm may need equipment and crime coverage; the installer may need specific completed operations protection.",
+      "evidence_links": [
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+          "label": "biBERK general liability pricing FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.388Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+          "label": "The Hartford's general liability cost page",
+          "availability": {
+            "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "checked_at": "2026-12-31T06:25:08.241Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+          "label": "LLC insurance cost guidance",
+          "availability": {
+            "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.349Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Employee injuries and commercial auto accidents are generally handled by other coverage types. biBERK and The Hartford: what to look for in each proposal Consider biBERK if you want a direct small-business quote and your work can be accurately described within an eligible class.",
+      "evidence_links": [
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+          "label": "biBERK general liability pricing FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.388Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+          "label": "The Hartford's general liability cost page",
+          "availability": {
+            "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "checked_at": "2026-12-31T06:25:08.241Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+          "label": "LLC insurance cost guidance",
+          "availability": {
+            "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.349Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The Hartford is another sensible candidate, particularly if you also need property, business income, workers&8217; compensation or other small business coverage.",
+      "evidence_links": [
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+          "label": "biBERK general liability pricing FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.388Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+          "label": "The Hartford's general liability cost page",
+          "availability": {
+            "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "checked_at": "2026-12-31T06:25:08.241Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+          "label": "LLC insurance cost guidance",
+          "availability": {
+            "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.349Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "It publishes LLC insurance cost guidance .",
+      "evidence_links": [
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+          "label": "biBERK general liability pricing FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.388Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+          "label": "The Hartford's general liability cost page",
+          "availability": {
+            "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "checked_at": "2026-12-31T06:25:08.241Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+          "label": "LLC insurance cost guidance",
+          "availability": {
+            "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.349Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "List annual revenue, payroll and subcontracting expenses accurately.",
+      "evidence_links": [
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+          "label": "biBERK general liability pricing FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.388Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+          "label": "The Hartford's general liability cost page",
+          "availability": {
+            "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "checked_at": "2026-12-31T06:25:08.241Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+          "label": "LLC insurance cost guidance",
+          "availability": {
+            "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.349Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask for the annual total including fees, rather than just the first installment.",
+      "evidence_links": [
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+          "label": "biBERK general liability pricing FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.388Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+          "label": "The Hartford's general liability cost page",
+          "availability": {
+            "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "checked_at": "2026-12-31T06:25:08.241Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+          "label": "LLC insurance cost guidance",
+          "availability": {
+            "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.349Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Suppose one hypothetical quote is $720 annually and another is $900.",
+      "evidence_links": [
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+          "label": "biBERK general liability pricing FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.388Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+          "label": "The Hartford's general liability cost page",
+          "availability": {
+            "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "checked_at": "2026-12-31T06:25:08.241Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+          "label": "LLC insurance cost guidance",
+          "availability": {
+            "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.349Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The $180 difference is meaningful only if coverage is equivalent.",
+      "evidence_links": [
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+          "label": "biBERK general liability pricing FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.388Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+          "label": "The Hartford's general liability cost page",
+          "availability": {
+            "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "checked_at": "2026-12-31T06:25:08.241Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+          "label": "LLC insurance cost guidance",
+          "availability": {
+            "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.349Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If the cheaper policy specifically excludes an important installation service or ignores a required contract endorsement, it has not met the same specification.",
+      "evidence_links": [
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+          "label": "biBERK general liability pricing FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.388Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+          "label": "The Hartford's general liability cost page",
+          "availability": {
+            "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "checked_at": "2026-12-31T06:25:08.241Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+          "label": "LLC insurance cost guidance",
+          "availability": {
+            "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.349Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Write a list of revenue activities and where they take place, then check that each proposal recognizes those operations.",
+      "evidence_links": [
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+          "label": "biBERK general liability pricing FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.388Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+          "label": "The Hartford's general liability cost page",
+          "availability": {
+            "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "checked_at": "2026-12-31T06:25:08.241Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+          "label": "LLC insurance cost guidance",
+          "availability": {
+            "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.349Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Test both proposals against the same hypothetical allegation: a client visits the LLC's office, slips and seeks $75,000 for medical expenses and other damages.",
+      "evidence_links": [
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+          "label": "biBERK general liability pricing FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.388Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+          "label": "The Hartford's general liability cost page",
+          "availability": {
+            "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "checked_at": "2026-12-31T06:25:08.241Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+          "label": "LLC insurance cost guidance",
+          "availability": {
+            "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.349Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask whether the declared premises and activity are insured, what conditions or exclusions apply, how the carrier selects or pays defense counsel and whether defense costs reduce the limit.",
+      "evidence_links": [
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+          "label": "biBERK general liability pricing FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.388Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+          "label": "The Hartford's general liability cost page",
+          "availability": {
+            "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "checked_at": "2026-12-31T06:25:08.241Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+          "label": "LLC insurance cost guidance",
+          "availability": {
+            "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.349Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Line on the written proposal What to record Issuing insurance company Legal name, state and actual policy dates Liability limits Each occurrence, general aggregate, products-completed operations aggregate and relevant sublimits Retention or deductible Amount, triggering conditions and application to defense expense where relevant Endorsements Additional insureds, waivers of subrogation or other contract-specific items requested Cost Premium, applicable fees, financing charges and annual total Collect written proposals with the same requested effective date.",
+      "evidence_links": [
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+          "label": "biBERK general liability pricing FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.388Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+          "label": "The Hartford's general liability cost page",
+          "availability": {
+            "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "checked_at": "2026-12-31T06:25:08.241Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+          "label": "LLC insurance cost guidance",
+          "availability": {
+            "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.349Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "An insurer's publicly stated starting price or published average is valuable for an initial budget, but it cannot replace an individualized quote with your LLC's business classification, revenue and loss history.",
+      "evidence_links": [
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+          "label": "biBERK general liability pricing FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.388Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+          "label": "The Hartford's general liability cost page",
+          "availability": {
+            "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "checked_at": "2026-12-31T06:25:08.241Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+          "label": "LLC insurance cost guidance",
+          "availability": {
+            "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.349Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Make sure the LLC and any required insured entities are identified correctly.",
+      "evidence_links": [
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+          "label": "biBERK general liability pricing FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.388Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+          "label": "The Hartford's general liability cost page",
+          "availability": {
+            "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "checked_at": "2026-12-31T06:25:08.241Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+          "label": "LLC insurance cost guidance",
+          "availability": {
+            "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.349Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Where a client or landlord demands coverage, verify the exact endorsement rather than assuming a certificate changes policy language.",
+      "evidence_links": [
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+          "label": "biBERK general liability pricing FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.388Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+          "label": "The Hartford's general liability cost page",
+          "availability": {
+            "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "checked_at": "2026-12-31T06:25:08.241Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+          "label": "LLC insurance cost guidance",
+          "availability": {
+            "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.349Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A licensed insurance professional can help explain the differences. biBERK's low advertised entry price makes it worth including in the search, while The Hartford's public average provides a different form of context and its broader portfolio may benefit some buyers.",
+      "evidence_links": [
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+          "label": "biBERK general liability pricing FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.388Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+          "label": "The Hartford's general liability cost page",
+          "availability": {
+            "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "checked_at": "2026-12-31T06:25:08.241Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+          "label": "LLC insurance cost guidance",
+          "availability": {
+            "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.349Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Obtain genuine identical applications and choose the policy that fits the exposure at the best defensible annual cost.",
+      "evidence_links": [
+        {
+          "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+          "label": "biBERK general liability pricing FAQ",
+          "availability": {
+            "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.388Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+          "label": "The Hartford's general liability cost page",
+          "availability": {
+            "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+            "checked_at": "2026-12-31T06:25:08.241Z"
+          }
+        },
+        {
+          "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+          "label": "LLC insurance cost guidance",
+          "availability": {
+            "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+            "checked_at": "2026-12-31T06:25:08.349Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.thehartford.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.thehartford.com/",
+      "checked_at": "2026-12-31T06:25:08.234Z"
+    },
+    {
+      "url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.biberk.com/policyholders/resources/faqs/general-liability/how-much-does-general-liability-insurance-cost",
+      "checked_at": "2026-12-31T06:25:08.388Z"
+    },
+    {
+      "url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.thehartford.com/general-liability-insurance/how-much-does-general-liability-cost",
+      "checked_at": "2026-12-31T06:25:08.241Z"
+    },
+    {
+      "url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.thehartford.com/business-insurance/llc-insurance-cost",
+      "checked_at": "2026-12-31T06:25:08.349Z"
+    }
+  ]
+}

@@ -1,0 +1,1362 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best Event & Venue Management Software for Wedding Planners",
+    "slug": "event-venue-management-software-wedding-planners",
+    "source_file": "src/content/posts/event-venue-management-software-wedding-planners.md"
+  },
+  "generated_at": "2026-12-31T06:25:20.681Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 18,
+    "claims_with_source_links": 18,
+    "claims_needing_sources": 0,
+    "source_links_tested": 6,
+    "accessible_source_links": 6,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "Tool Pricing approach Main fit Aisle Planner Pro Request current plan price and capacity Detailed event planning and collaboration HoneyBook Starter Pricing page shows $30/month billed annually in the displayed offer; confirm standard checkout rate Client projects, documents, proposals, contracts and payments Tripleseat Starts at $375 per venue per month Venue event bookings and commercial operations See Aisle Planner Pro for planners , HoneyBook pricing , and Tripleseat packages .",
+      "evidence_links": [
+        {
+          "url": "https://aisleplanner.com/industries/plannners/",
+          "label": "Aisle Planner Pro for planners",
+          "availability": {
+            "url": "https://aisleplanner.com/industries/plannners/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/industries/plannners/",
+            "checked_at": "2026-12-31T06:25:20.416Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/pricing",
+          "label": "HoneyBook pricing",
+          "availability": {
+            "url": "https://www.honeybook.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/pricing",
+            "checked_at": "2026-12-31T06:25:20.169Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/packages/",
+          "label": "Tripleseat packages",
+          "availability": {
+            "url": "https://tripleseat.com/packages/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/packages/",
+            "checked_at": "2026-12-31T06:25:20.262Z"
+          }
+        },
+        {
+          "url": "https://www.aisleplanner.com/",
+          "label": "Aisle Planner",
+          "availability": {
+            "url": "https://www.aisleplanner.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/",
+            "checked_at": "2026-12-31T06:25:20.681Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/",
+          "label": "HoneyBook",
+          "availability": {
+            "url": "https://www.honeybook.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/",
+            "checked_at": "2026-12-31T06:25:20.387Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/",
+          "label": "Tripleseat",
+          "availability": {
+            "url": "https://tripleseat.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/",
+            "checked_at": "2026-12-31T06:25:20.312Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Avoid assuming every plan includes exactly the same collaborative capabilities.",
+      "evidence_links": [
+        {
+          "url": "https://aisleplanner.com/industries/plannners/",
+          "label": "Aisle Planner Pro for planners",
+          "availability": {
+            "url": "https://aisleplanner.com/industries/plannners/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/industries/plannners/",
+            "checked_at": "2026-12-31T06:25:20.416Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/pricing",
+          "label": "HoneyBook pricing",
+          "availability": {
+            "url": "https://www.honeybook.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/pricing",
+            "checked_at": "2026-12-31T06:25:20.169Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/packages/",
+          "label": "Tripleseat packages",
+          "availability": {
+            "url": "https://tripleseat.com/packages/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/packages/",
+            "checked_at": "2026-12-31T06:25:20.262Z"
+          }
+        },
+        {
+          "url": "https://www.aisleplanner.com/",
+          "label": "Aisle Planner",
+          "availability": {
+            "url": "https://www.aisleplanner.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/",
+            "checked_at": "2026-12-31T06:25:20.681Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/",
+          "label": "HoneyBook",
+          "availability": {
+            "url": "https://www.honeybook.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/",
+            "checked_at": "2026-12-31T06:25:20.387Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/",
+          "label": "Tripleseat",
+          "availability": {
+            "url": "https://tripleseat.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/",
+            "checked_at": "2026-12-31T06:25:20.312Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Use a 120-person fictional wedding as the test with two possible room layouts, several vendors and a seating adjustment.",
+      "evidence_links": [
+        {
+          "url": "https://aisleplanner.com/industries/plannners/",
+          "label": "Aisle Planner Pro for planners",
+          "availability": {
+            "url": "https://aisleplanner.com/industries/plannners/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/industries/plannners/",
+            "checked_at": "2026-12-31T06:25:20.416Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/pricing",
+          "label": "HoneyBook pricing",
+          "availability": {
+            "url": "https://www.honeybook.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/pricing",
+            "checked_at": "2026-12-31T06:25:20.169Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/packages/",
+          "label": "Tripleseat packages",
+          "availability": {
+            "url": "https://tripleseat.com/packages/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/packages/",
+            "checked_at": "2026-12-31T06:25:20.262Z"
+          }
+        },
+        {
+          "url": "https://www.aisleplanner.com/",
+          "label": "Aisle Planner",
+          "availability": {
+            "url": "https://www.aisleplanner.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/",
+            "checked_at": "2026-12-31T06:25:20.681Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/",
+          "label": "HoneyBook",
+          "availability": {
+            "url": "https://www.honeybook.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/",
+            "checked_at": "2026-12-31T06:25:20.387Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/",
+          "label": "Tripleseat",
+          "availability": {
+            "url": "https://tripleseat.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/",
+            "checked_at": "2026-12-31T06:25:20.312Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "HoneyBook: better for a client-based service business Source · HoneyBook HoneyBook's publication of its Starter features includes invoices, proposals, contracts and project organization.",
+      "evidence_links": [
+        {
+          "url": "https://aisleplanner.com/industries/plannners/",
+          "label": "Aisle Planner Pro for planners",
+          "availability": {
+            "url": "https://aisleplanner.com/industries/plannners/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/industries/plannners/",
+            "checked_at": "2026-12-31T06:25:20.416Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/pricing",
+          "label": "HoneyBook pricing",
+          "availability": {
+            "url": "https://www.honeybook.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/pricing",
+            "checked_at": "2026-12-31T06:25:20.169Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/packages/",
+          "label": "Tripleseat packages",
+          "availability": {
+            "url": "https://tripleseat.com/packages/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/packages/",
+            "checked_at": "2026-12-31T06:25:20.262Z"
+          }
+        },
+        {
+          "url": "https://www.aisleplanner.com/",
+          "label": "Aisle Planner",
+          "availability": {
+            "url": "https://www.aisleplanner.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/",
+            "checked_at": "2026-12-31T06:25:20.681Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/",
+          "label": "HoneyBook",
+          "availability": {
+            "url": "https://www.honeybook.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/",
+            "checked_at": "2026-12-31T06:25:20.387Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/",
+          "label": "Tripleseat",
+          "availability": {
+            "url": "https://tripleseat.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/",
+            "checked_at": "2026-12-31T06:25:20.312Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Evaluate the payment processing fee for each payment method separately from the monthly subscription.",
+      "evidence_links": [
+        {
+          "url": "https://aisleplanner.com/industries/plannners/",
+          "label": "Aisle Planner Pro for planners",
+          "availability": {
+            "url": "https://aisleplanner.com/industries/plannners/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/industries/plannners/",
+            "checked_at": "2026-12-31T06:25:20.416Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/pricing",
+          "label": "HoneyBook pricing",
+          "availability": {
+            "url": "https://www.honeybook.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/pricing",
+            "checked_at": "2026-12-31T06:25:20.169Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/packages/",
+          "label": "Tripleseat packages",
+          "availability": {
+            "url": "https://tripleseat.com/packages/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/packages/",
+            "checked_at": "2026-12-31T06:25:20.262Z"
+          }
+        },
+        {
+          "url": "https://www.aisleplanner.com/",
+          "label": "Aisle Planner",
+          "availability": {
+            "url": "https://www.aisleplanner.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/",
+            "checked_at": "2026-12-31T06:25:20.681Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/",
+          "label": "HoneyBook",
+          "availability": {
+            "url": "https://www.honeybook.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/",
+            "checked_at": "2026-12-31T06:25:20.387Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/",
+          "label": "Tripleseat",
+          "availability": {
+            "url": "https://tripleseat.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/",
+            "checked_at": "2026-12-31T06:25:20.312Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "It publishes a starting $375 monthly amount per venue and says its plans have unlimited users.",
+      "evidence_links": [
+        {
+          "url": "https://aisleplanner.com/industries/plannners/",
+          "label": "Aisle Planner Pro for planners",
+          "availability": {
+            "url": "https://aisleplanner.com/industries/plannners/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/industries/plannners/",
+            "checked_at": "2026-12-31T06:25:20.416Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/pricing",
+          "label": "HoneyBook pricing",
+          "availability": {
+            "url": "https://www.honeybook.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/pricing",
+            "checked_at": "2026-12-31T06:25:20.169Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/packages/",
+          "label": "Tripleseat packages",
+          "availability": {
+            "url": "https://tripleseat.com/packages/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/packages/",
+            "checked_at": "2026-12-31T06:25:20.262Z"
+          }
+        },
+        {
+          "url": "https://www.aisleplanner.com/",
+          "label": "Aisle Planner",
+          "availability": {
+            "url": "https://www.aisleplanner.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/",
+            "checked_at": "2026-12-31T06:25:20.681Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/",
+          "label": "HoneyBook",
+          "availability": {
+            "url": "https://www.honeybook.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/",
+            "checked_at": "2026-12-31T06:25:20.387Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/",
+          "label": "Tripleseat",
+          "availability": {
+            "url": "https://tripleseat.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/",
+            "checked_at": "2026-12-31T06:25:20.312Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Request the precise venue quote, including any package and payment costs.",
+      "evidence_links": [
+        {
+          "url": "https://aisleplanner.com/industries/plannners/",
+          "label": "Aisle Planner Pro for planners",
+          "availability": {
+            "url": "https://aisleplanner.com/industries/plannners/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/industries/plannners/",
+            "checked_at": "2026-12-31T06:25:20.416Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/pricing",
+          "label": "HoneyBook pricing",
+          "availability": {
+            "url": "https://www.honeybook.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/pricing",
+            "checked_at": "2026-12-31T06:25:20.169Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/packages/",
+          "label": "Tripleseat packages",
+          "availability": {
+            "url": "https://tripleseat.com/packages/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/packages/",
+            "checked_at": "2026-12-31T06:25:20.262Z"
+          }
+        },
+        {
+          "url": "https://www.aisleplanner.com/",
+          "label": "Aisle Planner",
+          "availability": {
+            "url": "https://www.aisleplanner.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/",
+            "checked_at": "2026-12-31T06:25:20.681Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/",
+          "label": "HoneyBook",
+          "availability": {
+            "url": "https://www.honeybook.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/",
+            "checked_at": "2026-12-31T06:25:20.387Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/",
+          "label": "Tripleseat",
+          "availability": {
+            "url": "https://tripleseat.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/",
+            "checked_at": "2026-12-31T06:25:20.312Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A booking that occupies the reception hall from 4 p.m. to 10 p.m. may also tie up the room before and after the event for setup and teardown.",
+      "evidence_links": [
+        {
+          "url": "https://aisleplanner.com/industries/plannners/",
+          "label": "Aisle Planner Pro for planners",
+          "availability": {
+            "url": "https://aisleplanner.com/industries/plannners/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/industries/plannners/",
+            "checked_at": "2026-12-31T06:25:20.416Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/pricing",
+          "label": "HoneyBook pricing",
+          "availability": {
+            "url": "https://www.honeybook.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/pricing",
+            "checked_at": "2026-12-31T06:25:20.169Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/packages/",
+          "label": "Tripleseat packages",
+          "availability": {
+            "url": "https://tripleseat.com/packages/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/packages/",
+            "checked_at": "2026-12-31T06:25:20.262Z"
+          }
+        },
+        {
+          "url": "https://www.aisleplanner.com/",
+          "label": "Aisle Planner",
+          "availability": {
+            "url": "https://www.aisleplanner.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/",
+            "checked_at": "2026-12-31T06:25:20.681Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/",
+          "label": "HoneyBook",
+          "availability": {
+            "url": "https://www.honeybook.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/",
+            "checked_at": "2026-12-31T06:25:20.387Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/",
+          "label": "Tripleseat",
+          "availability": {
+            "url": "https://tripleseat.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/",
+            "checked_at": "2026-12-31T06:25:20.312Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Budget around the work the system replaces Suppose a planning studio has eight weddings per year and a project platform subscription equivalent to $30 each month.",
+      "evidence_links": [
+        {
+          "url": "https://aisleplanner.com/industries/plannners/",
+          "label": "Aisle Planner Pro for planners",
+          "availability": {
+            "url": "https://aisleplanner.com/industries/plannners/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/industries/plannners/",
+            "checked_at": "2026-12-31T06:25:20.416Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/pricing",
+          "label": "HoneyBook pricing",
+          "availability": {
+            "url": "https://www.honeybook.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/pricing",
+            "checked_at": "2026-12-31T06:25:20.169Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/packages/",
+          "label": "Tripleseat packages",
+          "availability": {
+            "url": "https://tripleseat.com/packages/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/packages/",
+            "checked_at": "2026-12-31T06:25:20.262Z"
+          }
+        },
+        {
+          "url": "https://www.aisleplanner.com/",
+          "label": "Aisle Planner",
+          "availability": {
+            "url": "https://www.aisleplanner.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/",
+            "checked_at": "2026-12-31T06:25:20.681Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/",
+          "label": "HoneyBook",
+          "availability": {
+            "url": "https://www.honeybook.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/",
+            "checked_at": "2026-12-31T06:25:20.387Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/",
+          "label": "Tripleseat",
+          "availability": {
+            "url": "https://tripleseat.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/",
+            "checked_at": "2026-12-31T06:25:20.312Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The annual cost is $360, or $45 per event before fees and other services.",
+      "evidence_links": [
+        {
+          "url": "https://aisleplanner.com/industries/plannners/",
+          "label": "Aisle Planner Pro for planners",
+          "availability": {
+            "url": "https://aisleplanner.com/industries/plannners/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/industries/plannners/",
+            "checked_at": "2026-12-31T06:25:20.416Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/pricing",
+          "label": "HoneyBook pricing",
+          "availability": {
+            "url": "https://www.honeybook.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/pricing",
+            "checked_at": "2026-12-31T06:25:20.169Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/packages/",
+          "label": "Tripleseat packages",
+          "availability": {
+            "url": "https://tripleseat.com/packages/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/packages/",
+            "checked_at": "2026-12-31T06:25:20.262Z"
+          }
+        },
+        {
+          "url": "https://www.aisleplanner.com/",
+          "label": "Aisle Planner",
+          "availability": {
+            "url": "https://www.aisleplanner.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/",
+            "checked_at": "2026-12-31T06:25:20.681Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/",
+          "label": "HoneyBook",
+          "availability": {
+            "url": "https://www.honeybook.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/",
+            "checked_at": "2026-12-31T06:25:20.387Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/",
+          "label": "Tripleseat",
+          "availability": {
+            "url": "https://tripleseat.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/",
+            "checked_at": "2026-12-31T06:25:20.312Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Tripleseat's published venue starting rate of $375 monthly comes to $4,500 per year, or $562.50 if allocated over eight events.",
+      "evidence_links": [
+        {
+          "url": "https://aisleplanner.com/industries/plannners/",
+          "label": "Aisle Planner Pro for planners",
+          "availability": {
+            "url": "https://aisleplanner.com/industries/plannners/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/industries/plannners/",
+            "checked_at": "2026-12-31T06:25:20.416Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/pricing",
+          "label": "HoneyBook pricing",
+          "availability": {
+            "url": "https://www.honeybook.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/pricing",
+            "checked_at": "2026-12-31T06:25:20.169Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/packages/",
+          "label": "Tripleseat packages",
+          "availability": {
+            "url": "https://tripleseat.com/packages/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/packages/",
+            "checked_at": "2026-12-31T06:25:20.262Z"
+          }
+        },
+        {
+          "url": "https://www.aisleplanner.com/",
+          "label": "Aisle Planner",
+          "availability": {
+            "url": "https://www.aisleplanner.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/",
+            "checked_at": "2026-12-31T06:25:20.681Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/",
+          "label": "HoneyBook",
+          "availability": {
+            "url": "https://www.honeybook.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/",
+            "checked_at": "2026-12-31T06:25:20.387Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/",
+          "label": "Tripleseat",
+          "availability": {
+            "url": "https://tripleseat.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/",
+            "checked_at": "2026-12-31T06:25:20.312Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For a venue hosting 90 billable events annually, the same starting subscription would allocate to $50 per event before extras.",
+      "evidence_links": [
+        {
+          "url": "https://aisleplanner.com/industries/plannners/",
+          "label": "Aisle Planner Pro for planners",
+          "availability": {
+            "url": "https://aisleplanner.com/industries/plannners/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/industries/plannners/",
+            "checked_at": "2026-12-31T06:25:20.416Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/pricing",
+          "label": "HoneyBook pricing",
+          "availability": {
+            "url": "https://www.honeybook.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/pricing",
+            "checked_at": "2026-12-31T06:25:20.169Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/packages/",
+          "label": "Tripleseat packages",
+          "availability": {
+            "url": "https://tripleseat.com/packages/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/packages/",
+            "checked_at": "2026-12-31T06:25:20.262Z"
+          }
+        },
+        {
+          "url": "https://www.aisleplanner.com/",
+          "label": "Aisle Planner",
+          "availability": {
+            "url": "https://www.aisleplanner.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/",
+            "checked_at": "2026-12-31T06:25:20.681Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/",
+          "label": "HoneyBook",
+          "availability": {
+            "url": "https://www.honeybook.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/",
+            "checked_at": "2026-12-31T06:25:20.387Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/",
+          "label": "Tripleseat",
+          "availability": {
+            "url": "https://tripleseat.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/",
+            "checked_at": "2026-12-31T06:25:20.312Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Evaluate the revenue workload, not just the organizer's employee count.",
+      "evidence_links": [
+        {
+          "url": "https://aisleplanner.com/industries/plannners/",
+          "label": "Aisle Planner Pro for planners",
+          "availability": {
+            "url": "https://aisleplanner.com/industries/plannners/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/industries/plannners/",
+            "checked_at": "2026-12-31T06:25:20.416Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/pricing",
+          "label": "HoneyBook pricing",
+          "availability": {
+            "url": "https://www.honeybook.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/pricing",
+            "checked_at": "2026-12-31T06:25:20.169Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/packages/",
+          "label": "Tripleseat packages",
+          "availability": {
+            "url": "https://tripleseat.com/packages/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/packages/",
+            "checked_at": "2026-12-31T06:25:20.262Z"
+          }
+        },
+        {
+          "url": "https://www.aisleplanner.com/",
+          "label": "Aisle Planner",
+          "availability": {
+            "url": "https://www.aisleplanner.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/",
+            "checked_at": "2026-12-31T06:25:20.681Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/",
+          "label": "HoneyBook",
+          "availability": {
+            "url": "https://www.honeybook.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/",
+            "checked_at": "2026-12-31T06:25:20.387Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/",
+          "label": "Tripleseat",
+          "availability": {
+            "url": "https://tripleseat.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/",
+            "checked_at": "2026-12-31T06:25:20.312Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Separate client receivables from the event budget Wedding planners work with both their own service agreements and a much larger event budget that may include funds payable directly to other vendors.",
+      "evidence_links": [
+        {
+          "url": "https://aisleplanner.com/industries/plannners/",
+          "label": "Aisle Planner Pro for planners",
+          "availability": {
+            "url": "https://aisleplanner.com/industries/plannners/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/industries/plannners/",
+            "checked_at": "2026-12-31T06:25:20.416Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/pricing",
+          "label": "HoneyBook pricing",
+          "availability": {
+            "url": "https://www.honeybook.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/pricing",
+            "checked_at": "2026-12-31T06:25:20.169Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/packages/",
+          "label": "Tripleseat packages",
+          "availability": {
+            "url": "https://tripleseat.com/packages/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/packages/",
+            "checked_at": "2026-12-31T06:25:20.262Z"
+          }
+        },
+        {
+          "url": "https://www.aisleplanner.com/",
+          "label": "Aisle Planner",
+          "availability": {
+            "url": "https://www.aisleplanner.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/",
+            "checked_at": "2026-12-31T06:25:20.681Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/",
+          "label": "HoneyBook",
+          "availability": {
+            "url": "https://www.honeybook.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/",
+            "checked_at": "2026-12-31T06:25:20.387Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/",
+          "label": "Tripleseat",
+          "availability": {
+            "url": "https://tripleseat.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/",
+            "checked_at": "2026-12-31T06:25:20.312Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A client might have a $40,000 event budget but a $4,000 planning contract.",
+      "evidence_links": [
+        {
+          "url": "https://aisleplanner.com/industries/plannners/",
+          "label": "Aisle Planner Pro for planners",
+          "availability": {
+            "url": "https://aisleplanner.com/industries/plannners/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/industries/plannners/",
+            "checked_at": "2026-12-31T06:25:20.416Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/pricing",
+          "label": "HoneyBook pricing",
+          "availability": {
+            "url": "https://www.honeybook.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/pricing",
+            "checked_at": "2026-12-31T06:25:20.169Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/packages/",
+          "label": "Tripleseat packages",
+          "availability": {
+            "url": "https://tripleseat.com/packages/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/packages/",
+            "checked_at": "2026-12-31T06:25:20.262Z"
+          }
+        },
+        {
+          "url": "https://www.aisleplanner.com/",
+          "label": "Aisle Planner",
+          "availability": {
+            "url": "https://www.aisleplanner.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/",
+            "checked_at": "2026-12-31T06:25:20.681Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/",
+          "label": "HoneyBook",
+          "availability": {
+            "url": "https://www.honeybook.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/",
+            "checked_at": "2026-12-31T06:25:20.387Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/",
+          "label": "Tripleseat",
+          "availability": {
+            "url": "https://tripleseat.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/",
+            "checked_at": "2026-12-31T06:25:20.312Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "In a fictional three-installment $4,000 planning agreement, a 25% booking payment equals $1,000, the next 50% equals $2,000, and the final 25% equals $1,000.",
+      "evidence_links": [
+        {
+          "url": "https://aisleplanner.com/industries/plannners/",
+          "label": "Aisle Planner Pro for planners",
+          "availability": {
+            "url": "https://aisleplanner.com/industries/plannners/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/industries/plannners/",
+            "checked_at": "2026-12-31T06:25:20.416Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/pricing",
+          "label": "HoneyBook pricing",
+          "availability": {
+            "url": "https://www.honeybook.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/pricing",
+            "checked_at": "2026-12-31T06:25:20.169Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/packages/",
+          "label": "Tripleseat packages",
+          "availability": {
+            "url": "https://tripleseat.com/packages/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/packages/",
+            "checked_at": "2026-12-31T06:25:20.262Z"
+          }
+        },
+        {
+          "url": "https://www.aisleplanner.com/",
+          "label": "Aisle Planner",
+          "availability": {
+            "url": "https://www.aisleplanner.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/",
+            "checked_at": "2026-12-31T06:25:20.681Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/",
+          "label": "HoneyBook",
+          "availability": {
+            "url": "https://www.honeybook.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/",
+            "checked_at": "2026-12-31T06:25:20.387Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/",
+          "label": "Tripleseat",
+          "availability": {
+            "url": "https://tripleseat.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/",
+            "checked_at": "2026-12-31T06:25:20.312Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If the first installment is paid, the planning account shows $3,000 remaining.",
+      "evidence_links": [
+        {
+          "url": "https://aisleplanner.com/industries/plannners/",
+          "label": "Aisle Planner Pro for planners",
+          "availability": {
+            "url": "https://aisleplanner.com/industries/plannners/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/industries/plannners/",
+            "checked_at": "2026-12-31T06:25:20.416Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/pricing",
+          "label": "HoneyBook pricing",
+          "availability": {
+            "url": "https://www.honeybook.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/pricing",
+            "checked_at": "2026-12-31T06:25:20.169Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/packages/",
+          "label": "Tripleseat packages",
+          "availability": {
+            "url": "https://tripleseat.com/packages/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/packages/",
+            "checked_at": "2026-12-31T06:25:20.262Z"
+          }
+        },
+        {
+          "url": "https://www.aisleplanner.com/",
+          "label": "Aisle Planner",
+          "availability": {
+            "url": "https://www.aisleplanner.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/",
+            "checked_at": "2026-12-31T06:25:20.681Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/",
+          "label": "HoneyBook",
+          "availability": {
+            "url": "https://www.honeybook.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/",
+            "checked_at": "2026-12-31T06:25:20.387Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/",
+          "label": "Tripleseat",
+          "availability": {
+            "url": "https://tripleseat.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/",
+            "checked_at": "2026-12-31T06:25:20.312Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If the guest count increases from 100 to 112 and a hypothetical catering menu is priced at $80 per guest, catering would increase by $960 before taxes, service charges and other costs.",
+      "evidence_links": [
+        {
+          "url": "https://aisleplanner.com/industries/plannners/",
+          "label": "Aisle Planner Pro for planners",
+          "availability": {
+            "url": "https://aisleplanner.com/industries/plannners/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/industries/plannners/",
+            "checked_at": "2026-12-31T06:25:20.416Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/pricing",
+          "label": "HoneyBook pricing",
+          "availability": {
+            "url": "https://www.honeybook.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/pricing",
+            "checked_at": "2026-12-31T06:25:20.169Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/packages/",
+          "label": "Tripleseat packages",
+          "availability": {
+            "url": "https://tripleseat.com/packages/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/packages/",
+            "checked_at": "2026-12-31T06:25:20.262Z"
+          }
+        },
+        {
+          "url": "https://www.aisleplanner.com/",
+          "label": "Aisle Planner",
+          "availability": {
+            "url": "https://www.aisleplanner.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://aisleplanner.com/",
+            "checked_at": "2026-12-31T06:25:20.681Z"
+          }
+        },
+        {
+          "url": "https://www.honeybook.com/",
+          "label": "HoneyBook",
+          "availability": {
+            "url": "https://www.honeybook.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.honeybook.com/",
+            "checked_at": "2026-12-31T06:25:20.387Z"
+          }
+        },
+        {
+          "url": "https://tripleseat.com/",
+          "label": "Tripleseat",
+          "availability": {
+            "url": "https://tripleseat.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://tripleseat.com/",
+            "checked_at": "2026-12-31T06:25:20.312Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://aisleplanner.com/industries/plannners/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://aisleplanner.com/industries/plannners/",
+      "checked_at": "2026-12-31T06:25:20.416Z"
+    },
+    {
+      "url": "https://www.honeybook.com/pricing",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.honeybook.com/pricing",
+      "checked_at": "2026-12-31T06:25:20.169Z"
+    },
+    {
+      "url": "https://tripleseat.com/packages/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://tripleseat.com/packages/",
+      "checked_at": "2026-12-31T06:25:20.262Z"
+    },
+    {
+      "url": "https://www.aisleplanner.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://aisleplanner.com/",
+      "checked_at": "2026-12-31T06:25:20.681Z"
+    },
+    {
+      "url": "https://www.honeybook.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.honeybook.com/",
+      "checked_at": "2026-12-31T06:25:20.387Z"
+    },
+    {
+      "url": "https://tripleseat.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://tripleseat.com/",
+      "checked_at": "2026-12-31T06:25:20.312Z"
+    }
+  ]
+}

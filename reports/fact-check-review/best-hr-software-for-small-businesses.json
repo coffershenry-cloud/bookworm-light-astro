@@ -1,0 +1,628 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best HR Software for Small Businesses in 2027",
+    "slug": "best-hr-software-for-small-businesses",
+    "source_file": "src/content/posts/best-hr-software-for-small-businesses.md"
+  },
+  "generated_at": "2026-12-31T06:24:38.271Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 117,
+    "claims_with_source_links": 1,
+    "claims_needing_sources": 116,
+    "source_links_tested": 1,
+    "accessible_source_links": 1,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "Managing employees involves much more than paying salaries.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Depending on the platform, it can support employee records, recruitment, onboarding, attendance, performance reviews, benefits administration and payroll coordination.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "A company with five employees may simply need an affordable employee database and leave tracker.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "A business with 30 employees may need onboarding workflows, performance management and reporting.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "In this guide, we compare five HR software options for small businesses in 2026: BambooHR, Gusto, Zoho People, Rippling and Homebase.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "We examine their features, published pricing, advantages and limitations to help you choose a platform that fits your workforce.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "In This Guide HR software compared BambooHR Gusto Zoho People Rippling Homebase What HR software does Important features to look for How much HR software costs How to choose the right platform Frequently asked questions",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Software Best For Published Starting Price Main Strength BambooHR Dedicated HR management $250/month for Core, up to 25 employees Employee records, hiring and onboarding Gusto Payroll and HR together $49/month + $6/person Payroll, tax filing and employee administration Zoho People Affordable employee management Free plan; paid plans from $1.25/user/month, billed annually Employee database, leave and onboarding Rippling Connected HR and IT management From $8/employee/month plus a base fee Modular workforce and business automation Homebase Hourly and shift-based teams Free for one location and up to 10 employees Scheduling, time tracking and team management",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Pricing reflects published information checked for this article and may change.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Some providers charge additional fees for payroll, benefits, implementation or optional modules.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "BambooHR's flat monthly price applies to companies with 25 employees or fewer.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Rippling requires a customized quote, and its starting price is not the complete cost of every HR package.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "BambooHR Pricing and Features Core: $10.25 per employee per month for companies with more than 25 employees, or $250 per month for companies with 25 employees or fewer.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Pro: $17.50 per employee per month for companies with more than 25 employees, or $425 per month for companies with 25 employees or fewer.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Elite: $25 per employee per month for companies with more than 25 employees, or $650 per month for companies with 25 employees or fewer.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Hiring and onboarding tools can help businesses manage candidates and move new employees through the onboarding process.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "BambooHR also offers additional capabilities such as payroll and benefits administration.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "These are important to consider separately when comparing the total cost of the platform.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "BambooHR may be expensive for a very small business with only a handful of employees.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Its Core plan has a flat monthly price of $250 for companies with 25 employees or fewer, so a five-person business should not assume that it will pay only $10.25 per employee.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "A business looking for payroll-first software may find Gusto's published pricing easier to understand.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Compare the Core, Pro and Elite packages carefully rather than assuming that every BambooHR subscription includes the complete HR toolkit.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "What to Consider Flat monthly pricing can be costly for very small teams.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Final costs depend on selected services.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Gusto Pricing and Features Simple: $49 per month plus $6 per person per month.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Plus: $80 per month plus $12 per person per month.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Premium: $180 per month plus $22 per person per month.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Plus features: Time tracking, scheduling, multi-state payroll and contractor invoice management.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Premium features: Premium account support, HR guidance and additional compliance tools.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The platform supports payroll processing, tax filings and payments, helping owners manage recurring payroll responsibilities.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "It also includes employee-facing tools.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Depending on the plan, employees can access payroll information and other self-service features without having to ask the business owner for every document.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Higher plans add workforce management capabilities such as time tracking, scheduling and multi-state payroll.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Gusto also provides additional HR tools and access to HR guidance through eligible plans and services.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The per-person fee increases as the workforce grows.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "For example, a business with 10 employees on the Simple plan would pay $109 per month before any additional services or applicable charges.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Businesses operating in other countries should check local payroll support and employment requirements rather than assuming that the US product handles their jurisdiction.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Costs increase with employee headcount.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "It is particularly attractive to smaller teams because it offers a free plan and relatively low per-user pricing on its paid plans.&nbsp; &nbsp;",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Zoho People Pricing and Features Free: $0 for up to five users, with basic employee database, time-off and document management features.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Essential HR: $1.25 per user per month when billed annually.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Professional: $2 per user per month when billed annually.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Premium: $3 per user per month when billed annually.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Enterprise: $4.50 per user per month when billed annually.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Essential HR includes onboarding and offboarding, while Professional adds attendance management, timesheets and roster management.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The published annual prices are low, but the business should check the minimum-user requirement, billing frequency and local taxes before calculating its final subscription cost.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "What We Like Free plan for up to five users.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Explore Zoho People Plans and Pricing",
+      "evidence_links": [
+        {
+          "url": "https://www.zoho.com/people/zohopeople-pricing.html",
+          "label": "Explore Zoho People Plans and Pricing",
+          "availability": {
+            "url": "https://www.zoho.com/people/zohopeople-pricing.html",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.zoho.com/people/zohopeople-pricing.html",
+            "checked_at": "2026-12-31T06:24:38.271Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Rippling Pricing and Features Starting price: From $8 per employee per month, plus a monthly base fee.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Pricing structure: Modular, with a customized quote based on the products selected and workforce size.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Payroll: Available as part of the wider platform, with pricing based on selected products and services.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Integrations and automation: Connects different business systems and supports workflows across products.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Rippling also offers integrations and workflow automation.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Rippling's pricing is not as straightforward as a simple per-user subscription.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Although its published starting point is $8 per employee per month, a monthly base fee and additional modules affect the total cost.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Businesses need to request a quote to understand what their chosen package will actually cost.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "What to Consider Requires a customized quote.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Homebase is a workforce management platform designed for businesses with hourly employees and scheduled shifts.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Homebase Pricing and Features Basic: Free for one location and up to 10 employees.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Essentials: $30 per location per month.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "All-in-One: $120 per location per month.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Its free Basic plan is attractive to very small businesses operating from one location with up to 10 employees.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "This gives eligible businesses a way to start organizing schedules and time tracking without an initial software subscription.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The All-in-One plan includes employee onboarding and HR and compliance capabilities, making it more relevant to businesses that want additional employee administration features.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Homebase also offers payroll as an additional service.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The Basic plan is limited to one location and up to 10 employees.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Pricing is charged per location rather than simply per employee.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "This means the total cost depends on how many business locations need access to the software.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "What We Like Free Basic plan for eligible small teams.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Higher plans include additional HR features.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Best for: Restaurants, retail businesses and other small companies that manage hourly employees and rotating shifts.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "HR software helps businesses manage information and processes related to employees.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "This may include contact details, job titles, employment dates, documents, emergency contacts and other relevant information.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Some HR platforms help businesses manage job applicants, track recruitment stages and prepare new employees for their first day.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Onboarding tools can organize forms, company policies, required documents and introductory tasks.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "This can make it easier to give new employees a consistent starting experience.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "HR software can help employees request time off and allow managers to review and approve those requests.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "This is particularly useful for businesses with hourly workers or employees working different shifts.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Not every HR system includes payroll.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Some platforms integrate with separate payroll applications, while others offer payroll as an additional product or paid module.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "HR Reporting and Compliance Support",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Look for a platform that allows authorized users to store and update employee records in one place.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Check whether it supports document storage, employee profiles, role information and access permissions.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Depending on the platform, employees may be able to update personal details, request leave, view documents or access pay information.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "If payroll is a major priority, check whether the HR system includes payroll or connects with a payroll provider you already use.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Confirm which countries and states are supported, how tax information is handled and whether payroll services cost extra.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Check whether the provider offers role-based permissions, secure authentication, data protection controls and clear information about how employee data is stored and processed.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Give access only to people who need it for their work, and review permissions when employees change roles or leave the organization.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "How Much Does HR Software Cost for a Small Business?",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "HR software pricing depends on the platform, workforce size and features selected.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Some providers charge per employee, others charge a monthly base fee plus a per-person amount, and some use a per-location pricing model.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Common HR Software Pricing Models Free plans: Limited features and restrictions on users, locations or functionality.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Per-employee pricing: The subscription increases with the number of employees.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Base fee plus employee fee: A fixed monthly charge is combined with a cost for each worker.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Per-location pricing: The business pays based on the number of workplaces using the software.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Custom pricing: The provider prepares a quote based on the modules, workforce size and services selected.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "A low per-user fee may exclude payroll, benefits, advanced reporting or other services that your business needs.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Before subscribing, calculate the total cost for your actual workforce and ask whether there are additional charges for implementation, support, integrations or optional modules.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "BambooHR offers a more extensive HR management platform, while Zoho People provides a lower-cost entry point for basic employee management.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "If Payroll Is Your Biggest Challenge Consider Gusto if your business operates in the United States and wants payroll, tax administration and HR features together.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "If You Manage Hourly Employees Homebase is a useful starting point for businesses that need scheduling, attendance and time tracking for shift-based teams.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Count your employees: Calculate pricing using your actual workforce size and expected growth.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Review the contract: Check billing terms, cancellation conditions, implementation fees and support arrangements.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Zoho People offers a free plan for up to five users, while Homebase offers a free Basic plan for one location and up to 10 employees.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "How much does HR software cost per employee?",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Zoho People publishes annual per-user plans starting at $1.25 per month, while Rippling publishes a starting price of $8 per employee per month plus a base fee.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "BambooHR uses different pricing for companies with 25 or fewer employees, and Gusto combines a monthly base fee with a per-person charge.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Many HR platforms include onboarding features.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "HR software can help organize records, provide reminders and support certain administrative processes, but it does not guarantee legal compliance.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Can HR software integrate with accounting and payroll applications?",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Many platforms offer integrations with payroll, accounting, communication and other business applications.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Zoho People offers an affordable way to organize employee information and everyday HR processes.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Before subscribing, compare the complete cost, not just the advertised starting price.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Consider the number of employees, the features included in each plan and whether the platform supports the way your business operates.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Choose a platform that handles those tasks reliably, fits your budget and can support your team as it grows.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Editorial and pricing note: This article is intended for general software comparison and educational purposes.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Pricing, features, availability and plan terms may change.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.zoho.com/people/zohopeople-pricing.html",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.zoho.com/people/zohopeople-pricing.html",
+      "checked_at": "2026-12-31T06:24:38.271Z"
+    }
+  ]
+}

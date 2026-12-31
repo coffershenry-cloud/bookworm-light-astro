@@ -1,0 +1,1018 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Merchant Cash Advance (MCA) vs. Term Loan: True Payback Cost Breakdown",
+    "slug": "merchant-cash-advance-vs-term-loan-payback",
+    "source_file": "src/content/posts/merchant-cash-advance-vs-term-loan-payback.md"
+  },
+  "generated_at": "2026-12-31T06:25:31.771Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 35,
+    "claims_with_source_links": 35,
+    "claims_needing_sources": 0,
+    "source_links_tested": 2,
+    "accessible_source_links": 2,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "A merchant cash advance can look deceptively simple: receive working capital now and remit a larger amount from future revenue.",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Both may help a business buy inventory or bridge a short-term expense, but comparing the factor rate of a cash advance to the annual interest rate of a loan requires translating them into actual dollars and repayment timing.",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The money received and repayment obligation Characteristic Merchant cash advance Term loan Funding arrangement Advance against future receipts, depending on contract Borrowed principal to be repaid on agreed terms Cost expression Often factor rate or fixed repayment amount Often annual interest rate and fees Payment cadence May be daily, weekly or percentage of eligible sales; terms differ Often scheduled weekly or monthly installments Early payoff May not reduce agreed remittance without specific contract provision May reduce future interest if contract permits without penalty The FTC's small business financing analysis discusses concerns around merchant cash advances and other nontraditional financing, including transparency and unfair practices.",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Calculate total payback first Assume a $20,000 MCA at a hypothetical 1.30 factor rate.",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Total contractual payback is $26,000: the $20,000 advanced multiplied by 1.30.",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The $6,000 extra is a 30% financing cost relative to the original proceeds if there are no other charges.",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "It is not a 30% annual interest rate.",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If remittance occurs over 26 equal weekly payments, the business pays $1,000 every week.",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For comparison, assume a $20,000 ordinary term loan at an illustrative 12% nominal annual rate, amortized over 12 months at 1% monthly.",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Monthly payments are approximately $1,777, and total repayment is approximately $21,324, excluding any loan fees.",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Annualized costs and the cash-flow test For the hypothetical MCA repaid over 26 weekly installments of $1,000, the weekly rate that discounts those payments to $20,000 proceeds produces a nominal annualized estimate near 107%.",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If repayment instead occurred across 52 weekly payments of $500, the analogous estimate would be around 54%.",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The total fee remains $6,000 in both simplified cases.",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Some advances fluctuate with eligible receipts, and estimated payoff periods can be uncertain.",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A flat prepayment discount, fees withheld up front or varying receipt percentages can substantially change the calculation.",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Do not compare 1.30 directly with 12% as if they measure the same thing.",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Now assume the company collects $7,500 weekly on average and spends $6,800 on payroll, inventory, rent and other operating costs.",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "It has only $700 available before financing.",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A $1,000 weekly remittance would create a $300 weekly deficit if all else remained unchanged.",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Questions to ask before signing What exact net amount reaches the bank account, after broker fees or deductions?",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Does the agreement provide all applicable state commercial financing disclosures?",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "When payments depend on sales, compare realistic scenarios An advance might be described as repaid by withholding an agreed share of eligible receipts.",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Suppose an illustrative $20,000 advance with a $26,000 total remittance obligation is collected at 10% of eligible daily sales.",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If qualifying receipts average $1,000 per day, the daily remittance would be $100 and the simplified implied collection period 260 days of equivalent sales.",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If daily receipts rise to $2,000, the modeled remittance doubles to $200 and the same total obligation is collected in about 130 equivalent sales days.",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The underlying cost remains $6,000 assuming no other fees and no contract change.",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Actual arrangements may estimate periodic withdrawals, have a reconciliation mechanism, apply specific eligibility rules to receipts, and include other obligations.",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Confirm whether and how daily remittances can change, including what evidence the provider requires to adjust them when sales fall.",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Analyze how each structure affects a slow month Assume a business normally takes in $10,000 weekly and has $8,700 in essential operating costs.",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Under a hypothetical sales-linked remittance of 10%, it pays $1,000 and has $300 remaining.",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If sales drop to $8,000 while essential outflows stay at $8,700, the remittance would be $800 on the same assumption, resulting in a weekly deficit of $1,500.",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A monthly payment of $1,777 might appear less burdensome than a weekly MCA remittance; if rent, taxes and loan payments all fall in the same week, the company must still have enough cash on that day.",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Before borrowing, forecast opening balance, collected sales rather than booked sales, each required payment and a contingency reserve.",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Obtain written details of fees and potential early repayment restrictions, and compare less costly financing from reputable lenders where time allows.",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Persistent shortfalls require expense, pricing or collection changes, not another increasingly expensive funding layer.",
+      "evidence_links": [
+        {
+          "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+          "label": "FTC's small business financing analysis",
+          "availability": {
+            "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+            "checked_at": "2026-12-31T06:25:31.609Z"
+          }
+        },
+        {
+          "url": "https://www.sba.gov/sba-lenders/",
+          "label": "SBA-backed lending resources",
+          "availability": {
+            "url": "https://www.sba.gov/sba-lenders/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.sba.gov/sba-lenders/",
+            "checked_at": "2026-12-31T06:25:31.771Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.ftc.gov/business-guidance/blog/2020/02/small-business-financing-staff-perspective-outlines-issues",
+      "checked_at": "2026-12-31T06:25:31.609Z"
+    },
+    {
+      "url": "https://www.sba.gov/sba-lenders/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.sba.gov/sba-lenders/",
+      "checked_at": "2026-12-31T06:25:31.771Z"
+    }
+  ]
+}

@@ -1,0 +1,1402 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best Route Optimization Software for Independent Lawn Care & Landscaping Crews",
+    "slug": "route-optimization-software-lawn-care-landscaping",
+    "source_file": "src/content/posts/route-optimization-software-lawn-care-landscaping.md"
+  },
+  "generated_at": "2026-12-31T06:25:36.167Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 27,
+    "claims_with_source_links": 27,
+    "claims_needing_sources": 0,
+    "source_links_tested": 4,
+    "accessible_source_links": 4,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "Long drives between customers are therefore costly for a small lawn care crew.",
+      "evidence_links": [
+        {
+          "url": "https://optimoroute.com/pricing/",
+          "label": "OptimoRoute pricing",
+          "availability": {
+            "url": "https://optimoroute.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/pricing/",
+            "checked_at": "2026-12-31T06:25:35.881Z"
+          }
+        },
+        {
+          "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+          "label": "Routific's detailed pricing guide",
+          "availability": {
+            "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "checked_at": "2026-12-31T06:25:36.167Z"
+          }
+        },
+        {
+          "url": "https://optimoroute.com/",
+          "label": "OptimoRoute",
+          "availability": {
+            "url": "https://optimoroute.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/",
+            "checked_at": "2026-12-31T06:25:35.950Z"
+          }
+        },
+        {
+          "url": "https://www.routific.com/",
+          "label": "Routific",
+          "availability": {
+            "url": "https://www.routific.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.routific.com/",
+            "checked_at": "2026-12-31T06:25:36.103Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Routific is appealing when you prefer pricing tied to the number of stops instead of the number of crews.",
+      "evidence_links": [
+        {
+          "url": "https://optimoroute.com/pricing/",
+          "label": "OptimoRoute pricing",
+          "availability": {
+            "url": "https://optimoroute.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/pricing/",
+            "checked_at": "2026-12-31T06:25:35.881Z"
+          }
+        },
+        {
+          "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+          "label": "Routific's detailed pricing guide",
+          "availability": {
+            "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "checked_at": "2026-12-31T06:25:36.167Z"
+          }
+        },
+        {
+          "url": "https://optimoroute.com/",
+          "label": "OptimoRoute",
+          "availability": {
+            "url": "https://optimoroute.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/",
+            "checked_at": "2026-12-31T06:25:35.950Z"
+          }
+        },
+        {
+          "url": "https://www.routific.com/",
+          "label": "Routific",
+          "availability": {
+            "url": "https://www.routific.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.routific.com/",
+            "checked_at": "2026-12-31T06:25:36.103Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Two pricing structures worth comparing Service Published price What affects the bill OptimoRoute Lite $35.10/month per driver, billed annually Number of driver/technician licenses OptimoRoute Pro $44.10/month per driver, billed annually Number of users and need for higher-level planning features Routific Free for up to 100 orders/month; $150 for 101–1,000 Monthly order volume; incremental rates apply above 1,000 See OptimoRoute pricing and Routific's detailed pricing guide .",
+      "evidence_links": [
+        {
+          "url": "https://optimoroute.com/pricing/",
+          "label": "OptimoRoute pricing",
+          "availability": {
+            "url": "https://optimoroute.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/pricing/",
+            "checked_at": "2026-12-31T06:25:35.881Z"
+          }
+        },
+        {
+          "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+          "label": "Routific's detailed pricing guide",
+          "availability": {
+            "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "checked_at": "2026-12-31T06:25:36.167Z"
+          }
+        },
+        {
+          "url": "https://optimoroute.com/",
+          "label": "OptimoRoute",
+          "availability": {
+            "url": "https://optimoroute.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/",
+            "checked_at": "2026-12-31T06:25:35.950Z"
+          }
+        },
+        {
+          "url": "https://www.routific.com/",
+          "label": "Routific",
+          "availability": {
+            "url": "https://www.routific.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.routific.com/",
+            "checked_at": "2026-12-31T06:25:36.103Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "OptimoRoute: best for crew-level planning Source · OptimoRoute OptimoRoute includes a driver application, route histories and tools to plan routes repeatedly.",
+      "evidence_links": [
+        {
+          "url": "https://optimoroute.com/pricing/",
+          "label": "OptimoRoute pricing",
+          "availability": {
+            "url": "https://optimoroute.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/pricing/",
+            "checked_at": "2026-12-31T06:25:35.881Z"
+          }
+        },
+        {
+          "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+          "label": "Routific's detailed pricing guide",
+          "availability": {
+            "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "checked_at": "2026-12-31T06:25:36.167Z"
+          }
+        },
+        {
+          "url": "https://optimoroute.com/",
+          "label": "OptimoRoute",
+          "availability": {
+            "url": "https://optimoroute.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/",
+            "checked_at": "2026-12-31T06:25:35.950Z"
+          }
+        },
+        {
+          "url": "https://www.routific.com/",
+          "label": "Routific",
+          "availability": {
+            "url": "https://www.routific.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.routific.com/",
+            "checked_at": "2026-12-31T06:25:36.103Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its Pro listing includes weekly planning, advanced reports and a higher simultaneous order limit.",
+      "evidence_links": [
+        {
+          "url": "https://optimoroute.com/pricing/",
+          "label": "OptimoRoute pricing",
+          "availability": {
+            "url": "https://optimoroute.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/pricing/",
+            "checked_at": "2026-12-31T06:25:35.881Z"
+          }
+        },
+        {
+          "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+          "label": "Routific's detailed pricing guide",
+          "availability": {
+            "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "checked_at": "2026-12-31T06:25:36.167Z"
+          }
+        },
+        {
+          "url": "https://optimoroute.com/",
+          "label": "OptimoRoute",
+          "availability": {
+            "url": "https://optimoroute.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/",
+            "checked_at": "2026-12-31T06:25:35.950Z"
+          }
+        },
+        {
+          "url": "https://www.routific.com/",
+          "label": "Routific",
+          "availability": {
+            "url": "https://www.routific.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.routific.com/",
+            "checked_at": "2026-12-31T06:25:36.103Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Take a typical week where 60 repeat customers need mowing.",
+      "evidence_links": [
+        {
+          "url": "https://optimoroute.com/pricing/",
+          "label": "OptimoRoute pricing",
+          "availability": {
+            "url": "https://optimoroute.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/pricing/",
+            "checked_at": "2026-12-31T06:25:35.881Z"
+          }
+        },
+        {
+          "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+          "label": "Routific's detailed pricing guide",
+          "availability": {
+            "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "checked_at": "2026-12-31T06:25:36.167Z"
+          }
+        },
+        {
+          "url": "https://optimoroute.com/",
+          "label": "OptimoRoute",
+          "availability": {
+            "url": "https://optimoroute.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/",
+            "checked_at": "2026-12-31T06:25:35.950Z"
+          }
+        },
+        {
+          "url": "https://www.routific.com/",
+          "label": "Routific",
+          "availability": {
+            "url": "https://www.routific.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.routific.com/",
+            "checked_at": "2026-12-31T06:25:36.103Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Routific: strong when stop-based pricing is the better fit Source · Routific Routific's pricing charges for the number of orders each month rather than each driver.",
+      "evidence_links": [
+        {
+          "url": "https://optimoroute.com/pricing/",
+          "label": "OptimoRoute pricing",
+          "availability": {
+            "url": "https://optimoroute.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/pricing/",
+            "checked_at": "2026-12-31T06:25:35.881Z"
+          }
+        },
+        {
+          "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+          "label": "Routific's detailed pricing guide",
+          "availability": {
+            "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "checked_at": "2026-12-31T06:25:36.167Z"
+          }
+        },
+        {
+          "url": "https://optimoroute.com/",
+          "label": "OptimoRoute",
+          "availability": {
+            "url": "https://optimoroute.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/",
+            "checked_at": "2026-12-31T06:25:35.950Z"
+          }
+        },
+        {
+          "url": "https://www.routific.com/",
+          "label": "Routific",
+          "availability": {
+            "url": "https://www.routific.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.routific.com/",
+            "checked_at": "2026-12-31T06:25:36.103Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "At the next published tier, compare the fixed $150 monthly charge against your fleet size.",
+      "evidence_links": [
+        {
+          "url": "https://optimoroute.com/pricing/",
+          "label": "OptimoRoute pricing",
+          "availability": {
+            "url": "https://optimoroute.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/pricing/",
+            "checked_at": "2026-12-31T06:25:35.881Z"
+          }
+        },
+        {
+          "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+          "label": "Routific's detailed pricing guide",
+          "availability": {
+            "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "checked_at": "2026-12-31T06:25:36.167Z"
+          }
+        },
+        {
+          "url": "https://optimoroute.com/",
+          "label": "OptimoRoute",
+          "availability": {
+            "url": "https://optimoroute.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/",
+            "checked_at": "2026-12-31T06:25:35.950Z"
+          }
+        },
+        {
+          "url": "https://www.routific.com/",
+          "label": "Routific",
+          "availability": {
+            "url": "https://www.routific.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.routific.com/",
+            "checked_at": "2026-12-31T06:25:36.103Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Also confirm whether the product supports service-time estimates for lawn maintenance, realistic crew work windows, mobile completion updates and constraints such as vehicle capacity.",
+      "evidence_links": [
+        {
+          "url": "https://optimoroute.com/pricing/",
+          "label": "OptimoRoute pricing",
+          "availability": {
+            "url": "https://optimoroute.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/pricing/",
+            "checked_at": "2026-12-31T06:25:35.881Z"
+          }
+        },
+        {
+          "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+          "label": "Routific's detailed pricing guide",
+          "availability": {
+            "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "checked_at": "2026-12-31T06:25:36.167Z"
+          }
+        },
+        {
+          "url": "https://optimoroute.com/",
+          "label": "OptimoRoute",
+          "availability": {
+            "url": "https://optimoroute.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/",
+            "checked_at": "2026-12-31T06:25:35.950Z"
+          }
+        },
+        {
+          "url": "https://www.routific.com/",
+          "label": "Routific",
+          "availability": {
+            "url": "https://www.routific.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.routific.com/",
+            "checked_at": "2026-12-31T06:25:36.103Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Calculate the business impact before paying Suppose three crews service 10 lawns a day each for 20 working days.",
+      "evidence_links": [
+        {
+          "url": "https://optimoroute.com/pricing/",
+          "label": "OptimoRoute pricing",
+          "availability": {
+            "url": "https://optimoroute.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/pricing/",
+            "checked_at": "2026-12-31T06:25:35.881Z"
+          }
+        },
+        {
+          "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+          "label": "Routific's detailed pricing guide",
+          "availability": {
+            "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "checked_at": "2026-12-31T06:25:36.167Z"
+          }
+        },
+        {
+          "url": "https://optimoroute.com/",
+          "label": "OptimoRoute",
+          "availability": {
+            "url": "https://optimoroute.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/",
+            "checked_at": "2026-12-31T06:25:35.950Z"
+          }
+        },
+        {
+          "url": "https://www.routific.com/",
+          "label": "Routific",
+          "availability": {
+            "url": "https://www.routific.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.routific.com/",
+            "checked_at": "2026-12-31T06:25:36.103Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "That is 600 service visits in one month.",
+      "evidence_links": [
+        {
+          "url": "https://optimoroute.com/pricing/",
+          "label": "OptimoRoute pricing",
+          "availability": {
+            "url": "https://optimoroute.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/pricing/",
+            "checked_at": "2026-12-31T06:25:35.881Z"
+          }
+        },
+        {
+          "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+          "label": "Routific's detailed pricing guide",
+          "availability": {
+            "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "checked_at": "2026-12-31T06:25:36.167Z"
+          }
+        },
+        {
+          "url": "https://optimoroute.com/",
+          "label": "OptimoRoute",
+          "availability": {
+            "url": "https://optimoroute.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/",
+            "checked_at": "2026-12-31T06:25:35.950Z"
+          }
+        },
+        {
+          "url": "https://www.routific.com/",
+          "label": "Routific",
+          "availability": {
+            "url": "https://www.routific.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.routific.com/",
+            "checked_at": "2026-12-31T06:25:36.103Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If each crew counts as one driver, OptimoRoute Lite at $35.10 per driver is $105.30 monthly equivalent with annual billing; the Pro amount is $132.30.",
+      "evidence_links": [
+        {
+          "url": "https://optimoroute.com/pricing/",
+          "label": "OptimoRoute pricing",
+          "availability": {
+            "url": "https://optimoroute.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/pricing/",
+            "checked_at": "2026-12-31T06:25:35.881Z"
+          }
+        },
+        {
+          "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+          "label": "Routific's detailed pricing guide",
+          "availability": {
+            "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "checked_at": "2026-12-31T06:25:36.167Z"
+          }
+        },
+        {
+          "url": "https://optimoroute.com/",
+          "label": "OptimoRoute",
+          "availability": {
+            "url": "https://optimoroute.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/",
+            "checked_at": "2026-12-31T06:25:35.950Z"
+          }
+        },
+        {
+          "url": "https://www.routific.com/",
+          "label": "Routific",
+          "availability": {
+            "url": "https://www.routific.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.routific.com/",
+            "checked_at": "2026-12-31T06:25:36.103Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Assuming one visit equals one Routific order, that volume falls within its $150 tier.",
+      "evidence_links": [
+        {
+          "url": "https://optimoroute.com/pricing/",
+          "label": "OptimoRoute pricing",
+          "availability": {
+            "url": "https://optimoroute.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/pricing/",
+            "checked_at": "2026-12-31T06:25:35.881Z"
+          }
+        },
+        {
+          "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+          "label": "Routific's detailed pricing guide",
+          "availability": {
+            "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "checked_at": "2026-12-31T06:25:36.167Z"
+          }
+        },
+        {
+          "url": "https://optimoroute.com/",
+          "label": "OptimoRoute",
+          "availability": {
+            "url": "https://optimoroute.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/",
+            "checked_at": "2026-12-31T06:25:35.950Z"
+          }
+        },
+        {
+          "url": "https://www.routific.com/",
+          "label": "Routific",
+          "availability": {
+            "url": "https://www.routific.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.routific.com/",
+            "checked_at": "2026-12-31T06:25:36.103Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Annual commitment, feature differences and operational requirements matter more than the $17.70 difference between two of those figures.",
+      "evidence_links": [
+        {
+          "url": "https://optimoroute.com/pricing/",
+          "label": "OptimoRoute pricing",
+          "availability": {
+            "url": "https://optimoroute.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/pricing/",
+            "checked_at": "2026-12-31T06:25:35.881Z"
+          }
+        },
+        {
+          "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+          "label": "Routific's detailed pricing guide",
+          "availability": {
+            "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "checked_at": "2026-12-31T06:25:36.167Z"
+          }
+        },
+        {
+          "url": "https://optimoroute.com/",
+          "label": "OptimoRoute",
+          "availability": {
+            "url": "https://optimoroute.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/",
+            "checked_at": "2026-12-31T06:25:35.950Z"
+          }
+        },
+        {
+          "url": "https://www.routific.com/",
+          "label": "Routific",
+          "availability": {
+            "url": "https://www.routific.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.routific.com/",
+            "checked_at": "2026-12-31T06:25:36.103Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Now assume that better geographic clustering cuts 15 minutes of driving per crew per day.",
+      "evidence_links": [
+        {
+          "url": "https://optimoroute.com/pricing/",
+          "label": "OptimoRoute pricing",
+          "availability": {
+            "url": "https://optimoroute.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/pricing/",
+            "checked_at": "2026-12-31T06:25:35.881Z"
+          }
+        },
+        {
+          "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+          "label": "Routific's detailed pricing guide",
+          "availability": {
+            "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "checked_at": "2026-12-31T06:25:36.167Z"
+          }
+        },
+        {
+          "url": "https://optimoroute.com/",
+          "label": "OptimoRoute",
+          "availability": {
+            "url": "https://optimoroute.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/",
+            "checked_at": "2026-12-31T06:25:35.950Z"
+          }
+        },
+        {
+          "url": "https://www.routific.com/",
+          "label": "Routific",
+          "availability": {
+            "url": "https://www.routific.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.routific.com/",
+            "checked_at": "2026-12-31T06:25:36.103Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Three crews over 20 days save 900 minutes, or 15 crew-hours.",
+      "evidence_links": [
+        {
+          "url": "https://optimoroute.com/pricing/",
+          "label": "OptimoRoute pricing",
+          "availability": {
+            "url": "https://optimoroute.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/pricing/",
+            "checked_at": "2026-12-31T06:25:35.881Z"
+          }
+        },
+        {
+          "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+          "label": "Routific's detailed pricing guide",
+          "availability": {
+            "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "checked_at": "2026-12-31T06:25:36.167Z"
+          }
+        },
+        {
+          "url": "https://optimoroute.com/",
+          "label": "OptimoRoute",
+          "availability": {
+            "url": "https://optimoroute.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/",
+            "checked_at": "2026-12-31T06:25:35.950Z"
+          }
+        },
+        {
+          "url": "https://www.routific.com/",
+          "label": "Routific",
+          "availability": {
+            "url": "https://www.routific.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.routific.com/",
+            "checked_at": "2026-12-31T06:25:36.103Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A crew-hour with two workers should be valued based on its total labor cost plus appropriate vehicle-related costs, not one person's wages.",
+      "evidence_links": [
+        {
+          "url": "https://optimoroute.com/pricing/",
+          "label": "OptimoRoute pricing",
+          "availability": {
+            "url": "https://optimoroute.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/pricing/",
+            "checked_at": "2026-12-31T06:25:35.881Z"
+          }
+        },
+        {
+          "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+          "label": "Routific's detailed pricing guide",
+          "availability": {
+            "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "checked_at": "2026-12-31T06:25:36.167Z"
+          }
+        },
+        {
+          "url": "https://optimoroute.com/",
+          "label": "OptimoRoute",
+          "availability": {
+            "url": "https://optimoroute.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/",
+            "checked_at": "2026-12-31T06:25:35.950Z"
+          }
+        },
+        {
+          "url": "https://www.routific.com/",
+          "label": "Routific",
+          "availability": {
+            "url": "https://www.routific.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.routific.com/",
+            "checked_at": "2026-12-31T06:25:36.103Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Build a realistic weekly route rather than optimizing a single day Many lawn customers need the same weekday every week, whereas others need a visit on a flexible day.",
+      "evidence_links": [
+        {
+          "url": "https://optimoroute.com/pricing/",
+          "label": "OptimoRoute pricing",
+          "availability": {
+            "url": "https://optimoroute.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/pricing/",
+            "checked_at": "2026-12-31T06:25:35.881Z"
+          }
+        },
+        {
+          "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+          "label": "Routific's detailed pricing guide",
+          "availability": {
+            "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "checked_at": "2026-12-31T06:25:36.167Z"
+          }
+        },
+        {
+          "url": "https://optimoroute.com/",
+          "label": "OptimoRoute",
+          "availability": {
+            "url": "https://optimoroute.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/",
+            "checked_at": "2026-12-31T06:25:35.950Z"
+          }
+        },
+        {
+          "url": "https://www.routific.com/",
+          "label": "Routific",
+          "availability": {
+            "url": "https://www.routific.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.routific.com/",
+            "checked_at": "2026-12-31T06:25:36.103Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Begin by dividing customers into fixed appointments, flexible recurring visits and one-off requests.",
+      "evidence_links": [
+        {
+          "url": "https://optimoroute.com/pricing/",
+          "label": "OptimoRoute pricing",
+          "availability": {
+            "url": "https://optimoroute.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/pricing/",
+            "checked_at": "2026-12-31T06:25:35.881Z"
+          }
+        },
+        {
+          "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+          "label": "Routific's detailed pricing guide",
+          "availability": {
+            "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "checked_at": "2026-12-31T06:25:36.167Z"
+          }
+        },
+        {
+          "url": "https://optimoroute.com/",
+          "label": "OptimoRoute",
+          "availability": {
+            "url": "https://optimoroute.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/",
+            "checked_at": "2026-12-31T06:25:35.950Z"
+          }
+        },
+        {
+          "url": "https://www.routific.com/",
+          "label": "Routific",
+          "availability": {
+            "url": "https://www.routific.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.routific.com/",
+            "checked_at": "2026-12-31T06:25:36.103Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Each visit requires 35 minutes including loading and unloading, leaving 200 minutes for travel, breaks, refuelling, maintenance and overruns.",
+      "evidence_links": [
+        {
+          "url": "https://optimoroute.com/pricing/",
+          "label": "OptimoRoute pricing",
+          "availability": {
+            "url": "https://optimoroute.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/pricing/",
+            "checked_at": "2026-12-31T06:25:35.881Z"
+          }
+        },
+        {
+          "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+          "label": "Routific's detailed pricing guide",
+          "availability": {
+            "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "checked_at": "2026-12-31T06:25:36.167Z"
+          }
+        },
+        {
+          "url": "https://optimoroute.com/",
+          "label": "OptimoRoute",
+          "availability": {
+            "url": "https://optimoroute.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/",
+            "checked_at": "2026-12-31T06:25:35.950Z"
+          }
+        },
+        {
+          "url": "https://www.routific.com/",
+          "label": "Routific",
+          "availability": {
+            "url": "https://www.routific.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.routific.com/",
+            "checked_at": "2026-12-31T06:25:36.103Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If travel in the current schedule consumes 150 minutes, the crew has just 50 minutes for all other activity.",
+      "evidence_links": [
+        {
+          "url": "https://optimoroute.com/pricing/",
+          "label": "OptimoRoute pricing",
+          "availability": {
+            "url": "https://optimoroute.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/pricing/",
+            "checked_at": "2026-12-31T06:25:35.881Z"
+          }
+        },
+        {
+          "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+          "label": "Routific's detailed pricing guide",
+          "availability": {
+            "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "checked_at": "2026-12-31T06:25:36.167Z"
+          }
+        },
+        {
+          "url": "https://optimoroute.com/",
+          "label": "OptimoRoute",
+          "availability": {
+            "url": "https://optimoroute.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/",
+            "checked_at": "2026-12-31T06:25:35.950Z"
+          }
+        },
+        {
+          "url": "https://www.routific.com/",
+          "label": "Routific",
+          "availability": {
+            "url": "https://www.routific.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.routific.com/",
+            "checked_at": "2026-12-31T06:25:36.103Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A new route that reduces driving to 110 minutes adds a 40-minute buffer.",
+      "evidence_links": [
+        {
+          "url": "https://optimoroute.com/pricing/",
+          "label": "OptimoRoute pricing",
+          "availability": {
+            "url": "https://optimoroute.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/pricing/",
+            "checked_at": "2026-12-31T06:25:35.881Z"
+          }
+        },
+        {
+          "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+          "label": "Routific's detailed pricing guide",
+          "availability": {
+            "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "checked_at": "2026-12-31T06:25:36.167Z"
+          }
+        },
+        {
+          "url": "https://optimoroute.com/",
+          "label": "OptimoRoute",
+          "availability": {
+            "url": "https://optimoroute.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/",
+            "checked_at": "2026-12-31T06:25:35.950Z"
+          }
+        },
+        {
+          "url": "https://www.routific.com/",
+          "label": "Routific",
+          "availability": {
+            "url": "https://www.routific.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.routific.com/",
+            "checked_at": "2026-12-31T06:25:36.103Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "When presenting the route to crew leads, include the garden access instructions and service description rather than asking each worker to search old messages.",
+      "evidence_links": [
+        {
+          "url": "https://optimoroute.com/pricing/",
+          "label": "OptimoRoute pricing",
+          "availability": {
+            "url": "https://optimoroute.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/pricing/",
+            "checked_at": "2026-12-31T06:25:35.881Z"
+          }
+        },
+        {
+          "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+          "label": "Routific's detailed pricing guide",
+          "availability": {
+            "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "checked_at": "2026-12-31T06:25:36.167Z"
+          }
+        },
+        {
+          "url": "https://optimoroute.com/",
+          "label": "OptimoRoute",
+          "availability": {
+            "url": "https://optimoroute.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/",
+            "checked_at": "2026-12-31T06:25:35.950Z"
+          }
+        },
+        {
+          "url": "https://www.routific.com/",
+          "label": "Routific",
+          "availability": {
+            "url": "https://www.routific.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.routific.com/",
+            "checked_at": "2026-12-31T06:25:36.103Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Before the pilot, ask what offline access is available in areas of weak cellular coverage and how status updates synchronize when a device reconnects.",
+      "evidence_links": [
+        {
+          "url": "https://optimoroute.com/pricing/",
+          "label": "OptimoRoute pricing",
+          "availability": {
+            "url": "https://optimoroute.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/pricing/",
+            "checked_at": "2026-12-31T06:25:35.881Z"
+          }
+        },
+        {
+          "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+          "label": "Routific's detailed pricing guide",
+          "availability": {
+            "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "checked_at": "2026-12-31T06:25:36.167Z"
+          }
+        },
+        {
+          "url": "https://optimoroute.com/",
+          "label": "OptimoRoute",
+          "availability": {
+            "url": "https://optimoroute.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/",
+            "checked_at": "2026-12-31T06:25:35.950Z"
+          }
+        },
+        {
+          "url": "https://www.routific.com/",
+          "label": "Routific",
+          "availability": {
+            "url": "https://www.routific.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.routific.com/",
+            "checked_at": "2026-12-31T06:25:36.103Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "When rain disrupts the schedule, preserve the customers already promised a particular visit and move only flexible stops.",
+      "evidence_links": [
+        {
+          "url": "https://optimoroute.com/pricing/",
+          "label": "OptimoRoute pricing",
+          "availability": {
+            "url": "https://optimoroute.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/pricing/",
+            "checked_at": "2026-12-31T06:25:35.881Z"
+          }
+        },
+        {
+          "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+          "label": "Routific's detailed pricing guide",
+          "availability": {
+            "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "checked_at": "2026-12-31T06:25:36.167Z"
+          }
+        },
+        {
+          "url": "https://optimoroute.com/",
+          "label": "OptimoRoute",
+          "availability": {
+            "url": "https://optimoroute.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/",
+            "checked_at": "2026-12-31T06:25:35.950Z"
+          }
+        },
+        {
+          "url": "https://www.routific.com/",
+          "label": "Routific",
+          "availability": {
+            "url": "https://www.routific.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.routific.com/",
+            "checked_at": "2026-12-31T06:25:36.103Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A low-mileage route that misses promised times can cost more in customer dissatisfaction than it saves in fuel.",
+      "evidence_links": [
+        {
+          "url": "https://optimoroute.com/pricing/",
+          "label": "OptimoRoute pricing",
+          "availability": {
+            "url": "https://optimoroute.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/pricing/",
+            "checked_at": "2026-12-31T06:25:35.881Z"
+          }
+        },
+        {
+          "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+          "label": "Routific's detailed pricing guide",
+          "availability": {
+            "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "checked_at": "2026-12-31T06:25:36.167Z"
+          }
+        },
+        {
+          "url": "https://optimoroute.com/",
+          "label": "OptimoRoute",
+          "availability": {
+            "url": "https://optimoroute.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/",
+            "checked_at": "2026-12-31T06:25:35.950Z"
+          }
+        },
+        {
+          "url": "https://www.routific.com/",
+          "label": "Routific",
+          "availability": {
+            "url": "https://www.routific.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.routific.com/",
+            "checked_at": "2026-12-31T06:25:36.103Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Routific is worth comparing when the service volume and available driver pool make order-based pricing predictable.",
+      "evidence_links": [
+        {
+          "url": "https://optimoroute.com/pricing/",
+          "label": "OptimoRoute pricing",
+          "availability": {
+            "url": "https://optimoroute.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/pricing/",
+            "checked_at": "2026-12-31T06:25:35.881Z"
+          }
+        },
+        {
+          "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+          "label": "Routific's detailed pricing guide",
+          "availability": {
+            "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+            "checked_at": "2026-12-31T06:25:36.167Z"
+          }
+        },
+        {
+          "url": "https://optimoroute.com/",
+          "label": "OptimoRoute",
+          "availability": {
+            "url": "https://optimoroute.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://optimoroute.com/",
+            "checked_at": "2026-12-31T06:25:35.950Z"
+          }
+        },
+        {
+          "url": "https://www.routific.com/",
+          "label": "Routific",
+          "availability": {
+            "url": "https://www.routific.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.routific.com/",
+            "checked_at": "2026-12-31T06:25:36.103Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://optimoroute.com/pricing/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://optimoroute.com/pricing/",
+      "checked_at": "2026-12-31T06:25:35.881Z"
+    },
+    {
+      "url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://help.routific.com/en/articles/29-how-much-does-routific-cost",
+      "checked_at": "2026-12-31T06:25:36.167Z"
+    },
+    {
+      "url": "https://optimoroute.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://optimoroute.com/",
+      "checked_at": "2026-12-31T06:25:35.950Z"
+    },
+    {
+      "url": "https://www.routific.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.routific.com/",
+      "checked_at": "2026-12-31T06:25:36.103Z"
+    }
+  ]
+}

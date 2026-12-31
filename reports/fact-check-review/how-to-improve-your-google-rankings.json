@@ -1,0 +1,365 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "How to Improve Your Google Rankings With SEO Fundamentals",
+    "slug": "how-to-improve-your-google-rankings",
+    "source_file": "src/content/posts/how-to-improve-your-google-rankings.md"
+  },
+  "generated_at": "2026-12-31T06:25:30.851Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 51,
+    "claims_with_source_links": 6,
+    "claims_needing_sources": 45,
+    "source_links_tested": 2,
+    "accessible_source_links": 2,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "They are also asking ChatGPT, Gemini, Perplexity and other AI-powered platforms to do some of that research for them.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "If you sign up for Semrush through a link in this article, InkGlobe may earn a commission at no additional cost to you.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Businesses still need to understand their customers' questions and create pages that satisfy those needs.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "They should build a technically accessible website, research genuine search demand, publish useful content, earn relevant authority and monitor traditional search performance.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "In This Guide The temptation to chase every new SEO tactic Why traditional SEO still provides the foundation Technical SEO and website accessibility Search intent and keyword research Why more content is not automatically better Backlinks and earned authority Understanding AI visibility and measurement How traditional SEO and AI visibility work together Where Semrush fits into the workflow Frequently asked questions",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "That can be healthy when it leads to better research, experimentation and decision-making.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Its documentation for AI features in Search says that established SEO best practices remain relevant.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "It also says there are no additional technical requirements or special optimizations needed to appear in AI Overviews or AI Mode beyond the normal eligibility requirements for Google Search.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Google's guidance on AI features explains that pages must still meet the technical requirements for Google Search and be eligible to appear with a snippet.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "What does recent SEO research suggest?",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "A September 2026 survey conducted by Cyrus Shepard and Dawn Shepard of Zyppy offers an interesting snapshot of how experienced SEO professionals view Google's ranking factors.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The survey involved 131 SEO professionals and collected 13,665 individual ratings.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Factor Share of respondents selecting it Relevance 57.1% Backlinks 54.8% Content quality 47.6%",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "The survey is useful as an indication of professional opinion, not as proof of exactly how Google's ranking systems work.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Source: Zyppy 2026 Google Ranking Factors Expert Survey .",
+      "evidence_links": [
+        {
+          "url": "https://signal.zyppy.com/p/google-ranking-factors-expert-survey?open=false",
+          "label": "Zyppy 2026 Google Ranking Factors Expert Survey",
+          "availability": {
+            "url": "https://signal.zyppy.com/p/google-ranking-factors-expert-survey?open=false",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://signal.zyppy.com/p/google-ranking-factors-expert-survey?open=false",
+            "checked_at": "2026-12-31T06:25:30.499Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its documentation describes more than 140 checks covering areas such as crawlability, indexability, duplicate content, broken links, HTTPS and international SEO.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Semrush also includes an AI Search category within Site Audit.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "They may want a comparison of products, pricing information, features, limitations and recommendations that help them decide which platform to use.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "What good keyword research should establish",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Semrush's SEO Toolkit includes tools such as Keyword Overview, Keyword Magic Tool, Keyword Strategy Builder and Position Tracking.",
+      "evidence_links": [
+        {
+          "url": "https://semrush.sjv.io/c/6154593/995972/13053",
+          "label": "SEO Toolkit",
+          "availability": {
+            "url": "https://semrush.sjv.io/c/6154593/995972/13053",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.semrush.com/?irclickid=SMQWC40juxyeU7Iz1-ReM0pLUkrTc21MgyrqS00&utm_source=affiliate&utm_Medium=impact&utm_campaign=6154593&utm_terms=&utm_content=&irgwc=1&afsrc=1&utm_medium=impact&utm_term=&ir_partnerid=6154593&ir_adid=995972&ir_campaignid=13053",
+            "checked_at": "2026-12-31T06:25:30.851Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "These tools can help marketers research search terms, organize opportunities and monitor how their pages perform.",
+      "evidence_links": [
+        {
+          "url": "https://semrush.sjv.io/c/6154593/995972/13053",
+          "label": "SEO Toolkit",
+          "availability": {
+            "url": "https://semrush.sjv.io/c/6154593/995972/13053",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.semrush.com/?irclickid=SMQWC40juxyeU7Iz1-ReM0pLUkrTc21MgyrqS00&utm_source=affiliate&utm_Medium=impact&utm_campaign=6154593&utm_terms=&utm_content=&irgwc=1&afsrc=1&utm_medium=impact&utm_term=&ir_partnerid=6154593&ir_adid=995972&ir_campaignid=13053",
+            "checked_at": "2026-12-31T06:25:30.851Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "What questions are customers asking?",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Adding original research or useful examples.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Semrush also provides content research and optimization tools that can assist with topic discovery and on-page improvements.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "These tools are most useful when they support editorial judgment rather than replace it.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Semrush's SEO Toolkit includes backlink analysis and link building features that can help marketers:",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Explore Semrush's SEO Toolkit to learn more about its SEO research and backlink tools.",
+      "evidence_links": [
+        {
+          "url": "https://semrush.sjv.io/c/6154593/995972/13053",
+          "label": "Explore Semrush's SEO Toolkit",
+          "availability": {
+            "url": "https://semrush.sjv.io/c/6154593/995972/13053",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.semrush.com/?irclickid=SMQWC40juxyeU7Iz1-ReM0pLUkrTc21MgyrqS00&utm_source=affiliate&utm_Medium=impact&utm_campaign=6154593&utm_terms=&utm_content=&irgwc=1&afsrc=1&utm_medium=impact&utm_term=&ir_partnerid=6154593&ir_adid=995972&ir_campaignid=13053",
+            "checked_at": "2026-12-31T06:25:30.851Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Depending on the platform and measurement method, this may include brand mentions, recommendations, cited pages and links to the website.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Its reporting includes measurements and research features such as:",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Competitor Research: Comparisons that help identify brands appearing in relevant AI answers.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Its documentation describes more than 317 million prompts and responses, with daily rolling updates for the relevant reports.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "A company can improve the technical health of its website, research valuable search opportunities, strengthen important pages, earn relevant authority and then monitor how its brand appears in both traditional and AI-powered search experiences.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "These activities can support the same business objective: helping potential customers discover the company when they are looking for what it offers.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Keyword research Customer searches, search intent and content opportunities.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Are there gaps in their comparisons, pricing explanations or product coverage?",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "This process may sound less exciting than chasing a new optimization trick every month.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Technical SEO, keyword research, content improvements and link building rarely make exciting headlines.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "They require research, maintenance and patience.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "And a properly researched keyword strategy can prevent a business from spending months creating content that does not satisfy a real search need.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Prioritize problems according to their likely impact rather than trying to fix every warning at once.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Find the Opportunities Research the searches that matter to your customers.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Study competitors to understand where their backlinks come from and where genuine opportunities may exist.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Monitor AI Visibility Where It Matters If customers are using AI platforms to research products or services in your market, monitor brand mentions, citations and competitor visibility.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Its tools can help marketers research opportunities, examine competitors, audit websites, monitor rankings and investigate how brands appear in AI-generated answers.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "For businesses that want to manage these activities in a connected workflow, the platform offers several useful areas.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "SEO Toolkit The SEO Toolkit includes research and monitoring tools for keyword discovery, competitor analysis, backlink research, rank tracking and website auditing.",
+      "evidence_links": [
+        {
+          "url": "https://semrush.sjv.io/c/6154593/995972/13053",
+          "label": "Explore the Semrush SEO Toolkit",
+          "availability": {
+            "url": "https://semrush.sjv.io/c/6154593/995972/13053",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.semrush.com/?irclickid=SMQWC40juxyeU7Iz1-ReM0pLUkrTc21MgyrqS00&utm_source=affiliate&utm_Medium=impact&utm_campaign=6154593&utm_terms=&utm_content=&irgwc=1&afsrc=1&utm_medium=impact&utm_term=&ir_partnerid=6154593&ir_adid=995972&ir_campaignid=13053",
+            "checked_at": "2026-12-31T06:25:30.851Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Build a Stronger Search Strategy With Semrush Research keywords, analyze competitors, audit your website and monitor search visibility with Semrush's marketing tools.",
+      "evidence_links": [
+        {
+          "url": "https://semrush.sjv.io/c/6154593/995972/13053",
+          "label": "Explore Semrush",
+          "availability": {
+            "url": "https://semrush.sjv.io/c/6154593/995972/13053",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.semrush.com/?irclickid=SMQWC40juxyeU7Iz1-ReM0pLUkrTc21MgyrqS00&utm_source=affiliate&utm_Medium=impact&utm_campaign=6154593&utm_terms=&utm_content=&irgwc=1&afsrc=1&utm_medium=impact&utm_term=&ir_partnerid=6154593&ir_adid=995972&ir_campaignid=13053",
+            "checked_at": "2026-12-31T06:25:30.851Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Traditional SEO activities such as technical optimization, keyword research, content development and link analysis remain important parts of managing search visibility.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "Semrush's SEO Toolkit provides tools for keyword research, competitor analysis, backlink research, rank tracking and technical website auditing.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "These include mentions, citations, cited pages, competitor comparisons and topic opportunities across supported AI search experiences.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    },
+    {
+      "claim": "People are asking questions differently, search engines are generating more answers directly and AI platforms are becoming part of the research process.",
+      "evidence_links": [],
+      "review_status": "source_needed"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://signal.zyppy.com/p/google-ranking-factors-expert-survey?open=false",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://signal.zyppy.com/p/google-ranking-factors-expert-survey?open=false",
+      "checked_at": "2026-12-31T06:25:30.499Z"
+    },
+    {
+      "url": "https://semrush.sjv.io/c/6154593/995972/13053",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.semrush.com/?irclickid=SMQWC40juxyeU7Iz1-ReM0pLUkrTc21MgyrqS00&utm_source=affiliate&utm_Medium=impact&utm_campaign=6154593&utm_terms=&utm_content=&irgwc=1&afsrc=1&utm_medium=impact&utm_term=&ir_partnerid=6154593&ir_adid=995972&ir_campaignid=13053",
+      "checked_at": "2026-12-31T06:25:30.851Z"
+    }
+  ]
+}

@@ -1,0 +1,2333 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Pie Insurance vs. Liberty Mutual: Best Workers’ Comp Rates for Construction",
+    "slug": "pie-vs-liberty-mutual-construction-workers-comp",
+    "source_file": "src/content/posts/pie-vs-liberty-mutual-construction-workers-comp.md"
+  },
+  "generated_at": "2026-12-31T06:25:33.434Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 32,
+    "claims_with_source_links": 32,
+    "claims_needing_sources": 0,
+    "source_links_tested": 7,
+    "accessible_source_links": 7,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "A construction company's workers&8217; compensation premium is closely connected to what people actually do on the job.",
+      "evidence_links": [
+        {
+          "url": "https://www.pieinsurance.com/workers-comp",
+          "label": "Pie Insurance",
+          "availability": {
+            "url": "https://www.pieinsurance.com/workers-comp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/workers-comp",
+            "checked_at": "2026-12-31T06:25:33.320Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "What workers&8217; compensation protects in construction Workers&8217; compensation is governed primarily by state law.",
+      "evidence_links": [
+        {
+          "url": "https://www.pieinsurance.com/workers-comp",
+          "label": "Pie Insurance",
+          "availability": {
+            "url": "https://www.pieinsurance.com/workers-comp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/workers-comp",
+            "checked_at": "2026-12-31T06:25:33.320Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "It generally provides statutory benefits to eligible employees for job-related injuries and illnesses, including medical care, disability benefits and other benefits provided under applicable law.",
+      "evidence_links": [
+        {
+          "url": "https://www.pieinsurance.com/workers-comp",
+          "label": "Pie Insurance",
+          "availability": {
+            "url": "https://www.pieinsurance.com/workers-comp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/workers-comp",
+            "checked_at": "2026-12-31T06:25:33.320Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A general liability certificate from a subcontractor is not proof of workers&8217; compensation insurance.",
+      "evidence_links": [
+        {
+          "url": "https://www.pieinsurance.com/workers-comp",
+          "label": "Pie Insurance",
+          "availability": {
+            "url": "https://www.pieinsurance.com/workers-comp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/workers-comp",
+            "checked_at": "2026-12-31T06:25:33.320Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Review which employees, owners, subcontractors and jobsite states need to be accounted for before requesting a quote.",
+      "evidence_links": [
+        {
+          "url": "https://www.pieinsurance.com/workers-comp",
+          "label": "Pie Insurance",
+          "availability": {
+            "url": "https://www.pieinsurance.com/workers-comp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/workers-comp",
+            "checked_at": "2026-12-31T06:25:33.320Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "How Pie and Liberty Mutual approach construction risks Factor Pie Insurance Liberty Mutual Ideal starting point Smaller eligible contractors seeking a workers&8217; comp quote Contractors with more complex projects, coverage and risk services Class eligibility Publishes construction target classes and underwriting criteria Evaluate the actual operations through construction underwriting New ventures May be considered subject to class and approval Ask about new-venture appetite and documentation Pricing Application-based premium Application-based premium Pie Insurance: check class and hazard eligibility first Source · Pie Insurance",
+      "evidence_links": [
+        {
+          "url": "https://www.pieinsurance.com/workers-comp",
+          "label": "Pie Insurance",
+          "availability": {
+            "url": "https://www.pieinsurance.com/workers-comp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/workers-comp",
+            "checked_at": "2026-12-31T06:25:33.320Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Pie offers workers&8217; compensation for small businesses and publishes construction target classes .",
+      "evidence_links": [
+        {
+          "url": "https://www.pieinsurance.com/workers-comp",
+          "label": "workers&8217; compensation for small businesses",
+          "availability": {
+            "url": "https://www.pieinsurance.com/workers-comp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/workers-comp",
+            "checked_at": "2026-12-31T06:25:33.320Z"
+          }
+        },
+        {
+          "url": "https://www.piequote.com/agency/target-classes/construction",
+          "label": "construction target classes",
+          "availability": {
+            "url": "https://www.piequote.com/agency/target-classes/construction",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.piequote.com/agency/target-classes/construction",
+            "checked_at": "2026-12-31T06:25:33.322Z"
+          }
+        },
+        {
+          "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+          "label": "underwriting guidelines",
+          "availability": {
+            "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "checked_at": "2026-12-31T06:25:33.227Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/industries/construction/",
+          "label": "Liberty Mutual's construction insurance practice",
+          "availability": {
+            "url": "https://business.libertymutual.com/industries/construction/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/industries/construction/",
+            "checked_at": "2026-12-31T06:25:33.225Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+          "label": "workers&8217; compensation materials",
+          "availability": {
+            "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "checked_at": "2026-12-31T06:25:33.250Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+          "label": "Travelers explains that rate-based calculation",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "checked_at": "2026-12-31T06:25:33.434Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+          "label": "Travelers premium audit guidance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "checked_at": "2026-12-31T06:25:33.399Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its agency underwriting guidelines outline conditions for new businesses, prior coverage lapses, experience modifiers and limits.",
+      "evidence_links": [
+        {
+          "url": "https://www.pieinsurance.com/workers-comp",
+          "label": "workers&8217; compensation for small businesses",
+          "availability": {
+            "url": "https://www.pieinsurance.com/workers-comp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/workers-comp",
+            "checked_at": "2026-12-31T06:25:33.320Z"
+          }
+        },
+        {
+          "url": "https://www.piequote.com/agency/target-classes/construction",
+          "label": "construction target classes",
+          "availability": {
+            "url": "https://www.piequote.com/agency/target-classes/construction",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.piequote.com/agency/target-classes/construction",
+            "checked_at": "2026-12-31T06:25:33.322Z"
+          }
+        },
+        {
+          "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+          "label": "underwriting guidelines",
+          "availability": {
+            "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "checked_at": "2026-12-31T06:25:33.227Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/industries/construction/",
+          "label": "Liberty Mutual's construction insurance practice",
+          "availability": {
+            "url": "https://business.libertymutual.com/industries/construction/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/industries/construction/",
+            "checked_at": "2026-12-31T06:25:33.225Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+          "label": "workers&8217; compensation materials",
+          "availability": {
+            "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "checked_at": "2026-12-31T06:25:33.250Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+          "label": "Travelers explains that rate-based calculation",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "checked_at": "2026-12-31T06:25:33.434Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+          "label": "Travelers premium audit guidance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "checked_at": "2026-12-31T06:25:33.399Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare your work with the stated appetite, including heights, digging, roofing, subcontracting and state operations where relevant.",
+      "evidence_links": [
+        {
+          "url": "https://www.pieinsurance.com/workers-comp",
+          "label": "workers&8217; compensation for small businesses",
+          "availability": {
+            "url": "https://www.pieinsurance.com/workers-comp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/workers-comp",
+            "checked_at": "2026-12-31T06:25:33.320Z"
+          }
+        },
+        {
+          "url": "https://www.piequote.com/agency/target-classes/construction",
+          "label": "construction target classes",
+          "availability": {
+            "url": "https://www.piequote.com/agency/target-classes/construction",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.piequote.com/agency/target-classes/construction",
+            "checked_at": "2026-12-31T06:25:33.322Z"
+          }
+        },
+        {
+          "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+          "label": "underwriting guidelines",
+          "availability": {
+            "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "checked_at": "2026-12-31T06:25:33.227Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/industries/construction/",
+          "label": "Liberty Mutual's construction insurance practice",
+          "availability": {
+            "url": "https://business.libertymutual.com/industries/construction/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/industries/construction/",
+            "checked_at": "2026-12-31T06:25:33.225Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+          "label": "workers&8217; compensation materials",
+          "availability": {
+            "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "checked_at": "2026-12-31T06:25:33.250Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+          "label": "Travelers explains that rate-based calculation",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "checked_at": "2026-12-31T06:25:33.434Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+          "label": "Travelers premium audit guidance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "checked_at": "2026-12-31T06:25:33.399Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Liberty Mutual: construction expertise across risk types Liberty Mutual's construction insurance practice describes insurance and services for contractors and project owners, including workers&8217; compensation and other construction-related exposures.",
+      "evidence_links": [
+        {
+          "url": "https://www.pieinsurance.com/workers-comp",
+          "label": "workers&8217; compensation for small businesses",
+          "availability": {
+            "url": "https://www.pieinsurance.com/workers-comp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/workers-comp",
+            "checked_at": "2026-12-31T06:25:33.320Z"
+          }
+        },
+        {
+          "url": "https://www.piequote.com/agency/target-classes/construction",
+          "label": "construction target classes",
+          "availability": {
+            "url": "https://www.piequote.com/agency/target-classes/construction",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.piequote.com/agency/target-classes/construction",
+            "checked_at": "2026-12-31T06:25:33.322Z"
+          }
+        },
+        {
+          "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+          "label": "underwriting guidelines",
+          "availability": {
+            "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "checked_at": "2026-12-31T06:25:33.227Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/industries/construction/",
+          "label": "Liberty Mutual's construction insurance practice",
+          "availability": {
+            "url": "https://business.libertymutual.com/industries/construction/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/industries/construction/",
+            "checked_at": "2026-12-31T06:25:33.225Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+          "label": "workers&8217; compensation materials",
+          "availability": {
+            "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "checked_at": "2026-12-31T06:25:33.250Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+          "label": "Travelers explains that rate-based calculation",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "checked_at": "2026-12-31T06:25:33.434Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+          "label": "Travelers premium audit guidance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "checked_at": "2026-12-31T06:25:33.399Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its workers&8217; compensation materials discuss effective injury management.",
+      "evidence_links": [
+        {
+          "url": "https://www.pieinsurance.com/workers-comp",
+          "label": "workers&8217; compensation for small businesses",
+          "availability": {
+            "url": "https://www.pieinsurance.com/workers-comp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/workers-comp",
+            "checked_at": "2026-12-31T06:25:33.320Z"
+          }
+        },
+        {
+          "url": "https://www.piequote.com/agency/target-classes/construction",
+          "label": "construction target classes",
+          "availability": {
+            "url": "https://www.piequote.com/agency/target-classes/construction",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.piequote.com/agency/target-classes/construction",
+            "checked_at": "2026-12-31T06:25:33.322Z"
+          }
+        },
+        {
+          "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+          "label": "underwriting guidelines",
+          "availability": {
+            "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "checked_at": "2026-12-31T06:25:33.227Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/industries/construction/",
+          "label": "Liberty Mutual's construction insurance practice",
+          "availability": {
+            "url": "https://business.libertymutual.com/industries/construction/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/industries/construction/",
+            "checked_at": "2026-12-31T06:25:33.225Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+          "label": "workers&8217; compensation materials",
+          "availability": {
+            "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "checked_at": "2026-12-31T06:25:33.250Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+          "label": "Travelers explains that rate-based calculation",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "checked_at": "2026-12-31T06:25:33.434Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+          "label": "Travelers premium audit guidance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "checked_at": "2026-12-31T06:25:33.399Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Calculate the premium instead of comparing advertised savings A simplified manual premium uses the rate per $100 of covered payroll, the applicable payroll by class and, where relevant, the experience modification factor.",
+      "evidence_links": [
+        {
+          "url": "https://www.pieinsurance.com/workers-comp",
+          "label": "workers&8217; compensation for small businesses",
+          "availability": {
+            "url": "https://www.pieinsurance.com/workers-comp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/workers-comp",
+            "checked_at": "2026-12-31T06:25:33.320Z"
+          }
+        },
+        {
+          "url": "https://www.piequote.com/agency/target-classes/construction",
+          "label": "construction target classes",
+          "availability": {
+            "url": "https://www.piequote.com/agency/target-classes/construction",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.piequote.com/agency/target-classes/construction",
+            "checked_at": "2026-12-31T06:25:33.322Z"
+          }
+        },
+        {
+          "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+          "label": "underwriting guidelines",
+          "availability": {
+            "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "checked_at": "2026-12-31T06:25:33.227Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/industries/construction/",
+          "label": "Liberty Mutual's construction insurance practice",
+          "availability": {
+            "url": "https://business.libertymutual.com/industries/construction/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/industries/construction/",
+            "checked_at": "2026-12-31T06:25:33.225Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+          "label": "workers&8217; compensation materials",
+          "availability": {
+            "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "checked_at": "2026-12-31T06:25:33.250Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+          "label": "Travelers explains that rate-based calculation",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "checked_at": "2026-12-31T06:25:33.434Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+          "label": "Travelers premium audit guidance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "checked_at": "2026-12-31T06:25:33.399Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Suppose a contractor's hypothetical $400,000 field payroll is quoted at $3.80 per $100 and $80,000 clerical payroll at $0.30 per $100.",
+      "evidence_links": [
+        {
+          "url": "https://www.pieinsurance.com/workers-comp",
+          "label": "workers&8217; compensation for small businesses",
+          "availability": {
+            "url": "https://www.pieinsurance.com/workers-comp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/workers-comp",
+            "checked_at": "2026-12-31T06:25:33.320Z"
+          }
+        },
+        {
+          "url": "https://www.piequote.com/agency/target-classes/construction",
+          "label": "construction target classes",
+          "availability": {
+            "url": "https://www.piequote.com/agency/target-classes/construction",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.piequote.com/agency/target-classes/construction",
+            "checked_at": "2026-12-31T06:25:33.322Z"
+          }
+        },
+        {
+          "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+          "label": "underwriting guidelines",
+          "availability": {
+            "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "checked_at": "2026-12-31T06:25:33.227Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/industries/construction/",
+          "label": "Liberty Mutual's construction insurance practice",
+          "availability": {
+            "url": "https://business.libertymutual.com/industries/construction/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/industries/construction/",
+            "checked_at": "2026-12-31T06:25:33.225Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+          "label": "workers&8217; compensation materials",
+          "availability": {
+            "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "checked_at": "2026-12-31T06:25:33.250Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+          "label": "Travelers explains that rate-based calculation",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "checked_at": "2026-12-31T06:25:33.434Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+          "label": "Travelers premium audit guidance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "checked_at": "2026-12-31T06:25:33.399Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Before adjustment, the field portion is $15,200 and the clerical portion is $240, for $15,440.",
+      "evidence_links": [
+        {
+          "url": "https://www.pieinsurance.com/workers-comp",
+          "label": "workers&8217; compensation for small businesses",
+          "availability": {
+            "url": "https://www.pieinsurance.com/workers-comp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/workers-comp",
+            "checked_at": "2026-12-31T06:25:33.320Z"
+          }
+        },
+        {
+          "url": "https://www.piequote.com/agency/target-classes/construction",
+          "label": "construction target classes",
+          "availability": {
+            "url": "https://www.piequote.com/agency/target-classes/construction",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.piequote.com/agency/target-classes/construction",
+            "checked_at": "2026-12-31T06:25:33.322Z"
+          }
+        },
+        {
+          "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+          "label": "underwriting guidelines",
+          "availability": {
+            "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "checked_at": "2026-12-31T06:25:33.227Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/industries/construction/",
+          "label": "Liberty Mutual's construction insurance practice",
+          "availability": {
+            "url": "https://business.libertymutual.com/industries/construction/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/industries/construction/",
+            "checked_at": "2026-12-31T06:25:33.225Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+          "label": "workers&8217; compensation materials",
+          "availability": {
+            "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "checked_at": "2026-12-31T06:25:33.250Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+          "label": "Travelers explains that rate-based calculation",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "checked_at": "2026-12-31T06:25:33.434Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+          "label": "Travelers premium audit guidance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "checked_at": "2026-12-31T06:25:33.399Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "With an illustrative eligible modification factor of 1.10, the adjusted total is $16,984 before additional factors.",
+      "evidence_links": [
+        {
+          "url": "https://www.pieinsurance.com/workers-comp",
+          "label": "workers&8217; compensation for small businesses",
+          "availability": {
+            "url": "https://www.pieinsurance.com/workers-comp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/workers-comp",
+            "checked_at": "2026-12-31T06:25:33.320Z"
+          }
+        },
+        {
+          "url": "https://www.piequote.com/agency/target-classes/construction",
+          "label": "construction target classes",
+          "availability": {
+            "url": "https://www.piequote.com/agency/target-classes/construction",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.piequote.com/agency/target-classes/construction",
+            "checked_at": "2026-12-31T06:25:33.322Z"
+          }
+        },
+        {
+          "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+          "label": "underwriting guidelines",
+          "availability": {
+            "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "checked_at": "2026-12-31T06:25:33.227Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/industries/construction/",
+          "label": "Liberty Mutual's construction insurance practice",
+          "availability": {
+            "url": "https://business.libertymutual.com/industries/construction/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/industries/construction/",
+            "checked_at": "2026-12-31T06:25:33.225Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+          "label": "workers&8217; compensation materials",
+          "availability": {
+            "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "checked_at": "2026-12-31T06:25:33.250Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+          "label": "Travelers explains that rate-based calculation",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "checked_at": "2026-12-31T06:25:33.434Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+          "label": "Travelers premium audit guidance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "checked_at": "2026-12-31T06:25:33.399Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A quote with a lower field rate may still be more expensive if it assigns substantial payroll to a higher category, charges a minimum premium or includes different endorsement fees.",
+      "evidence_links": [
+        {
+          "url": "https://www.pieinsurance.com/workers-comp",
+          "label": "workers&8217; compensation for small businesses",
+          "availability": {
+            "url": "https://www.pieinsurance.com/workers-comp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/workers-comp",
+            "checked_at": "2026-12-31T06:25:33.320Z"
+          }
+        },
+        {
+          "url": "https://www.piequote.com/agency/target-classes/construction",
+          "label": "construction target classes",
+          "availability": {
+            "url": "https://www.piequote.com/agency/target-classes/construction",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.piequote.com/agency/target-classes/construction",
+            "checked_at": "2026-12-31T06:25:33.322Z"
+          }
+        },
+        {
+          "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+          "label": "underwriting guidelines",
+          "availability": {
+            "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "checked_at": "2026-12-31T06:25:33.227Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/industries/construction/",
+          "label": "Liberty Mutual's construction insurance practice",
+          "availability": {
+            "url": "https://business.libertymutual.com/industries/construction/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/industries/construction/",
+            "checked_at": "2026-12-31T06:25:33.225Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+          "label": "workers&8217; compensation materials",
+          "availability": {
+            "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "checked_at": "2026-12-31T06:25:33.250Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+          "label": "Travelers explains that rate-based calculation",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "checked_at": "2026-12-31T06:25:33.434Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+          "label": "Travelers premium audit guidance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "checked_at": "2026-12-31T06:25:33.399Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask about injury management and premium audits Premium estimates are usually reconciled against actual eligible payroll or other exposures at audit.",
+      "evidence_links": [
+        {
+          "url": "https://www.pieinsurance.com/workers-comp",
+          "label": "workers&8217; compensation for small businesses",
+          "availability": {
+            "url": "https://www.pieinsurance.com/workers-comp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/workers-comp",
+            "checked_at": "2026-12-31T06:25:33.320Z"
+          }
+        },
+        {
+          "url": "https://www.piequote.com/agency/target-classes/construction",
+          "label": "construction target classes",
+          "availability": {
+            "url": "https://www.piequote.com/agency/target-classes/construction",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.piequote.com/agency/target-classes/construction",
+            "checked_at": "2026-12-31T06:25:33.322Z"
+          }
+        },
+        {
+          "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+          "label": "underwriting guidelines",
+          "availability": {
+            "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "checked_at": "2026-12-31T06:25:33.227Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/industries/construction/",
+          "label": "Liberty Mutual's construction insurance practice",
+          "availability": {
+            "url": "https://business.libertymutual.com/industries/construction/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/industries/construction/",
+            "checked_at": "2026-12-31T06:25:33.225Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+          "label": "workers&8217; compensation materials",
+          "availability": {
+            "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "checked_at": "2026-12-31T06:25:33.250Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+          "label": "Travelers explains that rate-based calculation",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "checked_at": "2026-12-31T06:25:33.434Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+          "label": "Travelers premium audit guidance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "checked_at": "2026-12-31T06:25:33.399Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Keep time records where state classification rules permit a split, obtain and verify subcontractor certificates, document the work and maintain current payroll reports.",
+      "evidence_links": [
+        {
+          "url": "https://www.pieinsurance.com/workers-comp",
+          "label": "workers&8217; compensation for small businesses",
+          "availability": {
+            "url": "https://www.pieinsurance.com/workers-comp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/workers-comp",
+            "checked_at": "2026-12-31T06:25:33.320Z"
+          }
+        },
+        {
+          "url": "https://www.piequote.com/agency/target-classes/construction",
+          "label": "construction target classes",
+          "availability": {
+            "url": "https://www.piequote.com/agency/target-classes/construction",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.piequote.com/agency/target-classes/construction",
+            "checked_at": "2026-12-31T06:25:33.322Z"
+          }
+        },
+        {
+          "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+          "label": "underwriting guidelines",
+          "availability": {
+            "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "checked_at": "2026-12-31T06:25:33.227Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/industries/construction/",
+          "label": "Liberty Mutual's construction insurance practice",
+          "availability": {
+            "url": "https://business.libertymutual.com/industries/construction/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/industries/construction/",
+            "checked_at": "2026-12-31T06:25:33.225Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+          "label": "workers&8217; compensation materials",
+          "availability": {
+            "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "checked_at": "2026-12-31T06:25:33.250Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+          "label": "Travelers explains that rate-based calculation",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "checked_at": "2026-12-31T06:25:33.434Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+          "label": "Travelers premium audit guidance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "checked_at": "2026-12-31T06:25:33.399Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Use a sample year-end audit to test the construction quote Consider a contractor with $300,000 in estimated annual payroll.",
+      "evidence_links": [
+        {
+          "url": "https://www.pieinsurance.com/workers-comp",
+          "label": "workers&8217; compensation for small businesses",
+          "availability": {
+            "url": "https://www.pieinsurance.com/workers-comp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/workers-comp",
+            "checked_at": "2026-12-31T06:25:33.320Z"
+          }
+        },
+        {
+          "url": "https://www.piequote.com/agency/target-classes/construction",
+          "label": "construction target classes",
+          "availability": {
+            "url": "https://www.piequote.com/agency/target-classes/construction",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.piequote.com/agency/target-classes/construction",
+            "checked_at": "2026-12-31T06:25:33.322Z"
+          }
+        },
+        {
+          "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+          "label": "underwriting guidelines",
+          "availability": {
+            "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "checked_at": "2026-12-31T06:25:33.227Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/industries/construction/",
+          "label": "Liberty Mutual's construction insurance practice",
+          "availability": {
+            "url": "https://business.libertymutual.com/industries/construction/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/industries/construction/",
+            "checked_at": "2026-12-31T06:25:33.225Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+          "label": "workers&8217; compensation materials",
+          "availability": {
+            "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "checked_at": "2026-12-31T06:25:33.250Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+          "label": "Travelers explains that rate-based calculation",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "checked_at": "2026-12-31T06:25:33.434Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+          "label": "Travelers premium audit guidance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "checked_at": "2026-12-31T06:25:33.399Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its records distinguish $180,000 of work in one construction classification, $90,000 in another and $30,000 of clerical payroll if separately permitted.",
+      "evidence_links": [
+        {
+          "url": "https://www.pieinsurance.com/workers-comp",
+          "label": "workers&8217; compensation for small businesses",
+          "availability": {
+            "url": "https://www.pieinsurance.com/workers-comp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/workers-comp",
+            "checked_at": "2026-12-31T06:25:33.320Z"
+          }
+        },
+        {
+          "url": "https://www.piequote.com/agency/target-classes/construction",
+          "label": "construction target classes",
+          "availability": {
+            "url": "https://www.piequote.com/agency/target-classes/construction",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.piequote.com/agency/target-classes/construction",
+            "checked_at": "2026-12-31T06:25:33.322Z"
+          }
+        },
+        {
+          "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+          "label": "underwriting guidelines",
+          "availability": {
+            "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "checked_at": "2026-12-31T06:25:33.227Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/industries/construction/",
+          "label": "Liberty Mutual's construction insurance practice",
+          "availability": {
+            "url": "https://business.libertymutual.com/industries/construction/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/industries/construction/",
+            "checked_at": "2026-12-31T06:25:33.225Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+          "label": "workers&8217; compensation materials",
+          "availability": {
+            "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "checked_at": "2026-12-31T06:25:33.250Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+          "label": "Travelers explains that rate-based calculation",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "checked_at": "2026-12-31T06:25:33.434Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+          "label": "Travelers premium audit guidance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "checked_at": "2026-12-31T06:25:33.399Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The proposed carrier may apply different rates to each classification according to the state's rules, rather than an identical rate to all $300,000.",
+      "evidence_links": [
+        {
+          "url": "https://www.pieinsurance.com/workers-comp",
+          "label": "workers&8217; compensation for small businesses",
+          "availability": {
+            "url": "https://www.pieinsurance.com/workers-comp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/workers-comp",
+            "checked_at": "2026-12-31T06:25:33.320Z"
+          }
+        },
+        {
+          "url": "https://www.piequote.com/agency/target-classes/construction",
+          "label": "construction target classes",
+          "availability": {
+            "url": "https://www.piequote.com/agency/target-classes/construction",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.piequote.com/agency/target-classes/construction",
+            "checked_at": "2026-12-31T06:25:33.322Z"
+          }
+        },
+        {
+          "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+          "label": "underwriting guidelines",
+          "availability": {
+            "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "checked_at": "2026-12-31T06:25:33.227Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/industries/construction/",
+          "label": "Liberty Mutual's construction insurance practice",
+          "availability": {
+            "url": "https://business.libertymutual.com/industries/construction/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/industries/construction/",
+            "checked_at": "2026-12-31T06:25:33.225Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+          "label": "workers&8217; compensation materials",
+          "availability": {
+            "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "checked_at": "2026-12-31T06:25:33.250Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+          "label": "Travelers explains that rate-based calculation",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "checked_at": "2026-12-31T06:25:33.434Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+          "label": "Travelers premium audit guidance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "checked_at": "2026-12-31T06:25:33.399Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Classification eligibility, allowed payroll division and the provision for clerical work should be confirmed with the insurer or rating authority rather than assumed.",
+      "evidence_links": [
+        {
+          "url": "https://www.pieinsurance.com/workers-comp",
+          "label": "workers&8217; compensation for small businesses",
+          "availability": {
+            "url": "https://www.pieinsurance.com/workers-comp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/workers-comp",
+            "checked_at": "2026-12-31T06:25:33.320Z"
+          }
+        },
+        {
+          "url": "https://www.piequote.com/agency/target-classes/construction",
+          "label": "construction target classes",
+          "availability": {
+            "url": "https://www.piequote.com/agency/target-classes/construction",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.piequote.com/agency/target-classes/construction",
+            "checked_at": "2026-12-31T06:25:33.322Z"
+          }
+        },
+        {
+          "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+          "label": "underwriting guidelines",
+          "availability": {
+            "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "checked_at": "2026-12-31T06:25:33.227Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/industries/construction/",
+          "label": "Liberty Mutual's construction insurance practice",
+          "availability": {
+            "url": "https://business.libertymutual.com/industries/construction/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/industries/construction/",
+            "checked_at": "2026-12-31T06:25:33.225Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+          "label": "workers&8217; compensation materials",
+          "availability": {
+            "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "checked_at": "2026-12-31T06:25:33.250Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+          "label": "Travelers explains that rate-based calculation",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "checked_at": "2026-12-31T06:25:33.434Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+          "label": "Travelers premium audit guidance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "checked_at": "2026-12-31T06:25:33.399Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "By the end of a busy year, field payroll could rise by $80,000.",
+      "evidence_links": [
+        {
+          "url": "https://www.pieinsurance.com/workers-comp",
+          "label": "workers&8217; compensation for small businesses",
+          "availability": {
+            "url": "https://www.pieinsurance.com/workers-comp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/workers-comp",
+            "checked_at": "2026-12-31T06:25:33.320Z"
+          }
+        },
+        {
+          "url": "https://www.piequote.com/agency/target-classes/construction",
+          "label": "construction target classes",
+          "availability": {
+            "url": "https://www.piequote.com/agency/target-classes/construction",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.piequote.com/agency/target-classes/construction",
+            "checked_at": "2026-12-31T06:25:33.322Z"
+          }
+        },
+        {
+          "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+          "label": "underwriting guidelines",
+          "availability": {
+            "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "checked_at": "2026-12-31T06:25:33.227Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/industries/construction/",
+          "label": "Liberty Mutual's construction insurance practice",
+          "availability": {
+            "url": "https://business.libertymutual.com/industries/construction/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/industries/construction/",
+            "checked_at": "2026-12-31T06:25:33.225Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+          "label": "workers&8217; compensation materials",
+          "availability": {
+            "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "checked_at": "2026-12-31T06:25:33.250Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+          "label": "Travelers explains that rate-based calculation",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "checked_at": "2026-12-31T06:25:33.434Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+          "label": "Travelers premium audit guidance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "checked_at": "2026-12-31T06:25:33.399Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A $4 hypothetical manual rate per $100 of that additional payroll would represent $3,200 in additional manual premium before other rating factors, assessments and minimum premiums.",
+      "evidence_links": [
+        {
+          "url": "https://www.pieinsurance.com/workers-comp",
+          "label": "workers&8217; compensation for small businesses",
+          "availability": {
+            "url": "https://www.pieinsurance.com/workers-comp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/workers-comp",
+            "checked_at": "2026-12-31T06:25:33.320Z"
+          }
+        },
+        {
+          "url": "https://www.piequote.com/agency/target-classes/construction",
+          "label": "construction target classes",
+          "availability": {
+            "url": "https://www.piequote.com/agency/target-classes/construction",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.piequote.com/agency/target-classes/construction",
+            "checked_at": "2026-12-31T06:25:33.322Z"
+          }
+        },
+        {
+          "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+          "label": "underwriting guidelines",
+          "availability": {
+            "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "checked_at": "2026-12-31T06:25:33.227Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/industries/construction/",
+          "label": "Liberty Mutual's construction insurance practice",
+          "availability": {
+            "url": "https://business.libertymutual.com/industries/construction/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/industries/construction/",
+            "checked_at": "2026-12-31T06:25:33.225Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+          "label": "workers&8217; compensation materials",
+          "availability": {
+            "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "checked_at": "2026-12-31T06:25:33.250Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+          "label": "Travelers explains that rate-based calculation",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "checked_at": "2026-12-31T06:25:33.434Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+          "label": "Travelers premium audit guidance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "checked_at": "2026-12-31T06:25:33.399Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "That example does not represent Pie or Liberty Mutual's actual rates, but it reveals why the initial invoice is rarely enough evidence to assess final cost.",
+      "evidence_links": [
+        {
+          "url": "https://www.pieinsurance.com/workers-comp",
+          "label": "workers&8217; compensation for small businesses",
+          "availability": {
+            "url": "https://www.pieinsurance.com/workers-comp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/workers-comp",
+            "checked_at": "2026-12-31T06:25:33.320Z"
+          }
+        },
+        {
+          "url": "https://www.piequote.com/agency/target-classes/construction",
+          "label": "construction target classes",
+          "availability": {
+            "url": "https://www.piequote.com/agency/target-classes/construction",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.piequote.com/agency/target-classes/construction",
+            "checked_at": "2026-12-31T06:25:33.322Z"
+          }
+        },
+        {
+          "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+          "label": "underwriting guidelines",
+          "availability": {
+            "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "checked_at": "2026-12-31T06:25:33.227Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/industries/construction/",
+          "label": "Liberty Mutual's construction insurance practice",
+          "availability": {
+            "url": "https://business.libertymutual.com/industries/construction/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/industries/construction/",
+            "checked_at": "2026-12-31T06:25:33.225Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+          "label": "workers&8217; compensation materials",
+          "availability": {
+            "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "checked_at": "2026-12-31T06:25:33.250Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+          "label": "Travelers explains that rate-based calculation",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "checked_at": "2026-12-31T06:25:33.434Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+          "label": "Travelers premium audit guidance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "checked_at": "2026-12-31T06:25:33.399Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Use a repeatable monthly payroll review: reconcile wages to the job or trade classification, preserve time records, document subcontractors and obtain evidence of their own workers' compensation coverage where applicable.",
+      "evidence_links": [
+        {
+          "url": "https://www.pieinsurance.com/workers-comp",
+          "label": "workers&8217; compensation for small businesses",
+          "availability": {
+            "url": "https://www.pieinsurance.com/workers-comp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/workers-comp",
+            "checked_at": "2026-12-31T06:25:33.320Z"
+          }
+        },
+        {
+          "url": "https://www.piequote.com/agency/target-classes/construction",
+          "label": "construction target classes",
+          "availability": {
+            "url": "https://www.piequote.com/agency/target-classes/construction",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.piequote.com/agency/target-classes/construction",
+            "checked_at": "2026-12-31T06:25:33.322Z"
+          }
+        },
+        {
+          "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+          "label": "underwriting guidelines",
+          "availability": {
+            "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "checked_at": "2026-12-31T06:25:33.227Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/industries/construction/",
+          "label": "Liberty Mutual's construction insurance practice",
+          "availability": {
+            "url": "https://business.libertymutual.com/industries/construction/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/industries/construction/",
+            "checked_at": "2026-12-31T06:25:33.225Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+          "label": "workers&8217; compensation materials",
+          "availability": {
+            "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "checked_at": "2026-12-31T06:25:33.250Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+          "label": "Travelers explains that rate-based calculation",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "checked_at": "2026-12-31T06:25:33.434Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+          "label": "Travelers premium audit guidance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "checked_at": "2026-12-31T06:25:33.399Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The Travelers premium audit guidance offers a practical overview of the records insurers may request.",
+      "evidence_links": [
+        {
+          "url": "https://www.pieinsurance.com/workers-comp",
+          "label": "workers&8217; compensation for small businesses",
+          "availability": {
+            "url": "https://www.pieinsurance.com/workers-comp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/workers-comp",
+            "checked_at": "2026-12-31T06:25:33.320Z"
+          }
+        },
+        {
+          "url": "https://www.piequote.com/agency/target-classes/construction",
+          "label": "construction target classes",
+          "availability": {
+            "url": "https://www.piequote.com/agency/target-classes/construction",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.piequote.com/agency/target-classes/construction",
+            "checked_at": "2026-12-31T06:25:33.322Z"
+          }
+        },
+        {
+          "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+          "label": "underwriting guidelines",
+          "availability": {
+            "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "checked_at": "2026-12-31T06:25:33.227Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/industries/construction/",
+          "label": "Liberty Mutual's construction insurance practice",
+          "availability": {
+            "url": "https://business.libertymutual.com/industries/construction/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/industries/construction/",
+            "checked_at": "2026-12-31T06:25:33.225Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+          "label": "workers&8217; compensation materials",
+          "availability": {
+            "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "checked_at": "2026-12-31T06:25:33.250Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+          "label": "Travelers explains that rate-based calculation",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "checked_at": "2026-12-31T06:25:33.434Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+          "label": "Travelers premium audit guidance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "checked_at": "2026-12-31T06:25:33.399Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Requirements and includable remuneration vary by state and policy.",
+      "evidence_links": [
+        {
+          "url": "https://www.pieinsurance.com/workers-comp",
+          "label": "workers&8217; compensation for small businesses",
+          "availability": {
+            "url": "https://www.pieinsurance.com/workers-comp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/workers-comp",
+            "checked_at": "2026-12-31T06:25:33.320Z"
+          }
+        },
+        {
+          "url": "https://www.piequote.com/agency/target-classes/construction",
+          "label": "construction target classes",
+          "availability": {
+            "url": "https://www.piequote.com/agency/target-classes/construction",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.piequote.com/agency/target-classes/construction",
+            "checked_at": "2026-12-31T06:25:33.322Z"
+          }
+        },
+        {
+          "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+          "label": "underwriting guidelines",
+          "availability": {
+            "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "checked_at": "2026-12-31T06:25:33.227Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/industries/construction/",
+          "label": "Liberty Mutual's construction insurance practice",
+          "availability": {
+            "url": "https://business.libertymutual.com/industries/construction/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/industries/construction/",
+            "checked_at": "2026-12-31T06:25:33.225Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+          "label": "workers&8217; compensation materials",
+          "availability": {
+            "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "checked_at": "2026-12-31T06:25:33.250Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+          "label": "Travelers explains that rate-based calculation",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "checked_at": "2026-12-31T06:25:33.434Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+          "label": "Travelers premium audit guidance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "checked_at": "2026-12-31T06:25:33.399Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Establish an internal reporting process, locate the carrier's claims contact and determine whether each job site needs a different medical care arrangement under state rules.",
+      "evidence_links": [
+        {
+          "url": "https://www.pieinsurance.com/workers-comp",
+          "label": "workers&8217; compensation for small businesses",
+          "availability": {
+            "url": "https://www.pieinsurance.com/workers-comp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/workers-comp",
+            "checked_at": "2026-12-31T06:25:33.320Z"
+          }
+        },
+        {
+          "url": "https://www.piequote.com/agency/target-classes/construction",
+          "label": "construction target classes",
+          "availability": {
+            "url": "https://www.piequote.com/agency/target-classes/construction",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.piequote.com/agency/target-classes/construction",
+            "checked_at": "2026-12-31T06:25:33.322Z"
+          }
+        },
+        {
+          "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+          "label": "underwriting guidelines",
+          "availability": {
+            "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "checked_at": "2026-12-31T06:25:33.227Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/industries/construction/",
+          "label": "Liberty Mutual's construction insurance practice",
+          "availability": {
+            "url": "https://business.libertymutual.com/industries/construction/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/industries/construction/",
+            "checked_at": "2026-12-31T06:25:33.225Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+          "label": "workers&8217; compensation materials",
+          "availability": {
+            "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "checked_at": "2026-12-31T06:25:33.250Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+          "label": "Travelers explains that rate-based calculation",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "checked_at": "2026-12-31T06:25:33.434Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+          "label": "Travelers premium audit guidance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "checked_at": "2026-12-31T06:25:33.399Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A claims service that helps the company promptly report injuries and identify appropriate work restrictions can be operationally valuable even when another carrier offers a slightly lower initial price.",
+      "evidence_links": [
+        {
+          "url": "https://www.pieinsurance.com/workers-comp",
+          "label": "workers&8217; compensation for small businesses",
+          "availability": {
+            "url": "https://www.pieinsurance.com/workers-comp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/workers-comp",
+            "checked_at": "2026-12-31T06:25:33.320Z"
+          }
+        },
+        {
+          "url": "https://www.piequote.com/agency/target-classes/construction",
+          "label": "construction target classes",
+          "availability": {
+            "url": "https://www.piequote.com/agency/target-classes/construction",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.piequote.com/agency/target-classes/construction",
+            "checked_at": "2026-12-31T06:25:33.322Z"
+          }
+        },
+        {
+          "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+          "label": "underwriting guidelines",
+          "availability": {
+            "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "checked_at": "2026-12-31T06:25:33.227Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/industries/construction/",
+          "label": "Liberty Mutual's construction insurance practice",
+          "availability": {
+            "url": "https://business.libertymutual.com/industries/construction/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/industries/construction/",
+            "checked_at": "2026-12-31T06:25:33.225Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+          "label": "workers&8217; compensation materials",
+          "availability": {
+            "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "checked_at": "2026-12-31T06:25:33.250Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+          "label": "Travelers explains that rate-based calculation",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "checked_at": "2026-12-31T06:25:33.434Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+          "label": "Travelers premium audit guidance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "checked_at": "2026-12-31T06:25:33.399Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Request comparable quotes with the same policy dates, states, classifications, payroll, employer liability limits, loss runs and subcontractor exposures.",
+      "evidence_links": [
+        {
+          "url": "https://www.pieinsurance.com/workers-comp",
+          "label": "workers&8217; compensation for small businesses",
+          "availability": {
+            "url": "https://www.pieinsurance.com/workers-comp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/workers-comp",
+            "checked_at": "2026-12-31T06:25:33.320Z"
+          }
+        },
+        {
+          "url": "https://www.piequote.com/agency/target-classes/construction",
+          "label": "construction target classes",
+          "availability": {
+            "url": "https://www.piequote.com/agency/target-classes/construction",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.piequote.com/agency/target-classes/construction",
+            "checked_at": "2026-12-31T06:25:33.322Z"
+          }
+        },
+        {
+          "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+          "label": "underwriting guidelines",
+          "availability": {
+            "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "checked_at": "2026-12-31T06:25:33.227Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/industries/construction/",
+          "label": "Liberty Mutual's construction insurance practice",
+          "availability": {
+            "url": "https://business.libertymutual.com/industries/construction/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/industries/construction/",
+            "checked_at": "2026-12-31T06:25:33.225Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+          "label": "workers&8217; compensation materials",
+          "availability": {
+            "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "checked_at": "2026-12-31T06:25:33.250Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+          "label": "Travelers explains that rate-based calculation",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "checked_at": "2026-12-31T06:25:33.434Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+          "label": "Travelers premium audit guidance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "checked_at": "2026-12-31T06:25:33.399Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For a contractor managing more intricate jobs and insurance obligations, include Liberty Mutual in the process.",
+      "evidence_links": [
+        {
+          "url": "https://www.pieinsurance.com/workers-comp",
+          "label": "workers&8217; compensation for small businesses",
+          "availability": {
+            "url": "https://www.pieinsurance.com/workers-comp",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/workers-comp",
+            "checked_at": "2026-12-31T06:25:33.320Z"
+          }
+        },
+        {
+          "url": "https://www.piequote.com/agency/target-classes/construction",
+          "label": "construction target classes",
+          "availability": {
+            "url": "https://www.piequote.com/agency/target-classes/construction",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.piequote.com/agency/target-classes/construction",
+            "checked_at": "2026-12-31T06:25:33.322Z"
+          }
+        },
+        {
+          "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+          "label": "underwriting guidelines",
+          "availability": {
+            "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+            "checked_at": "2026-12-31T06:25:33.227Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/industries/construction/",
+          "label": "Liberty Mutual's construction insurance practice",
+          "availability": {
+            "url": "https://business.libertymutual.com/industries/construction/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/industries/construction/",
+            "checked_at": "2026-12-31T06:25:33.225Z"
+          }
+        },
+        {
+          "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+          "label": "workers&8217; compensation materials",
+          "availability": {
+            "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+            "checked_at": "2026-12-31T06:25:33.250Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+          "label": "Travelers explains that rate-based calculation",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+            "checked_at": "2026-12-31T06:25:33.434Z"
+          }
+        },
+        {
+          "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+          "label": "Travelers premium audit guidance",
+          "availability": {
+            "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+            "checked_at": "2026-12-31T06:25:33.399Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.pieinsurance.com/workers-comp",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.pieinsurance.com/workers-comp",
+      "checked_at": "2026-12-31T06:25:33.320Z"
+    },
+    {
+      "url": "https://www.piequote.com/agency/target-classes/construction",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.piequote.com/agency/target-classes/construction",
+      "checked_at": "2026-12-31T06:25:33.322Z"
+    },
+    {
+      "url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.pieinsurance.com/agency/workers-comp/underwriting-guidelines",
+      "checked_at": "2026-12-31T06:25:33.227Z"
+    },
+    {
+      "url": "https://business.libertymutual.com/industries/construction/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://business.libertymutual.com/industries/construction/",
+      "checked_at": "2026-12-31T06:25:33.225Z"
+    },
+    {
+      "url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://business.libertymutual.com/commercial-solutions/workers-compensation/",
+      "checked_at": "2026-12-31T06:25:33.250Z"
+    },
+    {
+      "url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.travelers.com/business-insurance/workers-compensation/workers-comp-cost",
+      "checked_at": "2026-12-31T06:25:33.434Z"
+    },
+    {
+      "url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.travelers.com/business-insurance/services/premium-audit/workers-compensation-premium-audit",
+      "checked_at": "2026-12-31T06:25:33.399Z"
+    }
+  ]
+}

@@ -1,0 +1,1045 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": ">-",
+    "slug": "embroker-vs-vouch-startup-insurance",
+    "source_file": "src/content/posts/embroker-vs-vouch-startup-insurance.md"
+  },
+  "generated_at": "2026-12-31T06:25:19.639Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 27,
+    "claims_with_source_links": 27,
+    "claims_needing_sources": 0,
+    "source_links_tested": 8,
+    "accessible_source_links": 8,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "The broker that understands your funding structure, revenue model, geography and technology may be more useful than the one quoting the smallest premium for a basic bundle.",
+      "evidence_links": [
+        {
+          "url": "https://www.embroker.com/",
+          "label": "Embroker",
+          "availability": {
+            "url": "https://www.embroker.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.embroker.com/",
+            "checked_at": "2026-12-31T06:25:19.376Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Build the startup insurance package around distinct risks Coverage Startup exposure Question for the broker Directors and officers (D&amp;O) Allegations concerning management and board decisions Which entities, directors and claims are covered?",
+      "evidence_links": [
+        {
+          "url": "https://www.embroker.com/",
+          "label": "Embroker",
+          "availability": {
+            "url": "https://www.embroker.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.embroker.com/",
+            "checked_at": "2026-12-31T06:25:19.376Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Technology E&amp;O Customer losses attributed to errors in product or service Does the definition include your software, integrations and services?",
+      "evidence_links": [
+        {
+          "url": "https://www.embroker.com/",
+          "label": "Embroker",
+          "availability": {
+            "url": "https://www.embroker.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.embroker.com/",
+            "checked_at": "2026-12-31T06:25:19.376Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A D&amp;O policy may pay covered defense costs, but which company and individual claims qualify turns on the wording.",
+      "evidence_links": [
+        {
+          "url": "https://www.embroker.com/",
+          "label": "Embroker",
+          "availability": {
+            "url": "https://www.embroker.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.embroker.com/",
+            "checked_at": "2026-12-31T06:25:19.376Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Workers&8217; compensation needs to be addressed separately in each relevant state.",
+      "evidence_links": [
+        {
+          "url": "https://www.embroker.com/",
+          "label": "Embroker",
+          "availability": {
+            "url": "https://www.embroker.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.embroker.com/",
+            "checked_at": "2026-12-31T06:25:19.376Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The quote must still establish which underwriting company issues each policy, the actual policy period, relevant exclusions, required investor protections and claims reporting.",
+      "evidence_links": [
+        {
+          "url": "https://www.embroker.com/blog/the-new-standard-in-insurance-for-startups/",
+          "label": "startup program for VC-backed technology businesses",
+          "availability": {
+            "url": "https://www.embroker.com/blog/the-new-standard-in-insurance-for-startups/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.embroker.com/blog/the-new-standard-in-insurance-for-startups/",
+            "checked_at": "2026-12-31T06:25:19.466Z"
+          }
+        },
+        {
+          "url": "https://www.embroker.com/blog/embroker-launches-first-ever-fully-digital-directors-and-officers-policy/",
+          "label": "program announcement",
+          "availability": {
+            "url": "https://www.embroker.com/blog/embroker-launches-first-ever-fully-digital-directors-and-officers-policy/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.embroker.com/blog/embroker-launches-first-ever-fully-digital-directors-and-officers-policy/",
+            "checked_at": "2026-12-31T06:25:19.596Z"
+          }
+        },
+        {
+          "url": "https://www.embroker.com/blog/insurance-due-diligence/",
+          "label": "insurance due diligence for investment",
+          "availability": {
+            "url": "https://www.embroker.com/blog/insurance-due-diligence/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.embroker.com/blog/insurance-due-diligence/",
+            "checked_at": "2026-12-31T06:25:19.477Z"
+          }
+        },
+        {
+          "url": "https://www.vouch.us/",
+          "label": "Vouch",
+          "availability": {
+            "url": "https://www.vouch.us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/",
+            "checked_at": "2026-12-31T06:25:19.412Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Vouch: coverage organized around technology-company growth Source · Vouch",
+      "evidence_links": [
+        {
+          "url": "https://www.embroker.com/blog/the-new-standard-in-insurance-for-startups/",
+          "label": "startup program for VC-backed technology businesses",
+          "availability": {
+            "url": "https://www.embroker.com/blog/the-new-standard-in-insurance-for-startups/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.embroker.com/blog/the-new-standard-in-insurance-for-startups/",
+            "checked_at": "2026-12-31T06:25:19.466Z"
+          }
+        },
+        {
+          "url": "https://www.embroker.com/blog/embroker-launches-first-ever-fully-digital-directors-and-officers-policy/",
+          "label": "program announcement",
+          "availability": {
+            "url": "https://www.embroker.com/blog/embroker-launches-first-ever-fully-digital-directors-and-officers-policy/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.embroker.com/blog/embroker-launches-first-ever-fully-digital-directors-and-officers-policy/",
+            "checked_at": "2026-12-31T06:25:19.596Z"
+          }
+        },
+        {
+          "url": "https://www.embroker.com/blog/insurance-due-diligence/",
+          "label": "insurance due diligence for investment",
+          "availability": {
+            "url": "https://www.embroker.com/blog/insurance-due-diligence/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.embroker.com/blog/insurance-due-diligence/",
+            "checked_at": "2026-12-31T06:25:19.477Z"
+          }
+        },
+        {
+          "url": "https://www.vouch.us/",
+          "label": "Vouch",
+          "availability": {
+            "url": "https://www.vouch.us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/",
+            "checked_at": "2026-12-31T06:25:19.412Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Vouch&8217;s technology offering identifies its role as a broker serving emerging and mature tech companies.",
+      "evidence_links": [
+        {
+          "url": "https://www.vouch.us/technology",
+          "label": "Vouch&8217;s technology offering",
+          "availability": {
+            "url": "https://www.vouch.us/technology",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/technology",
+            "checked_at": "2026-12-31T06:25:19.426Z"
+          }
+        },
+        {
+          "url": "https://getcovered.vouch.us/",
+          "label": "startup coverage recommendation tool",
+          "availability": {
+            "url": "https://getcovered.vouch.us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://getcovered.vouch.us/",
+            "checked_at": "2026-12-31T06:25:19.639Z"
+          }
+        },
+        {
+          "url": "https://www.vouch.us/venture/indexventures",
+          "label": "startup insurance materials",
+          "availability": {
+            "url": "https://www.vouch.us/venture/indexventures",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/venture/indexventures",
+            "checked_at": "2026-12-31T06:25:19.588Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its startup coverage recommendation tool distinguishes foundational insurance from protection for financial losses caused by technology product mistakes.",
+      "evidence_links": [
+        {
+          "url": "https://www.vouch.us/technology",
+          "label": "Vouch&8217;s technology offering",
+          "availability": {
+            "url": "https://www.vouch.us/technology",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/technology",
+            "checked_at": "2026-12-31T06:25:19.426Z"
+          }
+        },
+        {
+          "url": "https://getcovered.vouch.us/",
+          "label": "startup coverage recommendation tool",
+          "availability": {
+            "url": "https://getcovered.vouch.us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://getcovered.vouch.us/",
+            "checked_at": "2026-12-31T06:25:19.639Z"
+          }
+        },
+        {
+          "url": "https://www.vouch.us/venture/indexventures",
+          "label": "startup insurance materials",
+          "availability": {
+            "url": "https://www.vouch.us/venture/indexventures",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/venture/indexventures",
+            "checked_at": "2026-12-31T06:25:19.588Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Vouch also discusses coverage needs arising from investment and employment through its startup insurance materials .",
+      "evidence_links": [
+        {
+          "url": "https://www.vouch.us/technology",
+          "label": "Vouch&8217;s technology offering",
+          "availability": {
+            "url": "https://www.vouch.us/technology",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/technology",
+            "checked_at": "2026-12-31T06:25:19.426Z"
+          }
+        },
+        {
+          "url": "https://getcovered.vouch.us/",
+          "label": "startup coverage recommendation tool",
+          "availability": {
+            "url": "https://getcovered.vouch.us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://getcovered.vouch.us/",
+            "checked_at": "2026-12-31T06:25:19.639Z"
+          }
+        },
+        {
+          "url": "https://www.vouch.us/venture/indexventures",
+          "label": "startup insurance materials",
+          "availability": {
+            "url": "https://www.vouch.us/venture/indexventures",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/venture/indexventures",
+            "checked_at": "2026-12-31T06:25:19.588Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Confirm that the assigned team can adjust policies quickly when operations change, and that the proposed technology E&amp;O definition fits the revenue-generating product, especially if the company also performs consulting, integration or AI-enabled services.",
+      "evidence_links": [
+        {
+          "url": "https://www.vouch.us/technology",
+          "label": "Vouch&8217;s technology offering",
+          "availability": {
+            "url": "https://www.vouch.us/technology",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/technology",
+            "checked_at": "2026-12-31T06:25:19.426Z"
+          }
+        },
+        {
+          "url": "https://getcovered.vouch.us/",
+          "label": "startup coverage recommendation tool",
+          "availability": {
+            "url": "https://getcovered.vouch.us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://getcovered.vouch.us/",
+            "checked_at": "2026-12-31T06:25:19.639Z"
+          }
+        },
+        {
+          "url": "https://www.vouch.us/venture/indexventures",
+          "label": "startup insurance materials",
+          "availability": {
+            "url": "https://www.vouch.us/venture/indexventures",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/venture/indexventures",
+            "checked_at": "2026-12-31T06:25:19.588Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Why the same $1 million limit may not be the same coverage Imagine two hypothetical D&amp;O quotes with a $1 million aggregate.",
+      "evidence_links": [
+        {
+          "url": "https://www.vouch.us/technology",
+          "label": "Vouch&8217;s technology offering",
+          "availability": {
+            "url": "https://www.vouch.us/technology",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/technology",
+            "checked_at": "2026-12-31T06:25:19.426Z"
+          }
+        },
+        {
+          "url": "https://getcovered.vouch.us/",
+          "label": "startup coverage recommendation tool",
+          "availability": {
+            "url": "https://getcovered.vouch.us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://getcovered.vouch.us/",
+            "checked_at": "2026-12-31T06:25:19.639Z"
+          }
+        },
+        {
+          "url": "https://www.vouch.us/venture/indexventures",
+          "label": "startup insurance materials",
+          "availability": {
+            "url": "https://www.vouch.us/venture/indexventures",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/venture/indexventures",
+            "checked_at": "2026-12-31T06:25:19.588Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "One includes defense costs within the limit; the other has different treatment for defense expenses.",
+      "evidence_links": [
+        {
+          "url": "https://www.vouch.us/technology",
+          "label": "Vouch&8217;s technology offering",
+          "availability": {
+            "url": "https://www.vouch.us/technology",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/technology",
+            "checked_at": "2026-12-31T06:25:19.426Z"
+          }
+        },
+        {
+          "url": "https://getcovered.vouch.us/",
+          "label": "startup coverage recommendation tool",
+          "availability": {
+            "url": "https://getcovered.vouch.us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://getcovered.vouch.us/",
+            "checked_at": "2026-12-31T06:25:19.639Z"
+          }
+        },
+        {
+          "url": "https://www.vouch.us/venture/indexventures",
+          "label": "startup insurance materials",
+          "availability": {
+            "url": "https://www.vouch.us/venture/indexventures",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/venture/indexventures",
+            "checked_at": "2026-12-31T06:25:19.588Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If defense consumes $300,000 of the first aggregate, only $700,000 may remain for other covered amounts.",
+      "evidence_links": [
+        {
+          "url": "https://www.vouch.us/technology",
+          "label": "Vouch&8217;s technology offering",
+          "availability": {
+            "url": "https://www.vouch.us/technology",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/technology",
+            "checked_at": "2026-12-31T06:25:19.426Z"
+          }
+        },
+        {
+          "url": "https://getcovered.vouch.us/",
+          "label": "startup coverage recommendation tool",
+          "availability": {
+            "url": "https://getcovered.vouch.us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://getcovered.vouch.us/",
+            "checked_at": "2026-12-31T06:25:19.639Z"
+          }
+        },
+        {
+          "url": "https://www.vouch.us/venture/indexventures",
+          "label": "startup insurance materials",
+          "availability": {
+            "url": "https://www.vouch.us/venture/indexventures",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/venture/indexventures",
+            "checked_at": "2026-12-31T06:25:19.588Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Replacing an insurer just because the second year's premium is cheaper can create a serious gap if prior acts or pending matters are handled differently.",
+      "evidence_links": [
+        {
+          "url": "https://www.vouch.us/technology",
+          "label": "Vouch&8217;s technology offering",
+          "availability": {
+            "url": "https://www.vouch.us/technology",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/technology",
+            "checked_at": "2026-12-31T06:25:19.426Z"
+          }
+        },
+        {
+          "url": "https://getcovered.vouch.us/",
+          "label": "startup coverage recommendation tool",
+          "availability": {
+            "url": "https://getcovered.vouch.us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://getcovered.vouch.us/",
+            "checked_at": "2026-12-31T06:25:19.639Z"
+          }
+        },
+        {
+          "url": "https://www.vouch.us/venture/indexventures",
+          "label": "startup insurance materials",
+          "availability": {
+            "url": "https://www.vouch.us/venture/indexventures",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/venture/indexventures",
+            "checked_at": "2026-12-31T06:25:19.588Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Customer contracts, required coverage limits and annual recurring revenue.",
+      "evidence_links": [
+        {
+          "url": "https://www.vouch.us/technology",
+          "label": "Vouch&8217;s technology offering",
+          "availability": {
+            "url": "https://www.vouch.us/technology",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/technology",
+            "checked_at": "2026-12-31T06:25:19.426Z"
+          }
+        },
+        {
+          "url": "https://getcovered.vouch.us/",
+          "label": "startup coverage recommendation tool",
+          "availability": {
+            "url": "https://getcovered.vouch.us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://getcovered.vouch.us/",
+            "checked_at": "2026-12-31T06:25:19.639Z"
+          }
+        },
+        {
+          "url": "https://www.vouch.us/venture/indexventures",
+          "label": "startup insurance materials",
+          "availability": {
+            "url": "https://www.vouch.us/venture/indexventures",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/venture/indexventures",
+            "checked_at": "2026-12-31T06:25:19.588Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Countries served, location of employees and confidential information handled.",
+      "evidence_links": [
+        {
+          "url": "https://www.vouch.us/technology",
+          "label": "Vouch&8217;s technology offering",
+          "availability": {
+            "url": "https://www.vouch.us/technology",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/technology",
+            "checked_at": "2026-12-31T06:25:19.426Z"
+          }
+        },
+        {
+          "url": "https://getcovered.vouch.us/",
+          "label": "startup coverage recommendation tool",
+          "availability": {
+            "url": "https://getcovered.vouch.us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://getcovered.vouch.us/",
+            "checked_at": "2026-12-31T06:25:19.639Z"
+          }
+        },
+        {
+          "url": "https://www.vouch.us/venture/indexventures",
+          "label": "startup insurance materials",
+          "availability": {
+            "url": "https://www.vouch.us/venture/indexventures",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/venture/indexventures",
+            "checked_at": "2026-12-31T06:25:19.588Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Request a line-by-line proposal, including underlying insurers, annual cost, retention, limits, endorsements, claims service and any non-admitted placement disclosures.",
+      "evidence_links": [
+        {
+          "url": "https://www.vouch.us/technology",
+          "label": "Vouch&8217;s technology offering",
+          "availability": {
+            "url": "https://www.vouch.us/technology",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/technology",
+            "checked_at": "2026-12-31T06:25:19.426Z"
+          }
+        },
+        {
+          "url": "https://getcovered.vouch.us/",
+          "label": "startup coverage recommendation tool",
+          "availability": {
+            "url": "https://getcovered.vouch.us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://getcovered.vouch.us/",
+            "checked_at": "2026-12-31T06:25:19.639Z"
+          }
+        },
+        {
+          "url": "https://www.vouch.us/venture/indexventures",
+          "label": "startup insurance materials",
+          "availability": {
+            "url": "https://www.vouch.us/venture/indexventures",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/venture/indexventures",
+            "checked_at": "2026-12-31T06:25:19.588Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Have the company's legal and licensed insurance advisers review the investor and customer contract requirements.",
+      "evidence_links": [
+        {
+          "url": "https://www.vouch.us/technology",
+          "label": "Vouch&8217;s technology offering",
+          "availability": {
+            "url": "https://www.vouch.us/technology",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/technology",
+            "checked_at": "2026-12-31T06:25:19.426Z"
+          }
+        },
+        {
+          "url": "https://getcovered.vouch.us/",
+          "label": "startup coverage recommendation tool",
+          "availability": {
+            "url": "https://getcovered.vouch.us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://getcovered.vouch.us/",
+            "checked_at": "2026-12-31T06:25:19.639Z"
+          }
+        },
+        {
+          "url": "https://www.vouch.us/venture/indexventures",
+          "label": "startup insurance materials",
+          "availability": {
+            "url": "https://www.vouch.us/venture/indexventures",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/venture/indexventures",
+            "checked_at": "2026-12-31T06:25:19.588Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Ask both prospective brokers whether these changes need notice or new coverage; don't wait automatically for the renewal date.",
+      "evidence_links": [
+        {
+          "url": "https://www.vouch.us/technology",
+          "label": "Vouch&8217;s technology offering",
+          "availability": {
+            "url": "https://www.vouch.us/technology",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/technology",
+            "checked_at": "2026-12-31T06:25:19.426Z"
+          }
+        },
+        {
+          "url": "https://getcovered.vouch.us/",
+          "label": "startup coverage recommendation tool",
+          "availability": {
+            "url": "https://getcovered.vouch.us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://getcovered.vouch.us/",
+            "checked_at": "2026-12-31T06:25:19.639Z"
+          }
+        },
+        {
+          "url": "https://www.vouch.us/venture/indexventures",
+          "label": "startup insurance materials",
+          "availability": {
+            "url": "https://www.vouch.us/venture/indexventures",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/venture/indexventures",
+            "checked_at": "2026-12-31T06:25:19.588Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Look particularly closely at continuity for claims-made coverage.",
+      "evidence_links": [
+        {
+          "url": "https://www.vouch.us/technology",
+          "label": "Vouch&8217;s technology offering",
+          "availability": {
+            "url": "https://www.vouch.us/technology",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/technology",
+            "checked_at": "2026-12-31T06:25:19.426Z"
+          }
+        },
+        {
+          "url": "https://getcovered.vouch.us/",
+          "label": "startup coverage recommendation tool",
+          "availability": {
+            "url": "https://getcovered.vouch.us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://getcovered.vouch.us/",
+            "checked_at": "2026-12-31T06:25:19.639Z"
+          }
+        },
+        {
+          "url": "https://www.vouch.us/venture/indexventures",
+          "label": "startup insurance materials",
+          "availability": {
+            "url": "https://www.vouch.us/venture/indexventures",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/venture/indexventures",
+            "checked_at": "2026-12-31T06:25:19.588Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Find out whether any retroactive date applies, how known circumstances are treated and whether a claim or circumstance must be reported before the end of the policy period or during a specified reporting period.",
+      "evidence_links": [
+        {
+          "url": "https://www.vouch.us/technology",
+          "label": "Vouch&8217;s technology offering",
+          "availability": {
+            "url": "https://www.vouch.us/technology",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/technology",
+            "checked_at": "2026-12-31T06:25:19.426Z"
+          }
+        },
+        {
+          "url": "https://getcovered.vouch.us/",
+          "label": "startup coverage recommendation tool",
+          "availability": {
+            "url": "https://getcovered.vouch.us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://getcovered.vouch.us/",
+            "checked_at": "2026-12-31T06:25:19.639Z"
+          }
+        },
+        {
+          "url": "https://www.vouch.us/venture/indexventures",
+          "label": "startup insurance materials",
+          "availability": {
+            "url": "https://www.vouch.us/venture/indexventures",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/venture/indexventures",
+            "checked_at": "2026-12-31T06:25:19.588Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A data incident affects customers in a new country Which territory, notification expenses and third-party liabilities are addressed?",
+      "evidence_links": [
+        {
+          "url": "https://www.vouch.us/technology",
+          "label": "Vouch&8217;s technology offering",
+          "availability": {
+            "url": "https://www.vouch.us/technology",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/technology",
+            "checked_at": "2026-12-31T06:25:19.426Z"
+          }
+        },
+        {
+          "url": "https://getcovered.vouch.us/",
+          "label": "startup coverage recommendation tool",
+          "availability": {
+            "url": "https://getcovered.vouch.us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://getcovered.vouch.us/",
+            "checked_at": "2026-12-31T06:25:19.639Z"
+          }
+        },
+        {
+          "url": "https://www.vouch.us/venture/indexventures",
+          "label": "startup insurance materials",
+          "availability": {
+            "url": "https://www.vouch.us/venture/indexventures",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/venture/indexventures",
+            "checked_at": "2026-12-31T06:25:19.588Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The startup is acquired Does change-in-control wording restrict coverage for new acts, and what run-off or extended reporting option is available?",
+      "evidence_links": [
+        {
+          "url": "https://www.vouch.us/technology",
+          "label": "Vouch&8217;s technology offering",
+          "availability": {
+            "url": "https://www.vouch.us/technology",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/technology",
+            "checked_at": "2026-12-31T06:25:19.426Z"
+          }
+        },
+        {
+          "url": "https://getcovered.vouch.us/",
+          "label": "startup coverage recommendation tool",
+          "availability": {
+            "url": "https://getcovered.vouch.us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://getcovered.vouch.us/",
+            "checked_at": "2026-12-31T06:25:19.639Z"
+          }
+        },
+        {
+          "url": "https://www.vouch.us/venture/indexventures",
+          "label": "startup insurance materials",
+          "availability": {
+            "url": "https://www.vouch.us/venture/indexventures",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/venture/indexventures",
+            "checked_at": "2026-12-31T06:25:19.588Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Choose the startup broker for the next stage, not only this month Embroker merits a quote for its dedicated VC-backed startup program and digital workflow.",
+      "evidence_links": [
+        {
+          "url": "https://www.vouch.us/technology",
+          "label": "Vouch&8217;s technology offering",
+          "availability": {
+            "url": "https://www.vouch.us/technology",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/technology",
+            "checked_at": "2026-12-31T06:25:19.426Z"
+          }
+        },
+        {
+          "url": "https://getcovered.vouch.us/",
+          "label": "startup coverage recommendation tool",
+          "availability": {
+            "url": "https://getcovered.vouch.us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://getcovered.vouch.us/",
+            "checked_at": "2026-12-31T06:25:19.639Z"
+          }
+        },
+        {
+          "url": "https://www.vouch.us/venture/indexventures",
+          "label": "startup insurance materials",
+          "availability": {
+            "url": "https://www.vouch.us/venture/indexventures",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/venture/indexventures",
+            "checked_at": "2026-12-31T06:25:19.588Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Vouch merits one for its technology-company-oriented coverage and growth-stage brokerage approach.",
+      "evidence_links": [
+        {
+          "url": "https://www.vouch.us/technology",
+          "label": "Vouch&8217;s technology offering",
+          "availability": {
+            "url": "https://www.vouch.us/technology",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/technology",
+            "checked_at": "2026-12-31T06:25:19.426Z"
+          }
+        },
+        {
+          "url": "https://getcovered.vouch.us/",
+          "label": "startup coverage recommendation tool",
+          "availability": {
+            "url": "https://getcovered.vouch.us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://getcovered.vouch.us/",
+            "checked_at": "2026-12-31T06:25:19.639Z"
+          }
+        },
+        {
+          "url": "https://www.vouch.us/venture/indexventures",
+          "label": "startup insurance materials",
+          "availability": {
+            "url": "https://www.vouch.us/venture/indexventures",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/venture/indexventures",
+            "checked_at": "2026-12-31T06:25:19.588Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The winner is the one whose issued forms cover your actual company and product, preserve necessary prior coverage, meet investment and enterprise contract conditions, and can be serviced effectively as the startup grows.",
+      "evidence_links": [
+        {
+          "url": "https://www.vouch.us/technology",
+          "label": "Vouch&8217;s technology offering",
+          "availability": {
+            "url": "https://www.vouch.us/technology",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/technology",
+            "checked_at": "2026-12-31T06:25:19.426Z"
+          }
+        },
+        {
+          "url": "https://getcovered.vouch.us/",
+          "label": "startup coverage recommendation tool",
+          "availability": {
+            "url": "https://getcovered.vouch.us/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://getcovered.vouch.us/",
+            "checked_at": "2026-12-31T06:25:19.639Z"
+          }
+        },
+        {
+          "url": "https://www.vouch.us/venture/indexventures",
+          "label": "startup insurance materials",
+          "availability": {
+            "url": "https://www.vouch.us/venture/indexventures",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.vouch.us/venture/indexventures",
+            "checked_at": "2026-12-31T06:25:19.588Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.embroker.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.embroker.com/",
+      "checked_at": "2026-12-31T06:25:19.376Z"
+    },
+    {
+      "url": "https://www.embroker.com/blog/the-new-standard-in-insurance-for-startups/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.embroker.com/blog/the-new-standard-in-insurance-for-startups/",
+      "checked_at": "2026-12-31T06:25:19.466Z"
+    },
+    {
+      "url": "https://www.embroker.com/blog/embroker-launches-first-ever-fully-digital-directors-and-officers-policy/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.embroker.com/blog/embroker-launches-first-ever-fully-digital-directors-and-officers-policy/",
+      "checked_at": "2026-12-31T06:25:19.596Z"
+    },
+    {
+      "url": "https://www.embroker.com/blog/insurance-due-diligence/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.embroker.com/blog/insurance-due-diligence/",
+      "checked_at": "2026-12-31T06:25:19.477Z"
+    },
+    {
+      "url": "https://www.vouch.us/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.vouch.us/",
+      "checked_at": "2026-12-31T06:25:19.412Z"
+    },
+    {
+      "url": "https://www.vouch.us/technology",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.vouch.us/technology",
+      "checked_at": "2026-12-31T06:25:19.426Z"
+    },
+    {
+      "url": "https://getcovered.vouch.us/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://getcovered.vouch.us/",
+      "checked_at": "2026-12-31T06:25:19.639Z"
+    },
+    {
+      "url": "https://www.vouch.us/venture/indexventures",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.vouch.us/venture/indexventures",
+      "checked_at": "2026-12-31T06:25:19.588Z"
+    }
+  ]
+}

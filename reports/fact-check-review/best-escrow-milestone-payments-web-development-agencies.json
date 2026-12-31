@@ -1,0 +1,1484 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best Escrow & Milestone Payment Platform for Custom Web Dev Agencies",
+    "slug": "best-escrow-milestone-payments-web-development-agencies",
+    "source_file": "src/content/posts/best-escrow-milestone-payments-web-development-agencies.md"
+  },
+  "generated_at": "2026-12-31T06:24:32.954Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 17,
+    "claims_with_source_links": 17,
+    "claims_needing_sources": 0,
+    "source_links_tested": 7,
+    "accessible_source_links": 4,
+    "inaccessible_source_links": 3
+  },
+  "candidates": [
+    {
+      "claim": "A custom web-development project can run for months, from discovery and design to development, launch and maintenance.",
+      "evidence_links": [
+        {
+          "url": "https://www.escrow.com/milestones/how-it-works",
+          "label": "Escrow.com's milestone instructions",
+          "availability": {
+            "url": "https://www.escrow.com/milestones/how-it-works",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.escrow.com/milestones/how-it-works",
+            "checked_at": "2026-12-31T06:24:32.675Z"
+          }
+        },
+        {
+          "url": "https://contra.com/",
+          "label": "Contra",
+          "availability": {
+            "url": "https://contra.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://contra.com/",
+            "checked_at": "2026-12-31T06:24:32.733Z"
+          }
+        },
+        {
+          "url": "https://www.upwork.com/",
+          "label": "Upwork",
+          "availability": {
+            "url": "https://www.upwork.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.upwork.com/",
+            "checked_at": "2026-12-31T06:24:32.597Z"
+          }
+        },
+        {
+          "url": "https://www.escrow.com/fee-calculator",
+          "label": "fee calculator",
+          "availability": {
+            "url": "https://www.escrow.com/fee-calculator",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.escrow.com/fee-calculator",
+            "checked_at": "2026-12-31T06:24:32.606Z"
+          }
+        },
+        {
+          "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+          "label": "Contra's paid project guide",
+          "availability": {
+            "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.contra.com/en/articles/9322763-paid-projects",
+            "checked_at": "2026-12-31T06:24:32.954Z"
+          }
+        },
+        {
+          "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+          "label": "Upwork's fixed-price project funds guidance",
+          "availability": {
+            "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+            "checked_at": "2026-12-31T06:24:32.827Z"
+          }
+        },
+        {
+          "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+          "label": "freelancer fee information",
+          "availability": {
+            "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+            "checked_at": "2026-12-31T06:24:32.831Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare three ways to hold or release project funds Platform Published funding workflow Best fit Escrow.com Typically full transaction funded; separate acceptance and disbursement for each milestone Direct client and agency wanting a dedicated escrow transaction Contra Fixed-price and milestone escrow; each milestone funded in advance and released after approval Independent teams arranging phased service projects Upwork Fixed-price contract project funds; client review window and automatic release rules Teams using an existing marketplace or eligible direct contract workflow Source · Escrow.com Source · Contra Source · Upwork Escrow.com's milestone instructions state the buyer funds the overall amount, subject to a wire-transfer split-payment exception requiring coordination with support.",
+      "evidence_links": [
+        {
+          "url": "https://www.escrow.com/milestones/how-it-works",
+          "label": "Escrow.com's milestone instructions",
+          "availability": {
+            "url": "https://www.escrow.com/milestones/how-it-works",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.escrow.com/milestones/how-it-works",
+            "checked_at": "2026-12-31T06:24:32.675Z"
+          }
+        },
+        {
+          "url": "https://contra.com/",
+          "label": "Contra",
+          "availability": {
+            "url": "https://contra.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://contra.com/",
+            "checked_at": "2026-12-31T06:24:32.733Z"
+          }
+        },
+        {
+          "url": "https://www.upwork.com/",
+          "label": "Upwork",
+          "availability": {
+            "url": "https://www.upwork.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.upwork.com/",
+            "checked_at": "2026-12-31T06:24:32.597Z"
+          }
+        },
+        {
+          "url": "https://www.escrow.com/fee-calculator",
+          "label": "fee calculator",
+          "availability": {
+            "url": "https://www.escrow.com/fee-calculator",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.escrow.com/fee-calculator",
+            "checked_at": "2026-12-31T06:24:32.606Z"
+          }
+        },
+        {
+          "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+          "label": "Contra's paid project guide",
+          "availability": {
+            "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.contra.com/en/articles/9322763-paid-projects",
+            "checked_at": "2026-12-31T06:24:32.954Z"
+          }
+        },
+        {
+          "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+          "label": "Upwork's fixed-price project funds guidance",
+          "availability": {
+            "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+            "checked_at": "2026-12-31T06:24:32.827Z"
+          }
+        },
+        {
+          "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+          "label": "freelancer fee information",
+          "availability": {
+            "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+            "checked_at": "2026-12-31T06:24:32.831Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Wire disbursement fees can apply per milestone.",
+      "evidence_links": [
+        {
+          "url": "https://www.escrow.com/milestones/how-it-works",
+          "label": "Escrow.com's milestone instructions",
+          "availability": {
+            "url": "https://www.escrow.com/milestones/how-it-works",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.escrow.com/milestones/how-it-works",
+            "checked_at": "2026-12-31T06:24:32.675Z"
+          }
+        },
+        {
+          "url": "https://contra.com/",
+          "label": "Contra",
+          "availability": {
+            "url": "https://contra.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://contra.com/",
+            "checked_at": "2026-12-31T06:24:32.733Z"
+          }
+        },
+        {
+          "url": "https://www.upwork.com/",
+          "label": "Upwork",
+          "availability": {
+            "url": "https://www.upwork.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.upwork.com/",
+            "checked_at": "2026-12-31T06:24:32.597Z"
+          }
+        },
+        {
+          "url": "https://www.escrow.com/fee-calculator",
+          "label": "fee calculator",
+          "availability": {
+            "url": "https://www.escrow.com/fee-calculator",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.escrow.com/fee-calculator",
+            "checked_at": "2026-12-31T06:24:32.606Z"
+          }
+        },
+        {
+          "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+          "label": "Contra's paid project guide",
+          "availability": {
+            "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.contra.com/en/articles/9322763-paid-projects",
+            "checked_at": "2026-12-31T06:24:32.954Z"
+          }
+        },
+        {
+          "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+          "label": "Upwork's fixed-price project funds guidance",
+          "availability": {
+            "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+            "checked_at": "2026-12-31T06:24:32.827Z"
+          }
+        },
+        {
+          "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+          "label": "freelancer fee information",
+          "availability": {
+            "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+            "checked_at": "2026-12-31T06:24:32.831Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Use the fee calculator and get confirmation of service eligibility, currency, transaction-specific pricing and payment method before presenting a fixed fee to the client.",
+      "evidence_links": [
+        {
+          "url": "https://www.escrow.com/milestones/how-it-works",
+          "label": "Escrow.com's milestone instructions",
+          "availability": {
+            "url": "https://www.escrow.com/milestones/how-it-works",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.escrow.com/milestones/how-it-works",
+            "checked_at": "2026-12-31T06:24:32.675Z"
+          }
+        },
+        {
+          "url": "https://contra.com/",
+          "label": "Contra",
+          "availability": {
+            "url": "https://contra.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://contra.com/",
+            "checked_at": "2026-12-31T06:24:32.733Z"
+          }
+        },
+        {
+          "url": "https://www.upwork.com/",
+          "label": "Upwork",
+          "availability": {
+            "url": "https://www.upwork.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.upwork.com/",
+            "checked_at": "2026-12-31T06:24:32.597Z"
+          }
+        },
+        {
+          "url": "https://www.escrow.com/fee-calculator",
+          "label": "fee calculator",
+          "availability": {
+            "url": "https://www.escrow.com/fee-calculator",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.escrow.com/fee-calculator",
+            "checked_at": "2026-12-31T06:24:32.606Z"
+          }
+        },
+        {
+          "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+          "label": "Contra's paid project guide",
+          "availability": {
+            "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.contra.com/en/articles/9322763-paid-projects",
+            "checked_at": "2026-12-31T06:24:32.954Z"
+          }
+        },
+        {
+          "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+          "label": "Upwork's fixed-price project funds guidance",
+          "availability": {
+            "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+            "checked_at": "2026-12-31T06:24:32.827Z"
+          }
+        },
+        {
+          "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+          "label": "freelancer fee information",
+          "availability": {
+            "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+            "checked_at": "2026-12-31T06:24:32.831Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Upwork's fixed-price project funds guidance explains that the client has a 14-day review period after submission before eligible automatic release absent a response.",
+      "evidence_links": [
+        {
+          "url": "https://www.escrow.com/milestones/how-it-works",
+          "label": "Escrow.com's milestone instructions",
+          "availability": {
+            "url": "https://www.escrow.com/milestones/how-it-works",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.escrow.com/milestones/how-it-works",
+            "checked_at": "2026-12-31T06:24:32.675Z"
+          }
+        },
+        {
+          "url": "https://contra.com/",
+          "label": "Contra",
+          "availability": {
+            "url": "https://contra.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://contra.com/",
+            "checked_at": "2026-12-31T06:24:32.733Z"
+          }
+        },
+        {
+          "url": "https://www.upwork.com/",
+          "label": "Upwork",
+          "availability": {
+            "url": "https://www.upwork.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.upwork.com/",
+            "checked_at": "2026-12-31T06:24:32.597Z"
+          }
+        },
+        {
+          "url": "https://www.escrow.com/fee-calculator",
+          "label": "fee calculator",
+          "availability": {
+            "url": "https://www.escrow.com/fee-calculator",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.escrow.com/fee-calculator",
+            "checked_at": "2026-12-31T06:24:32.606Z"
+          }
+        },
+        {
+          "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+          "label": "Contra's paid project guide",
+          "availability": {
+            "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.contra.com/en/articles/9322763-paid-projects",
+            "checked_at": "2026-12-31T06:24:32.954Z"
+          }
+        },
+        {
+          "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+          "label": "Upwork's fixed-price project funds guidance",
+          "availability": {
+            "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+            "checked_at": "2026-12-31T06:24:32.827Z"
+          }
+        },
+        {
+          "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+          "label": "freelancer fee information",
+          "availability": {
+            "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+            "checked_at": "2026-12-31T06:24:32.831Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its freelancer fee information lists a contract-specific range from 0% to 15%.",
+      "evidence_links": [
+        {
+          "url": "https://www.escrow.com/milestones/how-it-works",
+          "label": "Escrow.com's milestone instructions",
+          "availability": {
+            "url": "https://www.escrow.com/milestones/how-it-works",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.escrow.com/milestones/how-it-works",
+            "checked_at": "2026-12-31T06:24:32.675Z"
+          }
+        },
+        {
+          "url": "https://contra.com/",
+          "label": "Contra",
+          "availability": {
+            "url": "https://contra.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://contra.com/",
+            "checked_at": "2026-12-31T06:24:32.733Z"
+          }
+        },
+        {
+          "url": "https://www.upwork.com/",
+          "label": "Upwork",
+          "availability": {
+            "url": "https://www.upwork.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.upwork.com/",
+            "checked_at": "2026-12-31T06:24:32.597Z"
+          }
+        },
+        {
+          "url": "https://www.escrow.com/fee-calculator",
+          "label": "fee calculator",
+          "availability": {
+            "url": "https://www.escrow.com/fee-calculator",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.escrow.com/fee-calculator",
+            "checked_at": "2026-12-31T06:24:32.606Z"
+          }
+        },
+        {
+          "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+          "label": "Contra's paid project guide",
+          "availability": {
+            "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.contra.com/en/articles/9322763-paid-projects",
+            "checked_at": "2026-12-31T06:24:32.954Z"
+          }
+        },
+        {
+          "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+          "label": "Upwork's fixed-price project funds guidance",
+          "availability": {
+            "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+            "checked_at": "2026-12-31T06:24:32.827Z"
+          }
+        },
+        {
+          "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+          "label": "freelancer fee information",
+          "availability": {
+            "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+            "checked_at": "2026-12-31T06:24:32.831Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Build realistic acceptance criteria For an illustrative $12,000 website project, allocate $2,400 to discovery and approved design, $3,600 to a working staging build, $3,600 to feature and integration completion and $2,400 to launch and handover.",
+      "evidence_links": [
+        {
+          "url": "https://www.escrow.com/milestones/how-it-works",
+          "label": "Escrow.com's milestone instructions",
+          "availability": {
+            "url": "https://www.escrow.com/milestones/how-it-works",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.escrow.com/milestones/how-it-works",
+            "checked_at": "2026-12-31T06:24:32.675Z"
+          }
+        },
+        {
+          "url": "https://contra.com/",
+          "label": "Contra",
+          "availability": {
+            "url": "https://contra.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://contra.com/",
+            "checked_at": "2026-12-31T06:24:32.733Z"
+          }
+        },
+        {
+          "url": "https://www.upwork.com/",
+          "label": "Upwork",
+          "availability": {
+            "url": "https://www.upwork.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.upwork.com/",
+            "checked_at": "2026-12-31T06:24:32.597Z"
+          }
+        },
+        {
+          "url": "https://www.escrow.com/fee-calculator",
+          "label": "fee calculator",
+          "availability": {
+            "url": "https://www.escrow.com/fee-calculator",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.escrow.com/fee-calculator",
+            "checked_at": "2026-12-31T06:24:32.606Z"
+          }
+        },
+        {
+          "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+          "label": "Contra's paid project guide",
+          "availability": {
+            "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.contra.com/en/articles/9322763-paid-projects",
+            "checked_at": "2026-12-31T06:24:32.954Z"
+          }
+        },
+        {
+          "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+          "label": "Upwork's fixed-price project funds guidance",
+          "availability": {
+            "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+            "checked_at": "2026-12-31T06:24:32.827Z"
+          }
+        },
+        {
+          "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+          "label": "freelancer fee information",
+          "availability": {
+            "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+            "checked_at": "2026-12-31T06:24:32.831Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Measure the effect of fees and release timing If a $12,000 contract has a hypothetical 5% platform charge applied to agency earnings, the agency would receive $11,400 before taxes and other costs.",
+      "evidence_links": [
+        {
+          "url": "https://www.escrow.com/milestones/how-it-works",
+          "label": "Escrow.com's milestone instructions",
+          "availability": {
+            "url": "https://www.escrow.com/milestones/how-it-works",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.escrow.com/milestones/how-it-works",
+            "checked_at": "2026-12-31T06:24:32.675Z"
+          }
+        },
+        {
+          "url": "https://contra.com/",
+          "label": "Contra",
+          "availability": {
+            "url": "https://contra.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://contra.com/",
+            "checked_at": "2026-12-31T06:24:32.733Z"
+          }
+        },
+        {
+          "url": "https://www.upwork.com/",
+          "label": "Upwork",
+          "availability": {
+            "url": "https://www.upwork.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.upwork.com/",
+            "checked_at": "2026-12-31T06:24:32.597Z"
+          }
+        },
+        {
+          "url": "https://www.escrow.com/fee-calculator",
+          "label": "fee calculator",
+          "availability": {
+            "url": "https://www.escrow.com/fee-calculator",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.escrow.com/fee-calculator",
+            "checked_at": "2026-12-31T06:24:32.606Z"
+          }
+        },
+        {
+          "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+          "label": "Contra's paid project guide",
+          "availability": {
+            "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.contra.com/en/articles/9322763-paid-projects",
+            "checked_at": "2026-12-31T06:24:32.954Z"
+          }
+        },
+        {
+          "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+          "label": "Upwork's fixed-price project funds guidance",
+          "availability": {
+            "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+            "checked_at": "2026-12-31T06:24:32.827Z"
+          }
+        },
+        {
+          "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+          "label": "freelancer fee information",
+          "availability": {
+            "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+            "checked_at": "2026-12-31T06:24:32.831Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If it requires two weeks after each milestone before funds are collected, the agency must also carry that period of wages, hosting and subcontractor bills.",
+      "evidence_links": [
+        {
+          "url": "https://www.escrow.com/milestones/how-it-works",
+          "label": "Escrow.com's milestone instructions",
+          "availability": {
+            "url": "https://www.escrow.com/milestones/how-it-works",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.escrow.com/milestones/how-it-works",
+            "checked_at": "2026-12-31T06:24:32.675Z"
+          }
+        },
+        {
+          "url": "https://contra.com/",
+          "label": "Contra",
+          "availability": {
+            "url": "https://contra.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://contra.com/",
+            "checked_at": "2026-12-31T06:24:32.733Z"
+          }
+        },
+        {
+          "url": "https://www.upwork.com/",
+          "label": "Upwork",
+          "availability": {
+            "url": "https://www.upwork.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.upwork.com/",
+            "checked_at": "2026-12-31T06:24:32.597Z"
+          }
+        },
+        {
+          "url": "https://www.escrow.com/fee-calculator",
+          "label": "fee calculator",
+          "availability": {
+            "url": "https://www.escrow.com/fee-calculator",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.escrow.com/fee-calculator",
+            "checked_at": "2026-12-31T06:24:32.606Z"
+          }
+        },
+        {
+          "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+          "label": "Contra's paid project guide",
+          "availability": {
+            "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.contra.com/en/articles/9322763-paid-projects",
+            "checked_at": "2026-12-31T06:24:32.954Z"
+          }
+        },
+        {
+          "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+          "label": "Upwork's fixed-price project funds guidance",
+          "availability": {
+            "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+            "checked_at": "2026-12-31T06:24:32.827Z"
+          }
+        },
+        {
+          "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+          "label": "freelancer fee information",
+          "availability": {
+            "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+            "checked_at": "2026-12-31T06:24:32.831Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Do not necessarily allocate costs equally across milestones.",
+      "evidence_links": [
+        {
+          "url": "https://www.escrow.com/milestones/how-it-works",
+          "label": "Escrow.com's milestone instructions",
+          "availability": {
+            "url": "https://www.escrow.com/milestones/how-it-works",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.escrow.com/milestones/how-it-works",
+            "checked_at": "2026-12-31T06:24:32.675Z"
+          }
+        },
+        {
+          "url": "https://contra.com/",
+          "label": "Contra",
+          "availability": {
+            "url": "https://contra.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://contra.com/",
+            "checked_at": "2026-12-31T06:24:32.733Z"
+          }
+        },
+        {
+          "url": "https://www.upwork.com/",
+          "label": "Upwork",
+          "availability": {
+            "url": "https://www.upwork.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.upwork.com/",
+            "checked_at": "2026-12-31T06:24:32.597Z"
+          }
+        },
+        {
+          "url": "https://www.escrow.com/fee-calculator",
+          "label": "fee calculator",
+          "availability": {
+            "url": "https://www.escrow.com/fee-calculator",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.escrow.com/fee-calculator",
+            "checked_at": "2026-12-31T06:24:32.606Z"
+          }
+        },
+        {
+          "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+          "label": "Contra's paid project guide",
+          "availability": {
+            "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.contra.com/en/articles/9322763-paid-projects",
+            "checked_at": "2026-12-31T06:24:32.954Z"
+          }
+        },
+        {
+          "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+          "label": "Upwork's fixed-price project funds guidance",
+          "availability": {
+            "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+            "checked_at": "2026-12-31T06:24:32.827Z"
+          }
+        },
+        {
+          "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+          "label": "freelancer fee information",
+          "availability": {
+            "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+            "checked_at": "2026-12-31T06:24:32.831Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Make milestone acceptance measurable before submitting a proposal Consider a hypothetical $12,000 custom website contract.",
+      "evidence_links": [
+        {
+          "url": "https://www.escrow.com/milestones/how-it-works",
+          "label": "Escrow.com's milestone instructions",
+          "availability": {
+            "url": "https://www.escrow.com/milestones/how-it-works",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.escrow.com/milestones/how-it-works",
+            "checked_at": "2026-12-31T06:24:32.675Z"
+          }
+        },
+        {
+          "url": "https://contra.com/",
+          "label": "Contra",
+          "availability": {
+            "url": "https://contra.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://contra.com/",
+            "checked_at": "2026-12-31T06:24:32.733Z"
+          }
+        },
+        {
+          "url": "https://www.upwork.com/",
+          "label": "Upwork",
+          "availability": {
+            "url": "https://www.upwork.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.upwork.com/",
+            "checked_at": "2026-12-31T06:24:32.597Z"
+          }
+        },
+        {
+          "url": "https://www.escrow.com/fee-calculator",
+          "label": "fee calculator",
+          "availability": {
+            "url": "https://www.escrow.com/fee-calculator",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.escrow.com/fee-calculator",
+            "checked_at": "2026-12-31T06:24:32.606Z"
+          }
+        },
+        {
+          "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+          "label": "Contra's paid project guide",
+          "availability": {
+            "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.contra.com/en/articles/9322763-paid-projects",
+            "checked_at": "2026-12-31T06:24:32.954Z"
+          }
+        },
+        {
+          "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+          "label": "Upwork's fixed-price project funds guidance",
+          "availability": {
+            "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+            "checked_at": "2026-12-31T06:24:32.827Z"
+          }
+        },
+        {
+          "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+          "label": "freelancer fee information",
+          "availability": {
+            "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+            "checked_at": "2026-12-31T06:24:32.831Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "One arrangement could specify $2,400 for discovery and approved wireframes, $4,800 for the agreed staging-site features, $3,600 for an approved production launch and $1,200 for agreed handover materials.",
+      "evidence_links": [
+        {
+          "url": "https://www.escrow.com/milestones/how-it-works",
+          "label": "Escrow.com's milestone instructions",
+          "availability": {
+            "url": "https://www.escrow.com/milestones/how-it-works",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.escrow.com/milestones/how-it-works",
+            "checked_at": "2026-12-31T06:24:32.675Z"
+          }
+        },
+        {
+          "url": "https://contra.com/",
+          "label": "Contra",
+          "availability": {
+            "url": "https://contra.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://contra.com/",
+            "checked_at": "2026-12-31T06:24:32.733Z"
+          }
+        },
+        {
+          "url": "https://www.upwork.com/",
+          "label": "Upwork",
+          "availability": {
+            "url": "https://www.upwork.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.upwork.com/",
+            "checked_at": "2026-12-31T06:24:32.597Z"
+          }
+        },
+        {
+          "url": "https://www.escrow.com/fee-calculator",
+          "label": "fee calculator",
+          "availability": {
+            "url": "https://www.escrow.com/fee-calculator",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.escrow.com/fee-calculator",
+            "checked_at": "2026-12-31T06:24:32.606Z"
+          }
+        },
+        {
+          "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+          "label": "Contra's paid project guide",
+          "availability": {
+            "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.contra.com/en/articles/9322763-paid-projects",
+            "checked_at": "2026-12-31T06:24:32.954Z"
+          }
+        },
+        {
+          "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+          "label": "Upwork's fixed-price project funds guidance",
+          "availability": {
+            "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+            "checked_at": "2026-12-31T06:24:32.827Z"
+          }
+        },
+        {
+          "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+          "label": "freelancer fee information",
+          "availability": {
+            "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+            "checked_at": "2026-12-31T06:24:32.831Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The team should identify its subscription cost and the additional work, and agree in writing on the revised scope and payment or milestone arrangement.",
+      "evidence_links": [
+        {
+          "url": "https://www.escrow.com/milestones/how-it-works",
+          "label": "Escrow.com's milestone instructions",
+          "availability": {
+            "url": "https://www.escrow.com/milestones/how-it-works",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.escrow.com/milestones/how-it-works",
+            "checked_at": "2026-12-31T06:24:32.675Z"
+          }
+        },
+        {
+          "url": "https://contra.com/",
+          "label": "Contra",
+          "availability": {
+            "url": "https://contra.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://contra.com/",
+            "checked_at": "2026-12-31T06:24:32.733Z"
+          }
+        },
+        {
+          "url": "https://www.upwork.com/",
+          "label": "Upwork",
+          "availability": {
+            "url": "https://www.upwork.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.upwork.com/",
+            "checked_at": "2026-12-31T06:24:32.597Z"
+          }
+        },
+        {
+          "url": "https://www.escrow.com/fee-calculator",
+          "label": "fee calculator",
+          "availability": {
+            "url": "https://www.escrow.com/fee-calculator",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.escrow.com/fee-calculator",
+            "checked_at": "2026-12-31T06:24:32.606Z"
+          }
+        },
+        {
+          "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+          "label": "Contra's paid project guide",
+          "availability": {
+            "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.contra.com/en/articles/9322763-paid-projects",
+            "checked_at": "2026-12-31T06:24:32.954Z"
+          }
+        },
+        {
+          "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+          "label": "Upwork's fixed-price project funds guidance",
+          "availability": {
+            "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+            "checked_at": "2026-12-31T06:24:32.827Z"
+          }
+        },
+        {
+          "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+          "label": "freelancer fee information",
+          "availability": {
+            "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+            "checked_at": "2026-12-31T06:24:32.831Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A project that holds $4,800 until staging acceptance may require the agency to cover hosting, developer time and subcontractors in advance.",
+      "evidence_links": [
+        {
+          "url": "https://www.escrow.com/milestones/how-it-works",
+          "label": "Escrow.com's milestone instructions",
+          "availability": {
+            "url": "https://www.escrow.com/milestones/how-it-works",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.escrow.com/milestones/how-it-works",
+            "checked_at": "2026-12-31T06:24:32.675Z"
+          }
+        },
+        {
+          "url": "https://contra.com/",
+          "label": "Contra",
+          "availability": {
+            "url": "https://contra.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://contra.com/",
+            "checked_at": "2026-12-31T06:24:32.733Z"
+          }
+        },
+        {
+          "url": "https://www.upwork.com/",
+          "label": "Upwork",
+          "availability": {
+            "url": "https://www.upwork.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.upwork.com/",
+            "checked_at": "2026-12-31T06:24:32.597Z"
+          }
+        },
+        {
+          "url": "https://www.escrow.com/fee-calculator",
+          "label": "fee calculator",
+          "availability": {
+            "url": "https://www.escrow.com/fee-calculator",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.escrow.com/fee-calculator",
+            "checked_at": "2026-12-31T06:24:32.606Z"
+          }
+        },
+        {
+          "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+          "label": "Contra's paid project guide",
+          "availability": {
+            "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.contra.com/en/articles/9322763-paid-projects",
+            "checked_at": "2026-12-31T06:24:32.954Z"
+          }
+        },
+        {
+          "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+          "label": "Upwork's fixed-price project funds guidance",
+          "availability": {
+            "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+            "checked_at": "2026-12-31T06:24:32.827Z"
+          }
+        },
+        {
+          "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+          "label": "freelancer fee information",
+          "availability": {
+            "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+            "checked_at": "2026-12-31T06:24:32.831Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Submit work using the payment platform's required process, not only a private email.",
+      "evidence_links": [
+        {
+          "url": "https://www.escrow.com/milestones/how-it-works",
+          "label": "Escrow.com's milestone instructions",
+          "availability": {
+            "url": "https://www.escrow.com/milestones/how-it-works",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.escrow.com/milestones/how-it-works",
+            "checked_at": "2026-12-31T06:24:32.675Z"
+          }
+        },
+        {
+          "url": "https://contra.com/",
+          "label": "Contra",
+          "availability": {
+            "url": "https://contra.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://contra.com/",
+            "checked_at": "2026-12-31T06:24:32.733Z"
+          }
+        },
+        {
+          "url": "https://www.upwork.com/",
+          "label": "Upwork",
+          "availability": {
+            "url": "https://www.upwork.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.upwork.com/",
+            "checked_at": "2026-12-31T06:24:32.597Z"
+          }
+        },
+        {
+          "url": "https://www.escrow.com/fee-calculator",
+          "label": "fee calculator",
+          "availability": {
+            "url": "https://www.escrow.com/fee-calculator",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.escrow.com/fee-calculator",
+            "checked_at": "2026-12-31T06:24:32.606Z"
+          }
+        },
+        {
+          "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+          "label": "Contra's paid project guide",
+          "availability": {
+            "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.contra.com/en/articles/9322763-paid-projects",
+            "checked_at": "2026-12-31T06:24:32.954Z"
+          }
+        },
+        {
+          "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+          "label": "Upwork's fixed-price project funds guidance",
+          "availability": {
+            "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+            "checked_at": "2026-12-31T06:24:32.827Z"
+          }
+        },
+        {
+          "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+          "label": "freelancer fee information",
+          "availability": {
+            "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+            "checked_at": "2026-12-31T06:24:32.831Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Verify the dispute rules, refund procedure, charges and eligibility before starting.",
+      "evidence_links": [
+        {
+          "url": "https://www.escrow.com/milestones/how-it-works",
+          "label": "Escrow.com's milestone instructions",
+          "availability": {
+            "url": "https://www.escrow.com/milestones/how-it-works",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.escrow.com/milestones/how-it-works",
+            "checked_at": "2026-12-31T06:24:32.675Z"
+          }
+        },
+        {
+          "url": "https://contra.com/",
+          "label": "Contra",
+          "availability": {
+            "url": "https://contra.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://contra.com/",
+            "checked_at": "2026-12-31T06:24:32.733Z"
+          }
+        },
+        {
+          "url": "https://www.upwork.com/",
+          "label": "Upwork",
+          "availability": {
+            "url": "https://www.upwork.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.upwork.com/",
+            "checked_at": "2026-12-31T06:24:32.597Z"
+          }
+        },
+        {
+          "url": "https://www.escrow.com/fee-calculator",
+          "label": "fee calculator",
+          "availability": {
+            "url": "https://www.escrow.com/fee-calculator",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.escrow.com/fee-calculator",
+            "checked_at": "2026-12-31T06:24:32.606Z"
+          }
+        },
+        {
+          "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+          "label": "Contra's paid project guide",
+          "availability": {
+            "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.contra.com/en/articles/9322763-paid-projects",
+            "checked_at": "2026-12-31T06:24:32.954Z"
+          }
+        },
+        {
+          "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+          "label": "Upwork's fixed-price project funds guidance",
+          "availability": {
+            "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+            "checked_at": "2026-12-31T06:24:32.827Z"
+          }
+        },
+        {
+          "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+          "label": "freelancer fee information",
+          "availability": {
+            "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+            "checked_at": "2026-12-31T06:24:32.831Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Upwork is useful for work already contracted through that platform and its eligible direct arrangement options.",
+      "evidence_links": [
+        {
+          "url": "https://www.escrow.com/milestones/how-it-works",
+          "label": "Escrow.com's milestone instructions",
+          "availability": {
+            "url": "https://www.escrow.com/milestones/how-it-works",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.escrow.com/milestones/how-it-works",
+            "checked_at": "2026-12-31T06:24:32.675Z"
+          }
+        },
+        {
+          "url": "https://contra.com/",
+          "label": "Contra",
+          "availability": {
+            "url": "https://contra.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://contra.com/",
+            "checked_at": "2026-12-31T06:24:32.733Z"
+          }
+        },
+        {
+          "url": "https://www.upwork.com/",
+          "label": "Upwork",
+          "availability": {
+            "url": "https://www.upwork.com/",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://www.upwork.com/",
+            "checked_at": "2026-12-31T06:24:32.597Z"
+          }
+        },
+        {
+          "url": "https://www.escrow.com/fee-calculator",
+          "label": "fee calculator",
+          "availability": {
+            "url": "https://www.escrow.com/fee-calculator",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.escrow.com/fee-calculator",
+            "checked_at": "2026-12-31T06:24:32.606Z"
+          }
+        },
+        {
+          "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+          "label": "Contra's paid project guide",
+          "availability": {
+            "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://help.contra.com/en/articles/9322763-paid-projects",
+            "checked_at": "2026-12-31T06:24:32.954Z"
+          }
+        },
+        {
+          "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+          "label": "Upwork's fixed-price project funds guidance",
+          "availability": {
+            "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+            "checked_at": "2026-12-31T06:24:32.827Z"
+          }
+        },
+        {
+          "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+          "label": "freelancer fee information",
+          "availability": {
+            "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+            "status": 403,
+            "accessible": false,
+            "final_url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+            "checked_at": "2026-12-31T06:24:32.831Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://www.escrow.com/milestones/how-it-works",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.escrow.com/milestones/how-it-works",
+      "checked_at": "2026-12-31T06:24:32.675Z"
+    },
+    {
+      "url": "https://contra.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://contra.com/",
+      "checked_at": "2026-12-31T06:24:32.733Z"
+    },
+    {
+      "url": "https://www.upwork.com/",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://www.upwork.com/",
+      "checked_at": "2026-12-31T06:24:32.597Z"
+    },
+    {
+      "url": "https://www.escrow.com/fee-calculator",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.escrow.com/fee-calculator",
+      "checked_at": "2026-12-31T06:24:32.606Z"
+    },
+    {
+      "url": "https://help.contra.com/en/articles/9322763-paid-projects",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://help.contra.com/en/articles/9322763-paid-projects",
+      "checked_at": "2026-12-31T06:24:32.954Z"
+    },
+    {
+      "url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://support.upwork.com/hc/en-us/articles/360000990428-What-happens-to-the-money-I-deposit-for-future-milestone-payments",
+      "checked_at": "2026-12-31T06:24:32.827Z"
+    },
+    {
+      "url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+      "status": 403,
+      "accessible": false,
+      "final_url": "https://support.upwork.com/hc/en-us/articles/211062538-Learn-about-the-Freelancer-Service-Fee",
+      "checked_at": "2026-12-31T06:24:32.831Z"
+    }
+  ]
+}

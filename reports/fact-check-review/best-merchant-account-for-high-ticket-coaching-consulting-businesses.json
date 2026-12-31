@@ -1,0 +1,2148 @@
+{
+  "system": "InkGlobe Independent Evidence Review",
+  "version": 1,
+  "article": {
+    "title": "Best Merchant Account for High-Ticket Coaching & Consulting Businesses",
+    "slug": "best-merchant-account-for-high-ticket-coaching-consulting-businesses",
+    "source_file": "src/content/posts/best-merchant-account-for-high-ticket-coaching-consulting-businesses.md"
+  },
+  "generated_at": "2026-12-31T06:24:41.847Z",
+  "status": "pending_editorial_review",
+  "notice": "This report identifies factual statements and checks source-link availability. It does not establish that a source supports a claim or that a claim is true. Editorial verification is required before publication.",
+  "totals": {
+    "candidate_claims": 25,
+    "claims_with_source_links": 25,
+    "claims_needing_sources": 0,
+    "source_links_tested": 7,
+    "accessible_source_links": 7,
+    "inaccessible_source_links": 0
+  },
+  "candidates": [
+    {
+      "claim": "Best Merchant Account for High-Ticket Coaching &amp; Consulting Businesses A consultant selling a $4,000 strategy package faces a different payment problem from a cafe accepting a $12 purchase.",
+      "evidence_links": [
+        {
+          "url": "https://stripe.com/pricing",
+          "label": "Stripe pricing page",
+          "availability": {
+            "url": "https://stripe.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/pricing",
+            "checked_at": "2026-12-31T06:24:41.498Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/payments/us-bank-payments",
+          "label": "Stripe bank payment guide",
+          "availability": {
+            "url": "https://stripe.com/payments/us-bank-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/payments/us-bank-payments",
+            "checked_at": "2026-12-31T06:24:41.486Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/pricing/",
+          "label": "Helcim pricing",
+          "availability": {
+            "url": "https://www.helcim.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/pricing/",
+            "checked_at": "2026-12-31T06:24:41.605Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square fee schedule",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:41.847Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/",
+          "label": "Stripe",
+          "availability": {
+            "url": "https://stripe.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/",
+            "checked_at": "2026-12-31T06:24:41.518Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/",
+          "label": "Helcim",
+          "availability": {
+            "url": "https://www.helcim.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/",
+            "checked_at": "2026-12-31T06:24:41.701Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en",
+          "label": "Square",
+          "availability": {
+            "url": "https://squareup.com/us/en",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en",
+            "checked_at": "2026-12-31T06:24:41.624Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Percentage-based processing fees become expensive at higher invoice values, substantial advance payments attract closer risk review and a single chargeback can wipe out a meaningful share of a month’s receipts.",
+      "evidence_links": [
+        {
+          "url": "https://stripe.com/pricing",
+          "label": "Stripe pricing page",
+          "availability": {
+            "url": "https://stripe.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/pricing",
+            "checked_at": "2026-12-31T06:24:41.498Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/payments/us-bank-payments",
+          "label": "Stripe bank payment guide",
+          "availability": {
+            "url": "https://stripe.com/payments/us-bank-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/payments/us-bank-payments",
+            "checked_at": "2026-12-31T06:24:41.486Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/pricing/",
+          "label": "Helcim pricing",
+          "availability": {
+            "url": "https://www.helcim.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/pricing/",
+            "checked_at": "2026-12-31T06:24:41.605Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square fee schedule",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:41.847Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/",
+          "label": "Stripe",
+          "availability": {
+            "url": "https://stripe.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/",
+            "checked_at": "2026-12-31T06:24:41.518Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/",
+          "label": "Helcim",
+          "availability": {
+            "url": "https://www.helcim.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/",
+            "checked_at": "2026-12-31T06:24:41.701Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en",
+          "label": "Square",
+          "availability": {
+            "url": "https://squareup.com/us/en",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en",
+            "checked_at": "2026-12-31T06:24:41.624Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Customers who want to pay by card may value rewards or deferred cash outflow, while businesses paying professional invoices often accept bank transfers.",
+      "evidence_links": [
+        {
+          "url": "https://stripe.com/pricing",
+          "label": "Stripe pricing page",
+          "availability": {
+            "url": "https://stripe.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/pricing",
+            "checked_at": "2026-12-31T06:24:41.498Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/payments/us-bank-payments",
+          "label": "Stripe bank payment guide",
+          "availability": {
+            "url": "https://stripe.com/payments/us-bank-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/payments/us-bank-payments",
+            "checked_at": "2026-12-31T06:24:41.486Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/pricing/",
+          "label": "Helcim pricing",
+          "availability": {
+            "url": "https://www.helcim.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/pricing/",
+            "checked_at": "2026-12-31T06:24:41.605Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square fee schedule",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:41.847Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/",
+          "label": "Stripe",
+          "availability": {
+            "url": "https://stripe.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/",
+            "checked_at": "2026-12-31T06:24:41.518Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/",
+          "label": "Helcim",
+          "availability": {
+            "url": "https://www.helcim.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/",
+            "checked_at": "2026-12-31T06:24:41.701Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en",
+          "label": "Square",
+          "availability": {
+            "url": "https://squareup.com/us/en",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en",
+            "checked_at": "2026-12-31T06:24:41.624Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A merchant account or payment platform should support both when appropriate.",
+      "evidence_links": [
+        {
+          "url": "https://stripe.com/pricing",
+          "label": "Stripe pricing page",
+          "availability": {
+            "url": "https://stripe.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/pricing",
+            "checked_at": "2026-12-31T06:24:41.498Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/payments/us-bank-payments",
+          "label": "Stripe bank payment guide",
+          "availability": {
+            "url": "https://stripe.com/payments/us-bank-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/payments/us-bank-payments",
+            "checked_at": "2026-12-31T06:24:41.486Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/pricing/",
+          "label": "Helcim pricing",
+          "availability": {
+            "url": "https://www.helcim.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/pricing/",
+            "checked_at": "2026-12-31T06:24:41.605Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square fee schedule",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:41.847Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/",
+          "label": "Stripe",
+          "availability": {
+            "url": "https://stripe.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/",
+            "checked_at": "2026-12-31T06:24:41.518Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/",
+          "label": "Helcim",
+          "availability": {
+            "url": "https://www.helcim.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/",
+            "checked_at": "2026-12-31T06:24:41.701Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en",
+          "label": "Square",
+          "availability": {
+            "url": "https://squareup.com/us/en",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en",
+            "checked_at": "2026-12-31T06:24:41.624Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Compare the cost of collecting a $4,000 invoice Payment option Published pricing Illustrative single-invoice fee Stripe domestic online card 2.9% + $0.30 $116.30 Stripe ACH Direct Debit 0.8%, capped at $5 $5 before optional charges Helcim ACH 0.5% + $0.50, capped at $8 $8 Square Free online invoice card 3.3% + $0.30 $132.30 These calculations use the published US standard rates before any extra costs.",
+      "evidence_links": [
+        {
+          "url": "https://stripe.com/pricing",
+          "label": "Stripe pricing page",
+          "availability": {
+            "url": "https://stripe.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/pricing",
+            "checked_at": "2026-12-31T06:24:41.498Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/payments/us-bank-payments",
+          "label": "Stripe bank payment guide",
+          "availability": {
+            "url": "https://stripe.com/payments/us-bank-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/payments/us-bank-payments",
+            "checked_at": "2026-12-31T06:24:41.486Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/pricing/",
+          "label": "Helcim pricing",
+          "availability": {
+            "url": "https://www.helcim.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/pricing/",
+            "checked_at": "2026-12-31T06:24:41.605Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square fee schedule",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:41.847Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/",
+          "label": "Stripe",
+          "availability": {
+            "url": "https://stripe.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/",
+            "checked_at": "2026-12-31T06:24:41.518Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/",
+          "label": "Helcim",
+          "availability": {
+            "url": "https://www.helcim.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/",
+            "checked_at": "2026-12-31T06:24:41.701Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en",
+          "label": "Square",
+          "availability": {
+            "url": "https://squareup.com/us/en",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en",
+            "checked_at": "2026-12-31T06:24:41.624Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The Stripe pricing page , Stripe bank payment guide , Helcim pricing and Square fee schedule explain additional product categories and conditions.",
+      "evidence_links": [
+        {
+          "url": "https://stripe.com/pricing",
+          "label": "Stripe pricing page",
+          "availability": {
+            "url": "https://stripe.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/pricing",
+            "checked_at": "2026-12-31T06:24:41.498Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/payments/us-bank-payments",
+          "label": "Stripe bank payment guide",
+          "availability": {
+            "url": "https://stripe.com/payments/us-bank-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/payments/us-bank-payments",
+            "checked_at": "2026-12-31T06:24:41.486Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/pricing/",
+          "label": "Helcim pricing",
+          "availability": {
+            "url": "https://www.helcim.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/pricing/",
+            "checked_at": "2026-12-31T06:24:41.605Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square fee schedule",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:41.847Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/",
+          "label": "Stripe",
+          "availability": {
+            "url": "https://stripe.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/",
+            "checked_at": "2026-12-31T06:24:41.518Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/",
+          "label": "Helcim",
+          "availability": {
+            "url": "https://www.helcim.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/",
+            "checked_at": "2026-12-31T06:24:41.701Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en",
+          "label": "Square",
+          "availability": {
+            "url": "https://squareup.com/us/en",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en",
+            "checked_at": "2026-12-31T06:24:41.624Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "ACH is not irreversible or guaranteed; bank returns, failed verification, delays and fees remain possible.",
+      "evidence_links": [
+        {
+          "url": "https://stripe.com/pricing",
+          "label": "Stripe pricing page",
+          "availability": {
+            "url": "https://stripe.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/pricing",
+            "checked_at": "2026-12-31T06:24:41.498Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/payments/us-bank-payments",
+          "label": "Stripe bank payment guide",
+          "availability": {
+            "url": "https://stripe.com/payments/us-bank-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/payments/us-bank-payments",
+            "checked_at": "2026-12-31T06:24:41.486Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/pricing/",
+          "label": "Helcim pricing",
+          "availability": {
+            "url": "https://www.helcim.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/pricing/",
+            "checked_at": "2026-12-31T06:24:41.605Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square fee schedule",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:41.847Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/",
+          "label": "Stripe",
+          "availability": {
+            "url": "https://stripe.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/",
+            "checked_at": "2026-12-31T06:24:41.518Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/",
+          "label": "Helcim",
+          "availability": {
+            "url": "https://www.helcim.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/",
+            "checked_at": "2026-12-31T06:24:41.701Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en",
+          "label": "Square",
+          "availability": {
+            "url": "https://squareup.com/us/en",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en",
+            "checked_at": "2026-12-31T06:24:41.624Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Standard domestic online card pricing is easy to model, and ACH Direct Debit can help reduce processing expenses for larger invoices.",
+      "evidence_links": [
+        {
+          "url": "https://stripe.com/pricing",
+          "label": "Stripe pricing page",
+          "availability": {
+            "url": "https://stripe.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/pricing",
+            "checked_at": "2026-12-31T06:24:41.498Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/payments/us-bank-payments",
+          "label": "Stripe bank payment guide",
+          "availability": {
+            "url": "https://stripe.com/payments/us-bank-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/payments/us-bank-payments",
+            "checked_at": "2026-12-31T06:24:41.486Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/pricing/",
+          "label": "Helcim pricing",
+          "availability": {
+            "url": "https://www.helcim.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/pricing/",
+            "checked_at": "2026-12-31T06:24:41.605Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square fee schedule",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:41.847Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/",
+          "label": "Stripe",
+          "availability": {
+            "url": "https://stripe.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/",
+            "checked_at": "2026-12-31T06:24:41.518Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/",
+          "label": "Helcim",
+          "availability": {
+            "url": "https://www.helcim.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/",
+            "checked_at": "2026-12-31T06:24:41.701Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en",
+          "label": "Square",
+          "availability": {
+            "url": "https://squareup.com/us/en",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en",
+            "checked_at": "2026-12-31T06:24:41.624Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Certain verification tools, invoicing and subscription products can add fees.",
+      "evidence_links": [
+        {
+          "url": "https://stripe.com/pricing",
+          "label": "Stripe pricing page",
+          "availability": {
+            "url": "https://stripe.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/pricing",
+            "checked_at": "2026-12-31T06:24:41.498Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/payments/us-bank-payments",
+          "label": "Stripe bank payment guide",
+          "availability": {
+            "url": "https://stripe.com/payments/us-bank-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/payments/us-bank-payments",
+            "checked_at": "2026-12-31T06:24:41.486Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/pricing/",
+          "label": "Helcim pricing",
+          "availability": {
+            "url": "https://www.helcim.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/pricing/",
+            "checked_at": "2026-12-31T06:24:41.605Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square fee schedule",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:41.847Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/",
+          "label": "Stripe",
+          "availability": {
+            "url": "https://stripe.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/",
+            "checked_at": "2026-12-31T06:24:41.518Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/",
+          "label": "Helcim",
+          "availability": {
+            "url": "https://www.helcim.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/",
+            "checked_at": "2026-12-31T06:24:41.701Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en",
+          "label": "Square",
+          "availability": {
+            "url": "https://squareup.com/us/en",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en",
+            "checked_at": "2026-12-31T06:24:41.624Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Read the fee schedule for every feature you plan to use rather than assuming the payments rate covers the complete stack.",
+      "evidence_links": [
+        {
+          "url": "https://stripe.com/pricing",
+          "label": "Stripe pricing page",
+          "availability": {
+            "url": "https://stripe.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/pricing",
+            "checked_at": "2026-12-31T06:24:41.498Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/payments/us-bank-payments",
+          "label": "Stripe bank payment guide",
+          "availability": {
+            "url": "https://stripe.com/payments/us-bank-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/payments/us-bank-payments",
+            "checked_at": "2026-12-31T06:24:41.486Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/pricing/",
+          "label": "Helcim pricing",
+          "availability": {
+            "url": "https://www.helcim.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/pricing/",
+            "checked_at": "2026-12-31T06:24:41.605Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square fee schedule",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:41.847Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/",
+          "label": "Stripe",
+          "availability": {
+            "url": "https://stripe.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/",
+            "checked_at": "2026-12-31T06:24:41.518Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/",
+          "label": "Helcim",
+          "availability": {
+            "url": "https://www.helcim.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/",
+            "checked_at": "2026-12-31T06:24:41.701Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en",
+          "label": "Square",
+          "availability": {
+            "url": "https://squareup.com/us/en",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en",
+            "checked_at": "2026-12-31T06:24:41.624Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Helcim for invoice-heavy consulting businesses Source · Helcim Helcim publishes interchange-plus card pricing rather than charging one flat percentage.",
+      "evidence_links": [
+        {
+          "url": "https://stripe.com/pricing",
+          "label": "Stripe pricing page",
+          "availability": {
+            "url": "https://stripe.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/pricing",
+            "checked_at": "2026-12-31T06:24:41.498Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/payments/us-bank-payments",
+          "label": "Stripe bank payment guide",
+          "availability": {
+            "url": "https://stripe.com/payments/us-bank-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/payments/us-bank-payments",
+            "checked_at": "2026-12-31T06:24:41.486Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/pricing/",
+          "label": "Helcim pricing",
+          "availability": {
+            "url": "https://www.helcim.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/pricing/",
+            "checked_at": "2026-12-31T06:24:41.605Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square fee schedule",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:41.847Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/",
+          "label": "Stripe",
+          "availability": {
+            "url": "https://stripe.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/",
+            "checked_at": "2026-12-31T06:24:41.518Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/",
+          "label": "Helcim",
+          "availability": {
+            "url": "https://www.helcim.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/",
+            "checked_at": "2026-12-31T06:24:41.701Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en",
+          "label": "Square",
+          "availability": {
+            "url": "https://squareup.com/us/en",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en",
+            "checked_at": "2026-12-31T06:24:41.624Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Card network and interchange costs vary by card and transaction type; the processor then adds a published margin.",
+      "evidence_links": [
+        {
+          "url": "https://stripe.com/pricing",
+          "label": "Stripe pricing page",
+          "availability": {
+            "url": "https://stripe.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/pricing",
+            "checked_at": "2026-12-31T06:24:41.498Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/payments/us-bank-payments",
+          "label": "Stripe bank payment guide",
+          "availability": {
+            "url": "https://stripe.com/payments/us-bank-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/payments/us-bank-payments",
+            "checked_at": "2026-12-31T06:24:41.486Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/pricing/",
+          "label": "Helcim pricing",
+          "availability": {
+            "url": "https://www.helcim.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/pricing/",
+            "checked_at": "2026-12-31T06:24:41.605Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square fee schedule",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:41.847Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/",
+          "label": "Stripe",
+          "availability": {
+            "url": "https://stripe.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/",
+            "checked_at": "2026-12-31T06:24:41.518Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/",
+          "label": "Helcim",
+          "availability": {
+            "url": "https://www.helcim.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/",
+            "checked_at": "2026-12-31T06:24:41.701Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en",
+          "label": "Square",
+          "availability": {
+            "url": "https://squareup.com/us/en",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en",
+            "checked_at": "2026-12-31T06:24:41.624Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "That model offers transparency when a firm processes enough card volume to compare actual effective rates.",
+      "evidence_links": [
+        {
+          "url": "https://stripe.com/pricing",
+          "label": "Stripe pricing page",
+          "availability": {
+            "url": "https://stripe.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/pricing",
+            "checked_at": "2026-12-31T06:24:41.498Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/payments/us-bank-payments",
+          "label": "Stripe bank payment guide",
+          "availability": {
+            "url": "https://stripe.com/payments/us-bank-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/payments/us-bank-payments",
+            "checked_at": "2026-12-31T06:24:41.486Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/pricing/",
+          "label": "Helcim pricing",
+          "availability": {
+            "url": "https://www.helcim.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/pricing/",
+            "checked_at": "2026-12-31T06:24:41.605Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square fee schedule",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:41.847Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/",
+          "label": "Stripe",
+          "availability": {
+            "url": "https://stripe.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/",
+            "checked_at": "2026-12-31T06:24:41.518Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/",
+          "label": "Helcim",
+          "availability": {
+            "url": "https://www.helcim.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/",
+            "checked_at": "2026-12-31T06:24:41.701Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en",
+          "label": "Square",
+          "availability": {
+            "url": "https://squareup.com/us/en",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en",
+            "checked_at": "2026-12-31T06:24:41.624Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A business collecting ten $4,000 invoices would pay $80 in ACH processing at the published cap, before failed returns or other charges, instead of $1,163 under Stripe’s illustrative domestic card rate.",
+      "evidence_links": [
+        {
+          "url": "https://stripe.com/pricing",
+          "label": "Stripe pricing page",
+          "availability": {
+            "url": "https://stripe.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/pricing",
+            "checked_at": "2026-12-31T06:24:41.498Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/payments/us-bank-payments",
+          "label": "Stripe bank payment guide",
+          "availability": {
+            "url": "https://stripe.com/payments/us-bank-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/payments/us-bank-payments",
+            "checked_at": "2026-12-31T06:24:41.486Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/pricing/",
+          "label": "Helcim pricing",
+          "availability": {
+            "url": "https://www.helcim.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/pricing/",
+            "checked_at": "2026-12-31T06:24:41.605Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square fee schedule",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:41.847Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/",
+          "label": "Stripe",
+          "availability": {
+            "url": "https://stripe.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/",
+            "checked_at": "2026-12-31T06:24:41.518Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/",
+          "label": "Helcim",
+          "availability": {
+            "url": "https://www.helcim.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/",
+            "checked_at": "2026-12-31T06:24:41.701Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en",
+          "label": "Square",
+          "availability": {
+            "url": "https://squareup.com/us/en",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en",
+            "checked_at": "2026-12-31T06:24:41.624Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Its current Square Free fee schedule separates online invoices from API payments; do not use the lower API rate to budget for emailed invoices.",
+      "evidence_links": [
+        {
+          "url": "https://stripe.com/pricing",
+          "label": "Stripe pricing page",
+          "availability": {
+            "url": "https://stripe.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/pricing",
+            "checked_at": "2026-12-31T06:24:41.498Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/payments/us-bank-payments",
+          "label": "Stripe bank payment guide",
+          "availability": {
+            "url": "https://stripe.com/payments/us-bank-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/payments/us-bank-payments",
+            "checked_at": "2026-12-31T06:24:41.486Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/pricing/",
+          "label": "Helcim pricing",
+          "availability": {
+            "url": "https://www.helcim.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/pricing/",
+            "checked_at": "2026-12-31T06:24:41.605Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square fee schedule",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:41.847Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/",
+          "label": "Stripe",
+          "availability": {
+            "url": "https://stripe.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/",
+            "checked_at": "2026-12-31T06:24:41.518Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/",
+          "label": "Helcim",
+          "availability": {
+            "url": "https://www.helcim.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/",
+            "checked_at": "2026-12-31T06:24:41.701Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en",
+          "label": "Square",
+          "availability": {
+            "url": "https://squareup.com/us/en",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en",
+            "checked_at": "2026-12-31T06:24:41.624Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "ACH invoice pricing is also distinct from ACH through payment links or an API, and Square Checking treatment can affect fees.",
+      "evidence_links": [
+        {
+          "url": "https://stripe.com/pricing",
+          "label": "Stripe pricing page",
+          "availability": {
+            "url": "https://stripe.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/pricing",
+            "checked_at": "2026-12-31T06:24:41.498Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/payments/us-bank-payments",
+          "label": "Stripe bank payment guide",
+          "availability": {
+            "url": "https://stripe.com/payments/us-bank-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/payments/us-bank-payments",
+            "checked_at": "2026-12-31T06:24:41.486Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/pricing/",
+          "label": "Helcim pricing",
+          "availability": {
+            "url": "https://www.helcim.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/pricing/",
+            "checked_at": "2026-12-31T06:24:41.605Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square fee schedule",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:41.847Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/",
+          "label": "Stripe",
+          "availability": {
+            "url": "https://stripe.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/",
+            "checked_at": "2026-12-31T06:24:41.518Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/",
+          "label": "Helcim",
+          "availability": {
+            "url": "https://www.helcim.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/",
+            "checked_at": "2026-12-31T06:24:41.701Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en",
+          "label": "Square",
+          "availability": {
+            "url": "https://squareup.com/us/en",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en",
+            "checked_at": "2026-12-31T06:24:41.624Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Structure a high-value payment so the transaction is easy to explain Onboarding a merchant account is easier when the processor can see exactly what customers receive and when.",
+      "evidence_links": [
+        {
+          "url": "https://stripe.com/pricing",
+          "label": "Stripe pricing page",
+          "availability": {
+            "url": "https://stripe.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/pricing",
+            "checked_at": "2026-12-31T06:24:41.498Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/payments/us-bank-payments",
+          "label": "Stripe bank payment guide",
+          "availability": {
+            "url": "https://stripe.com/payments/us-bank-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/payments/us-bank-payments",
+            "checked_at": "2026-12-31T06:24:41.486Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/pricing/",
+          "label": "Helcim pricing",
+          "availability": {
+            "url": "https://www.helcim.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/pricing/",
+            "checked_at": "2026-12-31T06:24:41.605Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square fee schedule",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:41.847Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/",
+          "label": "Stripe",
+          "availability": {
+            "url": "https://stripe.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/",
+            "checked_at": "2026-12-31T06:24:41.518Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/",
+          "label": "Helcim",
+          "availability": {
+            "url": "https://www.helcim.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/",
+            "checked_at": "2026-12-31T06:24:41.701Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en",
+          "label": "Square",
+          "availability": {
+            "url": "https://squareup.com/us/en",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en",
+            "checked_at": "2026-12-31T06:24:41.624Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "A consulting company should prepare its engagement agreement, current website, payment and refund terms, support contact information and evidence of its normal invoice size.",
+      "evidence_links": [
+        {
+          "url": "https://stripe.com/pricing",
+          "label": "Stripe pricing page",
+          "availability": {
+            "url": "https://stripe.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/pricing",
+            "checked_at": "2026-12-31T06:24:41.498Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/payments/us-bank-payments",
+          "label": "Stripe bank payment guide",
+          "availability": {
+            "url": "https://stripe.com/payments/us-bank-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/payments/us-bank-payments",
+            "checked_at": "2026-12-31T06:24:41.486Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/pricing/",
+          "label": "Helcim pricing",
+          "availability": {
+            "url": "https://www.helcim.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/pricing/",
+            "checked_at": "2026-12-31T06:24:41.605Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square fee schedule",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:41.847Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/",
+          "label": "Stripe",
+          "availability": {
+            "url": "https://stripe.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/",
+            "checked_at": "2026-12-31T06:24:41.518Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/",
+          "label": "Helcim",
+          "availability": {
+            "url": "https://www.helcim.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/",
+            "checked_at": "2026-12-31T06:24:41.701Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en",
+          "label": "Square",
+          "availability": {
+            "url": "https://squareup.com/us/en",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en",
+            "checked_at": "2026-12-31T06:24:41.624Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "An established coach who suddenly launches a much more expensive package should discuss the change with the processor before the launch rather than wait for a payout review.",
+      "evidence_links": [
+        {
+          "url": "https://stripe.com/pricing",
+          "label": "Stripe pricing page",
+          "availability": {
+            "url": "https://stripe.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/pricing",
+            "checked_at": "2026-12-31T06:24:41.498Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/payments/us-bank-payments",
+          "label": "Stripe bank payment guide",
+          "availability": {
+            "url": "https://stripe.com/payments/us-bank-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/payments/us-bank-payments",
+            "checked_at": "2026-12-31T06:24:41.486Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/pricing/",
+          "label": "Helcim pricing",
+          "availability": {
+            "url": "https://www.helcim.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/pricing/",
+            "checked_at": "2026-12-31T06:24:41.605Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square fee schedule",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:41.847Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/",
+          "label": "Stripe",
+          "availability": {
+            "url": "https://stripe.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/",
+            "checked_at": "2026-12-31T06:24:41.518Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/",
+          "label": "Helcim",
+          "availability": {
+            "url": "https://www.helcim.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/",
+            "checked_at": "2026-12-31T06:24:41.701Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en",
+          "label": "Square",
+          "availability": {
+            "url": "https://squareup.com/us/en",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en",
+            "checked_at": "2026-12-31T06:24:41.624Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "For example, a hypothetical $6,000 consulting engagement could bill $2,000 for discovery, $2,000 when the agreed strategy deliverable is accepted and $2,000 after the implementation workshop.",
+      "evidence_links": [
+        {
+          "url": "https://stripe.com/pricing",
+          "label": "Stripe pricing page",
+          "availability": {
+            "url": "https://stripe.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/pricing",
+            "checked_at": "2026-12-31T06:24:41.498Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/payments/us-bank-payments",
+          "label": "Stripe bank payment guide",
+          "availability": {
+            "url": "https://stripe.com/payments/us-bank-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/payments/us-bank-payments",
+            "checked_at": "2026-12-31T06:24:41.486Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/pricing/",
+          "label": "Helcim pricing",
+          "availability": {
+            "url": "https://www.helcim.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/pricing/",
+            "checked_at": "2026-12-31T06:24:41.605Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square fee schedule",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:41.847Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/",
+          "label": "Stripe",
+          "availability": {
+            "url": "https://stripe.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/",
+            "checked_at": "2026-12-31T06:24:41.518Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/",
+          "label": "Helcim",
+          "availability": {
+            "url": "https://www.helcim.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/",
+            "checked_at": "2026-12-31T06:24:41.701Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en",
+          "label": "Square",
+          "availability": {
+            "url": "https://squareup.com/us/en",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en",
+            "checked_at": "2026-12-31T06:24:41.624Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If $8,000 arrives in one week and subcontractors require $5,000, it may be unwise to spend the remaining $3,000 immediately: payout delays or a partial refund could consume it.",
+      "evidence_links": [
+        {
+          "url": "https://stripe.com/pricing",
+          "label": "Stripe pricing page",
+          "availability": {
+            "url": "https://stripe.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/pricing",
+            "checked_at": "2026-12-31T06:24:41.498Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/payments/us-bank-payments",
+          "label": "Stripe bank payment guide",
+          "availability": {
+            "url": "https://stripe.com/payments/us-bank-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/payments/us-bank-payments",
+            "checked_at": "2026-12-31T06:24:41.486Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/pricing/",
+          "label": "Helcim pricing",
+          "availability": {
+            "url": "https://www.helcim.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/pricing/",
+            "checked_at": "2026-12-31T06:24:41.605Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square fee schedule",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:41.847Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/",
+          "label": "Stripe",
+          "availability": {
+            "url": "https://stripe.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/",
+            "checked_at": "2026-12-31T06:24:41.518Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/",
+          "label": "Helcim",
+          "availability": {
+            "url": "https://www.helcim.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/",
+            "checked_at": "2026-12-31T06:24:41.701Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en",
+          "label": "Square",
+          "availability": {
+            "url": "https://squareup.com/us/en",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en",
+            "checked_at": "2026-12-31T06:24:41.624Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Confirm that the invoice uses the name the customer recognizes, the receipt lists the service and the support contact is current.",
+      "evidence_links": [
+        {
+          "url": "https://stripe.com/pricing",
+          "label": "Stripe pricing page",
+          "availability": {
+            "url": "https://stripe.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/pricing",
+            "checked_at": "2026-12-31T06:24:41.498Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/payments/us-bank-payments",
+          "label": "Stripe bank payment guide",
+          "availability": {
+            "url": "https://stripe.com/payments/us-bank-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/payments/us-bank-payments",
+            "checked_at": "2026-12-31T06:24:41.486Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/pricing/",
+          "label": "Helcim pricing",
+          "availability": {
+            "url": "https://www.helcim.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/pricing/",
+            "checked_at": "2026-12-31T06:24:41.605Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square fee schedule",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:41.847Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/",
+          "label": "Stripe",
+          "availability": {
+            "url": "https://stripe.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/",
+            "checked_at": "2026-12-31T06:24:41.518Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/",
+          "label": "Helcim",
+          "availability": {
+            "url": "https://www.helcim.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/",
+            "checked_at": "2026-12-31T06:24:41.701Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en",
+          "label": "Square",
+          "availability": {
+            "url": "https://squareup.com/us/en",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en",
+            "checked_at": "2026-12-31T06:24:41.624Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "Reconcile the gross sale, processing costs, any refund and the bank deposit.",
+      "evidence_links": [
+        {
+          "url": "https://stripe.com/pricing",
+          "label": "Stripe pricing page",
+          "availability": {
+            "url": "https://stripe.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/pricing",
+            "checked_at": "2026-12-31T06:24:41.498Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/payments/us-bank-payments",
+          "label": "Stripe bank payment guide",
+          "availability": {
+            "url": "https://stripe.com/payments/us-bank-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/payments/us-bank-payments",
+            "checked_at": "2026-12-31T06:24:41.486Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/pricing/",
+          "label": "Helcim pricing",
+          "availability": {
+            "url": "https://www.helcim.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/pricing/",
+            "checked_at": "2026-12-31T06:24:41.605Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square fee schedule",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:41.847Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/",
+          "label": "Stripe",
+          "availability": {
+            "url": "https://stripe.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/",
+            "checked_at": "2026-12-31T06:24:41.518Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/",
+          "label": "Helcim",
+          "availability": {
+            "url": "https://www.helcim.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/",
+            "checked_at": "2026-12-31T06:24:41.701Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en",
+          "label": "Square",
+          "availability": {
+            "url": "https://squareup.com/us/en",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en",
+            "checked_at": "2026-12-31T06:24:41.624Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "If a package runs over several months, milestone billing may reduce the amount tied up in a single disputed payment and make delivery easier to document.",
+      "evidence_links": [
+        {
+          "url": "https://stripe.com/pricing",
+          "label": "Stripe pricing page",
+          "availability": {
+            "url": "https://stripe.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/pricing",
+            "checked_at": "2026-12-31T06:24:41.498Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/payments/us-bank-payments",
+          "label": "Stripe bank payment guide",
+          "availability": {
+            "url": "https://stripe.com/payments/us-bank-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/payments/us-bank-payments",
+            "checked_at": "2026-12-31T06:24:41.486Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/pricing/",
+          "label": "Helcim pricing",
+          "availability": {
+            "url": "https://www.helcim.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/pricing/",
+            "checked_at": "2026-12-31T06:24:41.605Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square fee schedule",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:41.847Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/",
+          "label": "Stripe",
+          "availability": {
+            "url": "https://stripe.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/",
+            "checked_at": "2026-12-31T06:24:41.518Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/",
+          "label": "Helcim",
+          "availability": {
+            "url": "https://www.helcim.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/",
+            "checked_at": "2026-12-31T06:24:41.701Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en",
+          "label": "Square",
+          "availability": {
+            "url": "https://squareup.com/us/en",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en",
+            "checked_at": "2026-12-31T06:24:41.624Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    },
+    {
+      "claim": "The deciding factor is your clients’ preferred payment method, verified processing approval, and the net amount actually available when the service costs come due.",
+      "evidence_links": [
+        {
+          "url": "https://stripe.com/pricing",
+          "label": "Stripe pricing page",
+          "availability": {
+            "url": "https://stripe.com/pricing",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/pricing",
+            "checked_at": "2026-12-31T06:24:41.498Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/payments/us-bank-payments",
+          "label": "Stripe bank payment guide",
+          "availability": {
+            "url": "https://stripe.com/payments/us-bank-payments",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/payments/us-bank-payments",
+            "checked_at": "2026-12-31T06:24:41.486Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/pricing/",
+          "label": "Helcim pricing",
+          "availability": {
+            "url": "https://www.helcim.com/pricing/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/pricing/",
+            "checked_at": "2026-12-31T06:24:41.605Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+          "label": "Square fee schedule",
+          "availability": {
+            "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+            "checked_at": "2026-12-31T06:24:41.847Z"
+          }
+        },
+        {
+          "url": "https://stripe.com/",
+          "label": "Stripe",
+          "availability": {
+            "url": "https://stripe.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://stripe.com/",
+            "checked_at": "2026-12-31T06:24:41.518Z"
+          }
+        },
+        {
+          "url": "https://www.helcim.com/",
+          "label": "Helcim",
+          "availability": {
+            "url": "https://www.helcim.com/",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://www.helcim.com/",
+            "checked_at": "2026-12-31T06:24:41.701Z"
+          }
+        },
+        {
+          "url": "https://squareup.com/us/en",
+          "label": "Square",
+          "availability": {
+            "url": "https://squareup.com/us/en",
+            "status": 200,
+            "accessible": true,
+            "final_url": "https://squareup.com/us/en",
+            "checked_at": "2026-12-31T06:24:41.624Z"
+          }
+        }
+      ],
+      "review_status": "source_identified_review_required"
+    }
+  ],
+  "source_link_checks": [
+    {
+      "url": "https://stripe.com/pricing",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://stripe.com/pricing",
+      "checked_at": "2026-12-31T06:24:41.498Z"
+    },
+    {
+      "url": "https://stripe.com/payments/us-bank-payments",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://stripe.com/payments/us-bank-payments",
+      "checked_at": "2026-12-31T06:24:41.486Z"
+    },
+    {
+      "url": "https://www.helcim.com/pricing/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.helcim.com/pricing/",
+      "checked_at": "2026-12-31T06:24:41.605Z"
+    },
+    {
+      "url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://squareup.com/help/us/en/article/5068-what-are-square-s-fees",
+      "checked_at": "2026-12-31T06:24:41.847Z"
+    },
+    {
+      "url": "https://stripe.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://stripe.com/",
+      "checked_at": "2026-12-31T06:24:41.518Z"
+    },
+    {
+      "url": "https://www.helcim.com/",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://www.helcim.com/",
+      "checked_at": "2026-12-31T06:24:41.701Z"
+    },
+    {
+      "url": "https://squareup.com/us/en",
+      "status": 200,
+      "accessible": true,
+      "final_url": "https://squareup.com/us/en",
+      "checked_at": "2026-12-31T06:24:41.624Z"
+    }
+  ]
+}
