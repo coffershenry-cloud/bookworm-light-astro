@@ -1,4 +1,5 @@
 
+
 name: InkGlobe Content Governance Audit
 
 on:
@@ -16,6 +17,7 @@ on:
       - "src/data/solutions.json"
       - "src/lib/taxonomy-registry.ts"
       - "src/lib/taxonomy.ts"
+      - "src/content.config.ts"
       - "scripts/content-governance-audit.mjs"
       - "scripts/taxonomy-governance-audit.mjs"
       - ".github/workflows/content-governance-audit.yml"
@@ -26,7 +28,7 @@ on:
     - cron: "17 6 * * 1"
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: inkglobe-content-governance-audit
@@ -34,12 +36,14 @@ concurrency:
 
 jobs:
   audit:
-    name: Scan articles and validate taxonomy
+    name: Migrate, synchronize and validate taxonomy
     runs-on: ubuntu-latest
 
     steps:
-      - name: Check out InkGlobe repository
+      - name: Check out InkGlobe
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Install pnpm
         uses: pnpm/action-setup@v4
@@ -55,13 +59,28 @@ jobs:
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
-      - name: Run content governance audit
+      - name: Migrate and validate taxonomy
+        run: node scripts/taxonomy-governance-audit.mjs
+
+      - name: Run existing content governance audit
         run: node scripts/content-governance-audit.mjs
 
-      - name: Run taxonomy governance audit
-        run: pnpm taxonomy:audit
+      - name: Save generated taxonomy and audit reports
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/taxonomy-registry.json
+          git add src/data/industries.json
+          git add src/data/business-types.json
+          git add src/data/business-problems.json
+          git add src/data/solutions.json
+          git add reports/
+          if ! git diff --cached --quiet; then
+            git commit -m "Migrate and synchronize InkGlobe taxonomy"
+            git push
+          fi
 
-      - name: Save audit reports
+      - name: Upload governance reports
         uses: actions/upload-artifact@v4
         with:
           name: inkglobe-governance-audits
