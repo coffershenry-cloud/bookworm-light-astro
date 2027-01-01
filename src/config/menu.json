@@ -25,7 +25,11 @@
     },
     {
       "name": "Editorial Policy",
-      "url": "/editorial-policy"
+      "url": "/editorial-policy/"
+    },
+    {
+      "name": "Editorial Standards",
+      "url": "/editorial-standards/"
     },
     {
       "name": "Contact",
@@ -41,7 +45,7 @@
     },
     {
       "name": "Affiliate Disclosure",
-      "url": "/affiliate-disclosure"
+      "url": "/affiliate-disclosure/"
     }
   ]
 }
