@@ -9,8 +9,18 @@ on:
       - main
     paths:
       - "src/content/posts/**"
+      - "src/data/taxonomy-registry.json"
+      - "src/data/industries.json"
+      - "src/data/business-types.json"
+      - "src/data/business-problems.json"
+      - "src/data/solutions.json"
+      - "src/lib/taxonomy-registry.ts"
+      - "src/lib/taxonomy.ts"
       - "scripts/content-governance-audit.mjs"
+      - "scripts/taxonomy-governance-audit.mjs"
       - ".github/workflows/content-governance-audit.yml"
+      - "package.json"
+      - "pnpm-lock.yaml"
 
   schedule:
     - cron: "17 6 * * 1"
@@ -24,7 +34,7 @@ concurrency:
 
 jobs:
   audit:
-    name: Scan published articles and drafts
+    name: Scan articles and validate taxonomy
     runs-on: ubuntu-latest
 
     steps:
@@ -42,16 +52,19 @@ jobs:
           node-version: 22
           cache: pnpm
 
-      - name: Install project dependencies
+      - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
-      - name: Generate content governance reports
+      - name: Run content governance audit
         run: node scripts/content-governance-audit.mjs
 
-      - name: Save downloadable audit reports
+      - name: Run taxonomy governance audit
+        run: pnpm taxonomy:audit
+
+      - name: Save audit reports
         uses: actions/upload-artifact@v4
         with:
-          name: inkglobe-content-governance-audit
+          name: inkglobe-governance-audits
           path: reports/
           if-no-files-found: error
           retention-days: 30
