@@ -20,99 +20,192 @@ const {
 const { Content } = await render(author);
 ---
 
-<section class="section">
+<section class="section editorial-profile">
   <div class="container">
-    <div class="mx-auto max-w-5xl">
-      <div class="grid grid-cols-1 items-center gap-8 rounded-lg border border-border p-6 md:grid-cols-[220px_1fr] md:gap-12 md:p-10">
-        <div class="text-center">
-          {
-            image && (
-              <Image
-                src={image}
-                alt={title}
-                width={220}
-                height={220}
-                class="mx-auto aspect-square rounded-full object-cover"
-              />
-            )
-          }
-        </div>
-
-        <div>
-          <p class="mb-2 text-sm font-semibold uppercase tracking-wider text-primary">
-            InkGlobe Editorial Team
-          </p>
-
-          <h1
-            set:html={markdownify(title)}
-            class="page-heading h2 mb-3"
+    <div class="editorial-profile-card">
+      {image && (
+        <div class="editorial-profile-image">
+          <Image
+            src={image}
+            alt={title}
+            width={220}
+            height={220}
+            class="editorial-avatar"
           />
-
-          {
-            role && (
-              <p class="mb-4 text-lg font-semibold text-primary">
-                {role}
-              </p>
-            )
-          }
-
-          {
-            description && (
-              <p class="mb-5 leading-relaxed text-text">
-                {description}
-              </p>
-            )
-          }
-
-          {
-            categories.length > 0 && (
-              <div class="mb-5">
-                <p class="mb-2 text-sm font-semibold text-dark">
-                  Editorial Coverage
-                </p>
-
-                <div class="flex flex-wrap gap-2">
-                  {categories.map((category: string) => (
-                    <span class="rounded-full bg-light px-4 py-2 text-sm font-medium text-dark">
-                      {category}
-                    </span>
-                  ))}
-                </div>
-              </div>
-            )
-          }
-
-          {
-            forums.length > 0 && (
-              <div class="mb-5">
-                <p class="mb-2 text-sm font-semibold text-dark">
-                  Forum links
-                </p>
-
-                <div class="flex flex-wrap gap-3">
-                  {forums.map((forum: { label: string; url: string }) => (
-                    <a
-                      href={forum.url}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="text-sm font-medium text-primary underline underline-offset-4 hover:opacity-75"
-                    >
-                      {forum.label}
-                    </a>
-                  ))}
-                </div>
-              </div>
-            )
-          }
-
-          <Social source={social} className="social-icons-simple" />
         </div>
-      </div>
+      )}
 
-      <div class="content mx-auto mt-10 max-w-4xl">
-        <h2>About {title}</h2>
-        <Content />
+      <div class="editorial-profile-details">
+        <p class="editorial-eyebrow">InkGlobe Editorial Team</p>
+
+        <h1 set:html={markdownify(title)} class="page-heading h2 mb-3" />
+
+        {role && (
+          <p class="editorial-role">{role}</p>
+        )}
+
+        {description && (
+          <p class="editorial-description">{description}</p>
+        )}
+
+        {categories.length > 0 && (
+          <div class="editorial-coverage">
+            <p class="editorial-section-label">Editorial Coverage</p>
+
+            <ul class="editorial-category-list">
+              {categories.map((category: string) => (
+                <li>{category}</li>
+              ))}
+            </ul>
+          </div>
+        )}
+
+        {forums.length > 0 && (
+          <div class="editorial-forums">
+            <p class="editorial-section-label">Forum links</p>
+
+            <div class="flex flex-wrap gap-3">
+              {forums.map((forum: { label: string; url: string }) => (
+                <a
+                  href={forum.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-sm font-medium text-primary underline underline-offset-4 hover:opacity-75"
+                >
+                  {forum.label}
+                </a>
+              ))}
+            </div>
+          </div>
+        )}
+
+        <Social source={social} className="social-icons-simple" />
       </div>
+    </div>
+
+    <div class="editorial-biography content">
+      <h2>About {title}</h2>
+      <Content />
     </div>
   </div>
 </section>
+
+<style>
+  .editorial-profile-card {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    align-items: center;
+    gap: 40px;
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 36px;
+    border: 1px solid var(--border-color, #e5e7eb);
+    border-radius: 12px;
+    background: #fff;
+  }
+
+  .editorial-profile-image {
+    width: 220px;
+    max-width: 100%;
+    margin: 0 auto;
+  }
+
+  .editorial-avatar {
+    display: block;
+    width: 220px;
+    height: 220px;
+    max-width: 100%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  .editorial-eyebrow {
+    margin-bottom: 10px;
+    color: var(--primary-color, #91b642);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+  }
+
+  .editorial-role {
+    margin-bottom: 16px;
+    color: var(--primary-color, #91b642);
+    font-size: 17px;
+    font-weight: 700;
+  }
+
+  .editorial-description {
+    margin-bottom: 22px;
+    line-height: 1.8;
+  }
+
+  .editorial-section-label {
+    margin-bottom: 10px;
+    color: #152035;
+    font-size: 14px;
+    font-weight: 700;
+  }
+
+  .editorial-coverage {
+    margin-bottom: 22px;
+  }
+
+  .editorial-category-list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .editorial-category-list li {
+    padding: 2px 13px;
+    border-left: 1px solid #d8ded8;
+    color: #152035;
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .editorial-category-list li:first-child {
+    padding-left: 0;
+    border-left: 0;
+  }
+
+  .editorial-forums {
+    margin-bottom: 20px;
+  }
+
+  .editorial-biography {
+    max-width: 850px;
+    margin: 48px auto 0;
+  }
+
+  @media (max-width: 767px) {
+    .editorial-profile-card {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 24px;
+      padding: 24px 20px;
+    }
+
+    .editorial-profile-image {
+      width: 160px;
+    }
+
+    .editorial-avatar {
+      width: 160px;
+      height: 160px;
+    }
+
+    .editorial-profile-details {
+      min-width: 0;
+    }
+
+    .editorial-biography {
+      margin-top: 32px;
+    }
+  }
+</style>
