@@ -1,4 +1,5 @@
 
+
 import taxonomyData from "@/data/taxonomy.json";
 import industriesData from "@/data/industries.json";
 import { industryAssignments } from "@/lib/industryAssignments";
@@ -70,7 +71,9 @@ export function resolveTaxonomyEntity(
   return findRegistryEntity(type, value);
 }
 
-export function resolveTaxonomyEntityId(id: string) {
+export function resolveTaxonomyEntityId(
+  id: string,
+): RegistryEntity | undefined {
   return getRegistryEntityById(id);
 }
 
@@ -86,19 +89,25 @@ function resolveIds(
   const validIds = Array.isArray(suppliedIds)
     ? suppliedIds.filter((id): id is string => {
         if (typeof id !== "string") return false;
+
         const entity = getRegistryEntityById(id);
+
         return Boolean(
-          entity && entity.type === type && entity.status === "active",
+          entity &&
+            entity.type === type &&
+            entity.status === "active",
         );
       })
     : [];
 
-  const resolved = (Array.isArray(legacyNames) ? legacyNames : [])
-    .filter((name): name is string => typeof name === "string")
-    .map((name) => findRegistryEntity(type, name)?.id)
-    .filter((id): id is string => Boolean(id));
+  const resolvedNames = Array.isArray(legacyNames)
+    ? legacyNames
+        .filter((name): name is string => typeof name === "string")
+        .map((name) => findRegistryEntity(type, name)?.id)
+        .filter((id): id is string => Boolean(id))
+    : [];
 
-  return [...new Set([...validIds, ...resolved])];
+  return [...new Set([...validIds, ...resolvedNames])];
 }
 
 export function getTaxonomyForPost(post: any) {
@@ -106,21 +115,104 @@ export function getTaxonomyForPost(post: any) {
     ? post.data.industries
     : industryAssignments[post.id] ?? [];
 
-  return {
-    categories: uniqueTerms(post.data.categories ?? []).filter((category) =>
-      publicationCategories.some(
-        (allowed) => normalizeTerm(allowed) === normalizeTerm(category),
-      ),
-    ),
-    industries: uniqueTerms(assignedIndustries),
-    businessTypes: uniqueTerms(post.data.business_types ?? []),
-    problems: uniqueTerms(post.data.problems ?? []),
-    solutions: uniqueTerms(post.data.solutions ?? []),
+  const businessTypes = uniqueTerms(post.data.business_types ?? []);
+  const problems = uniqueTerms(post.data.problems ?? []);
+  const solutions = uniqueTerms(post.data.solutions ?? []);
 
-    industryIds: resolveIds("industry", post.data.industry_ids, assignedIndustries),
-    businessTypeIds: resolveIds("business-type", post.data.business_type_ids, post.data.business_types ?? []),
-    problemIds: resolveIds("business-problem", post.data.problem_ids, post.data.problems ?? []),
-    solutionIds: resolveIds("solution", post.data.solution_ids, post.data.solutions ?? []),
+  return {
+    categories: uniqueTerms(post.data.categories ?? []).filter(
+      (category) =>
+        publicationCategories.some(
+          (allowed) =>
+            normalizeTerm(allowed) === normalizeTerm(category),
+        ),
+    ),
+
+    industries: uniqueTerms(assignedIndustries),
+    businessTypes,
+    problems,
+    solutions,
+
+    industryIds: resolveIds(
+      "industry",
+      post.data.industry_ids,
+      assignedIndustries,
+    ),
+
+    businessTypeIds: resolveIds(
+      "business-type",
+      post.data.business_type_ids,
+      businessTypes,
+    ),
+
+    businessModelIds: resolveIds(
+      "business-model",
+      post.data.business_model_ids,
+      [],
+    ),
+
+    problemIds: resolveIds(
+      "business-problem",
+      post.data.problem_ids,
+      problems,
+    ),
+
+    solutionIds: resolveIds(
+      "solution",
+      post.data.solution_ids,
+      solutions,
+    ),
+
+    productCategoryIds: resolveIds(
+      "product-category",
+      post.data.product_category_ids,
+      [],
+    ),
+
+    topicIds: resolveIds("topic", post.data.topic_ids, []),
+
+    conceptIds: resolveIds(
+      "concept",
+      post.data.concept_ids,
+      post.data.related_concept_ids ?? [],
+    ),
+
+    audienceIds: resolveIds(
+      "audience",
+      post.data.audience_ids,
+      [],
+    ),
+
+    searchIntentId: resolveIds(
+      "search-intent",
+      post.data.search_intent_id
+        ? [post.data.search_intent_id]
+        : [],
+      [],
+    )[0],
+
+    contentFormatIds: resolveIds(
+      "content-format",
+      post.data.content_format_ids,
+      [],
+    ),
+
+    primaryTopicId: post.data.primary_topic_id ?? "",
+    secondaryTopicIds: resolveIds(
+      "topic",
+      post.data.secondary_topic_ids,
+      [],
+    ),
+
+    relatedConceptIds: resolveIds(
+      "concept",
+      post.data.related_concept_ids,
+      [],
+    ),
+
+    relatedArticleIds: uniqueTerms(
+      post.data.related_article_ids ?? [],
+    ),
 
     keywords: uniqueTerms(post.data.target_keywords ?? []),
     primaryKeyword: post.data.primary_keyword?.trim() ?? "",
@@ -128,9 +220,14 @@ export function getTaxonomyForPost(post: any) {
   };
 }
 
-export function findIndustryRecord(name: string): TaxonomyRecord | undefined {
+export function findIndustryRecord(
+  name: string,
+): TaxonomyRecord | undefined {
   const target = industrySlug(name);
-  return taxonomyIndustries.find((industry) => industry.slug === target);
+
+  return taxonomyIndustries.find(
+    (industry) => industry.slug === target,
+  );
 }
 
 export function getIndustryCoverage(posts: any[]) {
@@ -155,6 +252,7 @@ export function getIndustryCoverage(posts: any[]) {
           problems: new Set<string>(),
           solutions: new Set<string>(),
         };
+
         map.set(slug, record);
       }
 
@@ -162,20 +260,33 @@ export function getIndustryCoverage(posts: any[]) {
         record.posts.push(post);
       }
 
-      taxonomy.categories.forEach((item) => record.categories.add(item));
-      taxonomy.businessTypes.forEach((item) => record.businessTypes.add(item));
-      taxonomy.problems.forEach((item) => record.problems.add(item));
-      taxonomy.solutions.forEach((item) => record.solutions.add(item));
+      taxonomy.categories.forEach((item) =>
+        record.categories.add(item),
+      );
+
+      taxonomy.businessTypes.forEach((item) =>
+        record.businessTypes.add(item),
+      );
+
+      taxonomy.problems.forEach((item) =>
+        record.problems.add(item),
+      );
+
+      taxonomy.solutions.forEach((item) =>
+        record.solutions.add(item),
+      );
     }
   }
 
-  return [...map.values()].map((item: any) => ({
-    ...item,
-    categories: [...item.categories],
-    businessTypes: [...item.businessTypes],
-    problems: [...item.problems],
-    solutions: [...item.solutions],
-  })).sort((a: any, b: any) => a.name.localeCompare(b.name));
+  return [...map.values()]
+    .map((item: any) => ({
+      ...item,
+      categories: [...item.categories],
+      businessTypes: [...item.businessTypes],
+      problems: [...item.problems],
+      solutions: [...item.solutions],
+    }))
+    .sort((a: any, b: any) => a.name.localeCompare(b.name));
 }
 
 export function findKeywordConflicts(posts: any[]) {
@@ -183,6 +294,7 @@ export function findKeywordConflicts(posts: any[]) {
 
   for (const post of posts) {
     const taxonomy = getTaxonomyForPost(post);
+
     const terms = uniqueTerms([
       taxonomy.primaryKeyword,
       ...taxonomy.keywords,
@@ -211,10 +323,14 @@ export function findKeywordConflicts(posts: any[]) {
     }));
 }
 
-export function isVerifiedKeywordMetric(record: KeywordRecord): boolean {
-  return typeof record.difficulty === "number" &&
+export function isVerifiedKeywordMetric(
+  record: KeywordRecord,
+): boolean {
+  return (
+    typeof record.difficulty === "number" &&
     record.difficulty >= 0 &&
     record.difficulty <= 100 &&
     Boolean(record.difficultySource?.trim()) &&
-    Boolean(record.verifiedAt?.trim());
+    Boolean(record.verifiedAt?.trim())
+  );
 }
