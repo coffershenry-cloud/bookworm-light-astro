@@ -1,44 +1,245 @@
-
 [
-  { "name": "Professional Services Businesses" },
-  { "name": "Consulting Businesses" },
-  { "name": "Freelance and Independent Businesses" },
-  { "name": "Retail Businesses" },
-  { "name": "Ecommerce Businesses" },
-  { "name": "Wholesale and Distribution Businesses" },
-  { "name": "Construction Businesses" },
-  { "name": "Home Improvement and Trade Businesses" },
-  { "name": "Manufacturing Businesses" },
-  { "name": "Transportation and Logistics Businesses" },
-  { "name": "Trucking Businesses" },
-  { "name": "Automotive Businesses" },
-  { "name": "Food and Beverage Businesses" },
-  { "name": "Restaurants and Food Service Businesses" },
-  { "name": "Hospitality and Accommodation Businesses" },
-  { "name": "Healthcare Businesses" },
-  { "name": "Medical and Dental Practices" },
-  { "name": "Health and Wellness Businesses" },
-  { "name": "Beauty and Personal Care Businesses" },
-  { "name": "Fitness and Recreation Businesses" },
-  { "name": "Education and Training Businesses" },
-  { "name": "Childcare Businesses" },
-  { "name": "Real Estate Businesses" },
-  { "name": "Property Management Businesses" },
-  { "name": "Financial Services Businesses" },
-  { "name": "Insurance Agencies and Brokerages" },
-  { "name": "Marketing and Advertising Agencies" },
-  { "name": "Technology and IT Businesses" },
-  { "name": "Software and SaaS Businesses" },
-  { "name": "Creative and Design Businesses" },
-  { "name": "Media and Publishing Businesses" },
-  { "name": "Cleaning and Maintenance Businesses" },
-  { "name": "Repair and Installation Businesses" },
-  { "name": "Security Businesses" },
-  { "name": "Event and Entertainment Businesses" },
-  { "name": "Agriculture and Farming Businesses" },
-  { "name": "Pet and Animal Service Businesses" },
-  { "name": "Recruitment and Staffing Businesses" },
-  { "name": "Business Support and Administrative Services" },
-  { "name": "Nonprofit Organizations" },
-  { "name": "Other Small Businesses" }
+  {
+    "name": "Accounting firms"
+  },
+  {
+    "name": "Agriculture and Farming Businesses"
+  },
+  {
+    "name": "Auto repair shops"
+  },
+  {
+    "name": "Automotive Businesses"
+  },
+  {
+    "name": "Bakeries"
+  },
+  {
+    "name": "Bars and hospitality businesses"
+  },
+  {
+    "name": "Beauty and Personal Care Businesses"
+  },
+  {
+    "name": "Bookkeeping firms"
+  },
+  {
+    "name": "Business Support and Administrative Services"
+  },
+  {
+    "name": "Cargo van operators"
+  },
+  {
+    "name": "Catering businesses"
+  },
+  {
+    "name": "Childcare Businesses"
+  },
+  {
+    "name": "Cleaning and Maintenance Businesses"
+  },
+  {
+    "name": "Coffee shops"
+  },
+  {
+    "name": "Construction Businesses"
+  },
+  {
+    "name": "Consulting Businesses"
+  },
+  {
+    "name": "Courier businesses"
+  },
+  {
+    "name": "Creative and Design Businesses"
+  },
+  {
+    "name": "Direct-to-consumer brands"
+  },
+  {
+    "name": "Dog walkers"
+  },
+  {
+    "name": "Ecommerce Businesses"
+  },
+  {
+    "name": "Education and Training Businesses"
+  },
+  {
+    "name": "Electricians"
+  },
+  {
+    "name": "Event and Entertainment Businesses"
+  },
+  {
+    "name": "Financial Services Businesses"
+  },
+  {
+    "name": "Fitness and Recreation Businesses"
+  },
+  {
+    "name": "Food and Beverage Businesses"
+  },
+  {
+    "name": "Food trucks"
+  },
+  {
+    "name": "Freelance and Independent Businesses"
+  },
+  {
+    "name": "Freelancers"
+  },
+  {
+    "name": "Freight brokers"
+  },
+  {
+    "name": "General contractors"
+  },
+  {
+    "name": "Health and Wellness Businesses"
+  },
+  {
+    "name": "Healthcare Businesses"
+  },
+  {
+    "name": "Home Improvement and Trade Businesses"
+  },
+  {
+    "name": "Hospitality and Accommodation Businesses"
+  },
+  {
+    "name": "Hotshot carriers"
+  },
+  {
+    "name": "Human resources consultants"
+  },
+  {
+    "name": "HVAC contractors"
+  },
+  {
+    "name": "Independent bookkeepers"
+  },
+  {
+    "name": "Independent consultants"
+  },
+  {
+    "name": "Independent owner-operators"
+  },
+  {
+    "name": "Independent recruiters"
+  },
+  {
+    "name": "Insurance Agencies and Brokerages"
+  },
+  {
+    "name": "Manufacturing Businesses"
+  },
+  {
+    "name": "Marketing and Advertising Agencies"
+  },
+  {
+    "name": "Media and Publishing Businesses"
+  },
+  {
+    "name": "Medical and Dental Practices"
+  },
+  {
+    "name": "Mobile mechanics"
+  },
+  {
+    "name": "Nonprofit Organizations"
+  },
+  {
+    "name": "Online stores"
+  },
+  {
+    "name": "Other Small Businesses"
+  },
+  {
+    "name": "Painters"
+  },
+  {
+    "name": "Pet and Animal Service Businesses"
+  },
+  {
+    "name": "Pet boarding businesses"
+  },
+  {
+    "name": "Pet groomers"
+  },
+  {
+    "name": "Pet sitters"
+  },
+  {
+    "name": "Plumbers"
+  },
+  {
+    "name": "Professional service firms"
+  },
+  {
+    "name": "Professional Services Businesses"
+  },
+  {
+    "name": "Property Management Businesses"
+  },
+  {
+    "name": "Real Estate Businesses"
+  },
+  {
+    "name": "Recruitment and Staffing Businesses"
+  },
+  {
+    "name": "Recruitment firms"
+  },
+  {
+    "name": "Remodelers"
+  },
+  {
+    "name": "Repair and Installation Businesses"
+  },
+  {
+    "name": "Restaurants"
+  },
+  {
+    "name": "Restaurants and Food Service Businesses"
+  },
+  {
+    "name": "Retail Businesses"
+  },
+  {
+    "name": "Retail shops"
+  },
+  {
+    "name": "Roofers"
+  },
+  {
+    "name": "Security Businesses"
+  },
+  {
+    "name": "Software and SaaS Businesses"
+  },
+  {
+    "name": "Specialty trades"
+  },
+  {
+    "name": "Staffing agencies"
+  },
+  {
+    "name": "Technology and IT Businesses"
+  },
+  {
+    "name": "Transportation and Logistics Businesses"
+  },
+  {
+    "name": "Trucking Businesses"
+  },
+  {
+    "name": "Trucking companies"
+  },
+  {
+    "name": "Vehicle service businesses"
+  },
+  {
+    "name": "Wholesale and Distribution Businesses"
+  }
 ]

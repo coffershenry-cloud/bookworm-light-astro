@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "registryVersion": "1.0.0",
+  "registryVersion": "1.1.0",
   "lastUpdated": "2027-01-01",
   "categories": [
     {
@@ -220,7 +220,5180 @@
     "allowAutomaticPublicPageCreation": false,
     "allowAutomaticEntityCreation": false
   },
-  "entities": [],
-  "relationships": [],
-  "migrations": []
+  "entities": [
+    {
+      "id": "business-problem-appointment-scheduling",
+      "type": "business-problem",
+      "name": "Appointment scheduling",
+      "slug": "appointment-scheduling",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-problem-bookkeeping",
+      "type": "business-problem",
+      "name": "Bookkeeping",
+      "slug": "bookkeeping",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-problem-bookkeeping-and-accounting",
+      "type": "business-problem",
+      "name": "Bookkeeping and Accounting",
+      "slug": "bookkeeping-and-accounting",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Bookkeeping and Accounting"
+        }
+      }
+    },
+    {
+      "id": "business-problem-budgeting-and-financial-planning",
+      "type": "business-problem",
+      "name": "Budgeting and Financial Planning",
+      "slug": "budgeting-and-financial-planning",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Budgeting and Financial Planning"
+        }
+      }
+    },
+    {
+      "id": "business-problem-building-brand-awareness",
+      "type": "business-problem",
+      "name": "Building Brand Awareness",
+      "slug": "building-brand-awareness",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Building Brand Awareness"
+        }
+      }
+    },
+    {
+      "id": "business-problem-business-continuity-and-disaster-recovery",
+      "type": "business-problem",
+      "name": "Business Continuity and Disaster Recovery",
+      "slug": "business-continuity-and-disaster-recovery",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Business Continuity and Disaster Recovery"
+        }
+      }
+    },
+    {
+      "id": "business-problem-business-expenses-and-cost-control",
+      "type": "business-problem",
+      "name": "Business Expenses and Cost Control",
+      "slug": "business-expenses-and-cost-control",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Business Expenses and Cost Control"
+        }
+      }
+    },
+    {
+      "id": "business-problem-business-funding-and-financing",
+      "type": "business-problem",
+      "name": "Business Funding and Financing",
+      "slug": "business-funding-and-financing",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Business Funding and Financing"
+        }
+      }
+    },
+    {
+      "id": "business-problem-business-growth-and-expansion",
+      "type": "business-problem",
+      "name": "Business Growth and Expansion",
+      "slug": "business-growth-and-expansion",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Business Growth and Expansion"
+        }
+      }
+    },
+    {
+      "id": "business-problem-business-insurance-and-risk-protection",
+      "type": "business-problem",
+      "name": "Business Insurance and Risk Protection",
+      "slug": "business-insurance-and-risk-protection",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Business Insurance and Risk Protection"
+        }
+      }
+    },
+    {
+      "id": "business-problem-business-liability",
+      "type": "business-problem",
+      "name": "Business liability",
+      "slug": "business-liability",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-problem-business-operations-and-administration",
+      "type": "business-problem",
+      "name": "Business Operations and Administration",
+      "slug": "business-operations-and-administration",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Business Operations and Administration"
+        }
+      }
+    },
+    {
+      "id": "business-problem-business-productivity",
+      "type": "business-problem",
+      "name": "Business Productivity",
+      "slug": "business-productivity",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Business Productivity"
+        }
+      }
+    },
+    {
+      "id": "business-problem-business-vehicle-costs",
+      "type": "business-problem",
+      "name": "Business vehicle costs",
+      "slug": "business-vehicle-costs",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-problem-candidate-tracking",
+      "type": "business-problem",
+      "name": "Candidate tracking",
+      "slug": "candidate-tracking",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-problem-cargo-protection",
+      "type": "business-problem",
+      "name": "Cargo protection",
+      "slug": "cargo-protection",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-problem-cash-flow-management",
+      "type": "business-problem",
+      "name": "Cash Flow Management",
+      "slug": "cash-flow-management",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Cash Flow Management"
+        }
+      }
+    },
+    {
+      "id": "business-problem-certificates-of-insurance",
+      "type": "business-problem",
+      "name": "Certificates of insurance",
+      "slug": "certificates-of-insurance",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-problem-choosing-business-software",
+      "type": "business-problem",
+      "name": "Choosing Business Software",
+      "slug": "choosing-business-software",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Choosing Business Software"
+        }
+      }
+    },
+    {
+      "id": "business-problem-client-contracts",
+      "type": "business-problem",
+      "name": "Client contracts",
+      "slug": "client-contracts",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-problem-client-management",
+      "type": "business-problem",
+      "name": "Client management",
+      "slug": "client-management",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-problem-commercial-truck-insurance",
+      "type": "business-problem",
+      "name": "Commercial truck insurance",
+      "slug": "commercial-truck-insurance",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-problem-commercial-vehicle-protection",
+      "type": "business-problem",
+      "name": "Commercial vehicle protection",
+      "slug": "commercial-vehicle-protection",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-problem-contracts-and-business-agreements",
+      "type": "business-problem",
+      "name": "Contracts and Business Agreements",
+      "slug": "contracts-and-business-agreements",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Contracts and Business Agreements"
+        }
+      }
+    },
+    {
+      "id": "business-problem-customer-payments",
+      "type": "business-problem",
+      "name": "Customer payments",
+      "slug": "customer-payments",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-problem-customer-retention",
+      "type": "business-problem",
+      "name": "Customer Retention",
+      "slug": "customer-retention",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Customer Retention"
+        }
+      }
+    },
+    {
+      "id": "business-problem-customer-scheduling",
+      "type": "business-problem",
+      "name": "Customer scheduling",
+      "slug": "customer-scheduling",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-problem-customer-service-and-support",
+      "type": "business-problem",
+      "name": "Customer Service and Support",
+      "slug": "customer-service-and-support",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Customer Service and Support"
+        }
+      }
+    },
+    {
+      "id": "business-problem-data-security-and-cybersecurity",
+      "type": "business-problem",
+      "name": "Data Security and Cybersecurity",
+      "slug": "data-security-and-cybersecurity",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Data Security and Cybersecurity"
+        }
+      }
+    },
+    {
+      "id": "business-problem-employee-management",
+      "type": "business-problem",
+      "name": "Employee Management",
+      "slug": "employee-management",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Employee Management"
+        }
+      }
+    },
+    {
+      "id": "business-problem-employee-onboarding",
+      "type": "business-problem",
+      "name": "Employee onboarding",
+      "slug": "employee-onboarding",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-problem-employee-training-and-development",
+      "type": "business-problem",
+      "name": "Employee Training and Development",
+      "slug": "employee-training-and-development",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Employee Training and Development"
+        }
+      }
+    },
+    {
+      "id": "business-problem-estimates-and-invoicing",
+      "type": "business-problem",
+      "name": "Estimates and invoicing",
+      "slug": "estimates-and-invoicing",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-problem-expense-tracking",
+      "type": "business-problem",
+      "name": "Expense tracking",
+      "slug": "expense-tracking",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-problem-fleet-management",
+      "type": "business-problem",
+      "name": "Fleet management",
+      "slug": "fleet-management",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-problem-food-service-operations",
+      "type": "business-problem",
+      "name": "Food service operations",
+      "slug": "food-service-operations",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-problem-freight-administration",
+      "type": "business-problem",
+      "name": "Freight administration",
+      "slug": "freight-administration",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-problem-general-liability",
+      "type": "business-problem",
+      "name": "General liability",
+      "slug": "general-liability",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-problem-generating-leads",
+      "type": "business-problem",
+      "name": "Generating Leads",
+      "slug": "generating-leads",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Generating Leads"
+        }
+      }
+    },
+    {
+      "id": "business-problem-getting-more-customers",
+      "type": "business-problem",
+      "name": "Getting More Customers",
+      "slug": "getting-more-customers",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Getting More Customers"
+        }
+      }
+    },
+    {
+      "id": "business-problem-hiring-and-recruitment",
+      "type": "business-problem",
+      "name": "Hiring and Recruitment",
+      "slug": "hiring-and-recruitment",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Hiring and Recruitment"
+        }
+      }
+    },
+    {
+      "id": "business-problem-improving-profitability",
+      "type": "business-problem",
+      "name": "Improving Profitability",
+      "slug": "improving-profitability",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Improving Profitability"
+        }
+      }
+    },
+    {
+      "id": "business-problem-increasing-sales-and-revenue",
+      "type": "business-problem",
+      "name": "Increasing Sales and Revenue",
+      "slug": "increasing-sales-and-revenue",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Increasing Sales and Revenue"
+        }
+      }
+    },
+    {
+      "id": "business-problem-inventory-management",
+      "type": "business-problem",
+      "name": "Inventory Management",
+      "slug": "inventory-management",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Inventory Management"
+        }
+      }
+    },
+    {
+      "id": "business-problem-invoicing",
+      "type": "business-problem",
+      "name": "Invoicing",
+      "slug": "invoicing",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-problem-invoicing-and-getting-paid",
+      "type": "business-problem",
+      "name": "Invoicing and Getting Paid",
+      "slug": "invoicing-and-getting-paid",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Invoicing and Getting Paid"
+        }
+      }
+    },
+    {
+      "id": "business-problem-job-costing",
+      "type": "business-problem",
+      "name": "Job costing",
+      "slug": "job-costing",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-problem-legal-and-regulatory-compliance",
+      "type": "business-problem",
+      "name": "Legal and Regulatory Compliance",
+      "slug": "legal-and-regulatory-compliance",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Legal and Regulatory Compliance"
+        }
+      }
+    },
+    {
+      "id": "business-problem-managing-business-debt",
+      "type": "business-problem",
+      "name": "Managing Business Debt",
+      "slug": "managing-business-debt",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Managing Business Debt"
+        }
+      }
+    },
+    {
+      "id": "business-problem-managing-business-finances",
+      "type": "business-problem",
+      "name": "Managing Business Finances",
+      "slug": "managing-business-finances",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Managing Business Finances"
+        }
+      }
+    },
+    {
+      "id": "business-problem-managing-business-vehicles-and-equipment",
+      "type": "business-problem",
+      "name": "Managing Business Vehicles and Equipment",
+      "slug": "managing-business-vehicles-and-equipment",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Managing Business Vehicles and Equipment"
+        }
+      }
+    },
+    {
+      "id": "business-problem-marketing-and-advertising",
+      "type": "business-problem",
+      "name": "Marketing and Advertising",
+      "slug": "marketing-and-advertising",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Marketing and Advertising"
+        }
+      }
+    },
+    {
+      "id": "business-problem-online-payments",
+      "type": "business-problem",
+      "name": "Online payments",
+      "slug": "online-payments",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-problem-online-visibility-and-search-rankings",
+      "type": "business-problem",
+      "name": "Online Visibility and Search Rankings",
+      "slug": "online-visibility-and-search-rankings",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Online Visibility and Search Rankings"
+        }
+      }
+    },
+    {
+      "id": "business-problem-operating-costs",
+      "type": "business-problem",
+      "name": "Operating costs",
+      "slug": "operating-costs",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-problem-order-and-fulfillment-management",
+      "type": "business-problem",
+      "name": "Order and Fulfillment Management",
+      "slug": "order-and-fulfillment-management",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Order and Fulfillment Management"
+        }
+      }
+    },
+    {
+      "id": "business-problem-order-management",
+      "type": "business-problem",
+      "name": "Order management",
+      "slug": "order-management",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-problem-payment-processing",
+      "type": "business-problem",
+      "name": "Payment Processing",
+      "slug": "payment-processing",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Payment Processing"
+        }
+      }
+    },
+    {
+      "id": "business-problem-payments",
+      "type": "business-problem",
+      "name": "Payments",
+      "slug": "payments",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-problem-payroll-administration",
+      "type": "business-problem",
+      "name": "Payroll administration",
+      "slug": "payroll-administration",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-problem-payroll-and-benefits-administration",
+      "type": "business-problem",
+      "name": "Payroll and Benefits Administration",
+      "slug": "payroll-and-benefits-administration",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Payroll and Benefits Administration"
+        }
+      }
+    },
+    {
+      "id": "business-problem-professional-liability",
+      "type": "business-problem",
+      "name": "Professional liability",
+      "slug": "professional-liability",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-problem-project-and-task-management",
+      "type": "business-problem",
+      "name": "Project and Task Management",
+      "slug": "project-and-task-management",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Project and Task Management"
+        }
+      }
+    },
+    {
+      "id": "business-problem-project-cash-flow",
+      "type": "business-problem",
+      "name": "Project cash flow",
+      "slug": "project-cash-flow",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-problem-property-and-asset-protection",
+      "type": "business-problem",
+      "name": "Property and Asset Protection",
+      "slug": "property-and-asset-protection",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Property and Asset Protection"
+        }
+      }
+    },
+    {
+      "id": "business-problem-recruitment-management",
+      "type": "business-problem",
+      "name": "Recruitment management",
+      "slug": "recruitment-management",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-problem-scheduling-and-time-management",
+      "type": "business-problem",
+      "name": "Scheduling and Time Management",
+      "slug": "scheduling-and-time-management",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Scheduling and Time Management"
+        }
+      }
+    },
+    {
+      "id": "business-problem-starting-and-registering-a-business",
+      "type": "business-problem",
+      "name": "Starting and Registering a Business",
+      "slug": "starting-and-registering-a-business",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Starting and Registering a Business"
+        }
+      }
+    },
+    {
+      "id": "business-problem-supply-chain-and-procurement",
+      "type": "business-problem",
+      "name": "Supply Chain and Procurement",
+      "slug": "supply-chain-and-procurement",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Supply Chain and Procurement"
+        }
+      }
+    },
+    {
+      "id": "business-problem-tax-planning-and-preparation",
+      "type": "business-problem",
+      "name": "Tax Planning and Preparation",
+      "slug": "tax-planning-and-preparation",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Tax Planning and Preparation"
+        }
+      }
+    },
+    {
+      "id": "business-problem-tax-preparation",
+      "type": "business-problem",
+      "name": "Tax preparation",
+      "slug": "tax-preparation",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-problem-technology-and-digital-transformation",
+      "type": "business-problem",
+      "name": "Technology and Digital Transformation",
+      "slug": "technology-and-digital-transformation",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Technology and Digital Transformation"
+        }
+      }
+    },
+    {
+      "id": "business-problem-website-operations",
+      "type": "business-problem",
+      "name": "Website operations",
+      "slug": "website-operations",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-problem-website-performance-and-conversion",
+      "type": "business-problem",
+      "name": "Website Performance and Conversion",
+      "slug": "website-performance-and-conversion",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Website Performance and Conversion"
+        }
+      }
+    },
+    {
+      "id": "business-problem-workers-compensation",
+      "type": "business-problem",
+      "name": "Workers compensation",
+      "slug": "workers-compensation",
+      "definition": "A challenge or operational need experienced by a business.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-accounting-firms",
+      "type": "business-type",
+      "name": "Accounting firms",
+      "slug": "accounting-firms",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-agriculture-and-farming-businesses",
+      "type": "business-type",
+      "name": "Agriculture and Farming Businesses",
+      "slug": "agriculture-and-farming-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Agriculture and Farming Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-auto-repair-shops",
+      "type": "business-type",
+      "name": "Auto repair shops",
+      "slug": "auto-repair-shops",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-automotive-businesses",
+      "type": "business-type",
+      "name": "Automotive Businesses",
+      "slug": "automotive-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Automotive Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-bakeries",
+      "type": "business-type",
+      "name": "Bakeries",
+      "slug": "bakeries",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-bars-and-hospitality-businesses",
+      "type": "business-type",
+      "name": "Bars and hospitality businesses",
+      "slug": "bars-and-hospitality-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-beauty-and-personal-care-businesses",
+      "type": "business-type",
+      "name": "Beauty and Personal Care Businesses",
+      "slug": "beauty-and-personal-care-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Beauty and Personal Care Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-bookkeeping-firms",
+      "type": "business-type",
+      "name": "Bookkeeping firms",
+      "slug": "bookkeeping-firms",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-business-support-and-administrative-services",
+      "type": "business-type",
+      "name": "Business Support and Administrative Services",
+      "slug": "business-support-and-administrative-services",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Business Support and Administrative Services"
+        }
+      }
+    },
+    {
+      "id": "business-type-cargo-van-operators",
+      "type": "business-type",
+      "name": "Cargo van operators",
+      "slug": "cargo-van-operators",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-catering-businesses",
+      "type": "business-type",
+      "name": "Catering businesses",
+      "slug": "catering-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-childcare-businesses",
+      "type": "business-type",
+      "name": "Childcare Businesses",
+      "slug": "childcare-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Childcare Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-cleaning-and-maintenance-businesses",
+      "type": "business-type",
+      "name": "Cleaning and Maintenance Businesses",
+      "slug": "cleaning-and-maintenance-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Cleaning and Maintenance Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-coffee-shops",
+      "type": "business-type",
+      "name": "Coffee shops",
+      "slug": "coffee-shops",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-construction-businesses",
+      "type": "business-type",
+      "name": "Construction Businesses",
+      "slug": "construction-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Construction Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-consulting-businesses",
+      "type": "business-type",
+      "name": "Consulting Businesses",
+      "slug": "consulting-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Consulting Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-courier-businesses",
+      "type": "business-type",
+      "name": "Courier businesses",
+      "slug": "courier-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-creative-and-design-businesses",
+      "type": "business-type",
+      "name": "Creative and Design Businesses",
+      "slug": "creative-and-design-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Creative and Design Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-direct-to-consumer-brands",
+      "type": "business-type",
+      "name": "Direct-to-consumer brands",
+      "slug": "direct-to-consumer-brands",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-dog-walkers",
+      "type": "business-type",
+      "name": "Dog walkers",
+      "slug": "dog-walkers",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-ecommerce-businesses",
+      "type": "business-type",
+      "name": "Ecommerce Businesses",
+      "slug": "ecommerce-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Ecommerce Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-education-and-training-businesses",
+      "type": "business-type",
+      "name": "Education and Training Businesses",
+      "slug": "education-and-training-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Education and Training Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-electricians",
+      "type": "business-type",
+      "name": "Electricians",
+      "slug": "electricians",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-event-and-entertainment-businesses",
+      "type": "business-type",
+      "name": "Event and Entertainment Businesses",
+      "slug": "event-and-entertainment-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Event and Entertainment Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-financial-services-businesses",
+      "type": "business-type",
+      "name": "Financial Services Businesses",
+      "slug": "financial-services-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Financial Services Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-fitness-and-recreation-businesses",
+      "type": "business-type",
+      "name": "Fitness and Recreation Businesses",
+      "slug": "fitness-and-recreation-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Fitness and Recreation Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-food-and-beverage-businesses",
+      "type": "business-type",
+      "name": "Food and Beverage Businesses",
+      "slug": "food-and-beverage-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Food and Beverage Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-food-trucks",
+      "type": "business-type",
+      "name": "Food trucks",
+      "slug": "food-trucks",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-freelance-and-independent-businesses",
+      "type": "business-type",
+      "name": "Freelance and Independent Businesses",
+      "slug": "freelance-and-independent-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Freelance and Independent Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-freelancers",
+      "type": "business-type",
+      "name": "Freelancers",
+      "slug": "freelancers",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-freight-brokers",
+      "type": "business-type",
+      "name": "Freight brokers",
+      "slug": "freight-brokers",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-general-contractors",
+      "type": "business-type",
+      "name": "General contractors",
+      "slug": "general-contractors",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-health-and-wellness-businesses",
+      "type": "business-type",
+      "name": "Health and Wellness Businesses",
+      "slug": "health-and-wellness-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Health and Wellness Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-healthcare-businesses",
+      "type": "business-type",
+      "name": "Healthcare Businesses",
+      "slug": "healthcare-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Healthcare Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-home-improvement-and-trade-businesses",
+      "type": "business-type",
+      "name": "Home Improvement and Trade Businesses",
+      "slug": "home-improvement-and-trade-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Home Improvement and Trade Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-hospitality-and-accommodation-businesses",
+      "type": "business-type",
+      "name": "Hospitality and Accommodation Businesses",
+      "slug": "hospitality-and-accommodation-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Hospitality and Accommodation Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-hotshot-carriers",
+      "type": "business-type",
+      "name": "Hotshot carriers",
+      "slug": "hotshot-carriers",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-human-resources-consultants",
+      "type": "business-type",
+      "name": "Human resources consultants",
+      "slug": "human-resources-consultants",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-hvac-contractors",
+      "type": "business-type",
+      "name": "HVAC contractors",
+      "slug": "hvac-contractors",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-independent-bookkeepers",
+      "type": "business-type",
+      "name": "Independent bookkeepers",
+      "slug": "independent-bookkeepers",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-independent-consultants",
+      "type": "business-type",
+      "name": "Independent consultants",
+      "slug": "independent-consultants",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-independent-owner-operators",
+      "type": "business-type",
+      "name": "Independent owner-operators",
+      "slug": "independent-owner-operators",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-independent-recruiters",
+      "type": "business-type",
+      "name": "Independent recruiters",
+      "slug": "independent-recruiters",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-insurance-agencies-and-brokerages",
+      "type": "business-type",
+      "name": "Insurance Agencies and Brokerages",
+      "slug": "insurance-agencies-and-brokerages",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Insurance Agencies and Brokerages"
+        }
+      }
+    },
+    {
+      "id": "business-type-manufacturing-businesses",
+      "type": "business-type",
+      "name": "Manufacturing Businesses",
+      "slug": "manufacturing-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Manufacturing Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-marketing-and-advertising-agencies",
+      "type": "business-type",
+      "name": "Marketing and Advertising Agencies",
+      "slug": "marketing-and-advertising-agencies",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Marketing and Advertising Agencies"
+        }
+      }
+    },
+    {
+      "id": "business-type-media-and-publishing-businesses",
+      "type": "business-type",
+      "name": "Media and Publishing Businesses",
+      "slug": "media-and-publishing-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Media and Publishing Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-medical-and-dental-practices",
+      "type": "business-type",
+      "name": "Medical and Dental Practices",
+      "slug": "medical-and-dental-practices",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Medical and Dental Practices"
+        }
+      }
+    },
+    {
+      "id": "business-type-mobile-mechanics",
+      "type": "business-type",
+      "name": "Mobile mechanics",
+      "slug": "mobile-mechanics",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-nonprofit-organizations",
+      "type": "business-type",
+      "name": "Nonprofit Organizations",
+      "slug": "nonprofit-organizations",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Nonprofit Organizations"
+        }
+      }
+    },
+    {
+      "id": "business-type-online-stores",
+      "type": "business-type",
+      "name": "Online stores",
+      "slug": "online-stores",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-other-small-businesses",
+      "type": "business-type",
+      "name": "Other Small Businesses",
+      "slug": "other-small-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Other Small Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-painters",
+      "type": "business-type",
+      "name": "Painters",
+      "slug": "painters",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-pet-and-animal-service-businesses",
+      "type": "business-type",
+      "name": "Pet and Animal Service Businesses",
+      "slug": "pet-and-animal-service-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Pet and Animal Service Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-pet-boarding-businesses",
+      "type": "business-type",
+      "name": "Pet boarding businesses",
+      "slug": "pet-boarding-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-pet-groomers",
+      "type": "business-type",
+      "name": "Pet groomers",
+      "slug": "pet-groomers",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-pet-sitters",
+      "type": "business-type",
+      "name": "Pet sitters",
+      "slug": "pet-sitters",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-plumbers",
+      "type": "business-type",
+      "name": "Plumbers",
+      "slug": "plumbers",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-professional-service-firms",
+      "type": "business-type",
+      "name": "Professional service firms",
+      "slug": "professional-service-firms",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-professional-services-businesses",
+      "type": "business-type",
+      "name": "Professional Services Businesses",
+      "slug": "professional-services-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Professional Services Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-property-management-businesses",
+      "type": "business-type",
+      "name": "Property Management Businesses",
+      "slug": "property-management-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Property Management Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-real-estate-businesses",
+      "type": "business-type",
+      "name": "Real Estate Businesses",
+      "slug": "real-estate-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Real Estate Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-recruitment-and-staffing-businesses",
+      "type": "business-type",
+      "name": "Recruitment and Staffing Businesses",
+      "slug": "recruitment-and-staffing-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Recruitment and Staffing Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-recruitment-firms",
+      "type": "business-type",
+      "name": "Recruitment firms",
+      "slug": "recruitment-firms",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-remodelers",
+      "type": "business-type",
+      "name": "Remodelers",
+      "slug": "remodelers",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-repair-and-installation-businesses",
+      "type": "business-type",
+      "name": "Repair and Installation Businesses",
+      "slug": "repair-and-installation-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Repair and Installation Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-restaurants",
+      "type": "business-type",
+      "name": "Restaurants",
+      "slug": "restaurants",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-restaurants-and-food-service-businesses",
+      "type": "business-type",
+      "name": "Restaurants and Food Service Businesses",
+      "slug": "restaurants-and-food-service-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Restaurants and Food Service Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-retail-businesses",
+      "type": "business-type",
+      "name": "Retail Businesses",
+      "slug": "retail-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Retail Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-retail-shops",
+      "type": "business-type",
+      "name": "Retail shops",
+      "slug": "retail-shops",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-roofers",
+      "type": "business-type",
+      "name": "Roofers",
+      "slug": "roofers",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-security-businesses",
+      "type": "business-type",
+      "name": "Security Businesses",
+      "slug": "security-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Security Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-software-and-saas-businesses",
+      "type": "business-type",
+      "name": "Software and SaaS Businesses",
+      "slug": "software-and-saas-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Software and SaaS Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-specialty-trades",
+      "type": "business-type",
+      "name": "Specialty trades",
+      "slug": "specialty-trades",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-staffing-agencies",
+      "type": "business-type",
+      "name": "Staffing agencies",
+      "slug": "staffing-agencies",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-technology-and-it-businesses",
+      "type": "business-type",
+      "name": "Technology and IT Businesses",
+      "slug": "technology-and-it-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Technology and IT Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-transportation-and-logistics-businesses",
+      "type": "business-type",
+      "name": "Transportation and Logistics Businesses",
+      "slug": "transportation-and-logistics-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Transportation and Logistics Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-trucking-businesses",
+      "type": "business-type",
+      "name": "Trucking Businesses",
+      "slug": "trucking-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Trucking Businesses"
+        }
+      }
+    },
+    {
+      "id": "business-type-trucking-companies",
+      "type": "business-type",
+      "name": "Trucking companies",
+      "slug": "trucking-companies",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-vehicle-service-businesses",
+      "type": "business-type",
+      "name": "Vehicle service businesses",
+      "slug": "vehicle-service-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "business-type-wholesale-and-distribution-businesses",
+      "type": "business-type",
+      "name": "Wholesale and Distribution Businesses",
+      "slug": "wholesale-and-distribution-businesses",
+      "definition": "A defined kind of business or operating enterprise.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Wholesale and Distribution Businesses"
+        }
+      }
+    },
+    {
+      "id": "content-format-case-study",
+      "type": "content-format",
+      "name": "Case study",
+      "slug": "case-study",
+      "definition": "The editorial format used to serve a reader's need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "content-format-checklist",
+      "type": "content-format",
+      "name": "Checklist",
+      "slug": "checklist",
+      "definition": "The editorial format used to serve a reader's need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "content-format-comparison",
+      "type": "content-format",
+      "name": "Comparison",
+      "slug": "comparison",
+      "definition": "The editorial format used to serve a reader's need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "content-format-explainer",
+      "type": "content-format",
+      "name": "Explainer",
+      "slug": "explainer",
+      "definition": "The editorial format used to serve a reader's need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "content-format-how-to-guide",
+      "type": "content-format",
+      "name": "How-to guide",
+      "slug": "how-to-guide",
+      "definition": "The editorial format used to serve a reader's need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "content-format-product-review",
+      "type": "content-format",
+      "name": "Product review",
+      "slug": "product-review",
+      "definition": "The editorial format used to serve a reader's need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "content-format-resource-guide",
+      "type": "content-format",
+      "name": "Resource guide",
+      "slug": "resource-guide",
+      "definition": "The editorial format used to serve a reader's need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "content-format-tutorial",
+      "type": "content-format",
+      "name": "Tutorial",
+      "slug": "tutorial",
+      "definition": "The editorial format used to serve a reader's need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "industry-accounting-and-bookkeeping",
+      "type": "industry",
+      "name": "Accounting and Bookkeeping",
+      "slug": "accounting-and-bookkeeping",
+      "definition": "An economic sector in which businesses operate.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Accounting and Bookkeeping",
+          "slug": "accounting-and-bookkeeping",
+          "businessTypes": [
+            "Bookkeeping firms",
+            "Accounting firms",
+            "Independent bookkeepers"
+          ],
+          "problems": [
+            "Bookkeeping",
+            "Expense tracking",
+            "Tax preparation",
+            "Invoicing"
+          ],
+          "solutions": [
+            "Accounting software",
+            "Invoicing software",
+            "Expense management"
+          ]
+        }
+      }
+    },
+    {
+      "id": "industry-automotive",
+      "type": "industry",
+      "name": "Automotive",
+      "slug": "automotive",
+      "definition": "An economic sector in which businesses operate.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Automotive",
+          "slug": "automotive",
+          "businessTypes": [
+            "Auto repair shops",
+            "Mobile mechanics",
+            "Vehicle service businesses"
+          ],
+          "problems": [
+            "Commercial vehicle protection",
+            "Business vehicle costs",
+            "Customer scheduling"
+          ],
+          "solutions": [
+            "Commercial auto insurance",
+            "Scheduling software",
+            "Payment processing"
+          ]
+        }
+      }
+    },
+    {
+      "id": "industry-construction-and-contracting",
+      "type": "industry",
+      "name": "Construction and Contracting",
+      "slug": "construction-and-contracting",
+      "definition": "An economic sector in which businesses operate.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Construction and Contracting",
+          "slug": "construction-and-contracting",
+          "businessTypes": [
+            "General contractors",
+            "Plumbers",
+            "Electricians",
+            "Roofers",
+            "HVAC contractors",
+            "Painters",
+            "Remodelers",
+            "Specialty trades"
+          ],
+          "problems": [
+            "General liability",
+            "Workers compensation",
+            "Certificates of insurance",
+            "Project cash flow",
+            "Estimates and invoicing",
+            "Job costing"
+          ],
+          "solutions": [
+            "Contractor insurance",
+            "Workers compensation insurance",
+            "Job costing software",
+            "Estimating software",
+            "Invoicing software"
+          ]
+        }
+      }
+    },
+    {
+      "id": "industry-consulting-and-professional-services",
+      "type": "industry",
+      "name": "Consulting and Professional Services",
+      "slug": "consulting-and-professional-services",
+      "definition": "An economic sector in which businesses operate.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Consulting and Professional Services",
+          "slug": "consulting-and-professional-services",
+          "businessTypes": [
+            "Independent consultants",
+            "Professional service firms",
+            "Freelancers"
+          ],
+          "problems": [
+            "Client contracts",
+            "Professional liability",
+            "Appointment scheduling",
+            "Client management"
+          ],
+          "solutions": [
+            "Professional liability insurance",
+            "CRM software",
+            "Scheduling software",
+            "E-signature software"
+          ]
+        }
+      }
+    },
+    {
+      "id": "industry-ecommerce-and-retail",
+      "type": "industry",
+      "name": "Ecommerce and Retail",
+      "slug": "ecommerce-and-retail",
+      "definition": "An economic sector in which businesses operate.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Ecommerce and Retail",
+          "slug": "ecommerce-and-retail",
+          "businessTypes": [
+            "Online stores",
+            "Retail shops",
+            "Direct-to-consumer brands"
+          ],
+          "problems": [
+            "Online payments",
+            "Inventory management",
+            "Website operations",
+            "Order management"
+          ],
+          "solutions": [
+            "Payment processing",
+            "Inventory software",
+            "Ecommerce platforms"
+          ]
+        }
+      }
+    },
+    {
+      "id": "industry-food-and-hospitality",
+      "type": "industry",
+      "name": "Food and Hospitality",
+      "slug": "food-and-hospitality",
+      "definition": "An economic sector in which businesses operate.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Food and Hospitality",
+          "slug": "food-and-hospitality",
+          "businessTypes": [
+            "Restaurants",
+            "Food trucks",
+            "Catering businesses",
+            "Bakeries",
+            "Coffee shops",
+            "Bars and hospitality businesses"
+          ],
+          "problems": [
+            "Business liability",
+            "Food service operations",
+            "Employee management",
+            "Payments",
+            "Inventory management"
+          ],
+          "solutions": [
+            "Restaurant insurance",
+            "Point-of-sale software",
+            "Restaurant management software",
+            "Payroll software",
+            "Inventory software"
+          ]
+        }
+      }
+    },
+    {
+      "id": "industry-pet-care",
+      "type": "industry",
+      "name": "Pet Care",
+      "slug": "pet-care",
+      "definition": "An economic sector in which businesses operate.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Pet Care",
+          "slug": "pet-care",
+          "businessTypes": [
+            "Pet groomers",
+            "Pet sitters",
+            "Dog walkers",
+            "Pet boarding businesses"
+          ],
+          "problems": [
+            "Business liability",
+            "Appointment scheduling",
+            "Customer payments"
+          ],
+          "solutions": [
+            "Pet business insurance",
+            "Scheduling software",
+            "Payment processing"
+          ]
+        }
+      }
+    },
+    {
+      "id": "industry-staffing-and-human-resources",
+      "type": "industry",
+      "name": "Staffing and Human Resources",
+      "slug": "staffing-and-human-resources",
+      "definition": "An economic sector in which businesses operate.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Staffing and Human Resources",
+          "slug": "staffing-and-human-resources",
+          "businessTypes": [
+            "Staffing agencies",
+            "Recruitment firms",
+            "Independent recruiters",
+            "Human resources consultants"
+          ],
+          "problems": [
+            "Candidate tracking",
+            "Recruitment management",
+            "Employee onboarding",
+            "Payroll administration"
+          ],
+          "solutions": [
+            "Applicant tracking software",
+            "Recruitment software",
+            "Payroll software",
+            "HR management software"
+          ]
+        }
+      }
+    },
+    {
+      "id": "industry-trucking-and-transportation",
+      "type": "industry",
+      "name": "Trucking and Transportation",
+      "slug": "trucking-and-transportation",
+      "definition": "An economic sector in which businesses operate.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Trucking and Transportation",
+          "slug": "trucking-and-transportation",
+          "businessTypes": [
+            "Trucking companies",
+            "Independent owner-operators",
+            "Freight brokers",
+            "Courier businesses",
+            "Hotshot carriers",
+            "Cargo van operators"
+          ],
+          "problems": [
+            "Commercial truck insurance",
+            "Cargo protection",
+            "Operating costs",
+            "Fleet management",
+            "Freight administration"
+          ],
+          "solutions": [
+            "Commercial truck insurance",
+            "Cargo insurance",
+            "Transportation management software",
+            "Fleet management software",
+            "Accounting software"
+          ]
+        }
+      }
+    },
+    {
+      "id": "search-intent-commercial",
+      "type": "search-intent",
+      "name": "Commercial",
+      "slug": "commercial",
+      "definition": "The purpose behind a search query.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "search-intent-informational",
+      "type": "search-intent",
+      "name": "Informational",
+      "slug": "informational",
+      "definition": "The purpose behind a search query.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "search-intent-navigational",
+      "type": "search-intent",
+      "name": "Navigational",
+      "slug": "navigational",
+      "definition": "The purpose behind a search query.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "search-intent-transactional",
+      "type": "search-intent",
+      "name": "Transactional",
+      "slug": "transactional",
+      "definition": "The purpose behind a search query.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "solution-accounting-software",
+      "type": "solution",
+      "name": "Accounting Software",
+      "slug": "accounting-software",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Accounting Software"
+        }
+      }
+    },
+    {
+      "id": "solution-applicant-tracking-software",
+      "type": "solution",
+      "name": "Applicant Tracking Software",
+      "slug": "applicant-tracking-software",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Applicant Tracking Software"
+        }
+      }
+    },
+    {
+      "id": "solution-appointment-scheduling-software",
+      "type": "solution",
+      "name": "Appointment Scheduling Software",
+      "slug": "appointment-scheduling-software",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Appointment Scheduling Software"
+        }
+      }
+    },
+    {
+      "id": "solution-bookkeeping-software",
+      "type": "solution",
+      "name": "Bookkeeping Software",
+      "slug": "bookkeeping-software",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Bookkeeping Software"
+        }
+      }
+    },
+    {
+      "id": "solution-budgeting-and-financial-planning-tools",
+      "type": "solution",
+      "name": "Budgeting and Financial Planning Tools",
+      "slug": "budgeting-and-financial-planning-tools",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Budgeting and Financial Planning Tools"
+        }
+      }
+    },
+    {
+      "id": "solution-business-consulting-and-advisory-services",
+      "type": "solution",
+      "name": "Business Consulting and Advisory Services",
+      "slug": "business-consulting-and-advisory-services",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Business Consulting and Advisory Services"
+        }
+      }
+    },
+    {
+      "id": "solution-business-credit-cards",
+      "type": "solution",
+      "name": "Business Credit Cards",
+      "slug": "business-credit-cards",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Business Credit Cards"
+        }
+      }
+    },
+    {
+      "id": "solution-business-intelligence-and-analytics-tools",
+      "type": "solution",
+      "name": "Business Intelligence and Analytics Tools",
+      "slug": "business-intelligence-and-analytics-tools",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Business Intelligence and Analytics Tools"
+        }
+      }
+    },
+    {
+      "id": "solution-business-interruption-insurance",
+      "type": "solution",
+      "name": "Business Interruption Insurance",
+      "slug": "business-interruption-insurance",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Business Interruption Insurance"
+        }
+      }
+    },
+    {
+      "id": "solution-business-loans-and-financing",
+      "type": "solution",
+      "name": "Business Loans and Financing",
+      "slug": "business-loans-and-financing",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Business Loans and Financing"
+        }
+      }
+    },
+    {
+      "id": "solution-business-management-software",
+      "type": "solution",
+      "name": "Business Management Software",
+      "slug": "business-management-software",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Business Management Software"
+        }
+      }
+    },
+    {
+      "id": "solution-business-owners-policy",
+      "type": "solution",
+      "name": "Business Owners Policy",
+      "slug": "business-owners-policy",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Business Owners Policy"
+        }
+      }
+    },
+    {
+      "id": "solution-cargo-insurance",
+      "type": "solution",
+      "name": "Cargo Insurance",
+      "slug": "cargo-insurance",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Cargo Insurance"
+        }
+      }
+    },
+    {
+      "id": "solution-cloud-storage-and-backup-solutions",
+      "type": "solution",
+      "name": "Cloud Storage and Backup Solutions",
+      "slug": "cloud-storage-and-backup-solutions",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Cloud Storage and Backup Solutions"
+        }
+      }
+    },
+    {
+      "id": "solution-commercial-auto-insurance",
+      "type": "solution",
+      "name": "Commercial Auto Insurance",
+      "slug": "commercial-auto-insurance",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Commercial Auto Insurance"
+        }
+      }
+    },
+    {
+      "id": "solution-commercial-property-insurance",
+      "type": "solution",
+      "name": "Commercial Property Insurance",
+      "slug": "commercial-property-insurance",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Commercial Property Insurance"
+        }
+      }
+    },
+    {
+      "id": "solution-commercial-truck-insurance",
+      "type": "solution",
+      "name": "Commercial Truck Insurance",
+      "slug": "commercial-truck-insurance",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Commercial Truck Insurance"
+        }
+      }
+    },
+    {
+      "id": "solution-commercial-umbrella-insurance",
+      "type": "solution",
+      "name": "Commercial Umbrella Insurance",
+      "slug": "commercial-umbrella-insurance",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Commercial Umbrella Insurance"
+        }
+      }
+    },
+    {
+      "id": "solution-contractor-insurance",
+      "type": "solution",
+      "name": "Contractor insurance",
+      "slug": "contractor-insurance",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "solution-crm-software",
+      "type": "solution",
+      "name": "CRM software",
+      "slug": "crm-software",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "solution-customer-relationship-management-software",
+      "type": "solution",
+      "name": "Customer Relationship Management Software",
+      "slug": "customer-relationship-management-software",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Customer Relationship Management Software"
+        }
+      }
+    },
+    {
+      "id": "solution-customer-service-software",
+      "type": "solution",
+      "name": "Customer Service Software",
+      "slug": "customer-service-software",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Customer Service Software"
+        }
+      }
+    },
+    {
+      "id": "solution-cyber-liability-insurance",
+      "type": "solution",
+      "name": "Cyber Liability Insurance",
+      "slug": "cyber-liability-insurance",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Cyber Liability Insurance"
+        }
+      }
+    },
+    {
+      "id": "solution-cybersecurity-solutions",
+      "type": "solution",
+      "name": "Cybersecurity Solutions",
+      "slug": "cybersecurity-solutions",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Cybersecurity Solutions"
+        }
+      }
+    },
+    {
+      "id": "solution-document-management-software",
+      "type": "solution",
+      "name": "Document Management Software",
+      "slug": "document-management-software",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Document Management Software"
+        }
+      }
+    },
+    {
+      "id": "solution-e-signature-software",
+      "type": "solution",
+      "name": "E-signature software",
+      "slug": "e-signature-software",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "solution-ecommerce-platforms",
+      "type": "solution",
+      "name": "Ecommerce Platforms",
+      "slug": "ecommerce-platforms",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Ecommerce Platforms"
+        }
+      }
+    },
+    {
+      "id": "solution-electronic-signature-software",
+      "type": "solution",
+      "name": "Electronic Signature Software",
+      "slug": "electronic-signature-software",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Electronic Signature Software"
+        }
+      }
+    },
+    {
+      "id": "solution-email-marketing-software",
+      "type": "solution",
+      "name": "Email Marketing Software",
+      "slug": "email-marketing-software",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Email Marketing Software"
+        }
+      }
+    },
+    {
+      "id": "solution-equipment-and-tools-insurance",
+      "type": "solution",
+      "name": "Equipment and Tools Insurance",
+      "slug": "equipment-and-tools-insurance",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Equipment and Tools Insurance"
+        }
+      }
+    },
+    {
+      "id": "solution-estimating-and-quoting-software",
+      "type": "solution",
+      "name": "Estimating and Quoting Software",
+      "slug": "estimating-and-quoting-software",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Estimating and Quoting Software"
+        }
+      }
+    },
+    {
+      "id": "solution-estimating-software",
+      "type": "solution",
+      "name": "Estimating software",
+      "slug": "estimating-software",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "solution-expense-management",
+      "type": "solution",
+      "name": "Expense management",
+      "slug": "expense-management",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "solution-expense-management-software",
+      "type": "solution",
+      "name": "Expense Management Software",
+      "slug": "expense-management-software",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Expense Management Software"
+        }
+      }
+    },
+    {
+      "id": "solution-fleet-management-software",
+      "type": "solution",
+      "name": "Fleet Management Software",
+      "slug": "fleet-management-software",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Fleet Management Software"
+        }
+      }
+    },
+    {
+      "id": "solution-general-liability-insurance",
+      "type": "solution",
+      "name": "General Liability Insurance",
+      "slug": "general-liability-insurance",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "General Liability Insurance"
+        }
+      }
+    },
+    {
+      "id": "solution-hr-management-software",
+      "type": "solution",
+      "name": "HR management software",
+      "slug": "hr-management-software",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "solution-human-resources-software",
+      "type": "solution",
+      "name": "Human Resources Software",
+      "slug": "human-resources-software",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Human Resources Software"
+        }
+      }
+    },
+    {
+      "id": "solution-industry-specific-business-software",
+      "type": "solution",
+      "name": "Industry-Specific Business Software",
+      "slug": "industry-specific-business-software",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Industry-Specific Business Software"
+        }
+      }
+    },
+    {
+      "id": "solution-inventory-management-software",
+      "type": "solution",
+      "name": "Inventory Management Software",
+      "slug": "inventory-management-software",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Inventory Management Software"
+        }
+      }
+    },
+    {
+      "id": "solution-inventory-software",
+      "type": "solution",
+      "name": "Inventory software",
+      "slug": "inventory-software",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "solution-invoicing-software",
+      "type": "solution",
+      "name": "Invoicing Software",
+      "slug": "invoicing-software",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Invoicing Software"
+        }
+      }
+    },
+    {
+      "id": "solution-job-costing-software",
+      "type": "solution",
+      "name": "Job costing software",
+      "slug": "job-costing-software",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "solution-marketing-automation-software",
+      "type": "solution",
+      "name": "Marketing Automation Software",
+      "slug": "marketing-automation-software",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Marketing Automation Software"
+        }
+      }
+    },
+    {
+      "id": "solution-order-and-fulfillment-software",
+      "type": "solution",
+      "name": "Order and Fulfillment Software",
+      "slug": "order-and-fulfillment-software",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Order and Fulfillment Software"
+        }
+      }
+    },
+    {
+      "id": "solution-payment-processing",
+      "type": "solution",
+      "name": "Payment processing",
+      "slug": "payment-processing",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "solution-payment-processing-solutions",
+      "type": "solution",
+      "name": "Payment Processing Solutions",
+      "slug": "payment-processing-solutions",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Payment Processing Solutions"
+        }
+      }
+    },
+    {
+      "id": "solution-payroll-software",
+      "type": "solution",
+      "name": "Payroll Software",
+      "slug": "payroll-software",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Payroll Software"
+        }
+      }
+    },
+    {
+      "id": "solution-pet-business-insurance",
+      "type": "solution",
+      "name": "Pet business insurance",
+      "slug": "pet-business-insurance",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "solution-point-of-sale-software",
+      "type": "solution",
+      "name": "Point-of-sale software",
+      "slug": "point-of-sale-software",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "solution-point-of-sale-systems",
+      "type": "solution",
+      "name": "Point-of-Sale Systems",
+      "slug": "point-of-sale-systems",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Point-of-Sale Systems"
+        }
+      }
+    },
+    {
+      "id": "solution-professional-liability-insurance",
+      "type": "solution",
+      "name": "Professional Liability Insurance",
+      "slug": "professional-liability-insurance",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Professional Liability Insurance"
+        }
+      }
+    },
+    {
+      "id": "solution-professional-outsourcing-services",
+      "type": "solution",
+      "name": "Professional Outsourcing Services",
+      "slug": "professional-outsourcing-services",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Professional Outsourcing Services"
+        }
+      }
+    },
+    {
+      "id": "solution-project-management-software",
+      "type": "solution",
+      "name": "Project Management Software",
+      "slug": "project-management-software",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Project Management Software"
+        }
+      }
+    },
+    {
+      "id": "solution-recruitment-software",
+      "type": "solution",
+      "name": "Recruitment software",
+      "slug": "recruitment-software",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "solution-restaurant-insurance",
+      "type": "solution",
+      "name": "Restaurant insurance",
+      "slug": "restaurant-insurance",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "solution-restaurant-management-software",
+      "type": "solution",
+      "name": "Restaurant management software",
+      "slug": "restaurant-management-software",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "solution-scheduling-software",
+      "type": "solution",
+      "name": "Scheduling software",
+      "slug": "scheduling-software",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {}
+    },
+    {
+      "id": "solution-search-engine-optimization-tools",
+      "type": "solution",
+      "name": "Search Engine Optimization Tools",
+      "slug": "search-engine-optimization-tools",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Search Engine Optimization Tools"
+        }
+      }
+    },
+    {
+      "id": "solution-social-media-management-tools",
+      "type": "solution",
+      "name": "Social Media Management Tools",
+      "slug": "social-media-management-tools",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Social Media Management Tools"
+        }
+      }
+    },
+    {
+      "id": "solution-tax-preparation-software",
+      "type": "solution",
+      "name": "Tax Preparation Software",
+      "slug": "tax-preparation-software",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Tax Preparation Software"
+        }
+      }
+    },
+    {
+      "id": "solution-time-tracking-software",
+      "type": "solution",
+      "name": "Time Tracking Software",
+      "slug": "time-tracking-software",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Time Tracking Software"
+        }
+      }
+    },
+    {
+      "id": "solution-transportation-management-software",
+      "type": "solution",
+      "name": "Transportation Management Software",
+      "slug": "transportation-management-software",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Transportation Management Software"
+        }
+      }
+    },
+    {
+      "id": "solution-website-builders",
+      "type": "solution",
+      "name": "Website Builders",
+      "slug": "website-builders",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Website Builders"
+        }
+      }
+    },
+    {
+      "id": "solution-workers-compensation-insurance",
+      "type": "solution",
+      "name": "Workers Compensation Insurance",
+      "slug": "workers-compensation-insurance",
+      "definition": "A product, service or resource addressing a business need.",
+      "aliases": [],
+      "status": "active",
+      "publicPage": {
+        "enabled": false,
+        "approved": false,
+        "indexable": false
+      },
+      "metadata": {
+        "legacyRecord": {
+          "name": "Workers Compensation Insurance"
+        }
+      }
+    }
+  ],
+  "relationships": [
+    {
+      "id": "rel-business-problem-appointment-scheduling-applies-to-industry-consulting-and-professional-services",
+      "source": "business-problem-appointment-scheduling",
+      "type": "applies-to",
+      "target": "industry-consulting-and-professional-services",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-appointment-scheduling-applies-to-industry-pet-care",
+      "source": "business-problem-appointment-scheduling",
+      "type": "applies-to",
+      "target": "industry-pet-care",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-bookkeeping-applies-to-industry-accounting-and-bookkeeping",
+      "source": "business-problem-bookkeeping",
+      "type": "applies-to",
+      "target": "industry-accounting-and-bookkeeping",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-business-liability-applies-to-industry-food-and-hospitality",
+      "source": "business-problem-business-liability",
+      "type": "applies-to",
+      "target": "industry-food-and-hospitality",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-business-liability-applies-to-industry-pet-care",
+      "source": "business-problem-business-liability",
+      "type": "applies-to",
+      "target": "industry-pet-care",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-business-vehicle-costs-applies-to-industry-automotive",
+      "source": "business-problem-business-vehicle-costs",
+      "type": "applies-to",
+      "target": "industry-automotive",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-candidate-tracking-applies-to-industry-staffing-and-human-resources",
+      "source": "business-problem-candidate-tracking",
+      "type": "applies-to",
+      "target": "industry-staffing-and-human-resources",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-cargo-protection-applies-to-industry-trucking-and-transportation",
+      "source": "business-problem-cargo-protection",
+      "type": "applies-to",
+      "target": "industry-trucking-and-transportation",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-certificates-of-insurance-applies-to-industry-construction-and-contracting",
+      "source": "business-problem-certificates-of-insurance",
+      "type": "applies-to",
+      "target": "industry-construction-and-contracting",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-client-contracts-applies-to-industry-consulting-and-professional-services",
+      "source": "business-problem-client-contracts",
+      "type": "applies-to",
+      "target": "industry-consulting-and-professional-services",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-client-management-applies-to-industry-consulting-and-professional-services",
+      "source": "business-problem-client-management",
+      "type": "applies-to",
+      "target": "industry-consulting-and-professional-services",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-commercial-truck-insurance-applies-to-industry-trucking-and-transportation",
+      "source": "business-problem-commercial-truck-insurance",
+      "type": "applies-to",
+      "target": "industry-trucking-and-transportation",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-commercial-vehicle-protection-applies-to-industry-automotive",
+      "source": "business-problem-commercial-vehicle-protection",
+      "type": "applies-to",
+      "target": "industry-automotive",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-customer-payments-applies-to-industry-pet-care",
+      "source": "business-problem-customer-payments",
+      "type": "applies-to",
+      "target": "industry-pet-care",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-customer-scheduling-applies-to-industry-automotive",
+      "source": "business-problem-customer-scheduling",
+      "type": "applies-to",
+      "target": "industry-automotive",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-employee-management-applies-to-industry-food-and-hospitality",
+      "source": "business-problem-employee-management",
+      "type": "applies-to",
+      "target": "industry-food-and-hospitality",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-employee-onboarding-applies-to-industry-staffing-and-human-resources",
+      "source": "business-problem-employee-onboarding",
+      "type": "applies-to",
+      "target": "industry-staffing-and-human-resources",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-estimates-and-invoicing-applies-to-industry-construction-and-contracting",
+      "source": "business-problem-estimates-and-invoicing",
+      "type": "applies-to",
+      "target": "industry-construction-and-contracting",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-expense-tracking-applies-to-industry-accounting-and-bookkeeping",
+      "source": "business-problem-expense-tracking",
+      "type": "applies-to",
+      "target": "industry-accounting-and-bookkeeping",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-fleet-management-applies-to-industry-trucking-and-transportation",
+      "source": "business-problem-fleet-management",
+      "type": "applies-to",
+      "target": "industry-trucking-and-transportation",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-food-service-operations-applies-to-industry-food-and-hospitality",
+      "source": "business-problem-food-service-operations",
+      "type": "applies-to",
+      "target": "industry-food-and-hospitality",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-freight-administration-applies-to-industry-trucking-and-transportation",
+      "source": "business-problem-freight-administration",
+      "type": "applies-to",
+      "target": "industry-trucking-and-transportation",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-general-liability-applies-to-industry-construction-and-contracting",
+      "source": "business-problem-general-liability",
+      "type": "applies-to",
+      "target": "industry-construction-and-contracting",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-inventory-management-applies-to-industry-ecommerce-and-retail",
+      "source": "business-problem-inventory-management",
+      "type": "applies-to",
+      "target": "industry-ecommerce-and-retail",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-inventory-management-applies-to-industry-food-and-hospitality",
+      "source": "business-problem-inventory-management",
+      "type": "applies-to",
+      "target": "industry-food-and-hospitality",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-invoicing-applies-to-industry-accounting-and-bookkeeping",
+      "source": "business-problem-invoicing",
+      "type": "applies-to",
+      "target": "industry-accounting-and-bookkeeping",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-job-costing-applies-to-industry-construction-and-contracting",
+      "source": "business-problem-job-costing",
+      "type": "applies-to",
+      "target": "industry-construction-and-contracting",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-online-payments-applies-to-industry-ecommerce-and-retail",
+      "source": "business-problem-online-payments",
+      "type": "applies-to",
+      "target": "industry-ecommerce-and-retail",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-operating-costs-applies-to-industry-trucking-and-transportation",
+      "source": "business-problem-operating-costs",
+      "type": "applies-to",
+      "target": "industry-trucking-and-transportation",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-order-management-applies-to-industry-ecommerce-and-retail",
+      "source": "business-problem-order-management",
+      "type": "applies-to",
+      "target": "industry-ecommerce-and-retail",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-payments-applies-to-industry-food-and-hospitality",
+      "source": "business-problem-payments",
+      "type": "applies-to",
+      "target": "industry-food-and-hospitality",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-payroll-administration-applies-to-industry-staffing-and-human-resources",
+      "source": "business-problem-payroll-administration",
+      "type": "applies-to",
+      "target": "industry-staffing-and-human-resources",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-professional-liability-applies-to-industry-consulting-and-professional-services",
+      "source": "business-problem-professional-liability",
+      "type": "applies-to",
+      "target": "industry-consulting-and-professional-services",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-project-cash-flow-applies-to-industry-construction-and-contracting",
+      "source": "business-problem-project-cash-flow",
+      "type": "applies-to",
+      "target": "industry-construction-and-contracting",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-recruitment-management-applies-to-industry-staffing-and-human-resources",
+      "source": "business-problem-recruitment-management",
+      "type": "applies-to",
+      "target": "industry-staffing-and-human-resources",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-tax-preparation-applies-to-industry-accounting-and-bookkeeping",
+      "source": "business-problem-tax-preparation",
+      "type": "applies-to",
+      "target": "industry-accounting-and-bookkeeping",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-website-operations-applies-to-industry-ecommerce-and-retail",
+      "source": "business-problem-website-operations",
+      "type": "applies-to",
+      "target": "industry-ecommerce-and-retail",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-problem-workers-compensation-applies-to-industry-construction-and-contracting",
+      "source": "business-problem-workers-compensation",
+      "type": "applies-to",
+      "target": "industry-construction-and-contracting",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-accounting-firms-applies-to-industry-accounting-and-bookkeeping",
+      "source": "business-type-accounting-firms",
+      "type": "applies-to",
+      "target": "industry-accounting-and-bookkeeping",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-auto-repair-shops-applies-to-industry-automotive",
+      "source": "business-type-auto-repair-shops",
+      "type": "applies-to",
+      "target": "industry-automotive",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-bakeries-applies-to-industry-food-and-hospitality",
+      "source": "business-type-bakeries",
+      "type": "applies-to",
+      "target": "industry-food-and-hospitality",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-bars-and-hospitality-businesses-applies-to-industry-food-and-hospitality",
+      "source": "business-type-bars-and-hospitality-businesses",
+      "type": "applies-to",
+      "target": "industry-food-and-hospitality",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-bookkeeping-firms-applies-to-industry-accounting-and-bookkeeping",
+      "source": "business-type-bookkeeping-firms",
+      "type": "applies-to",
+      "target": "industry-accounting-and-bookkeeping",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-cargo-van-operators-applies-to-industry-trucking-and-transportation",
+      "source": "business-type-cargo-van-operators",
+      "type": "applies-to",
+      "target": "industry-trucking-and-transportation",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-catering-businesses-applies-to-industry-food-and-hospitality",
+      "source": "business-type-catering-businesses",
+      "type": "applies-to",
+      "target": "industry-food-and-hospitality",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-coffee-shops-applies-to-industry-food-and-hospitality",
+      "source": "business-type-coffee-shops",
+      "type": "applies-to",
+      "target": "industry-food-and-hospitality",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-courier-businesses-applies-to-industry-trucking-and-transportation",
+      "source": "business-type-courier-businesses",
+      "type": "applies-to",
+      "target": "industry-trucking-and-transportation",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-direct-to-consumer-brands-applies-to-industry-ecommerce-and-retail",
+      "source": "business-type-direct-to-consumer-brands",
+      "type": "applies-to",
+      "target": "industry-ecommerce-and-retail",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-dog-walkers-applies-to-industry-pet-care",
+      "source": "business-type-dog-walkers",
+      "type": "applies-to",
+      "target": "industry-pet-care",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-electricians-applies-to-industry-construction-and-contracting",
+      "source": "business-type-electricians",
+      "type": "applies-to",
+      "target": "industry-construction-and-contracting",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-food-trucks-applies-to-industry-food-and-hospitality",
+      "source": "business-type-food-trucks",
+      "type": "applies-to",
+      "target": "industry-food-and-hospitality",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-freelancers-applies-to-industry-consulting-and-professional-services",
+      "source": "business-type-freelancers",
+      "type": "applies-to",
+      "target": "industry-consulting-and-professional-services",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-freight-brokers-applies-to-industry-trucking-and-transportation",
+      "source": "business-type-freight-brokers",
+      "type": "applies-to",
+      "target": "industry-trucking-and-transportation",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-general-contractors-applies-to-industry-construction-and-contracting",
+      "source": "business-type-general-contractors",
+      "type": "applies-to",
+      "target": "industry-construction-and-contracting",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-hotshot-carriers-applies-to-industry-trucking-and-transportation",
+      "source": "business-type-hotshot-carriers",
+      "type": "applies-to",
+      "target": "industry-trucking-and-transportation",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-human-resources-consultants-applies-to-industry-staffing-and-human-resources",
+      "source": "business-type-human-resources-consultants",
+      "type": "applies-to",
+      "target": "industry-staffing-and-human-resources",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-hvac-contractors-applies-to-industry-construction-and-contracting",
+      "source": "business-type-hvac-contractors",
+      "type": "applies-to",
+      "target": "industry-construction-and-contracting",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-independent-bookkeepers-applies-to-industry-accounting-and-bookkeeping",
+      "source": "business-type-independent-bookkeepers",
+      "type": "applies-to",
+      "target": "industry-accounting-and-bookkeeping",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-independent-consultants-applies-to-industry-consulting-and-professional-services",
+      "source": "business-type-independent-consultants",
+      "type": "applies-to",
+      "target": "industry-consulting-and-professional-services",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-independent-owner-operators-applies-to-industry-trucking-and-transportation",
+      "source": "business-type-independent-owner-operators",
+      "type": "applies-to",
+      "target": "industry-trucking-and-transportation",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-independent-recruiters-applies-to-industry-staffing-and-human-resources",
+      "source": "business-type-independent-recruiters",
+      "type": "applies-to",
+      "target": "industry-staffing-and-human-resources",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-mobile-mechanics-applies-to-industry-automotive",
+      "source": "business-type-mobile-mechanics",
+      "type": "applies-to",
+      "target": "industry-automotive",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-online-stores-applies-to-industry-ecommerce-and-retail",
+      "source": "business-type-online-stores",
+      "type": "applies-to",
+      "target": "industry-ecommerce-and-retail",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-painters-applies-to-industry-construction-and-contracting",
+      "source": "business-type-painters",
+      "type": "applies-to",
+      "target": "industry-construction-and-contracting",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-pet-boarding-businesses-applies-to-industry-pet-care",
+      "source": "business-type-pet-boarding-businesses",
+      "type": "applies-to",
+      "target": "industry-pet-care",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-pet-groomers-applies-to-industry-pet-care",
+      "source": "business-type-pet-groomers",
+      "type": "applies-to",
+      "target": "industry-pet-care",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-pet-sitters-applies-to-industry-pet-care",
+      "source": "business-type-pet-sitters",
+      "type": "applies-to",
+      "target": "industry-pet-care",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-plumbers-applies-to-industry-construction-and-contracting",
+      "source": "business-type-plumbers",
+      "type": "applies-to",
+      "target": "industry-construction-and-contracting",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-professional-service-firms-applies-to-industry-consulting-and-professional-services",
+      "source": "business-type-professional-service-firms",
+      "type": "applies-to",
+      "target": "industry-consulting-and-professional-services",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-recruitment-firms-applies-to-industry-staffing-and-human-resources",
+      "source": "business-type-recruitment-firms",
+      "type": "applies-to",
+      "target": "industry-staffing-and-human-resources",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-remodelers-applies-to-industry-construction-and-contracting",
+      "source": "business-type-remodelers",
+      "type": "applies-to",
+      "target": "industry-construction-and-contracting",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-restaurants-applies-to-industry-food-and-hospitality",
+      "source": "business-type-restaurants",
+      "type": "applies-to",
+      "target": "industry-food-and-hospitality",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-retail-shops-applies-to-industry-ecommerce-and-retail",
+      "source": "business-type-retail-shops",
+      "type": "applies-to",
+      "target": "industry-ecommerce-and-retail",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-roofers-applies-to-industry-construction-and-contracting",
+      "source": "business-type-roofers",
+      "type": "applies-to",
+      "target": "industry-construction-and-contracting",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-specialty-trades-applies-to-industry-construction-and-contracting",
+      "source": "business-type-specialty-trades",
+      "type": "applies-to",
+      "target": "industry-construction-and-contracting",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-staffing-agencies-applies-to-industry-staffing-and-human-resources",
+      "source": "business-type-staffing-agencies",
+      "type": "applies-to",
+      "target": "industry-staffing-and-human-resources",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-trucking-companies-applies-to-industry-trucking-and-transportation",
+      "source": "business-type-trucking-companies",
+      "type": "applies-to",
+      "target": "industry-trucking-and-transportation",
+      "status": "active"
+    },
+    {
+      "id": "rel-business-type-vehicle-service-businesses-applies-to-industry-automotive",
+      "source": "business-type-vehicle-service-businesses",
+      "type": "applies-to",
+      "target": "industry-automotive",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-accounting-software-applies-to-industry-accounting-and-bookkeeping",
+      "source": "solution-accounting-software",
+      "type": "applies-to",
+      "target": "industry-accounting-and-bookkeeping",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-accounting-software-applies-to-industry-trucking-and-transportation",
+      "source": "solution-accounting-software",
+      "type": "applies-to",
+      "target": "industry-trucking-and-transportation",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-applicant-tracking-software-applies-to-industry-staffing-and-human-resources",
+      "source": "solution-applicant-tracking-software",
+      "type": "applies-to",
+      "target": "industry-staffing-and-human-resources",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-cargo-insurance-applies-to-industry-trucking-and-transportation",
+      "source": "solution-cargo-insurance",
+      "type": "applies-to",
+      "target": "industry-trucking-and-transportation",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-commercial-auto-insurance-applies-to-industry-automotive",
+      "source": "solution-commercial-auto-insurance",
+      "type": "applies-to",
+      "target": "industry-automotive",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-commercial-truck-insurance-applies-to-industry-trucking-and-transportation",
+      "source": "solution-commercial-truck-insurance",
+      "type": "applies-to",
+      "target": "industry-trucking-and-transportation",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-contractor-insurance-applies-to-industry-construction-and-contracting",
+      "source": "solution-contractor-insurance",
+      "type": "applies-to",
+      "target": "industry-construction-and-contracting",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-crm-software-applies-to-industry-consulting-and-professional-services",
+      "source": "solution-crm-software",
+      "type": "applies-to",
+      "target": "industry-consulting-and-professional-services",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-e-signature-software-applies-to-industry-consulting-and-professional-services",
+      "source": "solution-e-signature-software",
+      "type": "applies-to",
+      "target": "industry-consulting-and-professional-services",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-ecommerce-platforms-applies-to-industry-ecommerce-and-retail",
+      "source": "solution-ecommerce-platforms",
+      "type": "applies-to",
+      "target": "industry-ecommerce-and-retail",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-estimating-software-applies-to-industry-construction-and-contracting",
+      "source": "solution-estimating-software",
+      "type": "applies-to",
+      "target": "industry-construction-and-contracting",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-expense-management-applies-to-industry-accounting-and-bookkeeping",
+      "source": "solution-expense-management",
+      "type": "applies-to",
+      "target": "industry-accounting-and-bookkeeping",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-fleet-management-software-applies-to-industry-trucking-and-transportation",
+      "source": "solution-fleet-management-software",
+      "type": "applies-to",
+      "target": "industry-trucking-and-transportation",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-hr-management-software-applies-to-industry-staffing-and-human-resources",
+      "source": "solution-hr-management-software",
+      "type": "applies-to",
+      "target": "industry-staffing-and-human-resources",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-inventory-software-applies-to-industry-ecommerce-and-retail",
+      "source": "solution-inventory-software",
+      "type": "applies-to",
+      "target": "industry-ecommerce-and-retail",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-inventory-software-applies-to-industry-food-and-hospitality",
+      "source": "solution-inventory-software",
+      "type": "applies-to",
+      "target": "industry-food-and-hospitality",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-invoicing-software-applies-to-industry-accounting-and-bookkeeping",
+      "source": "solution-invoicing-software",
+      "type": "applies-to",
+      "target": "industry-accounting-and-bookkeeping",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-invoicing-software-applies-to-industry-construction-and-contracting",
+      "source": "solution-invoicing-software",
+      "type": "applies-to",
+      "target": "industry-construction-and-contracting",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-job-costing-software-applies-to-industry-construction-and-contracting",
+      "source": "solution-job-costing-software",
+      "type": "applies-to",
+      "target": "industry-construction-and-contracting",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-payment-processing-applies-to-industry-automotive",
+      "source": "solution-payment-processing",
+      "type": "applies-to",
+      "target": "industry-automotive",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-payment-processing-applies-to-industry-ecommerce-and-retail",
+      "source": "solution-payment-processing",
+      "type": "applies-to",
+      "target": "industry-ecommerce-and-retail",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-payment-processing-applies-to-industry-pet-care",
+      "source": "solution-payment-processing",
+      "type": "applies-to",
+      "target": "industry-pet-care",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-payroll-software-applies-to-industry-food-and-hospitality",
+      "source": "solution-payroll-software",
+      "type": "applies-to",
+      "target": "industry-food-and-hospitality",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-payroll-software-applies-to-industry-staffing-and-human-resources",
+      "source": "solution-payroll-software",
+      "type": "applies-to",
+      "target": "industry-staffing-and-human-resources",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-pet-business-insurance-applies-to-industry-pet-care",
+      "source": "solution-pet-business-insurance",
+      "type": "applies-to",
+      "target": "industry-pet-care",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-point-of-sale-software-applies-to-industry-food-and-hospitality",
+      "source": "solution-point-of-sale-software",
+      "type": "applies-to",
+      "target": "industry-food-and-hospitality",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-professional-liability-insurance-applies-to-industry-consulting-and-professional-services",
+      "source": "solution-professional-liability-insurance",
+      "type": "applies-to",
+      "target": "industry-consulting-and-professional-services",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-recruitment-software-applies-to-industry-staffing-and-human-resources",
+      "source": "solution-recruitment-software",
+      "type": "applies-to",
+      "target": "industry-staffing-and-human-resources",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-restaurant-insurance-applies-to-industry-food-and-hospitality",
+      "source": "solution-restaurant-insurance",
+      "type": "applies-to",
+      "target": "industry-food-and-hospitality",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-restaurant-management-software-applies-to-industry-food-and-hospitality",
+      "source": "solution-restaurant-management-software",
+      "type": "applies-to",
+      "target": "industry-food-and-hospitality",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-scheduling-software-applies-to-industry-automotive",
+      "source": "solution-scheduling-software",
+      "type": "applies-to",
+      "target": "industry-automotive",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-scheduling-software-applies-to-industry-consulting-and-professional-services",
+      "source": "solution-scheduling-software",
+      "type": "applies-to",
+      "target": "industry-consulting-and-professional-services",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-scheduling-software-applies-to-industry-pet-care",
+      "source": "solution-scheduling-software",
+      "type": "applies-to",
+      "target": "industry-pet-care",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-transportation-management-software-applies-to-industry-trucking-and-transportation",
+      "source": "solution-transportation-management-software",
+      "type": "applies-to",
+      "target": "industry-trucking-and-transportation",
+      "status": "active"
+    },
+    {
+      "id": "rel-solution-workers-compensation-insurance-applies-to-industry-construction-and-contracting",
+      "source": "solution-workers-compensation-insurance",
+      "type": "applies-to",
+      "target": "industry-construction-and-contracting",
+      "status": "active"
+    }
+  ],
+  "migrations": [
+    {
+      "id": "legacy-vocabulary-import",
+      "date": "2027-01-01",
+      "description": "Imported the existing PageCMS vocabularies and industry relationships into the central taxonomy registry."
+    }
+  ]
 }

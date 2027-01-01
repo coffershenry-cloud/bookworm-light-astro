@@ -1,53 +1,197 @@
-
 [
-  { "name": "Accounting Software" },
-  { "name": "Bookkeeping Software" },
-  { "name": "Invoicing Software" },
-  { "name": "Expense Management Software" },
-  { "name": "Payroll Software" },
-  { "name": "Tax Preparation Software" },
-  { "name": "Budgeting and Financial Planning Tools" },
-  { "name": "Business Loans and Financing" },
-  { "name": "Business Credit Cards" },
-  { "name": "Payment Processing Solutions" },
-  { "name": "Point-of-Sale Systems" },
-  { "name": "Customer Relationship Management Software" },
-  { "name": "Marketing Automation Software" },
-  { "name": "Email Marketing Software" },
-  { "name": "Search Engine Optimization Tools" },
-  { "name": "Social Media Management Tools" },
-  { "name": "Website Builders" },
-  { "name": "Ecommerce Platforms" },
-  { "name": "Customer Service Software" },
-  { "name": "Appointment Scheduling Software" },
-  { "name": "Project Management Software" },
-  { "name": "Business Management Software" },
-  { "name": "Inventory Management Software" },
-  { "name": "Order and Fulfillment Software" },
-  { "name": "Human Resources Software" },
-  { "name": "Applicant Tracking Software" },
-  { "name": "Time Tracking Software" },
-  { "name": "Document Management Software" },
-  { "name": "Electronic Signature Software" },
-  { "name": "Cybersecurity Solutions" },
-  { "name": "Cloud Storage and Backup Solutions" },
-  { "name": "Business Intelligence and Analytics Tools" },
-  { "name": "Fleet Management Software" },
-  { "name": "Transportation Management Software" },
-  { "name": "Estimating and Quoting Software" },
-  { "name": "Industry-Specific Business Software" },
-  { "name": "General Liability Insurance" },
-  { "name": "Professional Liability Insurance" },
-  { "name": "Commercial Property Insurance" },
-  { "name": "Commercial Auto Insurance" },
-  { "name": "Workers Compensation Insurance" },
-  { "name": "Business Owners Policy" },
-  { "name": "Cyber Liability Insurance" },
-  { "name": "Commercial Umbrella Insurance" },
-  { "name": "Business Interruption Insurance" },
-  { "name": "Equipment and Tools Insurance" },
-  { "name": "Commercial Truck Insurance" },
-  { "name": "Cargo Insurance" },
-  { "name": "Business Consulting and Advisory Services" },
-  { "name": "Professional Outsourcing Services" }
+  {
+    "name": "Accounting Software"
+  },
+  {
+    "name": "Applicant Tracking Software"
+  },
+  {
+    "name": "Appointment Scheduling Software"
+  },
+  {
+    "name": "Bookkeeping Software"
+  },
+  {
+    "name": "Budgeting and Financial Planning Tools"
+  },
+  {
+    "name": "Business Consulting and Advisory Services"
+  },
+  {
+    "name": "Business Credit Cards"
+  },
+  {
+    "name": "Business Intelligence and Analytics Tools"
+  },
+  {
+    "name": "Business Interruption Insurance"
+  },
+  {
+    "name": "Business Loans and Financing"
+  },
+  {
+    "name": "Business Management Software"
+  },
+  {
+    "name": "Business Owners Policy"
+  },
+  {
+    "name": "Cargo Insurance"
+  },
+  {
+    "name": "Cloud Storage and Backup Solutions"
+  },
+  {
+    "name": "Commercial Auto Insurance"
+  },
+  {
+    "name": "Commercial Property Insurance"
+  },
+  {
+    "name": "Commercial Truck Insurance"
+  },
+  {
+    "name": "Commercial Umbrella Insurance"
+  },
+  {
+    "name": "Contractor insurance"
+  },
+  {
+    "name": "CRM software"
+  },
+  {
+    "name": "Customer Relationship Management Software"
+  },
+  {
+    "name": "Customer Service Software"
+  },
+  {
+    "name": "Cyber Liability Insurance"
+  },
+  {
+    "name": "Cybersecurity Solutions"
+  },
+  {
+    "name": "Document Management Software"
+  },
+  {
+    "name": "E-signature software"
+  },
+  {
+    "name": "Ecommerce Platforms"
+  },
+  {
+    "name": "Electronic Signature Software"
+  },
+  {
+    "name": "Email Marketing Software"
+  },
+  {
+    "name": "Equipment and Tools Insurance"
+  },
+  {
+    "name": "Estimating and Quoting Software"
+  },
+  {
+    "name": "Estimating software"
+  },
+  {
+    "name": "Expense management"
+  },
+  {
+    "name": "Expense Management Software"
+  },
+  {
+    "name": "Fleet Management Software"
+  },
+  {
+    "name": "General Liability Insurance"
+  },
+  {
+    "name": "HR management software"
+  },
+  {
+    "name": "Human Resources Software"
+  },
+  {
+    "name": "Industry-Specific Business Software"
+  },
+  {
+    "name": "Inventory Management Software"
+  },
+  {
+    "name": "Inventory software"
+  },
+  {
+    "name": "Invoicing Software"
+  },
+  {
+    "name": "Job costing software"
+  },
+  {
+    "name": "Marketing Automation Software"
+  },
+  {
+    "name": "Order and Fulfillment Software"
+  },
+  {
+    "name": "Payment processing"
+  },
+  {
+    "name": "Payment Processing Solutions"
+  },
+  {
+    "name": "Payroll Software"
+  },
+  {
+    "name": "Pet business insurance"
+  },
+  {
+    "name": "Point-of-sale software"
+  },
+  {
+    "name": "Point-of-Sale Systems"
+  },
+  {
+    "name": "Professional Liability Insurance"
+  },
+  {
+    "name": "Professional Outsourcing Services"
+  },
+  {
+    "name": "Project Management Software"
+  },
+  {
+    "name": "Recruitment software"
+  },
+  {
+    "name": "Restaurant insurance"
+  },
+  {
+    "name": "Restaurant management software"
+  },
+  {
+    "name": "Scheduling software"
+  },
+  {
+    "name": "Search Engine Optimization Tools"
+  },
+  {
+    "name": "Social Media Management Tools"
+  },
+  {
+    "name": "Tax Preparation Software"
+  },
+  {
+    "name": "Time Tracking Software"
+  },
+  {
+    "name": "Transportation Management Software"
+  },
+  {
+    "name": "Website Builders"
+  },
+  {
+    "name": "Workers Compensation Insurance"
+  }
 ]

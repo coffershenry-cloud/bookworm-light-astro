@@ -1,45 +1,227 @@
-
 [
-  { "name": "Getting More Customers" },
-  { "name": "Generating Leads" },
-  { "name": "Increasing Sales and Revenue" },
-  { "name": "Customer Retention" },
-  { "name": "Building Brand Awareness" },
-  { "name": "Marketing and Advertising" },
-  { "name": "Online Visibility and Search Rankings" },
-  { "name": "Website Performance and Conversion" },
-  { "name": "Managing Business Finances" },
-  { "name": "Cash Flow Management" },
-  { "name": "Bookkeeping and Accounting" },
-  { "name": "Business Expenses and Cost Control" },
-  { "name": "Tax Planning and Preparation" },
-  { "name": "Invoicing and Getting Paid" },
-  { "name": "Payment Processing" },
-  { "name": "Business Funding and Financing" },
-  { "name": "Budgeting and Financial Planning" },
-  { "name": "Business Insurance and Risk Protection" },
-  { "name": "Legal and Regulatory Compliance" },
-  { "name": "Contracts and Business Agreements" },
-  { "name": "Hiring and Recruitment" },
-  { "name": "Employee Management" },
-  { "name": "Payroll and Benefits Administration" },
-  { "name": "Employee Training and Development" },
-  { "name": "Scheduling and Time Management" },
-  { "name": "Business Productivity" },
-  { "name": "Project and Task Management" },
-  { "name": "Inventory Management" },
-  { "name": "Supply Chain and Procurement" },
-  { "name": "Order and Fulfillment Management" },
-  { "name": "Customer Service and Support" },
-  { "name": "Business Operations and Administration" },
-  { "name": "Business Growth and Expansion" },
-  { "name": "Starting and Registering a Business" },
-  { "name": "Choosing Business Software" },
-  { "name": "Technology and Digital Transformation" },
-  { "name": "Data Security and Cybersecurity" },
-  { "name": "Business Continuity and Disaster Recovery" },
-  { "name": "Managing Business Vehicles and Equipment" },
-  { "name": "Property and Asset Protection" },
-  { "name": "Managing Business Debt" },
-  { "name": "Improving Profitability" }
+  {
+    "name": "Appointment scheduling"
+  },
+  {
+    "name": "Bookkeeping"
+  },
+  {
+    "name": "Bookkeeping and Accounting"
+  },
+  {
+    "name": "Budgeting and Financial Planning"
+  },
+  {
+    "name": "Building Brand Awareness"
+  },
+  {
+    "name": "Business Continuity and Disaster Recovery"
+  },
+  {
+    "name": "Business Expenses and Cost Control"
+  },
+  {
+    "name": "Business Funding and Financing"
+  },
+  {
+    "name": "Business Growth and Expansion"
+  },
+  {
+    "name": "Business Insurance and Risk Protection"
+  },
+  {
+    "name": "Business liability"
+  },
+  {
+    "name": "Business Operations and Administration"
+  },
+  {
+    "name": "Business Productivity"
+  },
+  {
+    "name": "Business vehicle costs"
+  },
+  {
+    "name": "Candidate tracking"
+  },
+  {
+    "name": "Cargo protection"
+  },
+  {
+    "name": "Cash Flow Management"
+  },
+  {
+    "name": "Certificates of insurance"
+  },
+  {
+    "name": "Choosing Business Software"
+  },
+  {
+    "name": "Client contracts"
+  },
+  {
+    "name": "Client management"
+  },
+  {
+    "name": "Commercial truck insurance"
+  },
+  {
+    "name": "Commercial vehicle protection"
+  },
+  {
+    "name": "Contracts and Business Agreements"
+  },
+  {
+    "name": "Customer payments"
+  },
+  {
+    "name": "Customer Retention"
+  },
+  {
+    "name": "Customer scheduling"
+  },
+  {
+    "name": "Customer Service and Support"
+  },
+  {
+    "name": "Data Security and Cybersecurity"
+  },
+  {
+    "name": "Employee Management"
+  },
+  {
+    "name": "Employee onboarding"
+  },
+  {
+    "name": "Employee Training and Development"
+  },
+  {
+    "name": "Estimates and invoicing"
+  },
+  {
+    "name": "Expense tracking"
+  },
+  {
+    "name": "Fleet management"
+  },
+  {
+    "name": "Food service operations"
+  },
+  {
+    "name": "Freight administration"
+  },
+  {
+    "name": "General liability"
+  },
+  {
+    "name": "Generating Leads"
+  },
+  {
+    "name": "Getting More Customers"
+  },
+  {
+    "name": "Hiring and Recruitment"
+  },
+  {
+    "name": "Improving Profitability"
+  },
+  {
+    "name": "Increasing Sales and Revenue"
+  },
+  {
+    "name": "Inventory Management"
+  },
+  {
+    "name": "Invoicing"
+  },
+  {
+    "name": "Invoicing and Getting Paid"
+  },
+  {
+    "name": "Job costing"
+  },
+  {
+    "name": "Legal and Regulatory Compliance"
+  },
+  {
+    "name": "Managing Business Debt"
+  },
+  {
+    "name": "Managing Business Finances"
+  },
+  {
+    "name": "Managing Business Vehicles and Equipment"
+  },
+  {
+    "name": "Marketing and Advertising"
+  },
+  {
+    "name": "Online payments"
+  },
+  {
+    "name": "Online Visibility and Search Rankings"
+  },
+  {
+    "name": "Operating costs"
+  },
+  {
+    "name": "Order and Fulfillment Management"
+  },
+  {
+    "name": "Order management"
+  },
+  {
+    "name": "Payment Processing"
+  },
+  {
+    "name": "Payments"
+  },
+  {
+    "name": "Payroll administration"
+  },
+  {
+    "name": "Payroll and Benefits Administration"
+  },
+  {
+    "name": "Professional liability"
+  },
+  {
+    "name": "Project and Task Management"
+  },
+  {
+    "name": "Project cash flow"
+  },
+  {
+    "name": "Property and Asset Protection"
+  },
+  {
+    "name": "Recruitment management"
+  },
+  {
+    "name": "Scheduling and Time Management"
+  },
+  {
+    "name": "Starting and Registering a Business"
+  },
+  {
+    "name": "Supply Chain and Procurement"
+  },
+  {
+    "name": "Tax Planning and Preparation"
+  },
+  {
+    "name": "Tax preparation"
+  },
+  {
+    "name": "Technology and Digital Transformation"
+  },
+  {
+    "name": "Website operations"
+  },
+  {
+    "name": "Website Performance and Conversion"
+  },
+  {
+    "name": "Workers compensation"
+  }
 ]
