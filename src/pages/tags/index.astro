@@ -2,13 +2,17 @@
 import Base from "@/layouts/Base.astro";
 import { getTaxonomy } from "@/lib/taxonomyParser.astro";
 import { humanize } from "@/lib/utils/textConverter";
-
 import { FaHashtag } from "react-icons/fa";
 
 const tags = await getTaxonomy("posts", "tags");
 ---
 
-<Base title={"Tags"}>
+<Base
+  title="Tags"
+  meta_title="Article Topics and Tags | InkGlobe"
+  description="Browse topics covered by InkGlobe's small-business finance, insurance and software articles."
+  noindex={true}
+>
   <section class="section">
     <div class="container text-center">
       <h1 class="h2 page-heading">Tags</h1>
