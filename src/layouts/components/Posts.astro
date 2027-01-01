@@ -42,6 +42,23 @@ function getAuthorsForPost(post: CollectionEntry<"posts">) {
       : [];
 }
 
+function getPostImage(post: CollectionEntry<"posts">): string | undefined {
+  if (post.data.image) return post.data.image;
+
+  const body = post.body ?? "";
+
+  const htmlImage =
+    body.match(/<img\b[^>]*?\bsrc\s*=\s*["']([^"']+)["']/i)?.[1] ??
+    body.match(/<img\b[^>]*?\bdata-src\s*=\s*["']([^"']+)["']/i)?.[1] ??
+    body.match(/<img\b[^>]*?\bdata-lazy-src\s*=\s*["']([^"']+)["']/i)?.[1];
+
+  if (htmlImage) return htmlImage;
+
+  return body.match(
+    /!\[[^\]]*\]\(\s*<?([^\s)>]+)>?(?:\s+["'][^"']*["'])?\s*\)/,
+  )?.[1];
+}
+
 function getPostExcerpt(post: CollectionEntry<"posts">) {
   if (post.data.description?.trim()) {
     return plainify(post.data.description).replace(/\s+/g, " ").trim();
@@ -88,8 +105,7 @@ function getPostExcerpt(post: CollectionEntry<"posts">) {
 <div class={`row gy-4 gx-4 ${className} ${posts.length === 1 ? "justify-center" : ""}`}>
   {
     posts.map((post, i: number) => {
-      const firstImage = post.body?.match(/<img[^>]+src=["']([^"']+)["']/i)?.[1];
-      const cardImage = post.data.image;
+      const postImage = getPostImage(post);
       const featured = i === 0 && fluid !== false;
       const postAuthors = getAuthorsForPost(post);
       const postTitle = getPostTitle(post);
@@ -98,29 +114,19 @@ function getPostExcerpt(post: CollectionEntry<"posts">) {
 
       return (
         <div class={featured ? "col-12" : "col-12 sm:col-6"}>
-          {(cardImage || firstImage) && (
+          {postImage && (
             <a
               href={postUrl}
               class={`rounded-lg block overflow-hidden group ${featured ? "h-[230px] sm:h-[280px] lg:h-[320px]" : "aspect-[16/9]"}`}
             >
-              {cardImage ? (
-                <Image
-                  class="w-full h-full object-cover"
-                  src={cardImage}
-                  alt={postTitle}
-                  width={featured ? 925 : 445}
-                  height={featured ? 475 : 250}
-                />
-              ) : (
-                <img
-                  class="w-full h-full object-cover"
-                  src={firstImage}
-                  alt={postTitle}
-                  loading="lazy"
-                  width={featured ? 925 : 445}
-                  height={featured ? 475 : 250}
-                />
-              )}
+              <img
+                class="w-full h-full object-cover"
+                src={postImage}
+                alt={postTitle}
+                loading="lazy"
+                width={featured ? 925 : 445}
+                height={featured ? 475 : 250}
+              />
             </a>
           )}
 
