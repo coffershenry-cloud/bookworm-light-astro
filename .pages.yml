@@ -1,3 +1,4 @@
+
 media:
   - name: images
     label: Images
@@ -8,6 +9,66 @@ media:
     rename: safe
 
 content:
+  - name: industries
+    label: Industry options
+    type: file
+    path: src/data/industries.json
+    list: true
+    fields:
+      - name: name
+        label: Industry name
+        type: string
+        required: true
+      - name: slug
+        label: Industry slug
+        type: string
+        required: true
+      - name: businessTypes
+        label: Related business types
+        type: string
+        list: true
+      - name: problems
+        label: Related business problems
+        type: string
+        list: true
+      - name: solutions
+        label: Related solutions
+        type: string
+        list: true
+
+  - name: business_types
+    label: Business type options
+    type: file
+    path: src/data/business-types.json
+    list: true
+    fields:
+      - name: name
+        label: Business type
+        type: string
+        required: true
+
+  - name: problems
+    label: Business problem options
+    type: file
+    path: src/data/business-problems.json
+    list: true
+    fields:
+      - name: name
+        label: Business problem
+        type: string
+        required: true
+
+  - name: solutions
+    label: Solution options
+    type: file
+    path: src/data/solutions.json
+    list: true
+    fields:
+      - name: name
+        label: Solution
+        type: string
+        required: true
+
   - name: posts
     label: Articles
     type: collection
@@ -27,73 +88,93 @@ content:
         label: Article title
         type: string
         required: true
+
       - name: meta_title
         label: SEO title
         type: string
+
       - name: description
         label: Meta description
         type: text
+
       - name: date
         label: Publication date
         type: date
+
       - name: updated_date
         label: Last materially updated
         type: date
         description: Set only after a substantive factual or editorial update.
+
       - name: image
         label: Featured image
         type: image
         options:
           media: images
           path: posts
+
       - name: categories
         label: Publication category
         type: select
         options:
           multiple: true
           values: [Finance, Insurance, Software]
+
       - name: industries
         label: Industries
-        type: string
-        list: true
-        description: Assign the real industry or industries this article serves.
+        type: reference
+        options:
+          collection: industries
+          multiple: true
+          value: "{name}"
+          label: "{name}"
+          search: name
+
       - name: business_types
         label: Business types
-        type: string
-        list: true
-        description: Specific kinds of businesses addressed by this article.
+        type: reference
+        options:
+          collection: business_types
+          multiple: true
+          value: "{name}"
+          label: "{name}"
+          search: name
+
       - name: problems
         label: Business problems
-        type: string
-        list: true
-        description: Problems or jobs this article helps the reader address.
+        type: reference
+        options:
+          collection: problems
+          multiple: true
+          value: "{name}"
+          label: "{name}"
+          search: name
+
       - name: solutions
         label: Solutions
-        type: string
-        list: true
-        description: Solution types discussed, such as accounting software or liability insurance.
+        type: reference
+        options:
+          collection: solutions
+          multiple: true
+          value: "{name}"
+          label: "{name}"
+          search: name
+
       - name: primary_keyword
         label: Primary keyword
         type: string
+
       - name: target_keywords
         label: Supporting keywords
         type: string
         list: true
+
       - name: search_intent
         label: Search intent
         type: select
         options:
           values: [informational, commercial, transactional, navigational]
-      - name: keyword_difficulty
-        label: Keyword difficulty
-        type: number
-        description: Enter only a verified value from a named SEO data source.
-      - name: keyword_difficulty_source
-        label: Keyword difficulty source
-        type: string
-      - name: keyword_difficulty_verified_at
-        label: Keyword metric verification date
-        type: date
+
       - name: authors
         label: Authors
         type: reference
@@ -102,6 +183,7 @@ content:
           multiple: true
           value: "{primary}"
           label: "{primary}"
+
       - name: fact_checker
         label: Fact-checked by
         type: reference
@@ -149,9 +231,11 @@ content:
         label: Tags
         type: string
         list: true
+
       - name: draft
         label: Draft
         type: boolean
+
       - name: body
         label: Article HTML
         type: rich-text
@@ -175,21 +259,26 @@ content:
         label: Full name
         type: string
         required: true
+
       - name: meta_title
         label: SEO title
         type: string
+
       - name: image
         label: Profile image
         type: image
         options:
           media: images
           path: authors
+
       - name: description
         label: Profile description
         type: text
+
       - name: role
         label: Editorial role
         type: string
+
       - name: categories
         label: Editorial specialties
         type: select
@@ -197,6 +286,7 @@ content:
         options:
           multiple: true
           values: [Finance, Insurance, Software]
+
       - name: social
         label: Social links
         type: object
