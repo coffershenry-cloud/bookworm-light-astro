@@ -1,4 +1,5 @@
 
+
 media:
   - name: images
     label: Images
@@ -9,6 +10,7 @@ media:
     rename: safe
 
 content:
+  # INDUSTRY OPTIONS
   - name: industries
     label: Industry options
     type: file
@@ -36,6 +38,7 @@ content:
         type: string
         list: true
 
+  # BUSINESS TYPE OPTIONS
   - name: business_types
     label: Business type options
     type: file
@@ -47,6 +50,7 @@ content:
         type: string
         required: true
 
+  # BUSINESS PROBLEM OPTIONS
   - name: problems
     label: Business problem options
     type: file
@@ -58,6 +62,7 @@ content:
         type: string
         required: true
 
+  # SOLUTION OPTIONS
   - name: solutions
     label: Solution options
     type: file
@@ -69,20 +74,35 @@ content:
         type: string
         required: true
 
+  # ARTICLES
   - name: posts
     label: Articles
     type: collection
     path: src/content/posts
-    filename:
-      template: "{primary}.md"
-      field: create
+    filename: "{primary}.md"
     view:
-      fields: [title, date, updated_date, categories, industries, primary_keyword, search_intent, authors, draft]
+      fields:
+        - title
+        - date
+        - updated_date
+        - categories
+        - industries
+        - primary_keyword
+        - search_intent
+        - authors
+        - draft
       primary: title
-      sort: [date]
+      sort:
+        - date
+      search:
+        - title
+        - tags
+        - categories
+        - industries
       default:
         sort: date
         order: desc
+
     fields:
       - name: title
         label: Article title
@@ -113,13 +133,18 @@ content:
           media: images
           path: posts
 
+      # EDITORIAL CATEGORY DROPDOWN
       - name: categories
         label: Publication category
         type: select
         options:
           multiple: true
-          values: [Finance, Insurance, Software]
+          values:
+            - Finance
+            - Insurance
+            - Software
 
+      # SEARCHABLE INDUSTRY SELECTOR
       - name: industries
         label: Industries
         type: reference
@@ -130,6 +155,7 @@ content:
           label: "{name}"
           search: name
 
+      # SEARCHABLE BUSINESS TYPE SELECTOR
       - name: business_types
         label: Business types
         type: reference
@@ -140,6 +166,7 @@ content:
           label: "{name}"
           search: name
 
+      # SEARCHABLE BUSINESS PROBLEM SELECTOR
       - name: problems
         label: Business problems
         type: reference
@@ -150,6 +177,7 @@ content:
           label: "{name}"
           search: name
 
+      # SEARCHABLE SOLUTION SELECTOR
       - name: solutions
         label: Solutions
         type: reference
@@ -169,11 +197,16 @@ content:
         type: string
         list: true
 
+      # SEARCH INTENT DROPDOWN
       - name: search_intent
         label: Search intent
         type: select
         options:
-          values: [informational, commercial, transactional, navigational]
+          values:
+            - informational
+            - commercial
+            - transactional
+            - navigational
 
       - name: authors
         label: Authors
@@ -193,6 +226,7 @@ content:
           value: "{primary}"
           label: "{primary}"
 
+      # FACT-CHECK REPORT
       - name: fact_check
         label: Article Fact-check Report
         type: object
@@ -227,10 +261,12 @@ content:
                     label: What this reference supports
                     type: text
 
+      # TAGS: ADD EACH TAG AS A SEPARATE ITEM
       - name: tags
         label: Tags
         type: string
         list: true
+        description: Add each tag separately. You can add, remove and reorder tags.
 
       - name: draft
         label: Draft
@@ -246,14 +282,20 @@ content:
           path: posts
           rename: random
 
+  # AUTHORS AND FACT-CHECKERS
   - name: authors
     label: Authors and Fact-checkers
     type: collection
     path: src/content/authors
     filename: "{primary}.md"
     view:
-      fields: [title, role, categories, description]
+      fields:
+        - title
+        - role
+        - categories
+        - description
       primary: title
+
     fields:
       - name: title
         label: Full name
@@ -285,7 +327,10 @@ content:
         description: Categories this person is qualified to review.
         options:
           multiple: true
-          values: [Finance, Insurance, Software]
+          values:
+            - Finance
+            - Insurance
+            - Software
 
       - name: social
         label: Social links
