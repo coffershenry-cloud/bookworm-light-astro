@@ -1,8 +1,5 @@
+
 import registry from "@/data/taxonomy-registry.json";
-import industries from "@/data/industries.json";
-import businessTypes from "@/data/business-types.json";
-import problems from "@/data/business-problems.json";
-import solutions from "@/data/solutions.json";
 
 export type EntityStatus = "proposed" | "active" | "deprecated" | "merged";
 
@@ -45,15 +42,38 @@ export type RegistryIssue = {
   entityId?: string;
 };
 
-const definitions: Record<string, string> = {
-  industry: "An economic sector in which businesses operate.",
-  "business-type": "A defined kind of business or operating enterprise.",
-  "business-problem": "A challenge or operational need experienced by a business.",
-  solution: "A product, service or resource addressing a business need.",
+type RegistryData = {
+  schemaVersion: number;
+  registryVersion: string;
+  lastUpdated: string;
+  categories: RegistryCategory[];
+  entityTypes: Array<{
+    id: string;
+    label: string;
+    description: string;
+    allowsPublicPage: boolean;
+  }>;
+  relationshipTypes: Array<{
+    id: string;
+    label: string;
+    inverse: string;
+    description: string;
+  }>;
+  governance: Record<string, unknown>;
+  entities: RegistryEntity[];
+  relationships: RegistryRelationship[];
+  migrations: Array<Record<string, unknown>>;
 };
 
+export const taxonomyRegistry = registry as RegistryData;
+export const registryCategories = taxonomyRegistry.categories;
+export const registryEntityTypes = taxonomyRegistry.entityTypes;
+export const registryRelationshipTypes = taxonomyRegistry.relationshipTypes;
+export const registryGovernance = taxonomyRegistry.governance;
+
 export function normalizeRegistryTerm(value: string): string {
-  return value.normalize("NFKD")
+  return String(value ?? "")
+    .normalize("NFKD")
     .replace(/[\u0300-\u036f]/g, "")
     .toLowerCase()
     .trim()
@@ -70,181 +90,94 @@ export function createEntityId(type: string, name: string): string {
   return `${type}-${slugify(name)}`;
 }
 
-const entities = new Map<string, RegistryEntity>();
-
-function addEntity(
-  type: string,
-  name: string,
-  metadata: Record<string, unknown> = {},
-): RegistryEntity {
-  const id = createEntityId(type, name);
-  const existing = entities.get(id);
-
-  if (existing) {
-    existing.metadata = { ...existing.metadata, ...metadata };
-    return existing;
-  }
-
-  const entity: RegistryEntity = {
-    id,
-    type,
-    name: name.trim(),
-    slug: slugify(name),
-    definition: definitions[type] ??
-      `A controlled ${type.replace(/-/g, " ")} classification.`,
-    aliases: [],
-    status: "active",
-    publicPage: {
-      enabled: false,
-      approved: false,
-      indexable: false,
-    },
-    metadata,
-  };
-
-  entities.set(id, entity);
-  return entity;
+export function getRegistryEntityById(
+  id: string,
+): RegistryEntity | undefined {
+  return taxonomyRegistry.entities.find((entity) => entity.id === id);
 }
 
-for (const item of industries) {
-  addEntity("industry", item.name, { legacySlug: item.slug });
-}
-
-for (const item of businessTypes) addEntity("business-type", item.name);
-for (const item of problems) addEntity("business-problem", item.name);
-for (const item of solutions) addEntity("solution", item.name);
-
-const relationships = new Map<string, RegistryRelationship>();
-
-function addRelationship(
-  source: RegistryEntity,
-  type: string,
-  target: RegistryEntity,
-) {
-  if (source.id === target.id) return;
-
-  const id = `rel-${source.id}-${type}-${target.id}`;
-
-  if (!relationships.has(id)) {
-    relationships.set(id, {
-      id,
-      source: source.id,
-      type,
-      target: target.id,
-      status: "active",
-    });
-  }
-}
-
-for (const industry of industries) {
-  const target = addEntity("industry", industry.name);
-
-  for (const name of industry.businessTypes ?? []) {
-    addRelationship(addEntity("business-type", name), "applies-to", target);
-  }
-
-  for (const name of industry.problems ?? []) {
-    addRelationship(addEntity("business-problem", name), "applies-to", target);
-  }
-
-  for (const name of industry.solutions ?? []) {
-    addRelationship(addEntity("solution", name), "applies-to", target);
-  }
-}
-
-const data = registry as {
-  schemaVersion: number;
-  registryVersion: string;
-  categories: RegistryCategory[];
-  entityTypes: Array<{
-    id: string;
-    label: string;
-    description: string;
-    allowsPublicPage: boolean;
-  }>;
-  relationshipTypes: Array<{
-    id: string;
-    label: string;
-    inverse: string;
-    description: string;
-  }>;
-  governance: Record<string, unknown>;
-  migrations: Array<Record<string, unknown>>;
-};
-
-export const taxonomyRegistry = {
-  ...data,
-  entities: [...entities.values()],
-  relationships: [...relationships.values()],
-};
-
-export const registryCategories = data.categories;
-export const registryEntityTypes = data.entityTypes;
-export const registryRelationshipTypes = data.relationshipTypes;
-export const registryGovernance = data.governance;
-
-export function getRegistryEntityById(id: string) {
-  return taxonomyRegistry.entities.find((item) => item.id === id);
-}
-
-export function getActiveRegistryEntities(type?: string) {
+export function getActiveRegistryEntities(type?: string): RegistryEntity[] {
   return taxonomyRegistry.entities.filter(
-    (item) => item.status === "active" && (!type || item.type === type),
+    (entity) =>
+      entity.status === "active" &&
+      (!type || entity.type === type),
   );
 }
 
-export function findRegistryEntity(type: string, value: string) {
+export function findRegistryEntity(
+  type: string,
+  value: string,
+): RegistryEntity | undefined {
   const target = normalizeRegistryTerm(value);
-
   if (!target) return undefined;
 
-  return taxonomyRegistry.entities.find((item) =>
-    item.type === type &&
-    item.status === "active" &&
-    [item.name, item.slug, ...item.aliases].some(
-      (candidate) => normalizeRegistryTerm(candidate) === target,
-    ),
+  return taxonomyRegistry.entities.find(
+    (entity) =>
+      entity.type === type &&
+      entity.status === "active" &&
+      [entity.name, entity.slug, ...(entity.aliases ?? [])].some(
+        (candidate) => normalizeRegistryTerm(candidate) === target,
+      ),
   );
 }
 
 export function getRegistryRelationships(
   entityId: string,
   relationshipType?: string,
-) {
+): RegistryRelationship[] {
   return taxonomyRegistry.relationships.filter(
-    (item) =>
-      item.status === "active" &&
-      (item.source === entityId || item.target === entityId) &&
-      (!relationshipType || item.type === relationshipType),
+    (relationship) =>
+      relationship.status === "active" &&
+      (relationship.source === entityId ||
+        relationship.target === entityId) &&
+      (!relationshipType || relationship.type === relationshipType),
   );
 }
 
 export function getRelatedRegistryEntities(
   entityId: string,
   relationshipType?: string,
-) {
-  const ids = getRegistryRelationships(entityId, relationshipType).map(
-    (item) => item.source === entityId ? item.target : item.source,
+): RegistryEntity[] {
+  const relatedIds = getRegistryRelationships(
+    entityId,
+    relationshipType,
+  ).map((relationship) =>
+    relationship.source === entityId
+      ? relationship.target
+      : relationship.source,
   );
 
-  return ids.map(getRegistryEntityById).filter(Boolean);
+  return relatedIds
+    .map(getRegistryEntityById)
+    .filter((entity): entity is RegistryEntity => Boolean(entity));
 }
 
-export function isPublicPageApproved(entity: RegistryEntity) {
-  return entity.status === "active" &&
+export function isPublicPageApproved(entity: RegistryEntity): boolean {
+  return (
+    entity.status === "active" &&
     entity.publicPage.enabled &&
     entity.publicPage.approved &&
     Boolean(entity.publicPage.path) &&
-    entity.publicPage.indexable;
+    entity.publicPage.indexable
+  );
 }
 
 export function validateTaxonomyRegistry(): RegistryIssue[] {
   const issues: RegistryIssue[] = [];
   const entityIds = new Set<string>();
   const relationshipIds = new Set<string>();
-  const validTypes = new Set(data.entityTypes.map((item) => item.id));
-  const validRelations = new Set(data.relationshipTypes.map((item) => item.id));
-  const statuses = new Set(["proposed", "active", "deprecated", "merged"]);
+  const validTypes = new Set(
+    taxonomyRegistry.entityTypes.map((item) => item.id),
+  );
+  const validRelationships = new Set(
+    taxonomyRegistry.relationshipTypes.map((item) => item.id),
+  );
+  const validStatuses = new Set([
+    "proposed",
+    "active",
+    "deprecated",
+    "merged",
+  ]);
 
   for (const entity of taxonomyRegistry.entities) {
     if (entityIds.has(entity.id)) {
@@ -265,7 +198,7 @@ export function validateTaxonomyRegistry(): RegistryIssue[] {
       });
     }
 
-    if (!statuses.has(entity.status)) {
+    if (!validStatuses.has(entity.status)) {
       issues.push({
         code: "ENTITY_STATUS_INVALID",
         message: `Invalid status: ${entity.status}`,
@@ -273,58 +206,95 @@ export function validateTaxonomyRegistry(): RegistryIssue[] {
       });
     }
 
-    if (!entity.name.trim() || !entity.definition.trim()) {
+    if (!entity.name?.trim() || !entity.definition?.trim()) {
       issues.push({
         code: "ENTITY_DETAILS_MISSING",
-        message: `Missing details: ${entity.id}`,
+        message: `Missing name or definition: ${entity.id}`,
         entityId: entity.id,
       });
     }
 
     if (
-      entity.publicPage.indexable &&
+      entity.status === "merged" &&
+      (!entity.mergedInto ||
+        !taxonomyRegistry.entities.some(
+          (item) => item.id === entity.mergedInto,
+        ))
+    ) {
+      issues.push({
+        code: "MERGE_TARGET_MISSING",
+        message: `Missing merge target: ${entity.id}`,
+        entityId: entity.id,
+      });
+    }
+
+    if (
+      entity.publicPage?.indexable &&
       (!entity.publicPage.enabled ||
         !entity.publicPage.approved ||
         !entity.publicPage.path)
     ) {
       issues.push({
         code: "PUBLIC_PAGE_NOT_APPROVED",
-        message: `Unapproved public page: ${entity.id}`,
+        message: `Unapproved indexable page: ${entity.id}`,
         entityId: entity.id,
       });
     }
   }
 
-  for (const relation of taxonomyRegistry.relationships) {
-    if (relationshipIds.has(relation.id)) {
+  for (const relationship of taxonomyRegistry.relationships) {
+    if (relationshipIds.has(relationship.id)) {
       issues.push({
         code: "RELATIONSHIP_ID_DUPLICATE",
-        message: `Duplicate relationship: ${relation.id}`,
+        message: `Duplicate relationship ID: ${relationship.id}`,
       });
     }
 
-    relationshipIds.add(relation.id);
+    relationshipIds.add(relationship.id);
 
-    if (!validRelations.has(relation.type)) {
+    if (!validRelationships.has(relationship.type)) {
       issues.push({
         code: "RELATIONSHIP_TYPE_INVALID",
-        message: `Unknown relationship type: ${relation.type}`,
+        message: `Unknown relationship type: ${relationship.type}`,
       });
     }
 
-    if (!entityIds.has(relation.source)) {
+    if (!entityIds.has(relationship.source)) {
       issues.push({
         code: "RELATIONSHIP_SOURCE_MISSING",
-        message: `Missing source: ${relation.source}`,
+        message: `Missing relationship source: ${relationship.source}`,
       });
     }
 
-    if (!entityIds.has(relation.target)) {
+    if (!entityIds.has(relationship.target)) {
       issues.push({
         code: "RELATIONSHIP_TARGET_MISSING",
-        message: `Missing target: ${relation.target}`,
+        message: `Missing relationship target: ${relationship.target}`,
       });
     }
+
+    if (relationship.source === relationship.target) {
+      issues.push({
+        code: "RELATIONSHIP_SELF_REFERENCE",
+        message: `Self-referencing relationship: ${relationship.id}`,
+      });
+    }
+  }
+
+  const expectedCategories = ["Finance", "Insurance", "Software"];
+  const actualCategories = taxonomyRegistry.categories.map(
+    (category) => category.name,
+  );
+
+  if (
+    JSON.stringify(actualCategories) !==
+    JSON.stringify(expectedCategories)
+  ) {
+    issues.push({
+      code: "CATEGORY_SET_INVALID",
+      message:
+        "The only editorial categories must be Finance, Insurance and Software.",
+    });
   }
 
   return issues;
