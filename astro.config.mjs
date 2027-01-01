@@ -11,8 +11,8 @@ import config from "./src/config/config.json";
 import theme from "./src/config/theme.json";
 
 /*
- * Fix migrated HTML tables that Markdown mistakenly interprets
- * as code blocks. Convert those blocks back into actual HTML.
+ * Convert migrated HTML tables that Markdown mistakenly interprets
+ * as code blocks back into actual HTML.
  */
 function remarkRenderHtmlTables() {
   return (tree) => {
@@ -83,6 +83,73 @@ function remarkRemoveManualRecommendations() {
   };
 }
 
+/*
+ * Make article content headings follow the page heading hierarchy.
+ * The page template supplies the main H1, so content H1 headings
+ * become H2 headings. Skipped heading levels are normalized.
+ */
+function remarkNormalizeHeadingLevels() {
+  return (tree) => {
+    let previousDepth = 1;
+
+    const visit = (node) => {
+      if (node.type === "heading") {
+        let depth = node.depth;
+
+        if (depth === 1) {
+          depth = 2;
+        }
+
+        if (depth > previousDepth + 1) {
+          depth = previousDepth + 1;
+        }
+
+        node.depth = depth;
+        previousDepth = depth;
+      }
+
+      if (Array.isArray(node.children)) {
+        node.children.forEach(visit);
+      }
+    };
+
+    visit(tree);
+  };
+}
+
+/*
+ * Give HTML images a fallback alt attribute when the source content
+ * has omitted one. Existing descriptive alt attributes are preserved.
+ */
+function remarkAddImageAltText() {
+  return (tree) => {
+    const visit = (node) => {
+      if (node.type === "image" && !node.alt?.trim()) {
+        node.alt = "Article image";
+      }
+
+      if (node.type === "html" && typeof node.value === "string") {
+        node.value = node.value.replace(
+          /<img\b[^>]*>/gi,
+          (tag) => {
+            if (/\balt\s*=/i.test(tag)) return tag;
+
+            return tag.replace(/\/?>$/, (ending) => {
+              return ` alt="Article image"${ending}`;
+            });
+          },
+        );
+      }
+
+      if (Array.isArray(node.children)) {
+        node.children.forEach(visit);
+      }
+    };
+
+    visit(tree);
+  };
+}
+
 // Helper to parse font string format.
 function parseFontString(fontStr) {
   const [name, weightPart] = fontStr.split(":");
@@ -121,12 +188,20 @@ const fontsConfig = Object.entries(theme.fonts.font_family)
     };
   });
 
-// Sitemap: keep URLs on the canonical InkGlobe domain
-// and normalize their trailing slash.
+// Keep generated sitemap URLs on the canonical InkGlobe domain.
 function cleanSitemapEntry(item) {
   const url = new URL(item.url);
 
   if (url.origin !== "https://www.inkglobe.com") {
+    return undefined;
+  }
+
+  if (
+    url.pathname === "/tags" ||
+    url.pathname.startsWith("/tags/") ||
+    url.pathname === "/affiliate-disclosure" ||
+    url.pathname === "/affiliate-disclosure/"
+  ) {
     return undefined;
   }
 
@@ -195,6 +270,8 @@ export default defineConfig({
       remarkPlugins: [
         remarkRenderHtmlTables,
         remarkRemoveManualRecommendations,
+        remarkNormalizeHeadingLevels,
+        remarkAddImageAltText,
       ],
     }),
 
