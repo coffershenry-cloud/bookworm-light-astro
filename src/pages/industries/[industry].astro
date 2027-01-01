@@ -1,3 +1,4 @@
+
 ---
 import Base from "@/layouts/Base.astro";
 import Posts from "@/layouts/components/Posts.astro";
@@ -73,9 +74,9 @@ const categoryGroups = [
       {industry.businessTypes.length > 0 && (
         <section class="mb-10">
           <h2 class="mb-4">Business types</h2>
-          <ul class="flex flex-wrap gap-2">
+          <ul class="business-type-list">
             {industry.businessTypes.map((item) => (
-              <li class="rounded-full bg-light px-3 py-2 text-sm">{item}</li>
+              <li>{item}</li>
             ))}
           </ul>
         </section>
@@ -109,3 +110,28 @@ const categoryGroups = [
     </div>
   </section>
 </Base>
+
+<style>
+  .business-type-list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .business-type-list li {
+    padding: 0 12px;
+    border-left: 1px solid #d8ded8;
+    color: inherit;
+    font-size: 14px;
+    line-height: 1.8;
+  }
+
+  .business-type-list li:first-child {
+    padding-left: 0;
+    border-left: 0;
+  }
+</style>
