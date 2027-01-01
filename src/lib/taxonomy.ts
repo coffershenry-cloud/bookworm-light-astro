@@ -1,4 +1,6 @@
+
 import taxonomyData from "@/data/taxonomy.json";
+import industriesData from "@/data/industries.json";
 import { industryAssignments } from "@/lib/industryAssignments";
 
 export type SearchIntent =
@@ -25,7 +27,9 @@ export type KeywordRecord = {
 };
 
 export const publicationCategories = taxonomyData.categories;
-export const taxonomyIndustries = taxonomyData.industries as TaxonomyRecord[];
+
+export const taxonomyIndustries =
+  industriesData as TaxonomyRecord[];
 
 export function industrySlug(value: string): string {
   return normalizeTerm(value).replace(/\s+/g, "-");
@@ -48,9 +52,12 @@ export function uniqueTerms(values: unknown[] = []): string[] {
 
   for (const value of values) {
     if (typeof value !== "string") continue;
+
     const cleaned = value.replace(/\s+/g, " ").trim();
     const key = normalizeTerm(cleaned);
+
     if (!key || seen.has(key)) continue;
+
     seen.add(key);
     result.push(cleaned);
   }
@@ -82,7 +89,10 @@ export function getTaxonomyForPost(post: any) {
 
 export function findIndustryRecord(name: string): TaxonomyRecord | undefined {
   const target = industrySlug(name);
-  return taxonomyIndustries.find((industry) => industry.slug === target);
+
+  return taxonomyIndustries.find(
+    (industry) => industry.slug === target,
+  );
 }
 
 export function getIndustryCoverage(posts: any[]) {
@@ -100,11 +110,14 @@ export function getIndustryCoverage(posts: any[]) {
     if (post.data.draft === true) continue;
 
     const taxonomy = getTaxonomyForPost(post);
+
     for (const name of taxonomy.industries) {
       const slug = industrySlug(name);
+
       if (!slug) continue;
 
       let record = map.get(slug);
+
       if (!record) {
         record = {
           name,
@@ -115,12 +128,14 @@ export function getIndustryCoverage(posts: any[]) {
           problems: new Set<string>(),
           solutions: new Set<string>(),
         };
+
         map.set(slug, record);
       }
 
       if (!record.posts.some((item) => item.id === post.id)) {
         record.posts.push(post);
       }
+
       taxonomy.categories.forEach((item) => record!.categories.add(item));
       taxonomy.businessTypes.forEach((item) => record!.businessTypes.add(item));
       taxonomy.problems.forEach((item) => record!.problems.add(item));
@@ -144,6 +159,7 @@ export function findKeywordConflicts(posts: any[]) {
 
   for (const post of posts) {
     const taxonomy = getTaxonomyForPost(post);
+
     const terms = uniqueTerms([
       taxonomy.primaryKeyword,
       ...taxonomy.keywords,
@@ -151,8 +167,11 @@ export function findKeywordConflicts(posts: any[]) {
 
     for (const term of terms) {
       const key = normalizeTerm(term);
+
       if (!key) continue;
+
       const matches = owners.get(key) ?? [];
+
       matches.push(post);
       owners.set(key, matches);
     }
