@@ -1,4 +1,5 @@
 
+
 import { glob } from "astro/loaders";
 import { defineCollection } from "astro:content";
 import { z } from "astro/zod";
@@ -83,7 +84,6 @@ const authorsCollection = defineCollection({
 const postsCollection = defineCollection({
   loader: glob({ pattern: "**/*.{md,mdx}", base: "src/content/posts" }),
   schema: z.object({
-    // Core article information
     title: z.string(),
     meta_title: z.string().optional(),
     description: z.string().optional(),
@@ -91,16 +91,14 @@ const postsCollection = defineCollection({
     updated_date: z.coerce.date().optional(),
     image: z.string().optional(),
 
-    // Existing editorial classification.
-    // These human-readable fields remain supported for PageCMS and existing posts.
+    // Existing PageCMS-compatible classifications
     categories: z.array(z.string()).default([]),
     industries: z.array(z.string()).default([]),
     business_types: z.array(z.string()).default([]),
     problems: z.array(z.string()).default([]),
     solutions: z.array(z.string()).default([]),
 
-    // Permanent taxonomy identifiers.
-    // These are optional so existing articles do not need immediate migration.
+    // Permanent taxonomy identifiers
     article_id: z.string().optional(),
     taxonomy_version: z.string().optional(),
 
@@ -113,13 +111,15 @@ const postsCollection = defineCollection({
     topic_ids: z.array(z.string()).default([]),
     concept_ids: z.array(z.string()).default([]),
     audience_ids: z.array(z.string()).default([]),
+    content_format_ids: z.array(z.string()).default([]),
 
+    search_intent_id: z.string().optional(),
     primary_topic_id: z.string().optional(),
     secondary_topic_ids: z.array(z.string()).default([]),
     related_concept_ids: z.array(z.string()).default([]),
     related_article_ids: z.array(z.string()).default([]),
 
-    // Keyword targeting and search intent
+    // Keyword targeting
     primary_keyword: z.string().optional(),
     target_keywords: z.array(z.string()).default([]),
     search_intent: z
@@ -131,7 +131,7 @@ const postsCollection = defineCollection({
       ])
       .optional(),
 
-    // Internal research fields. These are not intended as PageCMS editorial fields.
+    // Internal research metrics
     keyword_difficulty: z.number().min(0).max(100).optional(),
     keyword_difficulty_source: z.string().optional(),
     keyword_difficulty_verified_at: z.coerce.date().optional(),
