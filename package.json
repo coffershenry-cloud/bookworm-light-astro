@@ -1,3 +1,4 @@
+
 {
   "name": "bookworm-light-astro",
   "version": "4.0.3",
@@ -10,6 +11,7 @@
     "preview": "astro preview",
     "format": "prettier -w .",
     "check": "astro check",
+    "audit:taxonomy": "node scripts/taxonomy-governance-audit.mjs",
     "deploy:cf-workers": "npm run build && wrangler deploy",
     "preview:cf-workers": "npm run build && wrangler dev"
   },
