@@ -30,97 +30,330 @@ type IndustryRule = {
 const INDUSTRY_RULES: IndustryRule[] = [
   {
     name: "Accounting and Bookkeeping",
-    terms: ["accounting", "bookkeeping", "bookkeeper", "accountant", "tax preparation", "tax prep", "accounts receivable"],
+    terms: [
+      "accounting",
+      "bookkeeping",
+      "bookkeeper",
+      "accountant",
+      "tax preparation",
+      "tax prep",
+      "accounts receivable",
+    ],
     businessTypes: ["Accounting firms", "Bookkeeping firms"],
   },
   {
     name: "Automotive",
-    terms: ["auto repair", "automotive", "mobile mechanic", "car repair", "vehicle service", "auto detailing"],
+    terms: [
+      "auto repair",
+      "automotive",
+      "mobile mechanic",
+      "car repair",
+      "vehicle service",
+      "auto detailing",
+    ],
     businessTypes: ["Auto repair shops", "Mobile mechanics"],
   },
   {
     name: "Consulting and Professional Services",
-    terms: ["consultant", "consulting", "professional services", "freelancer", "fractional cfo", "coaching", "copywriter"],
+    terms: [
+      "consultant",
+      "consulting",
+      "professional services",
+      "freelancer",
+      "fractional cfo",
+      "coaching",
+      "copywriter",
+    ],
     businessTypes: ["Consultants", "Professional service firms"],
   },
   {
     name: "Ecommerce and Retail",
-    terms: ["ecommerce", "e-commerce", "online store", "online seller", "amazon fba", "amazon seller", "retail", "shopify", "direct to consumer", "dtc brand"],
+    terms: [
+      "ecommerce",
+      "e-commerce",
+      "online store",
+      "online seller",
+      "amazon fba",
+      "amazon seller",
+      "retail",
+      "shopify",
+      "direct to consumer",
+      "dtc brand",
+    ],
     businessTypes: ["Online stores", "Retail shops"],
   },
   {
     name: "Pet Care",
-    terms: ["pet care", "pet groomer", "pet grooming", "pet sitter", "dog walker", "pet boarding", "veterinary"],
+    terms: [
+      "pet care",
+      "pet groomer",
+      "pet grooming",
+      "pet sitter",
+      "dog walker",
+      "pet boarding",
+      "veterinary",
+    ],
     businessTypes: ["Pet groomers", "Pet sitters"],
   },
   {
     name: "Construction and Contracting",
-    terms: ["construction", "contractor", "general contractor", "remodeling", "roofing", "roofer", "electrician", "plumber", "plumbing", "hvac", "handyman", "drywall", "flooring installer", "excavation", "subcontractor"],
-    businessTypes: ["General contractors", "Plumbers", "Electricians", "Roofers", "HVAC contractors"],
+    terms: [
+      "construction",
+      "general contractor",
+      "construction contractor",
+      "construction company",
+      "remodeling contractor",
+      "roofing contractor",
+      "roofer",
+      "electrician",
+      "plumber",
+      "plumbing",
+      "hvac",
+      "handyman",
+      "drywall",
+      "flooring installer",
+      "excavation",
+      "subcontractor",
+    ],
+    businessTypes: [
+      "General contractors",
+      "Plumbers",
+      "Electricians",
+      "Roofers",
+      "HVAC contractors",
+    ],
   },
   {
     name: "Landscaping and Outdoor Services",
-    terms: ["landscaping", "landscape", "lawn care", "lawn service", "tree trimming", "tree service", "gardening", "gardener", "garden maintenance", "outdoor maintenance", "groundskeeping", "snow removal", "pressure washing", "window cleaning"],
-    businessTypes: ["Landscaping businesses", "Lawn care companies", "Garden maintenance businesses"],
+    terms: [
+      "landscaping",
+      "landscape",
+      "lawn care",
+      "lawn service",
+      "tree trimming",
+      "tree service",
+      "gardening",
+      "gardener",
+      "garden maintenance",
+      "outdoor maintenance",
+      "groundskeeping",
+      "snow removal",
+      "pressure washing",
+      "window cleaning",
+    ],
+    businessTypes: [
+      "Landscaping businesses",
+      "Lawn care companies",
+      "Garden maintenance businesses",
+    ],
   },
   {
     name: "Trucking and Transportation",
-    terms: ["trucking", "truck driver", "owner operator", "owner-operator", "freight", "freight broker", "hotshot trucking", "cargo van", "courier", "fleet", "transportation", "dispatch"],
-    businessTypes: ["Trucking companies", "Independent truckers", "Freight brokers", "Courier businesses"],
+    terms: [
+      "trucking",
+      "truck driver",
+      "owner operator",
+      "owner-operator",
+      "freight",
+      "freight broker",
+      "hotshot trucking",
+      "cargo van",
+      "courier",
+      "commercial truck",
+      "motor carrier",
+      "tractor trailer",
+      "trucking company",
+    ],
+    businessTypes: [
+      "Trucking companies",
+      "Independent truckers",
+      "Freight brokers",
+      "Courier businesses",
+    ],
   },
   {
     name: "Food and Hospitality",
-    terms: ["restaurant", "restaurants", "food truck", "food trucks", "catering", "coffee shop", "cafe", "bakery", "home bakery", "bar and grill", "taproom", "barbershop", "liquor liability"],
-    businessTypes: ["Restaurants", "Food trucks", "Catering businesses", "Coffee shops", "Bakeries"],
+    terms: [
+      "restaurant",
+      "restaurants",
+      "food truck",
+      "food trucks",
+      "catering",
+      "mobile catering",
+      "food service",
+      "coffee shop",
+      "cafe",
+      "bakery",
+      "home bakery",
+      "bar and grill",
+      "taproom",
+      "liquor liability",
+    ],
+    businessTypes: [
+      "Restaurants",
+      "Food trucks",
+      "Catering businesses",
+      "Coffee shops",
+      "Bakeries",
+    ],
   },
   {
     name: "Real Estate and Property Management",
-    terms: ["real estate", "realtor", "real estate agent", "property management", "property manager", "landlord", "rental property", "multiple llcs", "family law firm"],
-    businessTypes: ["Real estate agencies", "Property managers", "Landlords"],
+    terms: [
+      "real estate",
+      "realtor",
+      "real estate agent",
+      "property management",
+      "property manager",
+      "landlord",
+      "rental property",
+      "multiple llcs",
+    ],
+    businessTypes: [
+      "Real estate agencies",
+      "Property managers",
+      "Landlords",
+    ],
   },
   {
     name: "Healthcare and Wellness",
-    terms: ["healthcare", "health care", "therapist", "therapy practice", "telehealth", "medical practice", "daycare", "childcare", "personal trainer", "fitness studio", "gym", "crossfit"],
-    businessTypes: ["Healthcare practices", "Therapy practices", "Fitness businesses", "Childcare providers"],
+    terms: [
+      "healthcare",
+      "health care",
+      "therapist",
+      "therapy practice",
+      "telehealth",
+      "medical practice",
+      "daycare",
+      "childcare",
+      "personal trainer",
+      "fitness studio",
+      "gym",
+      "crossfit",
+    ],
+    businessTypes: [
+      "Healthcare practices",
+      "Therapy practices",
+      "Fitness businesses",
+      "Childcare providers",
+    ],
   },
   {
     name: "Technology and SaaS",
-    terms: ["saas", "software company", "tech startup", "technology startup", "it consultant", "managed service provider", "web development agency", "cyber insurance", "endpoint protection"],
-    businessTypes: ["SaaS companies", "Technology startups", "IT service providers"],
+    terms: [
+      "saas",
+      "software company",
+      "tech startup",
+      "technology startup",
+      "it consultant",
+      "managed service provider",
+      "web development agency",
+      "cyber insurance",
+      "endpoint protection",
+    ],
+    businessTypes: [
+      "SaaS companies",
+      "Technology startups",
+      "IT service providers",
+    ],
   },
   {
     name: "Marketing and Creative Services",
-    terms: ["marketing agency", "digital marketing", "seo agency", "creative agency", "graphic designer", "video production", "photographer", "wedding photographer", "newsletter creator", "content creator"],
-    businessTypes: ["Marketing agencies", "Creative agencies", "Photographers"],
+    terms: [
+      "marketing agency",
+      "digital marketing",
+      "seo agency",
+      "creative agency",
+      "graphic designer",
+      "video production",
+      "photographer",
+      "wedding photographer",
+      "newsletter creator",
+      "content creator",
+    ],
+    businessTypes: [
+      "Marketing agencies",
+      "Creative agencies",
+      "Photographers",
+    ],
   },
   {
     name: "Staffing and Human Resources",
-    terms: ["staffing agency", "recruiting agency", "recruitment", "human resources", "hr software", "payroll", "employee benefits", "workforce"],
+    terms: [
+      "staffing agency",
+      "staffing firm",
+      "recruiting agency",
+      "recruiting firm",
+      "recruitment agency",
+      "recruitment firm",
+      "temporary staffing",
+      "workforce staffing",
+    ],
     businessTypes: ["Staffing agencies", "Recruiting firms"],
   },
   {
     name: "Legal Services",
-    terms: ["law firm", "lawyer", "attorney", "legal practice", "immigration lawyer", "family law"],
+    terms: [
+      "law firm",
+      "lawyer",
+      "attorney",
+      "legal practice",
+      "immigration lawyer",
+      "family law",
+    ],
     businessTypes: ["Law firms", "Independent attorneys"],
   },
   {
     name: "Events and Weddings",
-    terms: ["event planner", "event venue", "wedding planner", "wedding business", "event vendor", "event management"],
-    businessTypes: ["Event planners", "Wedding planners", "Event venues"],
+    terms: [
+      "event planner",
+      "event venue",
+      "wedding planner",
+      "wedding business",
+      "event vendor",
+      "event management",
+    ],
+    businessTypes: [
+      "Event planners",
+      "Wedding planners",
+      "Event venues",
+    ],
   },
   {
     name: "Education and Training",
-    terms: ["tutoring", "tutor", "training business", "online course", "education business", "educational services"],
+    terms: [
+      "tutoring",
+      "tutor",
+      "training business",
+      "online course",
+      "education business",
+      "educational services",
+    ],
     businessTypes: ["Tutoring businesses", "Training providers"],
   },
   {
     name: "Nonprofits",
-    terms: ["nonprofit", "non-profit", "501c3", "charity", "charitable organization"],
+    terms: [
+      "nonprofit",
+      "non-profit",
+      "501c3",
+      "charity",
+      "charitable organization",
+    ],
     businessTypes: ["Nonprofit organizations", "Charities"],
   },
   {
     name: "Agriculture and Farming",
-    terms: ["farm", "farming", "agriculture", "agricultural", "farmers market", "farmers' market", "livestock", "crop production"],
+    terms: [
+      "farm",
+      "farming",
+      "agriculture",
+      "agricultural",
+      "farmers market",
+      "farmers' market",
+      "livestock",
+      "crop production",
+    ],
     businessTypes: ["Farms", "Agricultural businesses"],
   },
 ];
@@ -157,9 +390,11 @@ function inferIndustries(post: IndustryPost): {
 
     if (!matches) continue;
 
-    if (!industries.some(
-      (name) => industrySlug(name) === industrySlug(rule.name),
-    )) {
+    if (
+      !industries.some(
+        (name) => industrySlug(name) === industrySlug(rule.name),
+      )
+    ) {
       industries.push(rule.name);
     }
 
@@ -206,6 +441,7 @@ function buildIndustries(posts: IndustryPost[]): Industry[] {
           solutions: [],
           latestPost: post,
         };
+
         industries.set(slug, industry);
       }
 
@@ -269,14 +505,28 @@ export function getIndustries(posts: IndustryPost[]): Industry[] {
   return result;
 }
 
-export function getIndustryImage(industry: Industry): string | undefined {
-  const latest = industry.latestPost;
+function getPostImage(post: IndustryPost): string | undefined {
+  if (post.data.image) return post.data.image;
 
-  if (latest.data.image) return latest.data.image;
+  const body = post.body ?? "";
 
-  const firstImage = latest.body?.match(
-    /<img[^>]+src=["']([^"']+)["']/i,
+  const htmlImage =
+    body.match(/<img\b[^>]*?\bsrc\s*=\s*["']([^"']+)["']/i)?.[1] ??
+    body.match(/<img\b[^>]*?\bdata-src\s*=\s*["']([^"']+)["']/i)?.[1] ??
+    body.match(/<img\b[^>]*?\bdata-lazy-src\s*=\s*["']([^"']+)["']/i)?.[1];
+
+  if (htmlImage) return htmlImage;
+
+  return body.match(
+    /!\[[^\]]*\]\(\s*<?([^\s)>]+)>?(?:\s+["'][^"']*["'])?\s*\)/,
   )?.[1];
+}
 
-  return firstImage || undefined;
+export function getIndustryImage(industry: Industry): string | undefined {
+  for (const post of industry.posts) {
+    const image = getPostImage(post);
+    if (image) return image;
+  }
+
+  return undefined;
 }
