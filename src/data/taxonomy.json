@@ -1,5 +1,5 @@
 {
-  "version": 2,
+  "version": 3,
   "categories": [
     "Finance",
     "Insurance",
@@ -114,20 +114,77 @@
         "Plumbers",
         "Electricians",
         "Roofers",
-        "HVAC contractors"
+        "HVAC contractors",
+        "Painters",
+        "Remodelers",
+        "Specialty trades"
       ],
       "problems": [
         "General liability",
         "Workers compensation",
         "Certificates of insurance",
         "Project cash flow",
-        "Estimates and invoicing"
+        "Estimates and invoicing",
+        "Job costing"
       ],
       "solutions": [
         "Contractor insurance",
         "Workers compensation insurance",
         "Job costing software",
+        "Estimating software",
         "Invoicing software"
+      ]
+    },
+    {
+      "name": "Trucking and Transportation",
+      "slug": "trucking-and-transportation",
+      "businessTypes": [
+        "Trucking companies",
+        "Independent owner-operators",
+        "Freight brokers",
+        "Courier businesses",
+        "Hotshot carriers",
+        "Cargo van operators"
+      ],
+      "problems": [
+        "Commercial truck insurance",
+        "Cargo protection",
+        "Operating costs",
+        "Fleet management",
+        "Freight administration"
+      ],
+      "solutions": [
+        "Commercial truck insurance",
+        "Cargo insurance",
+        "Transportation management software",
+        "Fleet management software",
+        "Accounting software"
+      ]
+    },
+    {
+      "name": "Food and Hospitality",
+      "slug": "food-and-hospitality",
+      "businessTypes": [
+        "Restaurants",
+        "Food trucks",
+        "Catering businesses",
+        "Bakeries",
+        "Coffee shops",
+        "Bars and hospitality businesses"
+      ],
+      "problems": [
+        "Business liability",
+        "Food service operations",
+        "Employee management",
+        "Payments",
+        "Inventory management"
+      ],
+      "solutions": [
+        "Restaurant insurance",
+        "Point-of-sale software",
+        "Restaurant management software",
+        "Payroll software",
+        "Inventory software"
       ]
     }
   ],
