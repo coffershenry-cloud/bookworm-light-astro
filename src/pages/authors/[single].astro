@@ -2,37 +2,52 @@
 import Base from "@/layouts/Base.astro";
 import { getSinglePage } from "@/lib/contentParser.astro";
 import dateFormat from "@/lib/utils/dateFormat";
-import { Image } from "astro:assets";
-
 import { sortByDate } from "@/lib/utils/sortFunctions";
-import { humanize, slugify } from "@/lib/utils/textConverter";
+import { slugify } from "@/lib/utils/textConverter";
 import type { CollectionEntry } from "astro:content";
 import { BiCalendarEdit, BiCategoryAlt } from "react-icons/bi";
-import AuthorSingle from "@/partials/AuthorSingle.astro";
+import AuthorSingle from "@/layouts/partials/AuthorSingle.astro";
 
 export async function getStaticPaths() {
   const authors = await getSinglePage("authors");
 
-  const paths = authors.map((author) => ({
+  return authors.map((author) => ({
     params: {
       single: author.id,
     },
     props: { author },
   }));
-  return paths;
 }
 
 const { author } = Astro.props;
 const { title, meta_title, description, image } = author.data;
 
-// Author Posts
 const posts = await getSinglePage("posts");
-const sortPostsByDate: CollectionEntry<"posts">[] = sortByDate(posts);
-const currentPosts = sortPostsByDate.filter((post) => {
-  return post.data.authors
-    .map((author) => slugify(author))
-    .includes(slugify(title));
-});
+
+const sortedPosts: CollectionEntry<"posts">[] = sortByDate(posts);
+
+const currentPosts = sortedPosts.filter((post) =>
+  (post.data.authors ?? [])
+    .map((name) => slugify(name))
+    .includes(slugify(title)),
+);
+
+function getPostImage(post: CollectionEntry<"posts">): string | undefined {
+  if (post.data.image) return post.data.image;
+
+  const body = post.body ?? "";
+
+  const htmlImage =
+    body.match(/<img\b[^>]*?\bsrc\s*=\s*["']([^"']+)["']/i)?.[1] ??
+    body.match(/<img\b[^>]*?\bdata-src\s*=\s*["']([^"']+)["']/i)?.[1] ??
+    body.match(/<img\b[^>]*?\bdata-lazy-src\s*=\s*["']([^"']+)["']/i)?.[1];
+
+  if (htmlImage) return htmlImage;
+
+  return body.match(
+    /!\[[^\]]*\]\(\s*<?([^\s)>]+)>?(?:\s+["'][^"']*["'])?\s*\)/,
+  )?.[1];
+}
 ---
 
 <Base
@@ -43,66 +58,261 @@ const currentPosts = sortPostsByDate.filter((post) => {
 >
   <AuthorSingle author={author} />
 
-  {
-    currentPosts.length > 0 && (
-      <section class="section pt-0">
-        <div class="container">
-          <h2 class="mb-8 text-center h3">Recent Posts</h2>
-          <div
-            class={`row gy-4 ${currentPosts.length < 3 ? "justify-center" : ""}`}
-          >
-            {currentPosts.map((post) => (
-              <div class="col-12 sm:col-6 lg:col-4">
-                {post.data.image && (
+  {currentPosts.length > 0 && (
+    <section class="section editorial-recent-posts">
+      <div class="container">
+        <header class="editorial-posts-header">
+          <p class="editorial-posts-eyebrow">From the editorial desk</p>
+          <h2>Recent Posts</h2>
+          <p>Articles and guides contributed by {title}.</p>
+        </header>
+
+        <div class="editorial-posts-grid">
+          {currentPosts.map((post) => {
+            const postImage = getPostImage(post);
+            const postUrl = `/blog/${post.id}`;
+
+            return (
+              <article class="editorial-post-card">
+                {postImage && (
                   <a
-                    href={`/blog/${post.id}`}
-                    class="rounded-lg block hover:text-primary overflow-hidden group"
+                    href={postUrl}
+                    class="editorial-post-image-link"
+                    aria-label={`Read ${post.data.title}`}
                   >
-                    <Image
-                      class="group-hover:scale-[1.05] transition duration-300 w-full"
-                      src={post.data.image}
+                    <img
+                      src={postImage}
                       alt={post.data.title}
-                      width={445}
-                      height={230}
+                      class="editorial-post-image"
+                      loading="lazy"
+                      decoding="async"
+                      width="445"
+                      height="250"
                     />
                   </a>
                 )}
-                <ul class="mt-4 text-text flex flex-wrap items-center text-sm">
-                  <li class="mb-2 mr-4 flex items-center flex-wrap font-medium">
-                    <BiCalendarEdit className="mr-1 h-[16px] w-[16px] text-gray-600" />
-                    {dateFormat(post.data.date!)}
-                  </li>
-                  <li class="mb-2 mr-4 flex items-center flex-wrap">
-                    <BiCategoryAlt className="mr-1 h-[16px] w-[16px] text-gray-600" />
 
-                    <ul>
-                      {post.data.categories.map((category, i: number) => (
-                        <li class="inline-block">
-                          <a
-                            href={`/categories/${slugify(category)}`}
-                            class="mr-2 hover:text-primary font-medium"
-                          >
-                            {humanize(category)}
-                            {i !== post.data.categories.length - 1 && ","}
-                          </a>
-                        </li>
-                      ))}
-                    </ul>
-                  </li>
-                </ul>
-                <h3 class="h5">
-                  <a
-                    href={`/blog/${post.id}`}
-                    class="block hover:text-primary transition duration-300"
-                  >
-                    {post.data.title}
+                <div class="editorial-post-content">
+                  <ul class="editorial-post-meta">
+                    {post.data.date && (
+                      <li class="editorial-post-date">
+                        <BiCalendarEdit />
+                        <span>{dateFormat(post.data.date)}</span>
+                      </li>
+                    )}
+
+                    {post.data.categories?.length > 0 && (
+                      <li class="editorial-post-categories">
+                        <BiCategoryAlt />
+                        <ul>
+                          {post.data.categories.map((category: string) => (
+                            <li>
+                              <a href={`/categories/${slugify(category)}`}>
+                                {category}
+                              </a>
+                            </li>
+                          ))}
+                        </ul>
+                      </li>
+                    )}
+                  </ul>
+
+                  <h3 class="editorial-post-title">
+                    <a href={postUrl}>
+                      {post.data.title}
+                    </a>
+                  </h3>
+
+                  {post.data.description && (
+                    <p class="editorial-post-description">
+                      {post.data.description}
+                    </p>
+                  )}
+
+                  <a href={postUrl} class="editorial-post-read-more">
+                    Read Article
+                    <span aria-hidden="true">→</span>
                   </a>
-                </h3>
-              </div>
-            ))}
-          </div>
+                </div>
+              </article>
+            );
+          })}
         </div>
-      </section>
-    )
-  }
+      </div>
+    </section>
+  )}
 </Base>
+
+<style>
+  .editorial-recent-posts {
+    padding-top: 20px;
+  }
+
+  .editorial-posts-header {
+    margin-bottom: 32px;
+  }
+
+  .editorial-posts-eyebrow {
+    margin-bottom: 8px;
+    color: var(--primary-color, #91b642);
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .editorial-posts-header h2 {
+    margin-bottom: 10px;
+    color: #152035;
+    font-size: clamp(25px, 3vw, 32px);
+    font-weight: 750;
+    line-height: 1.25;
+  }
+
+  .editorial-posts-header > p:last-child {
+    color: #667085;
+    line-height: 1.7;
+  }
+
+  .editorial-posts-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 30px;
+  }
+
+  .editorial-post-card {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    height: 100%;
+    overflow: hidden;
+    border: 1px solid #e5e9e2;
+    border-radius: 10px;
+    background: #fff;
+  }
+
+  .editorial-post-image-link {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: #f2f4f0;
+  }
+
+  .editorial-post-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .editorial-post-content {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+    padding: 20px;
+  }
+
+  .editorial-post-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px 18px;
+    margin: 0 0 14px;
+    padding: 0;
+    color: #667085;
+    font-size: 12px;
+    list-style: none;
+  }
+
+  .editorial-post-date,
+  .editorial-post-categories {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+  }
+
+  .editorial-post-date svg,
+  .editorial-post-categories > svg {
+    flex: 0 0 auto;
+    width: 15px;
+    height: 15px;
+  }
+
+  .editorial-post-categories ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .editorial-post-categories a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .editorial-post-categories a:hover {
+    color: var(--primary-color, #91b642);
+  }
+
+  .editorial-post-title {
+    margin: 0 0 12px;
+    font-size: 19px;
+    font-weight: 700;
+    line-height: 1.45;
+  }
+
+  .editorial-post-title a {
+    color: #152035;
+    text-decoration: none;
+  }
+
+  .editorial-post-title a:hover {
+    color: var(--primary-color, #91b642);
+  }
+
+  .editorial-post-description {
+    margin-bottom: 18px;
+    color: #667085;
+    font-size: 14px;
+    line-height: 1.75;
+  }
+
+  .editorial-post-read-more {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: auto;
+    color: var(--primary-color, #91b642);
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  .editorial-post-read-more:hover {
+    opacity: 0.75;
+  }
+
+  @media (max-width: 900px) {
+    .editorial-posts-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .editorial-posts-grid {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 22px;
+    }
+
+    .editorial-post-content {
+      padding: 18px;
+    }
+  }
+</style>
