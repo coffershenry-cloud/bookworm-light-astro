@@ -14,11 +14,21 @@ export const industryAssignments: Record<string, string[]> = {
   "commercial-auto-insurance-vs-personal": ["Automotive"],
 
   // Consulting and Professional Services
-  "best-professional-liability-insurance": ["Consulting and Professional Services"],
-  "best-appointment-scheduling-software": ["Consulting and Professional Services"],
-  "best-crm-software-for-small-businesses": ["Consulting and Professional Services"],
-  "best-e-signature-software-for-small": ["Consulting and Professional Services"],
-  "best-document-management-software-for": ["Consulting and Professional Services"],
+  "best-professional-liability-insurance": [
+    "Consulting and Professional Services",
+  ],
+  "best-appointment-scheduling-software": [
+    "Consulting and Professional Services",
+  ],
+  "best-crm-software-for-small-businesses": [
+    "Consulting and Professional Services",
+  ],
+  "best-e-signature-software-for-small": [
+    "Consulting and Professional Services",
+  ],
+  "best-document-management-software-for": [
+    "Consulting and Professional Services",
+  ],
 
   // Ecommerce and Retail
   "best-ecommerce-platforms-for-small": ["Ecommerce and Retail"],
@@ -37,8 +47,25 @@ export const industryAssignments: Record<string, string[]> = {
   "best-general-liability-insurance": ["Construction and Contracting"],
   "best-workers-compensation-insurance": ["Construction and Contracting"],
   "best-commercial-property-insurance": ["Construction and Contracting"],
-  "commercial-property-insurance-cost-for": ["Construction and Contracting"],
+  "commercial-property-insurance-cost-for": [
+    "Construction and Contracting",
+  ],
   "business-owners-policy-vs-general": ["Construction and Contracting"],
-  "how-to-get-certificate-of-insurance-coi": ["Construction and Contracting"],
+  "how-to-get-certificate-of-insurance-coi": [
+    "Construction and Contracting",
+  ],
   "how-much-does-workers-compensation": ["Construction and Contracting"],
+  "10-best-plumbing-estimating-and-quoting-software-for-plumbers-in-2027": [
+    "Construction and Contracting",
+  ],
+
+  // Trucking and Transportation
+  "best-commercial-truck-insurance-for-new-authority-owner-operators": [
+    "Trucking and Transportation",
+  ],
+
+  // Staffing and Human Resources
+  "best-ats-small-staffing-agencies": [
+    "Staffing and Human Resources",
+  ],
 };
