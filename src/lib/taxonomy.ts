@@ -2,6 +2,13 @@
 import taxonomyData from "@/data/taxonomy.json";
 import industriesData from "@/data/industries.json";
 import { industryAssignments } from "@/lib/industryAssignments";
+import {
+  findRegistryEntity,
+  getRegistryEntityById,
+  normalizeRegistryTerm,
+  taxonomyRegistry,
+  type RegistryEntity,
+} from "@/lib/taxonomy-registry";
 
 export type SearchIntent =
   | "informational"
@@ -36,14 +43,7 @@ export function industrySlug(value: string): string {
 }
 
 export function normalizeTerm(value: string): string {
-  return value
-    .normalize("NFKD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase()
-    .trim()
-    .replace(/&/g, " and ")
-    .replace(/[^a-z0-9]+/g, " ")
-    .replace(/\s+/g, " ");
+  return normalizeRegistryTerm(value);
 }
 
 export function uniqueTerms(values: unknown[] = []): string[] {
@@ -63,6 +63,23 @@ export function uniqueTerms(values: unknown[] = []): string[] {
   }
 
   return result;
+}
+
+export function resolveTaxonomyEntity(
+  type: string,
+  value: string,
+): RegistryEntity | undefined {
+  return findRegistryEntity(type, value);
+}
+
+export function resolveTaxonomyEntityId(
+  id: string,
+): RegistryEntity | undefined {
+  return getRegistryEntityById(id);
+}
+
+export function getTaxonomyRegistryVersion(): string {
+  return taxonomyRegistry.registryVersion;
 }
 
 export function getTaxonomyForPost(post: any) {
@@ -107,8 +124,6 @@ export function getIndustryCoverage(posts: any[]) {
   }>();
 
   for (const post of posts) {
-    if (post.data.draft === true) continue;
-
     const taxonomy = getTaxonomyForPost(post);
 
     for (const name of taxonomy.industries) {
