@@ -10,11 +10,9 @@ import { humanize } from "@/lib/utils/textConverter";
 export async function getStaticPaths() {
   const tags = await getTaxonomy("posts", "tags");
 
-  return tags.map((tag) => {
-    return {
-      params: { tag },
-    };
-  });
+  return tags.map((tag) => ({
+    params: { tag },
+  }));
 }
 
 const { tag } = Astro.params;
@@ -26,7 +24,12 @@ const sortedPosts = sortByDate(filterByTags);
 const title = humanize(tag || "");
 ---
 
-<Base title={title || "Tag"}>
+<Base
+  title={title || "Tag"}
+  meta_title={`${title || "Tag"} Articles | InkGlobe`}
+  description={`Articles and resources related to ${title || "this topic"} from InkGlobe.`}
+  noindex={true}
+>
   <div class="section">
     <div class="container">
       <p class="text-center text-2xl mb-4">Showing Posts From</p>
