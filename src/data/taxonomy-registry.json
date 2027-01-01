@@ -1,0 +1,226 @@
+{
+  "schemaVersion": 1,
+  "registryVersion": "1.0.0",
+  "lastUpdated": "2027-01-01",
+  "categories": [
+    {
+      "id": "category-finance",
+      "name": "Finance",
+      "slug": "finance",
+      "status": "active"
+    },
+    {
+      "id": "category-insurance",
+      "name": "Insurance",
+      "slug": "insurance",
+      "status": "active"
+    },
+    {
+      "id": "category-software",
+      "name": "Software",
+      "slug": "software",
+      "status": "active"
+    }
+  ],
+  "entityTypes": [
+    {
+      "id": "industry",
+      "label": "Industry",
+      "description": "A broad economic sector or field in which a business operates.",
+      "allowsPublicPage": true
+    },
+    {
+      "id": "business-type",
+      "label": "Business type",
+      "description": "A recognizable kind of business, organization or operating enterprise.",
+      "allowsPublicPage": true
+    },
+    {
+      "id": "business-model",
+      "label": "Business model",
+      "description": "The way a business creates, delivers and earns value.",
+      "allowsPublicPage": true
+    },
+    {
+      "id": "business-problem",
+      "label": "Business problem",
+      "description": "A challenge or operational need experienced by a business.",
+      "allowsPublicPage": true
+    },
+    {
+      "id": "solution",
+      "label": "Solution",
+      "description": "A product, service, method or resource that addresses a business need.",
+      "allowsPublicPage": true
+    },
+    {
+      "id": "product-category",
+      "label": "Product category",
+      "description": "A class of products or services that businesses may evaluate or use.",
+      "allowsPublicPage": true
+    },
+    {
+      "id": "topic",
+      "label": "Topic",
+      "description": "A defined subject area covered by one or more articles.",
+      "allowsPublicPage": true
+    },
+    {
+      "id": "concept",
+      "label": "Concept",
+      "description": "An internal subject or idea used to classify and connect content.",
+      "allowsPublicPage": false
+    },
+    {
+      "id": "audience",
+      "label": "Audience",
+      "description": "A defined group of people or organizations an article serves.",
+      "allowsPublicPage": false
+    },
+    {
+      "id": "search-intent",
+      "label": "Search intent",
+      "description": "The primary purpose behind a search query.",
+      "allowsPublicPage": false
+    },
+    {
+      "id": "content-format",
+      "label": "Content format",
+      "description": "The editorial format used to satisfy a reader's need.",
+      "allowsPublicPage": false
+    }
+  ],
+  "relationshipTypes": [
+    {
+      "id": "parent-of",
+      "label": "Parent of",
+      "inverse": "child-of",
+      "description": "Connects a broader entity to a more specific entity."
+    },
+    {
+      "id": "child-of",
+      "label": "Child of",
+      "inverse": "parent-of",
+      "description": "Connects a specific entity to its broader parent."
+    },
+    {
+      "id": "related-to",
+      "label": "Related to",
+      "inverse": "related-to",
+      "description": "Connects two entities with a meaningful subject relationship."
+    },
+    {
+      "id": "used-by",
+      "label": "Used by",
+      "inverse": "uses",
+      "description": "Connects a solution or product to the business types that use it."
+    },
+    {
+      "id": "uses",
+      "label": "Uses",
+      "inverse": "used-by",
+      "description": "Connects a business type to a solution or product it uses."
+    },
+    {
+      "id": "solves",
+      "label": "Solves",
+      "inverse": "addressed-by",
+      "description": "Connects a solution to the problem it addresses."
+    },
+    {
+      "id": "addressed-by",
+      "label": "Addressed by",
+      "inverse": "solves",
+      "description": "Connects a problem to a solution that addresses it."
+    },
+    {
+      "id": "applies-to",
+      "label": "Applies to",
+      "inverse": "relevant-to",
+      "description": "Connects a topic, problem or solution to a relevant industry or audience."
+    },
+    {
+      "id": "relevant-to",
+      "label": "Relevant to",
+      "inverse": "applies-to",
+      "description": "Connects an industry or audience to relevant entities."
+    },
+    {
+      "id": "part-of",
+      "label": "Part of",
+      "inverse": "contains",
+      "description": "Connects an entity to a larger subject or grouping."
+    },
+    {
+      "id": "contains",
+      "label": "Contains",
+      "inverse": "part-of",
+      "description": "Connects a parent entity to its component entities."
+    },
+    {
+      "id": "alternative-to",
+      "label": "Alternative to",
+      "inverse": "alternative-to",
+      "description": "Connects entities that may serve as alternatives."
+    },
+    {
+      "id": "prerequisite-for",
+      "label": "Prerequisite for",
+      "inverse": "requires",
+      "description": "Connects a concept that should be understood before another."
+    },
+    {
+      "id": "requires",
+      "label": "Requires",
+      "inverse": "prerequisite-for",
+      "description": "Connects an entity to a prerequisite concept or resource."
+    },
+    {
+      "id": "compared-with",
+      "label": "Compared with",
+      "inverse": "compared-with",
+      "description": "Connects entities that are meaningfully compared in content."
+    },
+    {
+      "id": "covered-by",
+      "label": "Covered by",
+      "inverse": "covers",
+      "description": "Connects an entity to an article that covers it."
+    },
+    {
+      "id": "covers",
+      "label": "Covers",
+      "inverse": "covered-by",
+      "description": "Connects an article or topic hub to the entities it covers."
+    }
+  ],
+  "governance": {
+    "categoriesAreFixed": true,
+    "allowedCategories": [
+      "Finance",
+      "Insurance",
+      "Software"
+    ],
+    "entityStatuses": [
+      "proposed",
+      "active",
+      "deprecated",
+      "merged"
+    ],
+    "defaultEntityStatus": "proposed",
+    "newEntitiesRequireApproval": true,
+    "entityIdsArePermanent": true,
+    "entityIdsCanBeReused": false,
+    "publicPagesRequireApproval": true,
+    "publicPagesRequireDistinctSearchPurpose": true,
+    "publicPagesRequireSufficientContent": true,
+    "internalEntitiesMayHaveNoPublicPage": true,
+    "draftsCountForCoverageAndCannibalisation": true,
+    "preserveExistingArticleUrls": true,
+    "allowAutomaticPublicPageCreation": false,
+    "allowAutomaticEntityCreation": false
+  },
+  "entities": [],
+  "relationships": [],
+  "migrations": []
+}
